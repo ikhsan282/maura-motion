@@ -1,0 +1,4184 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garis Pikiran · Studio Animasi Filosofi & Mindset (Stickman Dark Mode)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0d1015;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      gap: 16px;
+    }
+
+    header {
+      width: 100%;
+      max-width: 1240px;
+      background: #161b22;
+      border: 2px solid #30363d;
+      padding: 16px 24px;
+      border-radius: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: 4px 4px 0 #05070a;
+    }
+
+    header h1 {
+      font-size: 20px;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+    }
+
+    .badge-alur {
+      background: #f5b82e;
+      color: #0d1015;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      background: #0d1015;
+      padding: 5px;
+      border-radius: 10px;
+      border: 1.5px solid #30363d;
+    }
+
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      transition: all 0.15s;
+    }
+
+    .tab-btn.active {
+      background: #f5b82e;
+      color: #0d1015;
+    }
+
+    .status-badge {
+      padding: 6px 14px;
+      background: rgba(245, 184, 46, 0.14);
+      border: 2px solid #f5b82e;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 12px;
+      color: #f5b82e;
+      font-weight: 800;
+    }
+
+    /* Episode Selector Bar */
+    .episode-bar {
+      width: 100%;
+      max-width: 1240px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 980px) {
+      .episode-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .ep-tab {
+      background: #161b22;
+      border: 2px solid #262c36;
+      border-radius: 12px;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      transition: all 0.15s;
+    }
+
+    .ep-tab:hover {
+      border-color: #f5b82e;
+      background: #1c222b;
+    }
+
+    .ep-tab.active {
+      background: #1f2631;
+      border: 2px solid #f5b82e;
+      box-shadow: 4px 4px 0 #05070a;
+    }
+
+    .ep-tab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 900;
+      color: #f5b82e;
+      text-transform: uppercase;
+      font-family: monospace;
+    }
+
+    .ep-tab-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #f1f5f9;
+      line-height: 1.35;
+    }
+
+    /* STUDIO VIEW */
+    .workspace {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 28px;
+      width: 100%;
+      max-width: 1240px;
+      align-items: start;
+    }
+
+    @media (max-width: 920px) {
+      .workspace {
+        grid-template-columns: 1fr;
+        justify-items: center;
+      }
+    }
+
+    .device-frame {
+      width: 372px;
+      height: 660px;
+      background: #08090c;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 4px solid #30363d;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.75);
+      position: relative;
+    }
+
+    #main-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background: #08090c;
+    }
+
+    .control-card {
+      background: #161b22;
+      border: 2px solid #30363d;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 4px 4px 0 #05070a;
+      width: 100%;
+    }
+
+    .section-title {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #f5b82e;
+      font-weight: 800;
+      border-bottom: 2px solid #262c36;
+      padding-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    button.ctrl-btn {
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s;
+      border: 2px solid #05070a;
+      box-shadow: 3px 3px 0 #05070a;
+    }
+
+    button.ctrl-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #05070a;
+    }
+
+    .btn-primary {
+      background: #10b981;
+      color: #05070a;
+    }
+
+    .btn-secondary {
+      background: #f5b82e;
+      color: #05070a;
+    }
+
+    /* BGM & Audio Controls */
+    .audio-control-box {
+      background: #0d1015;
+      border: 1.5px solid #262c36;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bgm-selector-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .bgm-pill {
+      background: #161b22;
+      border: 1.5px solid #30363d;
+      color: #94a3b8;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .bgm-pill:hover {
+      border-color: #f5b82e;
+      color: #f8fafc;
+    }
+
+    .bgm-pill.active {
+      background: #f5b82e;
+      color: #0d1015;
+      border-color: #f5b82e;
+      font-weight: 800;
+    }
+
+    input[type=range] {
+      accent-color: #f5b82e;
+      cursor: pointer;
+    }
+
+    .shot-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .shot-pill-btn {
+      padding: 9px 10px;
+      font-size: 11px;
+      font-weight: 800;
+      border-radius: 8px;
+      background: #0d1015;
+      color: #cbd5e1;
+      border: 1.5px solid #30363d;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s;
+    }
+
+    .shot-pill-btn:hover {
+      border-color: #f5b82e;
+    }
+
+    .shot-pill-btn.active {
+      background: #f5b82e;
+      color: #0d1015;
+      border-color: #f5b82e;
+    }
+
+    .shot-pill-title {
+      color: #f5b82e;
+      margin-bottom: 2px;
+      font-weight: 800;
+    }
+
+    .shot-pill-sub {
+      font-weight: 600;
+      font-size: 10px;
+      color: #94a3b8;
+    }
+
+    .shot-pill-btn.active .shot-pill-title,
+    .shot-pill-btn.active .shot-pill-sub {
+      color: #0d1015;
+    }
+
+    .progress-container {
+      width: 100%;
+      height: 14px;
+      background: #0d1015;
+      border-radius: 7px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1.5px solid #30363d;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #f5b82e, #fbbf24, #10b981);
+    }
+
+    /* TAB 2 & 3 */
+    .sheet-View {
+      display: none;
+      width: 100%;
+      max-width: 1240px;
+      background: #161b22;
+      border: 2px solid #30363d;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 6px 6px 0 #05070a;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .sheet-header {
+      border-bottom: 2px solid #262c36;
+      padding-bottom: 16px;
+    }
+
+    .sheet-meta {
+      font-family: monospace;
+      font-size: 11px;
+      color: #94a3b8;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .sheet-title {
+      font-size: 26px;
+      font-weight: 900;
+      color: #f8fafc;
+      margin: 4px 0;
+    }
+
+    .sheet-sub {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 920px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-card {
+      background: #0d1015;
+      border: 1.5px solid #30363d;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .contact-badge {
+      align-self: flex-start;
+      background: #f5b82e;
+      color: #0d1015;
+      font-family: monospace;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .contact-img-wrap {
+      width: 100%;
+      height: 240px;
+      background: #08090c;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #262c36;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-img-wrap canvas {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .contact-cap-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #f1f5f9;
+    }
+
+    .contact-cap-sub {
+      font-family: monospace;
+      font-size: 10px;
+      color: #94a3b8;
+      text-transform: uppercase;
+    }
+
+    .sb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 980px) {
+      .sb-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .sb-card {
+      background: #0d1015;
+      border: 2px solid #30363d;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 3px 3px 0 #05070a;
+      cursor: pointer;
+      transition: transform 0.15s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sb-card:hover {
+      transform: translateY(-3px);
+      border-color: #f5b82e;
+    }
+
+    .sb-canvas-wrap {
+      width: 100%;
+      aspect-ratio: 9/16;
+      background: #08090c;
+    }
+
+    .sb-canvas-wrap canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .sb-info {
+      padding: 10px 12px;
+      border-top: 2px solid #262c36;
+      background: #161b22;
+    }
+
+    .sb-time-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .sb-time {
+      font-family: monospace;
+      font-size: 12px;
+      font-weight: 800;
+      color: #f8fafc;
+    }
+
+    .sb-tag {
+      font-family: monospace;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .sb-tag.aksi {
+      background: rgba(16, 185, 129, 0.2);
+      color: #34d399;
+    }
+
+    .sb-tag.jeda {
+      background: rgba(148, 163, 184, 0.2);
+      color: #cbd5e1;
+    }
+
+    .sb-tag.fokus {
+      background: rgba(245, 184, 46, 0.2);
+      color: #f5b82e;
+    }
+
+    .sb-desc {
+      font-size: 11px;
+      color: #94a3b8;
+      line-height: 1.35;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div>
+      <h1>💡 Garis Pikiran · Visual Filosofi & Mindset <span class="badge-alur">Stickman Dark Mode</span></h1>
+      <p style="font-size: 12px; color: #94a3b8; margin-top: 3px;">Animasi 2.5D Stickman + Spotlight Sinematik + Analogi
+        Psikologi & Realitas Kehidupan (4 Episode Orisinal @garispikiran)</p>
+    </div>
+    <div class="nav-tabs">
+      <button class="tab-btn active" id="tab-btn-studio" onclick="switchTab('studio')">🎬 Studio Video (9:16)</button>
+      <button class="tab-btn" id="tab-btn-contact" onclick="switchTab('contact')">🖼️ Lembar Kontak V2</button>
+      <button class="tab-btn" id="tab-btn-sb" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+    </div>
+    <div id="render-status" class="status-badge">SIAP PUTAR / RENDER</div>
+  </header>
+
+  <!-- 10 EPISODE SELECTOR BAR -->
+  <div class="episode-bar">
+    <div id="tab-eps01" class="ep-tab active" onclick="switchEpisode('eps01')">
+      <div class="ep-tab-top">
+        <span>🔨 EPS #01</span>
+        <span id="badge-eps01" style="color:#f5b82e;">● AKTIF (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Komentator vs Pemain di Arena: Penonton Berisik, Piala Untuk yang Turun</div>
+    </div>
+
+    <div id="tab-eps02" class="ep-tab" onclick="switchEpisode('eps02')">
+      <div class="ep-tab-top">
+        <span>🎭 EPS #02</span>
+        <span id="badge-eps02" style="color:#94a3b8;">SIAP (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Beban Gengsi vs Hidup Tenang: Terlihat Bahagia Itu Berat, Tenang Itu Ringan</div>
+    </div>
+
+    <div id="tab-eps03" class="ep-tab" onclick="switchEpisode('eps03')">
+      <div class="ep-tab-top">
+        <span>🧱 EPS #03</span>
+        <span id="badge-eps03" style="color:#94a3b8;">SIAP (24.0s)</span>
+      </div>
+      <div class="ep-tab-title">Jebakan Instan vs Efek 1%: Tak Terlihat di Awal, Tak Terkejar di Tahun 1</div>
+    </div>
+
+    <div id="tab-eps04" class="ep-tab" onclick="switchEpisode('eps04')">
+      <div class="ep-tab-top">
+        <span>🫗 EPS #04</span>
+        <span id="badge-eps04" style="color:#94a3b8;">SIAP (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Gelas Penuh vs Gelas Kosong: Merasa Tahu vs Rendah Hati Siap Belajar</div>
+    </div>
+
+    <div id="tab-eps05" class="ep-tab" onclick="switchEpisode('eps05')">
+      <div class="ep-tab-top">
+        <span>⭕ EPS #05</span>
+        <span id="badge-eps05" style="color:#94a3b8;">SIAP (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Lingkaran Kendali: Tak Bisa Atur Badai, Tapi Berkuasa Atas Kemudimu</div>
+    </div>
+
+    <div id="tab-eps06" class="ep-tab" onclick="switchEpisode('eps06')">
+      <div class="ep-tab-top">
+        <span>🎋 EPS #06</span>
+        <span id="badge-eps06" style="color:#94a3b8;">SIAP (24.0s)</span>
+      </div>
+      <div class="ep-tab-title">Pohon Bambu Cina: 4 Tahun Sunyi Mengakar Sebelum Melesat Menembus Awan</div>
+    </div>
+
+    <div id="tab-eps07" class="ep-tab" onclick="switchEpisode('eps07')">
+      <div class="ep-tab-top">
+        <span>⏱️ EPS #07</span>
+        <span id="badge-eps07" style="color:#94a3b8;">SIAP (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Aturan 5 Detik vs Overthinking: Ambil 1 Langkah Kecil Sebelum Ragu Membunuhmu</div>
+    </div>
+
+    <div id="tab-eps08" class="ep-tab" onclick="switchEpisode('eps08')">
+      <div class="ep-tab-top">
+        <span>🧲 EPS #08</span>
+        <span id="badge-eps08" style="color:#94a3b8;">SIAP (22.0s)</span>
+      </div>
+      <div class="ep-tab-title">Gravitasi 5 Teman: Lingkungan Sebagai Elevator Atau Jangkar Pemberat</div>
+    </div>
+
+    <div id="tab-eps09" class="ep-tab" onclick="switchEpisode('eps09')">
+      <div class="ep-tab-top">
+        <span>🏔️ EPS #09</span>
+        <span id="badge-eps09" style="color:#94a3b8;">SIAP (23.0s)</span>
+      </div>
+      <div class="ep-tab-title">Paradoks Gunung Es: Mereka Hanya Lihat Puncak, Bukan Lautan Dinginnya</div>
+    </div>
+
+    <div id="tab-eps10" class="ep-tab" onclick="switchEpisode('eps10')">
+      <div class="ep-tab-top">
+        <span>🕯️ EPS #10</span>
+        <span id="badge-eps10" style="color:#94a3b8;">SIAP (24.0s)</span>
+      </div>
+      <div class="ep-tab-title">Lilin yang Menerangi Sesama: Berbagi Cahaya Tak Pernah Membuatmu Redup</div>
+    </div>
+  </div>
+
+  <!-- VIEW 1: STUDIO -->
+  <div class="workspace" id="view-studio">
+    <div class="device-frame">
+      <canvas id="main-canvas" width="720" height="1280"></canvas>
+    </div>
+
+    <div class="control-card">
+      <div class="section-title">
+        <span id="panel-ep-title">Kontrol Produksi · Episode 01 (Komentator vs Pemain di Arena)</span>
+        <span style="font-size: 11px; color: #10b981;">✓ 2.5D Stickman + Foley Audio Engine</span>
+      </div>
+
+      <div class="btn-row">
+        <button id="btn-preview" class="ctrl-btn btn-secondary" onclick="togglePlayPreview()">▶ Putar Audio +
+          Animasi</button>
+        <button id="btn-render" class="ctrl-btn btn-primary" onclick="startFullRender()">🔴 Render Video & Audio
+          (WebM)</button>
+        <button id="btn-fps" class="ctrl-btn btn-secondary" style="flex:0.75;" onclick="toggleRenderFps()">⚡ 60 FPS: OFF (30)</button>
+        <button id="btn-safezone" class="ctrl-btn btn-secondary" style="flex:0.75;" onclick="toggleSafeZone()">📱 Safe Zone</button>
+      </div>
+
+      <!-- AUDIO BGM & BESPOKE SCORE CONTROLS -->
+      <div class="audio-control-box">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong style="color:#f5b82e; font-size:12px; display:flex; align-items:center; gap:6px;">
+            <span>🎵</span> AUDIO SCORE & BACKSOUND PREVIEW
+          </strong>
+          <span id="bgm-indicator" style="font-size:11px; color:#10b981; font-family:monospace; font-weight:800;">● AKTIF: Score Khusus Episode 01 (Arena)</span>
+        </div>
+
+        <div class="bgm-selector-pills">
+          <button id="pill-bespoke" class="bgm-pill active" onclick="setBgmTrack('bespoke')">🎼 Score Khusus Tiap Episode (Otomatis)</button>
+          <button id="pill-threads" class="bgm-pill" onclick="setBgmTrack('threads')">🎹 Viral Stoic Piano (Ref Threads)</button>
+          <button id="pill-fajr" class="bgm-pill" onclick="setBgmTrack('fajr')">🌙 Deep Nocturne / Refleksi</button>
+          <button id="pill-snap1" class="bgm-pill" onclick="setBgmTrack('snap1')">✨ Atmospheric Ambient</button>
+          <button class="bgm-pill" onclick="document.getElementById('bgm-file-input').click()">📁 BGM Kustom</button>
+        </div>
+        <input type="file" id="bgm-file-input" accept="audio/*" style="display:none;" onchange="loadCustomBgm(event)">
+
+        <div style="display:grid; grid-template-columns: 1fr; gap:10px; margin-top:2px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:11px; color:#94a3b8; margin-bottom:4px;">
+              <span>Volume Master Audio</span>
+              <span id="bgm-vol-val" style="color:#f5b82e; font-weight:800;">80%</span>
+            </div>
+            <input type="range" id="bgm-volume-slider" min="0" max="1" step="0.05" value="0.80" oninput="updateBgmVolume(this.value)" style="width:100%;">
+          </div>
+        </div>
+      </div>
+      <audio id="bgm-player" src="assets/audio/score_eps01_arena.mp3" preload="auto"></audio>
+
+      <div>
+        <div
+          style="display: flex; justify-content: space-between; font-size: 12px; color: #94a3b8; margin-bottom: 5px;">
+          <span id="time-display" style="font-family: monospace; font-weight: 800; color: #f8fafc;">00:00.0 /
+            00:22.0</span>
+          <span id="shot-label" style="font-weight: 800; color: #f5b82e;">Babak 1 / 5</span>
+        </div>
+        <div class="progress-container" onclick="seekTimeline(event)">
+          <div id="progress-bar" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size: 11px; font-weight: 800; color: #94a3b8; margin-bottom: 8px; text-transform: uppercase;">
+          Lompat Cepat ke Babak Adegan:</div>
+        <div class="shot-pills" id="shot-buttons"></div>
+      </div>
+
+      <div
+        style="background: #0d1015; border: 1.5px solid #262c36; border-radius: 10px; padding: 14px; font-size: 12px; color: #cbd5e1; line-height: 1.6;">
+        <strong>💡 Karakteristik Visual Orisinal "@garispikiran" (Stickman Dark Mode):</strong>
+        <ul style="margin-left: 18px; margin-top: 6px;">
+          <li><strong>Artikulasi Stickman 2.5D Berlapis:</strong> Si Putih (Mindset Sadar) bercahaya putih hangat vs Si Abu (Jebakan Ego/Kerumunan) dengan siluet abu-abu redup.</li>
+          <li><strong>Pencahayaan Dramatis & Refleksi Lantai Cermin:</strong> Sorotan lampu gantung sinematik, bayangan kaca lantai (<em>mirror floor</em>), dan objek metafora emas (<code>#f5b82e</code>).</li>
+          <li><strong>Tipografi Kutipan Kata-demi-Kata:</strong> Kalimat filosofis muncul bertahap di puncak cerita dengan penekanan warna emas dan diiringi denting piano + efek suara (SFX) presisi.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 2: LEMBAR KONTAK V2 -->
+  <div class="sheet-View" id="view-contact">
+    <div class="sheet-header">
+      <div class="sheet-meta">MODEL · GARIS-PIKIRAN · LEMBAR KONTAK V2 · 12 NOV 2026</div>
+      <div class="sheet-title" id="contact-main-title">Penonton selalu paling berisik. Tapi piala hanya untuk yang <em>berani turun ke arena</em>.</div>
+      <div class="sheet-sub">9 Momen Visual Kunci dari episode aktif · Klik panel mana saja untuk membuka adegan
+        tersebut di Studio Player.</div>
+    </div>
+    <div class="contact-grid" id="contact-grid-container"></div>
+  </div>
+
+  <!-- VIEW 3: STORYBOARD 16-FRAME -->
+  <div class="sheet-View" id="view-sb">
+    <div class="sheet-header">
+      <div class="sheet-title" id="sb-main-title">Garis Pikiran · 16 Frame Kunci Episode Aktif</div>
+      <div class="sheet-sub">16 frame kunci berurutan · Klik kartu mana saja untuk langsung memutar adegan tersebut di
+        Studio Player.</div>
+    </div>
+    <div class="sb-grid" id="sb-grid-container"></div>
+  </div>
+
+  <script>
+    const W = 720, H = 1280;
+    const canvas = document.getElementById('main-canvas');
+    const ctx = canvas.getContext('2d');
+    const statusBadge = document.getElementById('render-status');
+    const timeDisplay = document.getElementById('time-display');
+    const shotLabel = document.getElementById('shot-label');
+    const progressBar = document.getElementById('progress-bar');
+
+    const params = new URLSearchParams(window.location.search);
+    let currentEpisode = params.get('ep') ? ('eps0' + params.get('ep')).replace('eps0eps', 'eps') : 'eps01';
+    const ALL_EP_KEYS = ['eps01', 'eps02', 'eps03', 'eps04', 'eps05', 'eps06', 'eps07', 'eps08', 'eps09', 'eps10'];
+    if (!ALL_EP_KEYS.includes(currentEpisode)) currentEpisode = 'eps01';
+
+    const EPISODE_META = {
+      eps01: {
+        num: 1,
+        dur: 22.0,
+        title: 'Komentator vs Pemain di Arena',
+        quoteHtml: 'Penonton selalu paling berisik. Tapi piala hanya untuk yang <em>berani turun ke arena</em>.',
+        shots: [
+          { start: 0.0, end: 1.8, title: 'Babak 1 · Sorot Tribun vs Arena', desc: 'Dua lampu sorot menyinari tribun komentator & pedestal batu' },
+          { start: 1.8, end: 6.0, title: 'Babak 2 · Hujatan di Pukulan Awal', desc: 'Komentator melempar bubble "PASTI GAGAL!" saat batu mulai dipahat' },
+          { start: 6.0, end: 11.0, title: 'Babak 3 · Serpihan Emas Berhamburan', desc: 'Pemain terus memahat di tengah teriakan "KURANG BAGUS!" & "GITU DOANG?"' },
+          { start: 11.0, end: 14.0, title: 'Babak 4 · Mahakarya Berlian Emas', desc: 'Pahatan ke-24 memecah batu kasar menjadi berlian emas bercahaya terang' },
+          { start: 14.0, end: 19.5, title: 'Babak 5 · Kutipan Garis Pikiran', desc: 'Piala hanya untuk yang berani turun ke arena' },
+          { start: 19.5, end: 22.0, title: 'Babak 6 · Outro Reflektif', desc: 'Piala emas dengan logo @garispikiran' }
+        ]
+      },
+      eps02: {
+        num: 2,
+        dur: 22.0,
+        title: 'Beban Gengsi vs Hidup Tenang',
+        quoteHtml: 'Hidup untuk terlihat bahagia itu berat. Hidup untuk <em>benar-benar tenang itu ringan</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Dua Jalur Kehidupan', desc: 'Jalur Haus Validasi di atas vs Jalur Hidup Tenang di bawah' },
+          { start: 2.0, end: 6.5, title: 'Babak 2 · Memikul "GENGSI" & "PAMER"', desc: 'Mengejar ikon Like palsu sambil memikul batu berat' },
+          { start: 6.5, end: 11.5, title: 'Babak 3 · Bungkuk oleh "OMONGAN ORANG"', desc: 'Punggung makin bungkuk vs langkah tegak santai tanpa beban' },
+          { start: 11.5, end: 14.5, title: 'Babak 4 · Duduk Santai Menikmati Kopi', desc: 'Menikmati kopi hangat di bawah cahaya bulan sabit emas' },
+          { start: 14.5, end: 22.0, title: 'Babak 5 · Kutipan & Refleksi Garis Pikiran', desc: 'Hidup untuk benar-benar tenang itu ringan' }
+        ]
+      },
+      eps03: {
+        num: 3,
+        dur: 24.0,
+        title: 'Jebakan Instan vs Efek 1% Setiap Hari',
+        quoteHtml: 'Satu persen setiap hari tak terlihat di awal. Tapi <em>tak terkejar di tahun pertama</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · HARI 1: Dua Ambisi', desc: 'Pencari jalan pintas vs penyusun bata emas +1%' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · Tangga Instan Patah (HARI 1–120)', desc: 'Tangga kayu rapuh patah dan runtuh saat dinaiki terburu-buru' },
+          { start: 7.5, end: 13.5, title: 'Babak 3 · Tangga Emas Menjulang (HARI 121–365)', desc: 'Tangga instan kedua runtuh vs tangga emas +1% makin kokoh' },
+          { start: 13.5, end: 16.5, title: 'Babak 4 · Puncak Tahun Pertama (HARI 365)', desc: 'Berdiri di puncak tangga emas vs menyerah di lantai dasar' },
+          { start: 16.5, end: 24.0, title: 'Babak 5 · Kutipan & Refleksi Disiplin 1%', desc: 'Tak terlihat di awal, tapi tak terkejar di tahun pertama' }
+        ]
+      },
+      eps04: {
+        num: 4,
+        dur: 22.0,
+        title: 'Gelas Penuh vs Gelas Kosong',
+        quoteHtml: 'Gelas yang merasa penuh tak bisa diisi lagi. Rendah hati adalah <em>awal dari pintar</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Dua Gelas di Meja Belajar', desc: 'Gelas keruh yang penuh ego vs gelas bening yang kosong' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · "AKU SUDAH TAHU!" (Air Tumpah)', desc: 'Cairan emas ilmu tumpah sia-sia dari gelas yang sudah penuh' },
+          { start: 7.5, end: 13.0, title: 'Babak 3 · Menampung Cahaya Ilmu', desc: 'Gelas kosong menampung cairan emas hingga berpendar terang' },
+          { start: 13.0, end: 15.5, title: 'Babak 4 · Mengangkat Gelas Bercahaya', desc: 'Cahaya emas menyinari wajah yang rendah hati' },
+          { start: 15.5, end: 22.0, title: 'Babak 5 · Kutipan & Refleksi Kebijaksanaan', desc: 'Rendah hati adalah awal dari pintar' }
+        ]
+      },
+      eps05: {
+        num: 5,
+        dur: 22.0,
+        title: 'Lingkaran Kendali (Circle of Control)',
+        quoteHtml: 'Kamu tak bisa mengatur arah badai. Tapi kamu selalu berkuasa penuh atas <em>arah kemudimu</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Dua Lingkaran Nasib', desc: 'Lingkaran Luar (Hal di luar kendali) vs Lingkaran Dalam (Hal dalam kendali)' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · Perang Melawan Badai', desc: 'Si Abu menarik tali badai luar hingga tersungkur lelah dan frustrasi' },
+          { start: 7.5, end: 12.5, title: 'Babak 3 · Menyiram Benih Kendali Diri', desc: 'Si Putih merawat benih hingga mekar menjadi pohon pelindung emas' },
+          { start: 12.5, end: 15.0, title: 'Babak 4 · Badai Mereda Sendiri', desc: 'Ketenangan batin meredam efek badai di luar' },
+          { start: 15.0, end: 22.0, title: 'Babak 5 · Kutipan & Refleksi Kemudi Diri', desc: 'Berkuasa penuh atas arah kemudimu' }
+        ]
+      },
+      eps06: {
+        num: 6,
+        dur: 24.0,
+        title: 'Pohon Bambu Cina (Fase Mengakar)',
+        quoteHtml: 'Jangan panik jika hasilmu belum terlihat. Pohon tertinggi <em>menghabiskan waktu terlama untuk mengakar</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Menanam Dua Benih', desc: 'Penampang X-Ray tanah: rumput instan vs bambu cina' },
+          { start: 2.0, end: 6.5, title: 'Babak 2 · Rumput Liar Tumbuh 3 Hari', desc: 'Melesat cepat tanpa pondasi lalu layu rata terinjak' },
+          { start: 6.5, end: 13.5, title: 'Babak 3 · 4 Tahun Sunyi Bawah Tanah', desc: 'Akar emas menjalar ratusan meter membelah batu cadas' },
+          { start: 13.5, end: 16.5, title: 'Babak 4 · Melesat Menembus Awan (Tahun ke-5)', desc: 'Batang bambu emas melesat 30 meter dalam hitungan minggu' },
+          { start: 16.5, end: 24.0, title: 'Babak 5 · Kutipan & Refleksi Kesabaran Proses', desc: 'Pohon tertinggi menghabiskan waktu terlama mengakar' }
+        ]
+      },
+      eps07: {
+        num: 7,
+        dur: 22.0,
+        title: 'Aturan 5 Detik vs Overthinking',
+        quoteHtml: 'Rencana sempurna yang tak dimulai kalah telak oleh <em>satu langkah kecil yang dikerjakan hari ini</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Jurang Pemisah Rencana & Aksi', desc: 'Jurang dalam antara niat dan pencapaian impian' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · Benang Kusut Overthinking', desc: 'Kepala membesar penuh kecemasan; jembatan lapuk runtuh ke jurang' },
+          { start: 7.5, end: 12.5, title: 'Babak 3 · Hitung Mundur Roket: 5-4-3-2-1!', desc: 'Angka hitung mundur emas memutus sinyal keraguan otak' },
+          { start: 12.5, end: 15.0, title: 'Babak 4 · Pijakan Balok Emas Tercipta di Udara', desc: 'Langkah pertama melahirkan jembatan kokoh menyeberangi jurang' },
+          { start: 15.0, end: 22.0, title: 'Babak 5 · Kutipan & Refleksi Keberanian Aksi', desc: 'Kalah telak oleh satu langkah kecil hari ini' }
+        ]
+      },
+      eps08: {
+        num: 8,
+        dur: 22.0,
+        title: 'Gravitasi 5 Teman Terdekat',
+        quoteHtml: 'Kamu adalah cerminan dari 5 orang terdekatmu. <em>Pilihlah siapa yang kau beri izin mempengaruhi energimu</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Medan Gravitasi Sosial', desc: 'Orbit rendah tarikan negatif vs orbit tinggi bertumbuh' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · Beban Jangkar Gosip & Kemalasan', desc: 'Figur abu-abu menarik ke lubang gravitasi yang memadamkan cahaya' },
+          { start: 7.5, end: 12.5, title: 'Babak 3 · Cincin Orbit Bertumbuh', desc: 'Si Putih memutus jangkar dan disambut 4 figur bercahaya emas' },
+          { start: 12.5, end: 15.0, title: 'Babak 4 · Melesat Menembus Orbit Bintang', desc: 'Sinergi energi positif melontarkan ke orbit yang luas' },
+          { start: 15.0, end: 22.0, title: 'Babak 5 · Kutipan & Refleksi Hukum Rata-Rata', desc: 'Pilihlah siapa yang kau beri izin mempengaruhi energimu' }
+        ]
+      },
+      eps09: {
+        num: 9,
+        dur: 23.0,
+        title: 'Paradoks Gunung Es Keberhasilan',
+        quoteHtml: 'Orang hanya melihat puncak kemenanganmu. Mereka tak pernah tahu <em>dinginnya lautan yang kau selami di bawah sana</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Puncak Es Kecil di Permukaan', desc: '10% puncak es berkilau di bawah lampu sorot dan tepuk tangan' },
+          { start: 2.0, end: 7.0, title: 'Babak 2 · Ilusi Keberuntungan Instan', desc: 'Penonton bersorak "Enak ya dia beruntung!" tanpa tahu proses' },
+          { start: 7.0, end: 13.5, title: 'Babak 3 · Menyelam ke 90% Pondasi Bawah Samudra', desc: 'Kamera menyelam: 1000 malam sunyi, air mata, penolakan, disiplin' },
+          { start: 13.5, end: 16.0, title: 'Babak 4 · Pendaran Inti Kristal Emas', desc: 'Inti es terdalam memancarkan cahaya kebijaksanaan yang kokoh' },
+          { start: 16.0, end: 23.0, title: 'Babak 5 · Kutipan & Refleksi Samudra Sunyi', desc: 'Dinginnya lautan yang kau selami di bawah sana' }
+        ]
+      },
+      eps10: {
+        num: 10,
+        dur: 24.0,
+        title: 'Lilin yang Menerangi Sesama',
+        quoteHtml: 'Berbagi cahaya takkan pernah membuat lilinmu redup. <em>Nilai hidupmu diukur dari berapa banyak jiwa yang kau terangi</em>.',
+        shots: [
+          { start: 0.0, end: 2.0, title: 'Babak 1 · Ruangan Gelap Gulita & Dua Lilin', desc: 'Dua nyala lilin kecil di kegelapan malam' },
+          { start: 2.0, end: 7.5, title: 'Babak 2 · Kurungan Kaca Kikir (Padam Sendiri)', desc: 'Lilin dikurung rapat karena takut habis; oksigen habis dan padam' },
+          { start: 7.5, end: 13.5, title: 'Babak 3 · Sentuhan Api Berbagi yang Abadi', desc: 'Si Putih menyulut lilin sesama; apinya sendiri tetap berkobar terang' },
+          { start: 13.5, end: 16.5, title: 'Babak 4 · Gelombang Terang Mengubah Aula Menjadi Emas', desc: 'Efek berantai lilin menyinari seluruh ruangan menjadi aula megah' },
+          { start: 16.5, end: 24.0, title: 'Babak 5 · Grand Finale Season 1 · Nilai Sejati', desc: 'Berapa banyak jiwa yang kau terangi' }
+        ]
+      }
+    };
+
+    window.DURATION = EPISODE_META[currentEpisode].dur;
+
+    function clamp(v, a = 0, b = 1) { return Math.max(a, Math.min(b, v)); }
+    function lerp(a, b, t) { return a + (b - a) * clamp(t, 0, 1); }
+    function easeOutCubic(t) { t = clamp(t); return 1 - Math.pow(1 - t, 3); }
+    function easeInOutCubic(t) { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function easeOutBack(t) {
+      t = clamp(t);
+      const c1 = 1.70158, c3 = c1 + 1;
+      return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+    }
+
+    function roundRect(c, x, y, w, h, r) {
+      if (w <= 0 || h <= 0) return;
+      r = Math.max(0, Math.min(r, w / 2, h / 2));
+      c.beginPath();
+      c.moveTo(x + r, y);
+      c.arcTo(x + w, y, x + w, y + h, r);
+      c.arcTo(x + w, y + h, x, y + h, r);
+      c.arcTo(x, y + h, x, y, r);
+      c.arcTo(x, y, x + w, y, r);
+      c.closePath();
+    }
+
+    // =========================================================================
+    // LAYERED 2.5D STICKMAN RENDERER
+    // =========================================================================
+    function drawLimb(c, pts, width, fillCol, outlineCol = '#08090c', outlineExtra = 7) {
+      if (pts.length < 2) return;
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+
+      c.beginPath();
+      c.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+      c.strokeStyle = outlineCol;
+      c.lineWidth = width + outlineExtra;
+      c.stroke();
+
+      c.beginPath();
+      c.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+      c.strokeStyle = fillCol;
+      c.lineWidth = width;
+      c.stroke();
+    }
+
+    function drawStickman(c, pose) {
+      c.save();
+      const limbW = pose.limbW || 20;
+      const torsoW = pose.torsoW || 24;
+      const frontCol = pose.frontCol || '#ffffff';
+      const backCol = pose.backCol || '#b2b8c0';
+      const outlineCol = pose.outlineCol || '#080a0d';
+      const outExtra = pose.outlineExtra ?? 7;
+
+      if (pose.glow && pose.glow > 0) {
+        c.shadowColor = `rgba(255, 255, 255, ${pose.glow})`;
+        c.shadowBlur = 22;
+      }
+
+      if (pose.lLeg) drawLimb(c, pose.lLeg, limbW, backCol, outlineCol, outExtra);
+      if (pose.lArm) drawLimb(c, pose.lArm, limbW * 0.92, backCol, outlineCol, outExtra);
+
+      drawLimb(c, [pose.hip, pose.shoulder], torsoW, frontCol, outlineCol, outExtra);
+
+      const [hx, hy] = pose.head;
+      const hr = pose.headR || 26;
+      c.beginPath();
+      c.arc(hx, hy, hr + outExtra * 0.48, 0, Math.PI * 2);
+      c.fillStyle = outlineCol;
+      c.fill();
+
+      const grad = c.createRadialGradient(hx - hr * 0.3, hy - hr * 0.35, hr * 0.1, hx, hy, hr);
+      grad.addColorStop(0, pose.headTopCol || frontCol);
+      grad.addColorStop(1, pose.headBotCol || backCol);
+      c.beginPath();
+      c.arc(hx, hy, hr, 0, Math.PI * 2);
+      c.fillStyle = grad;
+      c.fill();
+
+      c.shadowBlur = 0;
+
+      if (pose.rLeg) drawLimb(c, pose.rLeg, limbW, frontCol, outlineCol, outExtra);
+      if (pose.rArm) drawLimb(c, pose.rArm, limbW * 0.92, frontCol, outlineCol, outExtra);
+
+      c.restore();
+    }
+
+    function drawWatermark(c, y, text = 'G A R I S   P I K I R A N', alpha = 0.45) {
+      c.save();
+      c.font = '700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      c.fillStyle = `rgba(200, 210, 225, ${alpha})`;
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.fillText(text, W / 2, y);
+      c.restore();
+    }
+
+    function drawTopBrandPill(c, tagLeft, tagRight = '#01') {
+      c.save();
+      c.font = '700 13px "Cascadia Mono", "Consolas", monospace';
+      const tw = c.measureText(tagLeft).width + 28;
+      roundRect(c, 36, 48, tw, 32, 16);
+      c.fillStyle = 'rgba(255,255,255,0.06)';
+      c.fill();
+      c.strokeStyle = 'rgba(255,255,255,0.14)';
+      c.lineWidth = 1.2;
+      c.stroke();
+
+      c.fillStyle = 'rgba(255,255,255,0.78)';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.fillText(tagLeft, 36 + tw / 2, 64);
+
+      const rw = 54;
+      roundRect(c, W - 36 - rw, 48, rw, 32, 16);
+      c.fillStyle = 'rgba(245, 184, 46, 0.14)';
+      c.fill();
+      c.strokeStyle = 'rgba(245, 184, 46, 0.4)';
+      c.stroke();
+      c.fillStyle = '#f5b82e';
+      c.fillText(tagRight, W - 36 - rw / 2, 64);
+      c.restore();
+    }
+
+    function drawQuoteReveal(c, lines, startT, curT, centerY, fontSize = 29) {
+      if (curT < startT) return;
+      c.save();
+      c.font = `700 ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+      c.textBaseline = 'middle';
+
+      const wordInterval = 0.21;
+      const lineGap = fontSize * 1.42;
+
+      lines.forEach((line, lIdx) => {
+        const spaceW = c.measureText(' ').width;
+        const widths = line.map(w => c.measureText(w.text).width);
+        const totalW = widths.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, line.length - 1);
+
+        let curX = (W - totalW) / 2;
+        const y = centerY + (lIdx - (lines.length - 1) / 2) * lineGap;
+
+        line.forEach((wObj, wIdx) => {
+          let gIdx = 0;
+          for (let i = 0; i < lIdx; i++) gIdx += lines[i].length;
+          gIdx += wIdx;
+
+          const wStart = startT + gIdx * wordInterval;
+          const prog = clamp((curT - wStart) / 0.22, 0, 1);
+          if (prog > 0) {
+            const ease = easeOutCubic(prog);
+            const yOff = (1 - ease) * 10;
+            c.save();
+            c.globalAlpha = ease;
+            c.fillStyle = wObj.highlight ? '#f5b82e' : '#f4f6f9';
+            if (wObj.highlight) {
+              c.shadowColor = 'rgba(245, 184, 46, 0.42)';
+              c.shadowBlur = 14;
+            } else {
+              c.shadowColor = 'rgba(0, 0, 0, 0.75)';
+              c.shadowBlur = 8;
+            }
+            c.textAlign = 'left';
+            c.fillText(wObj.text, curX, y + yOff);
+            if (wObj.highlight && prog > 0.15) {
+              const uProg = easeOutCubic(clamp((prog - 0.15) / 0.85, 0, 1));
+              c.shadowBlur = 0;
+              c.fillStyle = 'rgba(245, 184, 46, 0.78)';
+              c.fillRect(curX, y + yOff + fontSize * 0.52, widths[wIdx] * uProg, 3.2);
+            }
+            c.restore();
+          }
+          curX += widths[wIdx] + spaceW;
+        });
+      });
+
+      c.restore();
+    }
+
+    function drawSpeechBubble(c, x, y, text, scale = 1, isDark = false) {
+      if (scale <= 0.01) return;
+      c.save();
+      c.translate(x, y);
+      c.scale(scale, scale);
+
+      c.font = '800 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      const tw = c.measureText(text).width;
+      const bw = Math.max(142, tw + 38);
+      const bh = 44;
+
+      c.fillStyle = isDark ? '#1e242d' : '#f5f2e9';
+      c.strokeStyle = isDark ? '#f5b82e' : '#0e1116';
+      c.lineWidth = 3;
+      roundRect(c, -bw / 2, -bh - 30, bw, bh, 22);
+      c.fill();
+      c.stroke();
+
+      c.beginPath();
+      c.moveTo(-8, -32);
+      c.lineTo(8, -32);
+      c.lineTo(0, 0);
+      c.closePath();
+      c.fillStyle = isDark ? '#1e242d' : '#f5f2e9';
+      c.fill();
+      c.stroke();
+
+      c.fillRect(-7, -35, 14, 5);
+
+      c.fillStyle = isDark ? '#f5b82e' : '#101318';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.fillText(text, 0, -bh / 2 - 30);
+      c.restore();
+    }
+
+    function drawPendantLamp(c, lx, lampY, on, dimFactor = 1, coneWidth = 310, floorY = 920) {
+      if (on > 0) {
+        c.save();
+        const cone = c.createRadialGradient(lx, lampY + 20, 15, lx, 620, 430);
+        cone.addColorStop(0, `rgba(255, 236, 195, ${0.26 * on * dimFactor})`);
+        cone.addColorStop(0.5, `rgba(210, 185, 145, ${0.11 * on * dimFactor})`);
+        cone.addColorStop(1, 'rgba(0, 0, 0, 0)');
+        c.fillStyle = cone;
+        c.beginPath();
+        c.moveTo(lx - 55, lampY);
+        c.lineTo(lx + 55, lampY);
+        c.lineTo(lx + coneWidth, floorY);
+        c.lineTo(lx - coneWidth, floorY);
+        c.closePath();
+        c.fill();
+        c.restore();
+      }
+
+      c.save();
+      c.strokeStyle = '#383842';
+      c.lineWidth = 3;
+      c.beginPath();
+      c.moveTo(lx, 0);
+      c.lineTo(lx, lampY - 22);
+      c.stroke();
+
+      c.beginPath();
+      c.moveTo(lx - 60, lampY);
+      c.quadraticCurveTo(lx - 50, lampY - 34, lx, lampY - 34);
+      c.quadraticCurveTo(lx + 50, lampY - 34, lx + 60, lampY);
+      c.closePath();
+      c.fillStyle = '#24252c';
+      c.fill();
+      c.strokeStyle = '#111';
+      c.lineWidth = 2;
+      c.stroke();
+
+      c.beginPath();
+      c.ellipse(lx, lampY, 56, 8, 0, 0, Math.PI * 2);
+      c.fillStyle = on > 0 ? '#fff6d6' : '#2f3037';
+      if (on > 0) {
+        c.shadowColor = '#ffe49e';
+        c.shadowBlur = 20 * on;
+      }
+      c.fill();
+      c.restore();
+    }
+
+    function drawWalkerPose(x, floorY, scale, walkPhase, facing = -1, isMain = false, extra = {}) {
+      const dir = facing;
+      const bob = (extra.walking ? Math.abs(Math.sin(walkPhase)) * 5 : 0) * scale;
+      const hipY = floorY - 72 * scale - bob;
+      const shoulderY = hipY - 62 * scale + Math.abs(extra.lean || 0) * 0.25 * scale;
+      const headY = shoulderY - 34 * scale;
+
+      const lean = (extra.lean || 0) * scale;
+      const hip = [x, hipY];
+      const shoulder = [x + dir * (4 * scale) + lean, shoulderY];
+      const head = [shoulder[0] + dir * (3 * scale) + (extra.headTurn || 0), headY];
+
+      const stride = (extra.walking ? Math.sin(walkPhase) : 0) * 22 * scale;
+      const kneeBend = (extra.walking ? Math.max(0, Math.cos(walkPhase)) : 0) * 10 * scale;
+
+      const lLeg = [
+        hip,
+        [x - stride * 0.5 + dir * 4 * scale, floorY - 36 * scale - kneeBend],
+        [x - stride, floorY]
+      ];
+      const rLeg = [
+        hip,
+        [x + stride * 0.5 + dir * 4 * scale, floorY - 36 * scale],
+        [x + stride, floorY]
+      ];
+
+      const armSwing = stride * 0.55;
+      const lArm = [shoulder, [shoulder[0] + armSwing * 0.4, shoulderY + 28 * scale], [shoulder[0] + armSwing + dir * 6 * scale, shoulderY + 52 * scale]];
+      const rArm = [shoulder, [shoulder[0] - armSwing * 0.4, shoulderY + 28 * scale], [shoulder[0] - armSwing + dir * 8 * scale, shoulderY + 54 * scale]];
+
+      return {
+        hip, shoulder, head, headR: 25 * scale,
+        lLeg, rLeg, lArm, rArm,
+        limbW: 17 * scale, torsoW: 20 * scale,
+        frontCol: isMain ? '#f8f6ea' : '#858f99',
+        backCol: isMain ? '#cfcbb8' : '#5e666e',
+        headTopCol: isMain ? '#ffffff' : '#9aa4ae',
+        headBotCol: isMain ? '#dcd7c2' : '#636c75',
+        glow: isMain ? 0.35 : 0
+      };
+    }
+
+    // =========================================================================
+    // EPISODE 1: KOMENTATOR VS PEMAIN DI ARENA
+    // =========================================================================
+    function renderEp1(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#070709');
+      bg.addColorStop(0.55, '#121319');
+      bg.addColorStop(1, '#060709');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const lampLX = 195, lampRX = 525, lampY = 135;
+      const lampLOn = t >= 0.3 ? clamp((t - 0.3) / 0.35) : 0;
+      const lampROn = t >= 0.8 ? clamp((t - 0.8) / 0.35) : 0;
+      const dimFactor = t > 21.0 ? lerp(1, 0.58, (t - 21.0) / 1.0) : 1;
+
+      drawPendantLamp(c, lampLX, lampY, lampLOn * 0.75, dimFactor, 260, 880);
+      drawPendantLamp(c, lampRX, lampY, lampROn, dimFactor, 310, 880);
+
+      // Section Headers
+      c.save();
+      c.font = '700 20px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      if (lampLOn > 0) {
+        c.fillStyle = `rgba(175, 185, 200, ${lampLOn * dimFactor})`;
+        c.fillText('KURSI KOMENTATOR', lampLX, 330);
+      }
+      if (lampROn > 0) {
+        c.fillStyle = `rgba(245, 184, 46, ${lampROn * dimFactor})`;
+        c.fillText('TURUN KE ARENA', lampRX, 330);
+      }
+      c.restore();
+
+      const floorY = 835;
+
+      // Chisel progress: 24 hits from t=1.8 to t=11.4 (interval 0.40s)
+      const hitInterval = 0.40;
+      const hitCount = t < 1.8 ? 0 : clamp(Math.floor((t - 1.8) / hitInterval), 0, 24);
+      const sculptProg = clamp(hitCount / 24, 0, 1);
+      const isMasterpiece = t >= 11.4;
+      const revealGlow = isMasterpiece ? easeOutCubic((t - 11.4) / 1.0) : 0;
+
+      function drawArenaScene(isReflection = false) {
+        // Left Bleacher Stairs (Tribun Penonton)
+        c.save();
+        for (let step = 0; step < 3; step++) {
+          const sx = 36 + step * 18;
+          const sy = floorY - 58 - step * 62;
+          const sw = 248 - step * 18;
+          roundRect(c, sx, sy, sw, 62, 5);
+          c.fillStyle = step % 2 === 0 ? '#1b2028' : '#232933';
+          c.fill();
+          c.strokeStyle = '#090b0e';
+          c.lineWidth = 3;
+          c.stroke();
+        }
+        c.restore();
+
+        // 2 Grey Commentator Stickmen sitting on bleachers & pointing
+        const commentators = [
+          { bx: 112, by: floorY - 120, phase: 0 },
+          { bx: 205, by: floorY - 58, phase: 1.8 }
+        ];
+        commentators.forEach((cm, idx) => {
+          const hip = [cm.bx, cm.by - 8];
+          const shoulder = [cm.bx + 4, cm.by - 62];
+          const head = [cm.bx + 10, cm.by - 90];
+          const lLeg = [hip, [cm.bx + 26, cm.by - 6], [cm.bx + 28, cm.by + 36]];
+          const rLeg = [hip, [cm.bx + 34, cm.by - 4], [cm.bx + 36, cm.by + 38]];
+
+          const pointWave = (!isMasterpiece && t > 1.5) ? Math.sin(t * 10 + cm.phase) * 10 : 0;
+          const lArm = [shoulder, [cm.bx + 24, cm.by - 40], [cm.bx + 36, cm.by - 28]];
+          let rArm;
+          if (!isMasterpiece && t > 1.5) {
+            rArm = [shoulder, [cm.bx + 36, cm.by - 58], [cm.bx + 72, cm.by - 66 + pointWave]];
+          } else {
+            // Slouch / Folded arms in silence when masterpiece is done
+            rArm = [shoulder, [cm.bx + 22, cm.by - 42], [cm.bx + 12, cm.by - 32]];
+          }
+
+          drawStickman(c, {
+            hip, shoulder, head, headR: 21,
+            lLeg, rLeg, lArm, rArm,
+            limbW: 15, torsoW: 18,
+            frontCol: '#858f99', backCol: '#5e666e',
+            headTopCol: '#9aa4ae', headBotCol: '#636c75',
+            glow: 0
+          });
+        });
+
+        // Right Arena Pedestal & Sculpture
+        const pedX = 438, pedW = 128, pedH = 115;
+        roundRect(c, pedX - pedW / 2, floorY - pedH, pedW, pedH, 6);
+        c.fillStyle = '#1f242d';
+        c.fill();
+        c.strokeStyle = '#090b0e';
+        c.lineWidth = 3.5;
+        c.stroke();
+
+        roundRect(c, pedX - pedW / 2 - 10, floorY - pedH - 12, pedW + 20, 14, 4);
+        c.fillStyle = '#2d3340';
+        c.fill();
+        c.stroke();
+
+        // Hit counter on pedestal
+        if (!isReflection && hitCount >= 1) {
+          c.save();
+          c.font = '800 22px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = isMasterpiece ? '#f5b82e' : '#e2e8f0';
+          c.textAlign = 'center';
+          c.fillText('#' + hitCount, pedX, floorY - pedH / 2 + 8);
+          c.restore();
+        }
+
+        // The Sculpture on top of pedestal
+        const scBaseY = floorY - pedH - 12;
+        c.save();
+        if (revealGlow > 0) {
+          c.shadowColor = `rgba(245, 184, 46, ${0.75 * revealGlow})`;
+          c.shadowBlur = 32 * revealGlow;
+        }
+
+        // Golden Star Trophy / Diamond Masterpiece inside/emerging from rock
+        if (sculptProg > 0.25) {
+          const coreScale = clamp((sculptProg - 0.25) / 0.75);
+          c.save();
+          c.translate(pedX, scBaseY - 78);
+          c.scale(coreScale, coreScale);
+
+          const gGrad = c.createLinearGradient(-45, -75, 45, 75);
+          gGrad.addColorStop(0, '#fff3b0');
+          gGrad.addColorStop(0.45, '#f5b82e');
+          gGrad.addColorStop(1, '#b87d14');
+
+          // Diamond / Trophy Geometric Crown
+          c.beginPath();
+          c.moveTo(0, -82);
+          c.lineTo(46, -24);
+          c.lineTo(26, 66);
+          c.lineTo(-26, 66);
+          c.lineTo(-46, -24);
+          c.closePath();
+          c.fillStyle = gGrad;
+          c.fill();
+          c.strokeStyle = '#0d1015';
+          c.lineWidth = 3.5;
+          c.stroke();
+
+          // Inner facet lines
+          c.strokeStyle = 'rgba(255, 255, 255, 0.55)';
+          c.lineWidth = 2;
+          c.beginPath();
+          c.moveTo(0, -82); c.lineTo(0, 66);
+          c.moveTo(-46, -24); c.lineTo(46, -24);
+          c.moveTo(0, -82); c.lineTo(-22, -24); c.lineTo(0, 66);
+          c.moveTo(0, -82); c.lineTo(22, -24); c.lineTo(0, 66);
+          c.stroke();
+          c.restore();
+        }
+
+        // Outer Rough Grey Stone Shell (chips away as sculptProg goes from 0 -> 1)
+        if (!isMasterpiece) {
+          const rockRemain = 1 - sculptProg * 0.85;
+          c.save();
+          c.translate(pedX, scBaseY - 72 * rockRemain);
+          c.scale(rockRemain, rockRemain);
+          c.fillStyle = '#525862';
+          c.strokeStyle = '#0c0e12';
+          c.lineWidth = 4;
+          c.beginPath();
+          c.moveTo(-54, 72);
+          c.lineTo(-62, -12);
+          c.lineTo(-38, -74);
+          c.lineTo(18, -82);
+          c.lineTo(58, -42);
+          c.lineTo(52, 72);
+          c.closePath();
+          c.fill();
+          c.stroke();
+
+          // Cracks on rock
+          c.strokeStyle = '#1f232a';
+          c.lineWidth = 2.5;
+          c.beginPath();
+          c.moveTo(-15, -45); c.lineTo(5, -10); c.lineTo(-12, 25);
+          c.moveTo(22, -30); c.lineTo(8, 5);
+          c.stroke();
+          c.restore();
+        }
+        c.restore();
+
+        // Right Stickman: The Builder / Sculptor in the Arena
+        const scX = 598;
+        const hip = [scX, floorY - 76];
+        const shoulder = [scX - 10, floorY - 144];
+        const head = [scX - 16, floorY - 178];
+        const lLeg = [hip, [scX - 24, floorY - 38], [scX - 32, floorY]];
+        const rLeg = [hip, [scX + 14, floorY - 38], [scX + 24, floorY]];
+
+        let lArm, rArm;
+        const swingPhase = ((t - 1.8) % hitInterval) / hitInterval;
+        const isChiseling = t >= 1.8 && !isMasterpiece;
+        if (isChiseling) {
+          const hammerSwing = Math.sin(swingPhase * Math.PI * 2) * 28;
+          lArm = [shoulder, [scX - 48, floorY - 124], [pedX + 42, scBaseY - 62]];
+          rArm = [shoulder, [scX - 42, floorY - 152 - hammerSwing * 0.5], [pedX + 55, scBaseY - 88 - hammerSwing]];
+        } else if (isMasterpiece) {
+          // Proudly admiring the glowing diamond trophy
+          lArm = [shoulder, [scX - 36, floorY - 115], [scX - 52, floorY - 135]];
+          rArm = [shoulder, [scX + 12, floorY - 110], [scX + 6, floorY - 78]];
+        } else {
+          lArm = [shoulder, [scX - 28, floorY - 110], [scX - 42, floorY - 88]];
+          rArm = [shoulder, [scX - 18, floorY - 110], [scX - 34, floorY - 92]];
+        }
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 26,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 19, torsoW: 22,
+          frontCol: '#ffffff', backCol: '#b8c0cc',
+          glow: 0.42 * dimFactor
+        });
+
+        // Draw Hammer & Sparks during chiseling
+        if (isChiseling && !isReflection) {
+          const hx = rArm[2][0], hy = rArm[2][1];
+          c.save();
+          c.strokeStyle = '#d97706';
+          c.lineWidth = 5;
+          c.beginPath();
+          c.moveTo(hx, hy);
+          c.lineTo(hx - 24, hy - 14);
+          c.stroke();
+          roundRect(c, hx - 34, hy - 24, 18, 12, 3);
+          c.fillStyle = '#e2e8f0';
+          c.fill();
+          c.restore();
+
+          if (swingPhase > 0.45 && swingPhase < 0.85) {
+            const spProg = (swingPhase - 0.45) / 0.4;
+            for (let s = 0; s < 5; s++) {
+              const ang = -Math.PI * 0.8 + s * 0.45;
+              const dist = spProg * (25 + s * 12);
+              const sx = pedX + 25 + Math.cos(ang) * dist;
+              const sy = scBaseY - 75 + Math.sin(ang) * dist + spProg * spProg * 28;
+              c.fillStyle = s % 2 === 0 ? '#f5b82e' : '#94a3b8';
+              c.beginPath();
+              c.arc(sx, sy, 3.5 * (1 - spProg * 0.5), 0, Math.PI * 2);
+              c.fill();
+            }
+          }
+        }
+      }
+
+      drawArenaScene(false);
+
+      // Commentator Speech Bubbles (Hujatan Penonton)
+      if (t >= 2.6 && t < 5.2) {
+        const sc = t < 2.9 ? easeOutBack((t - 2.6) / 0.3) : (t > 4.9 ? 1 - (t - 4.9) / 0.3 : 1);
+        drawSpeechBubble(c, 135, floorY - 235, 'PASTI GAGAL!', sc);
+      }
+      if (t >= 5.6 && t < 8.2) {
+        const sc = t < 5.9 ? easeOutBack((t - 5.6) / 0.3) : (t > 7.9 ? 1 - (t - 7.9) / 0.3 : 1);
+        drawSpeechBubble(c, 215, floorY - 175, 'KURANG BAGUS!', sc);
+      }
+      if (t >= 8.6 && t < 11.2) {
+        const sc = t < 8.9 ? easeOutBack((t - 8.6) / 0.3) : (t > 10.9 ? 1 - (t - 10.9) / 0.3 : 1);
+        drawSpeechBubble(c, 145, floorY - 235, 'GITU DOANG?', sc);
+      }
+
+      // Glossy Mirror Floor & Reflection
+      c.fillStyle = '#07080b';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = 'rgba(255,255,255,0.12)';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      c.save();
+      c.translate(0, floorY * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.16;
+      drawArenaScene(true);
+      c.restore();
+
+      const floorFade = c.createLinearGradient(0, floorY, 0, H);
+      floorFade.addColorStop(0, 'rgba(7, 8, 11, 0.2)');
+      floorFade.addColorStop(0.55, 'rgba(7, 8, 11, 0.92)');
+      floorFade.addColorStop(1, 'rgba(7, 8, 11, 1)');
+      c.fillStyle = floorFade;
+      c.fillRect(0, floorY, W, H - floorY);
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • MENTALITAS', '#01');
+
+      const quoteLines = [
+        [{ text: 'Penonton' }, { text: 'selalu' }, { text: 'paling' }, { text: 'berisik.' }],
+        [{ text: 'Tapi' }, { text: 'piala' }, { text: 'hanya' }, { text: 'untuk' }, { text: 'yang' }],
+        [{ text: 'berani', highlight: true }, { text: 'turun', highlight: true }, { text: 'ke', highlight: true }, { text: 'arena.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 14.0, t, 222, 28);
+
+      drawWatermark(c, 1150);
+    }
+
+    // =========================================================================
+    // EPISODE 2: BEBAN GENGSI VS HIDUP TENANG
+    // =========================================================================
+    function renderEp2(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#07090d');
+      bg.addColorStop(0.5, '#11161f');
+      bg.addColorStop(1, '#06080b');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const upperFloorY = 595;
+      const lowerFloorY = 935;
+
+      // Upper & Lower Track Labels
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#94a3b8';
+      c.textAlign = 'left';
+      c.fillText('JALUR 1: DEMI TERLIHAT BAHAGIA (HAUS VALIDASI)', 46, 365);
+      c.fillStyle = '#f5b82e';
+      c.fillText('JALUR 2: HIDUP APA ADANYA (KETENANGAN ASLI)', 46, 705);
+      c.restore();
+
+      // Upper Floor Line (Cold Grey)
+      c.strokeStyle = '#333b48';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(36, upperFloorY);
+      c.lineTo(W - 36, upperFloorY);
+      c.stroke();
+
+      // Lower Floor Line (Warm Golden Glow)
+      c.save();
+      c.shadowColor = 'rgba(245, 184, 46, 0.35)';
+      c.shadowBlur = 12;
+      c.strokeStyle = '#e5a92a';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(36, lowerFloorY);
+      c.lineTo(W - 36, lowerFloorY);
+      c.stroke();
+      c.restore();
+
+      // ---- UPPER TRACK: STICKMAN CARRYING HEAVY EGO STONES ----
+      const upProg = clamp((t - 1.0) / 10.5, 0, 1);
+      const upX = lerp(115, 515, easeOutCubic(upProg));
+      const rocks = [
+        { start: 2.5, label: 'GENGSI', w: 96, h: 34 },
+        { start: 5.5, label: 'PAMER', w: 106, h: 36 },
+        { start: 8.5, label: 'OMONGAN ORANG', w: 148, h: 38 }
+      ];
+      const activeRocks = rocks.filter(r => t >= r.start);
+      const bendAngle = activeRocks.length * 14;
+      const isUpperWalking = t >= 1.0 && t < 12.0;
+
+      const upPose = drawWalkerPose(upX, upperFloorY, 0.92, t * (6.5 - activeRocks.length * 1.4), +1, false, {
+        walking: isUpperWalking,
+        lean: bendAngle
+      });
+      // Arms holding the heavy stack on back
+      if (activeRocks.length > 0) {
+        upPose.lArm = [upPose.shoulder, [upPose.shoulder[0] - 8, upPose.shoulder[1] - 18], [upPose.shoulder[0] - 24, upPose.shoulder[1] - 32]];
+        upPose.rArm = [upPose.shoulder, [upPose.shoulder[0] + 10, upPose.shoulder[1] - 14], [upPose.shoulder[0] - 16, upPose.shoulder[1] - 28]];
+      }
+      drawStickman(c, upPose);
+
+      // Draw Ego Crown on Upper Stickman's head
+      c.save();
+      c.translate(upPose.head[0], upPose.head[1] - 24);
+      c.fillStyle = '#d97706';
+      c.beginPath();
+      c.moveTo(-14, 6);
+      c.lineTo(-16, -8);
+      c.lineTo(-6, -2);
+      c.lineTo(0, -11);
+      c.lineTo(6, -2);
+      c.lineTo(16, -8);
+      c.lineTo(14, 6);
+      c.closePath();
+      c.fill();
+      c.restore();
+
+      // Draw Heavy Boulders stacked on Upper Stickman's back
+      activeRocks.forEach((rk, idx) => {
+        const dropP = easeOutBack(clamp((t - rk.start) / 0.35));
+        const rx = upPose.shoulder[0] - 26;
+        const ry = upPose.shoulder[1] - 26 - idx * 36 - (1 - dropP) * 45;
+        c.save();
+        roundRect(c, rx - rk.w / 2, ry - rk.h / 2, rk.w, rk.h, 8);
+        c.fillStyle = '#2b313d';
+        c.fill();
+        c.strokeStyle = '#090b0e';
+        c.lineWidth = 3;
+        c.stroke();
+
+        c.font = '800 13px "Cascadia Mono", "Consolas", monospace';
+        c.fillStyle = '#cbd5e1';
+        c.textAlign = 'center';
+        c.textBaseline = 'middle';
+        c.fillText(rk.label, rx, ry);
+        c.restore();
+      });
+
+      // Floating Social Media Likes that quickly fade out
+      rocks.forEach((rk) => {
+        if (t >= rk.start + 0.2 && t < rk.start + 2.2) {
+          const lp = (t - (rk.start + 0.2)) / 2.0;
+          c.save();
+          c.globalAlpha = 1 - lp;
+          c.font = '800 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+          c.fillStyle = '#f43f5e';
+          c.textAlign = 'center';
+          c.fillText('❤️ +1 LIKE', upPose.head[0] + 55, upPose.head[1] - 10 - lp * 55);
+          c.restore();
+        }
+      });
+
+      // ---- LOWER TRACK: GLOWING WHITE STICKMAN WALKING LIGHT & FREE ----
+      // Discarded "GENGSI" box left behind at start of lower track
+      c.save();
+      roundRect(c, 68, lowerFloorY - 34, 82, 34, 6);
+      c.fillStyle = '#1f242d';
+      c.fill();
+      c.strokeStyle = '#333b48';
+      c.lineWidth = 2;
+      c.stroke();
+      c.font = '700 12px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#64748b';
+      c.textAlign = 'center';
+      c.fillText('GENGSI', 109, lowerFloorY - 14);
+      c.restore();
+
+      // Park Bench & Warm Streetlamp at right of lower track
+      const benchX = 555;
+      c.save();
+      roundRect(c, benchX - 48, lowerFloorY - 36, 96, 10, 3);
+      c.fillStyle = '#785238';
+      c.fill();
+      roundRect(c, benchX - 48, lowerFloorY - 62, 96, 18, 3);
+      c.fill();
+      c.strokeStyle = '#262c36';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(benchX - 36, lowerFloorY - 36); c.lineTo(benchX - 36, lowerFloorY);
+      c.moveTo(benchX + 36, lowerFloorY - 36); c.lineTo(benchX + 36, lowerFloorY);
+      c.stroke();
+
+      // Crescent Moon & Stars above the bench
+      c.fillStyle = '#f5b82e';
+      c.shadowColor = '#f5b82e';
+      c.shadowBlur = 16;
+      c.beginPath();
+      c.arc(625, 735, 16, 0, Math.PI * 2);
+      c.fill();
+      c.shadowBlur = 0;
+      c.fillStyle = '#0e131b';
+      c.beginPath();
+      c.arc(632, 731, 14, 0, Math.PI * 2);
+      c.fill();
+      c.restore();
+
+      const lowWalkProg = clamp((t - 1.0) / 10.5, 0, 1);
+      const lowX = lerp(185, benchX - 8, easeInOutCubic(lowWalkProg));
+      const isSitting = t >= 11.5;
+
+      if (!isSitting) {
+        const lowPose = drawWalkerPose(lowX, lowerFloorY, 0.96, t * 7.5, +1, true, {
+          walking: lowWalkProg > 0 && lowWalkProg < 1
+        });
+        drawStickman(c, lowPose);
+      } else {
+        // Sitting peacefully on bench holding warm coffee cup
+        const hip = [benchX - 6, lowerFloorY - 42];
+        const shoulder = [benchX - 10, lowerFloorY - 102];
+        const head = [benchX - 6, lowerFloorY - 134];
+        const lLeg = [hip, [benchX + 20, lowerFloorY - 38], [benchX + 22, lowerFloorY]];
+        const rLeg = [hip, [benchX + 28, lowerFloorY - 38], [benchX + 32, lowerFloorY]];
+        const lArm = [shoulder, [benchX + 10, lowerFloorY - 76], [benchX + 22, lowerFloorY - 68]];
+        const rArm = [shoulder, [benchX + 16, lowerFloorY - 82], [benchX + 26, lowerFloorY - 96]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 24,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 17, torsoW: 20,
+          frontCol: '#ffffff', backCol: '#cbd5e1',
+          glow: 0.45
+        });
+
+        // Warm glowing coffee cup & steam
+        c.save();
+        roundRect(c, benchX + 22, lowerFloorY - 106, 14, 16, 3);
+        c.fillStyle = '#f5b82e';
+        c.fill();
+        c.strokeStyle = 'rgba(255, 243, 176, 0.7)';
+        c.lineWidth = 2;
+        for (let s = 0; s < 2; s++) {
+          const sy = lowerFloorY - 114 - ((t * 16 + s * 10) % 18);
+          c.beginPath();
+          c.arc(benchX + 27 + s * 5, sy, 2, 0, Math.PI * 2);
+          c.stroke();
+        }
+        c.restore();
+      }
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • KETENANGAN BATIN', '#02');
+
+      const quoteLines = [
+        [{ text: 'Hidup' }, { text: 'untuk' }, { text: 'terlihat' }, { text: 'bahagia' }, { text: 'itu' }, { text: 'berat.' }],
+        [{ text: 'Hidup' }, { text: 'untuk' }, { text: 'benar-benar', highlight: true }, { text: 'tenang', highlight: true }],
+        [{ text: 'itu', highlight: true }, { text: 'ringan.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 14.5, t, 215, 28);
+
+      drawWatermark(c, 1140);
+    }
+
+    // =========================================================================
+    // EPISODE 3: JEBAKAN INSTAN VS EFEK 1% SETIAP HARI
+    // =========================================================================
+    function renderEp3(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#07080c');
+      bg.addColorStop(0.55, '#10131b');
+      bg.addColorStop(1, '#06070a');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const floorY = 925;
+
+      // Top Glowing Goal Line (GARIS IMPIAN)
+      const goalY = 485;
+      c.save();
+      c.setLineDash([10, 8]);
+      c.strokeStyle = 'rgba(245, 184, 46, 0.45)';
+      c.lineWidth = 2.5;
+      c.beginPath();
+      c.moveTo(45, goalY);
+      c.lineTo(W - 45, goalY);
+      c.stroke();
+      c.setLineDash([]);
+      c.font = '700 14px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#f5b82e';
+      c.textAlign = 'right';
+      c.fillText('★ PUNCAK KEAHLIAN', W - 50, goalY - 12);
+      c.restore();
+
+      // Day Counter (HARI 1 -> HARI 365)
+      let dayNum = 1;
+      if (t >= 1.8 && t < 14.5) {
+        dayNum = Math.min(365, Math.floor(1 + Math.pow((t - 1.8) / 12.7, 1.35) * 364));
+      } else if (t >= 14.5) {
+        dayNum = 365;
+      }
+
+      // Center Tear-off Calendar Widget
+      const calX = W / 2, calY = 385, calW = 156, calH = 118;
+      c.save();
+      roundRect(c, calX - calW / 2, calY - calH / 2, calW, calH, 10);
+      c.fillStyle = '#f1f5f9';
+      c.shadowColor = 'rgba(0,0,0,0.6)';
+      c.shadowBlur = 16;
+      c.fill();
+      c.shadowBlur = 0;
+      c.strokeStyle = '#0f172a';
+      c.lineWidth = 3;
+      c.stroke();
+
+      c.font = '800 14px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#64748b';
+      c.textAlign = 'center';
+      c.fillText('H A R I   K E', calX, calY - 28);
+
+      c.font = '900 44px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      c.fillStyle = dayNum === 365 ? '#d97706' : '#0f172a';
+      c.fillText(String(dayNum), calX, calY + 18);
+      c.restore();
+
+      // Column Headers
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('CARI JALAN PINTAS', 175, 365);
+      c.fillStyle = '#f5b82e';
+      c.fillText('KONSISTEN +1% / HARI', 545, 365);
+      c.restore();
+
+      function drawProgressScene(isReflection = false) {
+        // ---- LEFT: SHORTCUT SEEKER WITH COLLAPSING FRAGILE LADDER ----
+        // Collapses at t=4.8 and t=9.8
+        const collapse1 = t >= 4.8 && t < 7.8;
+        const collapse2 = t >= 9.8;
+
+        if (!collapse1 && !collapse2) {
+          // Draw tall rickety wooden ladder
+          const ladX = 185;
+          const climbH = t < 4.8 ? clamp((t - 1.8) / 3.0) * 240 : clamp((t - 7.8) / 2.0) * 260;
+          c.save();
+          c.strokeStyle = '#785238';
+          c.lineWidth = 5;
+          c.beginPath();
+          c.moveTo(ladX - 24, floorY); c.lineTo(ladX - 18, floorY - 310);
+          c.moveTo(ladX + 24, floorY); c.lineTo(ladX + 18, floorY - 310);
+          for (let r = 1; r <= 7; r++) {
+            const ry = floorY - r * 42;
+            c.moveTo(ladX - 22, ry); c.lineTo(ladX + 22, ry);
+          }
+          c.stroke();
+          c.restore();
+
+          const walkerY = floorY - climbH;
+          const p = drawWalkerPose(ladX, walkerY, 0.9, t * 12, +1, false, { walking: true });
+          drawStickman(c, p);
+        } else {
+          // Broken ladder planks on floor & exhausted stickman sitting down
+          c.save();
+          c.strokeStyle = '#785238';
+          c.lineWidth = 5;
+          for (let b = 0; b < 5; b++) {
+            c.beginPath();
+            c.moveTo(125 + b * 26, floorY - 6);
+            c.lineTo(148 + b * 24, floorY - 18 - (b % 2) * 10);
+            c.stroke();
+          }
+          c.restore();
+
+          const sx = 165;
+          const hip = [sx, floorY - 18];
+          const shoulder = [sx - 12, floorY - 72];
+          const head = [sx - 4, floorY - 98];
+          const lLeg = [hip, [sx + 28, floorY - 12], [sx + 52, floorY - 6]];
+          const rLeg = [hip, [sx + 24, floorY - 18], [sx + 46, floorY - 4]];
+          const lArm = [shoulder, [sx - 24, floorY - 36], [sx - 28, floorY]];
+          const rArm = [shoulder, [sx + 12, floorY - 46], [head[0] + 4, head[1] + 8]];
+          drawStickman(c, {
+            hip, shoulder, head, headR: 22,
+            lLeg, rLeg, lArm, rArm,
+            limbW: 16, torsoW: 19,
+            frontCol: '#858f99', backCol: '#5e666e',
+            glow: 0
+          });
+        }
+
+        // ---- RIGHT: +1% DAILY COMPOUNDING GOLDEN STAIRCASE ----
+        const totalSteps = 18;
+        const builtSteps = t < 1.8 ? 1 : Math.min(totalSteps, Math.floor(1 + clamp((t - 1.8) / 12.7, 0, 1) * (totalSteps - 1)));
+        const stepH = 24;
+        const stepW = 110;
+        const stairBaseX = 525;
+
+        for (let s = 0; s < builtSteps; s++) {
+          const sy = floorY - (s + 1) * stepH;
+          const sx = stairBaseX - s * 3.5;
+          const isTop = s === builtSteps - 1;
+          c.save();
+          if (isTop && builtSteps >= 15 && !isReflection) {
+            c.shadowColor = 'rgba(245, 184, 46, 0.55)';
+            c.shadowBlur = 18;
+          }
+          roundRect(c, sx - stepW / 2, sy, stepW, stepH - 2, 4);
+          const ratio = s / totalSteps;
+          c.fillStyle = ratio > 0.65 ? '#f5b82e' : (ratio > 0.3 ? '#d99b26' : '#9a6f1a');
+          c.fill();
+          c.strokeStyle = '#090b0e';
+          c.lineWidth = 2;
+          c.stroke();
+          c.restore();
+        }
+
+        // Stickman standing atop the growing +1% staircase
+        const topY = floorY - builtSteps * stepH;
+        const topX = stairBaseX - (builtSteps - 1) * 3.5;
+        const rightPose = drawWalkerPose(topX, topY, 0.92, t * 8, -1, true, {
+          walking: t >= 1.8 && t < 14.5
+        });
+        if (t >= 14.5) {
+          // Raise hand in victory at the summit
+          rightPose.rArm = [rightPose.shoulder, [rightPose.shoulder[0] - 18, rightPose.shoulder[1] - 28], [rightPose.shoulder[0] - 28, rightPose.shoulder[1] - 62]];
+        }
+        drawStickman(c, rightPose);
+
+        if (!isReflection && t >= 1.8 && t < 14.5) {
+          c.save();
+          c.font = '800 15px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#f5b82e';
+          c.textAlign = 'center';
+          c.fillText('+1%', topX + 56, topY - 45);
+          c.restore();
+        }
+      }
+
+      drawProgressScene(false);
+
+      // Glossy Mirror Floor & Reflection
+      c.fillStyle = '#07080b';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = '#252932';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      c.save();
+      c.translate(0, floorY * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.16;
+      drawProgressScene(true);
+      c.restore();
+
+      const floorFade = c.createLinearGradient(0, floorY, 0, H);
+      floorFade.addColorStop(0, 'rgba(7, 8, 11, 0.2)');
+      floorFade.addColorStop(0.55, 'rgba(7, 8, 11, 0.92)');
+      floorFade.addColorStop(1, 'rgba(7, 8, 11, 1)');
+      c.fillStyle = floorFade;
+      c.fillRect(0, floorY, W, H - floorY);
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • EFEK KOMPONEN 1%', '#03');
+
+      const quoteLines = [
+        [{ text: 'Satu' }, { text: 'persen' }, { text: 'setiap' }, { text: 'hari' }, { text: 'tak' }, { text: 'terlihat' }, { text: 'di' }, { text: 'awal.' }],
+        [{ text: 'Tapi' }, { text: 'tak', highlight: true }, { text: 'terkejar', highlight: true }, { text: 'di', highlight: true }, { text: 'tahun', highlight: true }, { text: 'pertama.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 16.5, t, 210, 26);
+
+      drawWatermark(c, 1165);
+    }
+
+    // =========================================================================
+    // EPISODE 4: GELAS PENUH VS GELAS KOSONG
+    // =========================================================================
+    function drawGlassVessel(c, x, tableY, fillLevel, isGold = false, isOverflowing = false, t = 0) {
+      const gw = 76, gh = 104;
+      const gx = x - gw / 2, gy = tableY - gh;
+
+      c.save();
+      if (isGold && fillLevel > 0.2) {
+        c.shadowColor = `rgba(245, 184, 46, ${fillLevel * 0.65})`;
+        c.shadowBlur = 26 * fillLevel;
+      }
+
+      // Liquid inside glass
+      const lh = gh * clamp(fillLevel, 0, 1);
+      if (lh > 6) {
+        const liqH = Math.max(1, lh - 6);
+        const liqR = Math.min(6, (gw - 10) / 2, liqH / 2);
+        roundRect(c, gx + 5, tableY - lh + 3, gw - 10, liqH, liqR);
+        if (isGold) {
+          const lGrad = c.createLinearGradient(0, tableY - lh, 0, tableY);
+          lGrad.addColorStop(0, '#fff3b0');
+          lGrad.addColorStop(0.4, '#f5b82e');
+          lGrad.addColorStop(1, '#b47812');
+          c.fillStyle = lGrad;
+        } else {
+          c.fillStyle = '#475569';
+        }
+        c.fill();
+      }
+
+      // Glass Outline
+      roundRect(c, gx, gy, gw, gh, 8);
+      c.strokeStyle = 'rgba(226, 232, 240, 0.75)';
+      c.lineWidth = 3.5;
+      c.stroke();
+      c.restore();
+
+      // Overflowing splashes on the left table & floor
+      if (isOverflowing) {
+        c.save();
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 3;
+        for (let s = -1; s <= 1; s += 2) {
+          const dropY = gy + ((t * 140 + (s + 1) * 20) % 95);
+          c.beginPath();
+          c.moveTo(x + s * (gw / 2 + 4), gy + 6);
+          c.lineTo(x + s * (gw / 2 + 12), dropY);
+          c.stroke();
+        }
+        // Puddle on table
+        c.fillStyle = 'rgba(245, 184, 46, 0.45)';
+        c.beginPath();
+        c.ellipse(x, tableY, 56, 6, 0, 0, Math.PI * 2);
+        c.fill();
+        c.restore();
+      }
+    }
+
+    function renderEp4(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#07080b');
+      bg.addColorStop(0.55, '#12151e');
+      bg.addColorStop(1, '#06070a');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const lampLX = 200, lampRX = 520, lampY = 135;
+      drawPendantLamp(c, lampLX, lampY, 0.75, 1, 270, 880);
+      drawPendantLamp(c, lampRX, lampY, 1.0, 1, 300, 880);
+
+      // Section Titles
+      c.save();
+      c.font = '700 19px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('MERASA PALING TAHU', lampLX, 330);
+      c.fillStyle = '#f5b82e';
+      c.fillText('SIAP BELAJAR (GELAS KOSONG)', lampRX, 330);
+      c.restore();
+
+      const floorY = 855;
+      const tableY = 665;
+
+      // Floor
+      c.fillStyle = '#090b0f';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = '#252a34';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      // Center Table
+      const deskX = 145, deskW = 430, deskH = 190;
+      roundRect(c, deskX, tableY, deskW, deskH, 6);
+      c.fillStyle = '#181c24';
+      c.fill();
+      c.strokeStyle = '#080a0d';
+      c.lineWidth = 4;
+      c.stroke();
+      roundRect(c, deskX - 14, tableY - 12, deskW + 28, 16, 4);
+      c.fillStyle = '#282e3a';
+      c.fill();
+      c.stroke();
+
+      const glassLX = 265, glassRX = 455;
+      const pourLeft = t >= 2.0 && t < 6.8;
+      const pourRight = t >= 7.5 && t < 12.8;
+      const rightFill = clamp((t - 7.5) / 5.0, 0.05, 0.95);
+
+      // Pouring Stream of Golden Knowledge from above
+      if (pourLeft || pourRight) {
+        const px = pourLeft ? glassLX : glassRX;
+        c.save();
+        c.shadowColor = '#f5b82e';
+        c.shadowBlur = 16;
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 7;
+        c.beginPath();
+        c.moveTo(px, 385);
+        c.lineTo(px, tableY - 98);
+        c.stroke();
+
+        // Glowing Pitcher / Source Emblem at top of stream
+        roundRect(c, px - 46, 360, 92, 28, 14);
+        c.fillStyle = '#1e242d';
+        c.fill();
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 2;
+        c.stroke();
+        c.font = '800 13px "Cascadia Mono", "Consolas", monospace';
+        c.fillStyle = '#f5b82e';
+        c.textAlign = 'center';
+        c.textBaseline = 'middle';
+        c.fillText('ILMU BARU', px, 374);
+        c.restore();
+      }
+
+      drawGlassVessel(c, glassLX, tableY - 12, 0.95, false, pourLeft, t);
+      drawGlassVessel(c, glassRX, tableY - 12, rightFill, true, false, t);
+
+      // Left Stickman: Arrogant, arms crossed, turning head away
+      {
+        const hip = [115, 725];
+        const shoulder = [145, 595];
+        const head = [138, 558];
+        const lLeg = [hip, [145, 785], [140, floorY]];
+        const rLeg = [hip, [110, 785], [95, floorY]];
+        // Crossed arms
+        const lArm = [shoulder, [175, 625], [142, 635]];
+        const rArm = [shoulder, [168, 632], [135, 622]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 28,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 21, torsoW: 25,
+          frontCol: '#858f99', backCol: '#5e666e',
+          headTopCol: '#9aa4ae', headBotCol: '#636c75',
+          glow: 0
+        });
+
+        if (t >= 2.6 && t < 6.2) {
+          const sc = t < 2.9 ? easeOutBack((t - 2.6) / 0.3) : (t > 5.9 ? 1 - (t - 5.9) / 0.3 : 1);
+          drawSpeechBubble(c, 138, 515, 'AKU SUDAH TAHU!', sc);
+        }
+      }
+
+      // Right Stickman: Humble, leaning forward attentively, illuminated by golden glass
+      {
+        const hip = [605, 725];
+        const shoulder = [565, 595];
+        const head = [552, 558];
+        const lLeg = [hip, [575, 785], [580, floorY]];
+        const rLeg = [hip, [610, 785], [625, floorY]];
+        const holdGlass = t >= 13.0 ? easeOutCubic((t - 13.0) / 0.8) : 0;
+        const lArm = [shoulder, [525, 632], [492, 648 - holdGlass * 18]];
+        const rArm = [shoulder, [532, 638], [498, 652 - holdGlass * 18]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 28,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 21, torsoW: 25,
+          frontCol: '#ffffff', backCol: '#b8c0cc',
+          glow: 0.35 + rightFill * 0.35
+        });
+      }
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • KERENDAHAN HATI', '#04');
+
+      const quoteLines = [
+        [{ text: 'Gelas' }, { text: 'yang' }, { text: 'merasa' }, { text: 'penuh' }, { text: 'tak' }, { text: 'bisa' }, { text: 'diisi' }, { text: 'lagi.' }],
+        [{ text: 'Rendah' }, { text: 'hati' }, { text: 'adalah' }, { text: 'awal', highlight: true }, { text: 'dari', highlight: true }, { text: 'pintar.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 15.0, t, 222, 27);
+
+      drawWatermark(c, 1140);
+    }
+
+    // =========================================================================
+    // EPISODE 05: LINGKARAN KENDALI (MELAWAN BADAI VS MEMBANGUN TEDUHAN)
+    // =========================================================================
+    function renderEp5(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#07080b');
+      bg.addColorStop(0.55, '#11151f');
+      bg.addColorStop(1, '#06070a');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const lampLX = 190, lampRX = 530, lampY = 135;
+      const floorY = 855;
+      drawPendantLamp(c, lampLX, lampY, 0.72, 1, 260, floorY + 25);
+      drawPendantLamp(c, lampRX, lampY, 1.0, 1, 300, floorY + 25);
+
+      // Section Headers
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('FOKUS LUAR KENDALI (BADAI)', lampLX, 330);
+      c.fillStyle = '#f5b82e';
+      c.fillText('FOKUS DALAM KENDALI (RESPON)', lampRX, 330);
+      c.restore();
+
+      const treeProg = clamp((t - 2.0) / 9.8, 0, 1);
+
+      function drawCloudSilhouette(cx, cy, lobes, fillStyle, strokeStyle, lineWidth = 3) {
+        c.save();
+        // Pass 1: Outer stroke of each lobe
+        c.fillStyle = strokeStyle;
+        lobes.forEach(lb => {
+          c.beginPath();
+          c.arc(cx + lb.dx, cy + lb.dy, lb.r + lineWidth, 0, Math.PI * 2);
+          c.fill();
+        });
+        // Pass 2: Seamless inner fill of each lobe (no internal overlapping lines!)
+        c.fillStyle = fillStyle;
+        lobes.forEach(lb => {
+          c.beginPath();
+          c.arc(cx + lb.dx, cy + lb.dy, lb.r, 0, Math.PI * 2);
+          c.fill();
+        });
+        c.restore();
+      }
+
+      function drawControlScene(isReflection = false) {
+        // ---- LEFT SIDE: FIGHTING THE STORM CLOUD OUTSIDE CONTROL ----
+        const cloudLX = 185, cloudLY = 435;
+
+        if (!isReflection) {
+          // Seamless Dark Storm Cloud on Left
+          drawCloudSilhouette(
+            cloudLX, cloudLY,
+            [
+              { dx: -44, dy: 4, r: 28 },
+              { dx: 44, dy: 4, r: 28 },
+              { dx: 0, dy: -10, r: 36 }
+            ],
+            '#232936',
+            '#ef4444',
+            3
+          );
+
+          // Red Uncontrollable Tags on Storm Cloud
+          c.save();
+          c.font = '800 11px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#fca5a5';
+          c.textAlign = 'center';
+          c.fillText('CUACA • MACET • OMONGAN', cloudLX, cloudLY - 2);
+
+          // Falling Rain & Red Lightning Bolts hitting Left Side
+          for (let r = 0; r < 6; r++) {
+            const rx = cloudLX - 55 + r * 22;
+            const ry = cloudLY + 36 + ((t * 210 + r * 45) % 330);
+            c.strokeStyle = r % 2 === 0 ? 'rgba(239, 68, 68, 0.55)' : 'rgba(148, 163, 184, 0.45)';
+            c.lineWidth = 2.5;
+            c.beginPath();
+            c.moveTo(rx, ry);
+            c.lineTo(rx - 4, ry + 18);
+            c.stroke();
+          }
+
+          // Lightning flash strike every ~2.4s
+          if (t >= 2.0 && t < 11.5 && (t % 2.4) < 0.35) {
+            c.strokeStyle = '#ef4444';
+            c.shadowColor = '#ef4444';
+            c.shadowBlur = 16;
+            c.lineWidth = 4;
+            c.beginPath();
+            c.moveTo(cloudLX - 10, cloudLY + 28);
+            c.lineTo(cloudLX - 28, cloudLY + 95);
+            c.lineTo(cloudLX - 6, cloudLY + 105);
+            c.lineTo(cloudLX - 32, cloudLY + 185);
+            c.stroke();
+          }
+          c.restore();
+        }
+
+        // Left Stickman: Swinging stick angrily at the sky, then collapsing exhausted
+        const isExhausted = t >= 10.8;
+        const lx = 175;
+        if (!isExhausted) {
+          const wave = Math.sin(t * 11) * 26;
+          const jumpBob = Math.abs(Math.sin(t * 7)) * 14;
+          const hip = [lx, floorY - 76 - jumpBob];
+          const shoulder = [lx + 8, floorY - 144 - jumpBob];
+          const head = [lx + 12, floorY - 178 - jumpBob];
+          const lLeg = [hip, [lx - 22, floorY - 38 - jumpBob * 0.5], [lx - 28, floorY]];
+          const rLeg = [hip, [lx + 24, floorY - 38 - jumpBob * 0.5], [lx + 30, floorY]];
+          const lArm = [shoulder, [lx - 26, floorY - 165 - jumpBob], [lx - 38, floorY - 195 - jumpBob - wave * 0.4]];
+          const rArm = [shoulder, [lx + 34, floorY - 172 - jumpBob], [lx + 48 + wave * 0.5, floorY - 212 - jumpBob + wave]];
+
+          drawStickman(c, {
+            hip, shoulder, head, headR: 25,
+            lLeg, rLeg, lArm, rArm,
+            limbW: 18, torsoW: 22,
+            frontCol: '#858f99', backCol: '#5e666e',
+            headTopCol: '#9aa4ae', headBotCol: '#636c75',
+            glow: 0
+          });
+
+          // Wooden stick/club swung at the storm
+          c.save();
+          c.strokeStyle = '#ef4444';
+          c.lineWidth = 5;
+          c.beginPath();
+          c.moveTo(rArm[2][0], rArm[2][1]);
+          c.lineTo(rArm[2][0] + 18, rArm[2][1] - 38);
+          c.stroke();
+          c.restore();
+        } else {
+          // Exhausted sitting on floor in rain puddle
+          const hip = [lx - 10, floorY - 18];
+          const shoulder = [lx - 4, floorY - 72];
+          const head = [lx + 8, floorY - 96];
+          const lLeg = [hip, [lx + 26, floorY - 12], [lx + 52, floorY - 5]];
+          const rLeg = [hip, [lx + 22, floorY - 18], [lx + 46, floorY - 4]];
+          const lArm = [shoulder, [lx - 22, floorY - 36], [lx - 26, floorY]];
+          const rArm = [shoulder, [lx + 14, floorY - 44], [head[0] + 2, head[1] + 10]];
+
+          drawStickman(c, {
+            hip, shoulder, head, headR: 23,
+            lLeg, rLeg, lArm, rArm,
+            limbW: 17, torsoW: 20,
+            frontCol: '#858f99', backCol: '#5e666e',
+            glow: 0
+          });
+        }
+
+        // ---- RIGHT SIDE: NURTURING THE GOLDEN TREE OF SELF-CONTROL ----
+        const treeX = 468;
+        // Planter Pedestal Base
+        roundRect(c, treeX - 46, floorY - 44, 92, 44, 6);
+        c.fillStyle = '#232934';
+        c.fill();
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 2.5;
+        c.stroke();
+
+        // Growing Golden Tree Trunk & Protective Canopy
+        const trunkH = 26 + easeOutCubic(treeProg) * 215;
+        const canopyScale = clamp((treeProg - 0.15) / 0.85, 0, 1);
+
+        c.save();
+        if (treeProg > 0.3 && !isReflection) {
+          c.shadowColor = `rgba(245, 184, 46, ${0.55 * treeProg})`;
+          c.shadowBlur = 24 * treeProg;
+        }
+        c.strokeStyle = '#d97706';
+        c.lineWidth = 8 + treeProg * 5;
+        c.lineCap = 'round';
+        c.beginPath();
+        c.moveTo(treeX, floorY - 44);
+        c.lineTo(treeX, floorY - 44 - trunkH);
+        if (canopyScale > 0.2) {
+          c.lineWidth = 6;
+          c.moveTo(treeX, floorY - 44 - trunkH * 0.68);
+          c.lineTo(treeX - 54 * canopyScale, floorY - 44 - trunkH * 0.92);
+          c.moveTo(treeX, floorY - 44 - trunkH * 0.74);
+          c.lineTo(treeX + 62 * canopyScale, floorY - 44 - trunkH * 0.96);
+        }
+        c.stroke();
+        c.restore();
+
+        // Seamless Lush Golden Umbrella Canopy shielding the right side
+        if (canopyScale > 0.05) {
+          const topY = floorY - 44 - trunkH;
+          const grad = c.createRadialGradient(treeX, topY - 20, 10, treeX, topY, 115 * canopyScale);
+          grad.addColorStop(0, '#fff3b0');
+          grad.addColorStop(0.55, '#f5b82e');
+          grad.addColorStop(1, '#b47812');
+
+          c.save();
+          if (!isReflection) {
+            c.shadowColor = 'rgba(245, 184, 46, 0.5)';
+            c.shadowBlur = 22;
+          }
+          drawCloudSilhouette(
+            treeX, topY,
+            [
+              { dx: -52 * canopyScale, dy: 6, r: 42 * canopyScale },
+              { dx: 56 * canopyScale, dy: 4, r: 44 * canopyScale },
+              { dx: 0, dy: -12, r: 54 * canopyScale }
+            ],
+            grad,
+            '#0d1015',
+            3.5
+          );
+          c.restore();
+
+          if (!isReflection && canopyScale > 0.65) {
+            c.save();
+            c.font = '800 13px "Cascadia Mono", "Consolas", monospace';
+            c.fillStyle = '#0d1015';
+            c.textAlign = 'center';
+            c.fillText('SIKAP • USAHA • RESPON', treeX, topY - 6);
+            c.restore();
+          }
+        }
+
+        // Right Stickman (Si Putih): Watering the tree calmly, then standing protected under golden canopy
+        const rx = 595;
+        const hip = [rx, floorY - 76];
+        const shoulder = [rx - 8, floorY - 144];
+        const head = [rx - 14, floorY - 178];
+        const lLeg = [hip, [rx - 20, floorY - 38], [rx - 26, floorY]];
+        const rLeg = [hip, [rx + 18, floorY - 38], [rx + 24, floorY]];
+
+        const isWatering = t >= 1.8 && t < 11.8;
+        const pourTilt = isWatering ? Math.sin(t * 4) * 8 : 0;
+        let lArm, rArm;
+        if (isWatering) {
+          lArm = [shoulder, [rx - 42, floorY - 126], [rx - 74, floorY - 118 + pourTilt]];
+          rArm = [shoulder, [rx - 36, floorY - 134], [rx - 68, floorY - 128 + pourTilt]];
+        } else {
+          lArm = [shoulder, [rx - 32, floorY - 118], [rx - 48, floorY - 138]];
+          rArm = [shoulder, [rx + 14, floorY - 112], [rx + 10, floorY - 82]];
+        }
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 26,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 19, torsoW: 22,
+          frontCol: '#ffffff', backCol: '#cbd5e1',
+          glow: 0.45 + treeProg * 0.25
+        });
+
+        // Golden Watering Can & Water Drops
+        if (isWatering && !isReflection) {
+          const cx = rArm[2][0] - 18, cy = rArm[2][1];
+          c.save();
+          roundRect(c, cx - 14, cy - 10, 28, 22, 5);
+          c.fillStyle = '#f5b82e';
+          c.fill();
+          c.strokeStyle = '#090b0e';
+          c.lineWidth = 2.5;
+          c.stroke();
+
+          // Water droplets falling onto planter
+          c.fillStyle = '#fff3b0';
+          for (let d = 0; d < 3; d++) {
+            const dy = cy + 16 + ((t * 95 + d * 24) % 68);
+            c.beginPath();
+            c.arc(cx - 16 - d * 6, dy, 3.5, 0, Math.PI * 2);
+            c.fill();
+          }
+          c.restore();
+        }
+      }
+
+      drawControlScene(false);
+
+      // Speech Bubbles with smooth easeOutBack pop
+      if (t >= 2.4 && t < 5.4) {
+        const sc = t < 2.7 ? easeOutBack((t - 2.4) / 0.3) : (t > 5.1 ? 1 - (t - 5.1) / 0.3 : 1);
+        drawSpeechBubble(c, 165, floorY - 235, 'BERHENTI HUJAN!', sc);
+      }
+      if (t >= 6.0 && t < 9.2) {
+        const sc = t < 6.3 ? easeOutBack((t - 6.0) / 0.3) : (t > 8.9 ? 1 - (t - 8.9) / 0.3 : 1);
+        drawSpeechBubble(c, 165, floorY - 235, 'KENAPA HIDUP GINI?!', sc);
+      }
+      if (t >= 11.8 && t < 14.6) {
+        const sc = t < 12.1 ? easeOutBack((t - 11.8) / 0.3) : (t > 14.3 ? 1 - (t - 14.3) / 0.3 : 1);
+        drawSpeechBubble(c, 555, floorY - 235, 'FOKUS PADA AKSIKU', sc, true);
+      }
+
+      // Glossy Mirror Floor & Reflection
+      c.fillStyle = '#07080b';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = 'rgba(255,255,255,0.14)';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      c.save();
+      c.translate(0, floorY * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.16;
+      drawControlScene(true);
+      c.restore();
+
+      const floorFade = c.createLinearGradient(0, floorY, 0, H);
+      floorFade.addColorStop(0, 'rgba(7, 8, 11, 0.22)');
+      floorFade.addColorStop(0.55, 'rgba(7, 8, 11, 0.92)');
+      floorFade.addColorStop(1, 'rgba(7, 8, 11, 1)');
+      c.fillStyle = floorFade;
+      c.fillRect(0, floorY, W, H - floorY);
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • LINGKARAN KENDALI', '#05');
+
+      const quoteLines = [
+        [{ text: 'Kamu' }, { text: 'tak' }, { text: 'bisa' }, { text: 'mengatur' }, { text: 'arah' }, { text: 'badai.' }],
+        [{ text: 'Tapi' }, { text: 'kamu' }, { text: 'selalu' }, { text: 'berkuasa' }, { text: 'penuh' }],
+        [{ text: 'atas', highlight: true }, { text: 'arah', highlight: true }, { text: 'kemudimu.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 15.0, t, 218, 28);
+
+      drawWatermark(c, 1145);
+    }
+
+    // =========================================================================
+    // EPISODE 06: POHON BAMBU CINA (4 TAHUN MENGAKAR DI BAWAH TANAH)
+    // =========================================================================
+    function renderEp6(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#06070a');
+      bg.addColorStop(0.5, '#10141d');
+      bg.addColorStop(1, '#060709');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const groundY = 685;
+      const underBottomY = 1055;
+      drawPendantLamp(c, 175, 135, 0.72, 1, 250, groundY + 20);
+      drawPendantLamp(c, 545, 135, 1.0, 1, 290, groundY + 20);
+
+      // Year Counter Widget in Center Top (TAHUN KE 1 -> TAHUN KE 5)
+      let yearNum = 1;
+      if (t >= 2.0 && t < 13.5) {
+        yearNum = Math.min(4, 1 + Math.floor(((t - 2.0) / 11.5) * 4));
+      } else if (t >= 13.5) {
+        yearNum = 5;
+      }
+
+      const calX = W / 2, calY = 415, calW = 148, calH = 104;
+      c.save();
+      roundRect(c, calX - calW / 2, calY - calH / 2, calW, calH, 10);
+      c.fillStyle = '#f1f5f9';
+      c.shadowColor = 'rgba(0,0,0,0.6)';
+      c.shadowBlur = 16;
+      c.fill();
+      c.shadowBlur = 0;
+      c.strokeStyle = '#0f172a';
+      c.lineWidth = 3;
+      c.stroke();
+
+      c.font = '800 13px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#64748b';
+      c.textAlign = 'center';
+      c.fillText('T A H U N   K E', calX, calY - 22);
+
+      c.font = '900 40px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      c.fillStyle = yearNum === 5 ? '#d97706' : '#0f172a';
+      c.fillText(String(yearNum), calX, calY + 18);
+      c.restore();
+
+      // Column Headers (kept high at y=330 above bamboo top)
+      c.save();
+      c.font = '700 17px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('TANPA AKAR (INSTAN)', 165, 330);
+      c.fillStyle = '#f5b82e';
+      c.fillText('BAMBU CINA (MENGAKAR)', 545, 330);
+      c.restore();
+
+      // Underground X-Ray Cross-Section Box
+      const earthGrad = c.createLinearGradient(0, groundY, 0, underBottomY);
+      earthGrad.addColorStop(0, '#161b26');
+      earthGrad.addColorStop(0.5, '#0e121a');
+      earthGrad.addColorStop(1, '#080a0f');
+      c.fillStyle = earthGrad;
+      c.fillRect(0, groundY, W, underBottomY - groundY);
+
+      // Ground Surface Line
+      c.strokeStyle = '#384354';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(0, groundY);
+      c.lineTo(W, groundY);
+      c.stroke();
+
+      // Rock Strata Lines in Underground X-Ray
+      c.save();
+      c.setLineDash([8, 8]);
+      c.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+      c.lineWidth = 1.5;
+      [765, 850, 935, 1020].forEach((sy) => {
+        c.beginPath();
+        c.moveTo(36, sy);
+        c.lineTo(W - 36, sy);
+        c.stroke();
+      });
+      c.restore();
+
+      // ---- LEFT SIDE: STICKMAN & INSTANT WEED THAT TOPPLES ----
+      const weedX = 225;
+      const isToppled = t >= 6.2;
+      const weedGrow = clamp((t - 1.5) / 3.0, 0, 1);
+
+      // Tiny shallow root on left weed
+      c.save();
+      c.strokeStyle = '#64748b';
+      c.lineWidth = 3;
+      c.beginPath();
+      c.moveTo(weedX, groundY);
+      c.lineTo(weedX - 10, groundY + 28 * weedGrow);
+      c.moveTo(weedX, groundY + 12);
+      c.lineTo(weedX + 12, groundY + 24 * weedGrow);
+      c.stroke();
+      c.font = '700 12px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#64748b';
+      c.textAlign = 'center';
+      c.fillText('AKAR DANGKAL', weedX, groundY + 54);
+      c.restore();
+
+      // Weed Stalk above ground
+      c.save();
+      c.strokeStyle = isToppled ? '#64748b' : '#4ade80';
+      c.lineWidth = 6;
+      c.lineCap = 'round';
+      c.beginPath();
+      c.moveTo(weedX, groundY);
+      if (!isToppled) {
+        const wh = 165 * easeOutCubic(weedGrow);
+        c.lineTo(weedX, groundY - wh);
+        c.lineTo(weedX - 24, groundY - wh * 0.72);
+        c.moveTo(weedX, groundY - wh * 0.55);
+        c.lineTo(weedX + 24, groundY - wh * 0.82);
+      } else {
+        const fallP = easeOutCubic(clamp((t - 6.2) / 0.5));
+        c.lineTo(weedX + 95 * fallP, groundY - 16);
+      }
+      c.stroke();
+      c.restore();
+
+      // Left Stickman standing beside weed
+      {
+        const lx = 105;
+        const hip = [lx, groundY - 76];
+        const shoulder = [lx + (isToppled ? 10 : 0), groundY - 144];
+        const head = [shoulder[0] + (isToppled ? 8 : 4), groundY - 178 + (isToppled ? 8 : 0)];
+        const lLeg = [hip, [lx - 18, groundY - 38], [lx - 22, groundY]];
+        const rLeg = [hip, [lx + 18, groundY - 38], [lx + 22, groundY]];
+        const lArm = isToppled
+          ? [shoulder, [lx - 18, groundY - 110], [lx - 14, groundY - 82]]
+          : [shoulder, [lx + 26, groundY - 155], [lx + 52, groundY - 175]];
+        const rArm = isToppled
+          ? [shoulder, [lx + 18, groundY - 122], [head[0], head[1] + 6]]
+          : [shoulder, [lx + 22, groundY - 120], [lx + 38, groundY - 98]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 25,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 18, torsoW: 22,
+          frontCol: '#858f99', backCol: '#5e666e',
+          glow: 0
+        });
+      }
+
+      if (t >= 2.5 && t < 5.4) {
+        const sc = t < 2.8 ? easeOutBack((t - 2.5) / 0.3) : (t > 5.1 ? 1 - (t - 5.1) / 0.3 : 1);
+        drawSpeechBubble(c, 155, groundY - 225, 'CEPAT TINGGI KAN!', sc);
+      }
+      if (t >= 6.5 && t < 9.6) {
+        const sc = t < 6.8 ? easeOutBack((t - 6.5) / 0.3) : (t > 9.3 ? 1 - (t - 9.3) / 0.3 : 1);
+        drawSpeechBubble(c, 155, groundY - 225, 'KOK LANGSUNG ROBOH?!', sc);
+      }
+
+      // ---- RIGHT SIDE: SI PUTIH & CHINESE BAMBOO DEEP GOLDEN ROOTS ----
+      const bambX = 485;
+      const rootProg = clamp((t - 2.0) / 11.2, 0, 1);
+      const maxRootDepth = 330 * easeOutCubic(rootProg);
+
+      // Massive Glowing Golden Root Network Underground
+      if (rootProg > 0) {
+        c.save();
+        c.shadowColor = 'rgba(245, 184, 46, 0.65)';
+        c.shadowBlur = 16;
+        c.strokeStyle = '#f5b82e';
+        c.lineCap = 'round';
+
+        // Main central taproot
+        c.lineWidth = 6;
+        c.beginPath();
+        c.moveTo(bambX, groundY);
+        c.lineTo(bambX, groundY + maxRootDepth);
+        c.stroke();
+
+        // 4 Layers of spreading lateral root branches with high-contrast pill badges
+        const rootTiers = [
+          { depth: 55, spanL: -85, spanR: 95, label: 'TAHUN 1: AKAR 30m' },
+          { depth: 135, spanL: -120, spanR: 115, label: 'TAHUN 2: AKAR 90m' },
+          { depth: 215, spanL: -135, spanR: 125, label: 'TAHUN 3: AKAR 180m' },
+          { depth: 295, spanL: -105, spanR: 105, label: 'TAHUN 4: PONDASI BAJA' }
+        ];
+
+        rootTiers.forEach((rt, idx) => {
+          if (maxRootDepth > rt.depth) {
+            const p = clamp((maxRootDepth - rt.depth) / 65, 0, 1);
+            c.lineWidth = 4 - idx * 0.4;
+            c.beginPath();
+            c.moveTo(bambX, groundY + rt.depth);
+            c.quadraticCurveTo(bambX + rt.spanL * 0.5 * p, groundY + rt.depth + 10, bambX + rt.spanL * p, groundY + rt.depth + 32 * p);
+            c.moveTo(bambX, groundY + rt.depth + 8);
+            c.quadraticCurveTo(bambX + rt.spanR * 0.5 * p, groundY + rt.depth + 18, bambX + rt.spanR * p, groundY + rt.depth + 36 * p);
+            c.stroke();
+
+            if (p > 0.6) {
+              c.save();
+              c.shadowBlur = 0;
+              roundRect(c, bambX - 88, groundY + rt.depth + 8, 176, 22, 6);
+              c.fillStyle = 'rgba(15, 23, 42, 0.92)';
+              c.fill();
+              c.strokeStyle = 'rgba(245, 184, 46, 0.55)';
+              c.lineWidth = 1.2;
+              c.stroke();
+              c.font = '800 11px "Cascadia Mono", "Consolas", monospace';
+              c.fillStyle = '#f5b82e';
+              c.textAlign = 'center';
+              c.textBaseline = 'middle';
+              c.fillText(rt.label, bambX, groundY + rt.depth + 19);
+              c.restore();
+            }
+          }
+        });
+        c.restore();
+      }
+
+      // Year 5 Skyward Bamboo Explosion (t >= 13.5s) - Capped cleanly below header at y=330!
+      const skyProg = t >= 13.5 ? easeOutBack(clamp((t - 13.5) / 1.1, 0, 1)) : 0;
+      const shootH = t < 13.5 ? 24 : 24 + skyProg * 285;
+
+      c.save();
+      if (skyProg > 0) {
+        c.shadowColor = 'rgba(245, 184, 46, 0.75)';
+        c.shadowBlur = 26;
+      }
+      const bGrad = c.createLinearGradient(bambX - 14, groundY - shootH, bambX + 14, groundY);
+      bGrad.addColorStop(0, '#fff3b0');
+      bGrad.addColorStop(0.5, '#f5b82e');
+      bGrad.addColorStop(1, '#b87d14');
+
+      roundRect(c, bambX - 13, groundY - shootH, 26, shootH, 6);
+      c.fillStyle = bGrad;
+      c.fill();
+      c.strokeStyle = '#090b0e';
+      c.lineWidth = 3;
+      c.stroke();
+
+      // Segmented Bamboo Rings & Golden Leaves
+      if (shootH > 55) {
+        for (let sy = groundY - 52; sy > groundY - shootH + 20; sy -= 54) {
+          c.strokeStyle = '#090b0e';
+          c.lineWidth = 3.5;
+          c.beginPath();
+          c.moveTo(bambX - 16, sy);
+          c.lineTo(bambX + 16, sy);
+          c.stroke();
+
+          // Bamboo Leaves on left & right of node
+          c.fillStyle = '#f5b82e';
+          c.beginPath();
+          c.ellipse(bambX - 28, sy - 8, 14, 5, -0.35, 0, Math.PI * 2);
+          c.ellipse(bambX + 28, sy - 8, 14, 5, 0.35, 0, Math.PI * 2);
+          c.fill();
+        }
+      }
+      c.restore();
+
+      // Right Stickman (Si Putih): Patiently watering bamboo shoot (1.8s-13.2s), celebrating at 13.5s
+      {
+        const rx = 608;
+        const hip = [rx, groundY - 76];
+        const shoulder = [rx - 8, groundY - 144];
+        const head = [rx - 14, groundY - 178];
+        const lLeg = [hip, [rx - 20, groundY - 38], [rx - 24, groundY]];
+        const rLeg = [hip, [rx + 18, groundY - 38], [rx + 24, groundY]];
+
+        const isWatering = t >= 1.8 && t < 13.2;
+        const tilt = isWatering ? Math.sin(t * 5) * 7 : 0;
+        let lArm, rArm;
+        if (isWatering) {
+          lArm = [shoulder, [rx - 40, groundY - 124], [rx - 72, groundY - 114 + tilt]];
+          rArm = [shoulder, [rx - 34, groundY - 132], [rx - 66, groundY - 122 + tilt]];
+        } else if (t >= 13.5) {
+          lArm = [shoulder, [rx - 34, groundY - 165], [rx - 48, groundY - 205]];
+          rArm = [shoulder, [rx + 22, groundY - 162], [rx + 34, groundY - 202]];
+        } else {
+          lArm = [shoulder, [rx - 28, groundY - 112], [rx - 38, groundY - 92]];
+          rArm = [shoulder, [rx + 12, groundY - 112], [rx + 18, groundY - 92]];
+        }
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 26,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 19, torsoW: 22,
+          frontCol: '#ffffff', backCol: '#cbd5e1',
+          glow: 0.45 + skyProg * 0.3
+        });
+
+        if (isWatering) {
+          const cx = rArm[2][0] - 16, cy = rArm[2][1];
+          c.save();
+          roundRect(c, cx - 13, cy - 9, 26, 20, 4);
+          c.fillStyle = '#f5b82e';
+          c.fill();
+          c.fillStyle = '#fff3b0';
+          for (let d = 0; d < 3; d++) {
+            const dy = cy + 16 + ((t * 95 + d * 28) % 85);
+            c.beginPath();
+            c.arc(bambX + 6 + (d - 1) * 6, dy, 3, 0, Math.PI * 2);
+            c.fill();
+          }
+          c.restore();
+        }
+      }
+
+      if (t >= 13.7 && t < 16.3) {
+        const sc = t < 14.0 ? easeOutBack((t - 13.7) / 0.3) : (t > 16.0 ? 1 - (t - 16.0) / 0.3 : 1);
+        drawSpeechBubble(c, bambX, groundY - shootH + 10, 'MELESAT 30 METER!', sc, true);
+      }
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • PRINSIP BAMBU CINA', '#06');
+
+      const quoteLines = [
+        [{ text: 'Jangan' }, { text: 'panik' }, { text: 'jika' }, { text: 'hasilmu' }, { text: 'belum' }, { text: 'terlihat.' }],
+        [{ text: 'Pohon' }, { text: 'tertinggi' }, { text: 'menghabiskan' }, { text: 'waktu' }],
+        [{ text: 'terlama', highlight: true }, { text: 'untuk', highlight: true }, { text: 'mengakar.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 16.5, t, 212, 27);
+
+      drawWatermark(c, 1145);
+    }
+
+    // =========================================================================
+    // EPISODE 07: ATURAN 5 DETIK VS JEBAKAN OVERTHINKING
+    // =========================================================================
+    function renderEp7(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#07080c');
+      bg.addColorStop(0.5, '#111520');
+      bg.addColorStop(1, '#06070a');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const upperY = 605;
+      const lowerY = 955;
+
+      // Track Headers
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'left';
+      c.fillStyle = '#94a3b8';
+      c.fillText('JALUR 1: OVERTHINKING (TUNGGU SEMPURNA)', 44, 360);
+      c.fillStyle = '#f5b82e';
+      c.fillText('JALUR 2: ATURAN 5 DETIK (LANGKAH PERTAMA)', 44, 700);
+      c.restore();
+
+      function drawChasmTrack(y, isGolden) {
+        c.save();
+        // Left Cliff Ledge
+        roundRect(c, 36, y, 165, 58, 6);
+        c.fillStyle = '#1b202b';
+        c.fill();
+        c.strokeStyle = isGolden ? '#f5b82e' : '#333b48';
+        c.lineWidth = 3;
+        c.stroke();
+
+        // Right Cliff Ledge (Goal)
+        roundRect(c, 520, y, 164, 58, 6);
+        c.fillStyle = '#1b202b';
+        c.fill();
+        c.stroke();
+
+        c.font = '800 12px "Cascadia Mono", "Consolas", monospace';
+        c.fillStyle = isGolden ? '#f5b82e' : '#64748b';
+        c.textAlign = 'center';
+        c.fillText('TITIK MULAI', 118, y + 32);
+        c.fillText('IMPIAN / HASIL', 602, y + 32);
+        c.restore();
+      }
+
+      drawChasmTrack(upperY, false);
+      drawChasmTrack(lowerY, true);
+
+      // ---- UPPER TRACK: STICKMAN FROZEN BY TANGLED OVERTHINKING ----
+      const ux = 132;
+      const shake = (t >= 1.5 && t < 12.0) ? Math.sin(t * 18) * 2.5 : 0;
+      const uHip = [ux + shake, upperY - 72];
+      const uShoulder = [ux + shake, upperY - 138];
+      const uHead = [ux + shake, upperY - 172];
+      const uLLeg = [uHip, [ux - 18, upperY - 36], [ux - 22, upperY]];
+      const uRLeg = [uHip, [ux + 18, upperY - 36], [ux + 22, upperY]];
+      const uLArm = [uShoulder, [ux - 34, upperY - 156], [uHead[0] - 18, uHead[1] - 4]];
+      const uRArm = [uShoulder, [ux + 34, upperY - 156], [uHead[0] + 18, uHead[1] - 4]];
+
+      drawStickman(c, {
+        hip: uHip, shoulder: uShoulder, head: uHead, headR: 25,
+        lLeg: uLLeg, rLeg: uRLeg, lArm: uLArm, rArm: uRArm,
+        limbW: 18, torsoW: 21,
+        frontCol: '#858f99', backCol: '#5e666e',
+        glow: 0
+      });
+
+      // Heavy Overthinking Cloud & Spinning Doubt Badges
+      const chaosScale = clamp((t - 1.2) / 3.0, 0.2, 1.0);
+      c.save();
+      c.translate(310, upperY - 135);
+      c.scale(chaosScale, chaosScale);
+      roundRect(c, -110, -42, 220, 84, 18);
+      c.fillStyle = '#1e242e';
+      c.fill();
+      c.strokeStyle = '#64748b';
+      c.lineWidth = 2.5;
+      c.stroke();
+
+      c.font = '800 13px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#fca5a5';
+      c.textAlign = 'center';
+      c.fillText('❓ 1.000 SKENARIO RAGU ❓', 0, -12);
+      c.font = '700 11px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#94a3b8';
+      c.fillText('TAKUT GAGAL • BELUM SIAP', 0, 14);
+      c.restore();
+
+      if (t >= 2.2 && t < 5.4) {
+        const sc = t < 2.5 ? easeOutBack((t - 2.2) / 0.3) : (t > 5.1 ? 1 - (t - 5.1) / 0.3 : 1);
+        drawSpeechBubble(c, 310, upperY - 185, 'GIMANA KALAU GAGAL?', sc);
+      }
+      if (t >= 5.8 && t < 9.2) {
+        const sc = t < 6.1 ? easeOutBack((t - 5.8) / 0.3) : (t > 8.9 ? 1 - (t - 8.9) / 0.3 : 1);
+        drawSpeechBubble(c, 310, upperY - 185, 'TUNGGU SEMPURNA DULU...', sc);
+      }
+
+      // Upper Goal Gate closes shut because of waiting too long
+      const gateClose = clamp((t - 7.5) / 3.0, 0, 1);
+      c.save();
+      roundRect(c, 556, upperY - 125 * gateClose, 92, 125 * gateClose, 4);
+      c.fillStyle = '#2b313d';
+      c.fill();
+      c.strokeStyle = '#ef4444';
+      c.lineWidth = 2.5;
+      c.stroke();
+      if (gateClose > 0.8) {
+        c.font = '800 12px "Cascadia Mono", "Consolas", monospace';
+        c.fillStyle = '#ef4444';
+        c.textAlign = 'center';
+        c.fillText('TERLAMBAT', 602, upperY - 62);
+      }
+      c.restore();
+
+      // ---- LOWER TRACK: 5-4-3-2-1 COUNTDOWN & SELF-ASSEMBLING GOLDEN BRIDGE ----
+      if (t >= 1.8 && t < 6.2) {
+        const num = Math.max(1, 5 - Math.floor((t - 1.8) / 0.85));
+        const pop = easeOutBack(((t - 1.8) % 0.85) / 0.25);
+        c.save();
+        c.translate(360, lowerY - 155);
+        c.scale(pop, pop);
+        roundRect(c, -95, -32, 190, 64, 16);
+        c.fillStyle = '#1e242d';
+        c.fill();
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 3;
+        c.stroke();
+        c.font = '900 28px "Cascadia Mono", "Consolas", monospace';
+        c.fillStyle = '#f5b82e';
+        c.textAlign = 'center';
+        c.textBaseline = 'middle';
+        c.fillText('HITUNG: ' + num + '!', 0, 0);
+        c.restore();
+      }
+
+      // Walking across the chasm: t = 6.0s to 13.5s
+      const walkProg = clamp((t - 6.0) / 7.2, 0, 1);
+      const lowX = lerp(132, 588, easeInOutCubic(walkProg));
+      const isWalking = t >= 6.0 && t < 13.2;
+
+      // 4 Golden Bridge Planks flush with lowerY so Si Putih walks directly on top!
+      const planks = [
+        { x: 242, trigger: 0.12, label: 'MULAI' },
+        { x: 320, trigger: 0.34, label: 'COBA' },
+        { x: 398, trigger: 0.56, label: 'BELAJAR' },
+        { x: 476, trigger: 0.78, label: 'BISA!' }
+      ];
+      planks.forEach((pl) => {
+        if (walkProg >= pl.trigger) {
+          const pp = easeOutBack(clamp((walkProg - pl.trigger) / 0.12, 0, 1));
+          c.save();
+          c.translate(pl.x, lowerY + (1 - pp) * 35);
+          c.shadowColor = 'rgba(245, 184, 46, 0.5)';
+          c.shadowBlur = 16;
+          roundRect(c, -36, 0, 72, 28, 6);
+          c.fillStyle = '#f5b82e';
+          c.fill();
+          c.strokeStyle = '#090b0e';
+          c.lineWidth = 2.5;
+          c.stroke();
+          c.shadowBlur = 0;
+          c.font = '800 11px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#090b0e';
+          c.textAlign = 'center';
+          c.textBaseline = 'middle';
+          c.fillText(pl.label, 0, 14);
+          c.restore();
+        }
+      });
+
+      const lowPose = drawWalkerPose(lowX, lowerY, 0.95, t * 8.5, +1, true, {
+        walking: isWalking
+      });
+      if (t >= 13.2) {
+        lowPose.rArm = [lowPose.shoulder, [lowPose.shoulder[0] + 22, lowPose.shoulder[1] - 28], [lowPose.shoulder[0] + 34, lowPose.shoulder[1] - 64]];
+      }
+      drawStickman(c, lowPose);
+
+      // Glowing Trophy Flag at Right Cliff on Lower Track
+      c.save();
+      if (t >= 13.0) {
+        c.shadowColor = '#f5b82e';
+        c.shadowBlur = 24;
+      }
+      c.strokeStyle = '#f5b82e';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(645, lowerY);
+      c.lineTo(645, lowerY - 125);
+      c.stroke();
+      c.fillStyle = '#f5b82e';
+      c.beginPath();
+      c.moveTo(645, lowerY - 125);
+      c.lineTo(685, lowerY - 108);
+      c.lineTo(645, lowerY - 90);
+      c.closePath();
+      c.fill();
+      c.restore();
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • ATURAN 5 DETIK', '#07');
+
+      const quoteLines = [
+        [{ text: 'Rencana' }, { text: 'sempurna' }, { text: 'yang' }, { text: 'tak' }, { text: 'dimulai' }],
+        [{ text: 'kalah' }, { text: 'telak' }, { text: 'oleh' }, { text: 'satu', highlight: true }, { text: 'langkah', highlight: true }, { text: 'kecil', highlight: true }],
+        [{ text: 'yang', highlight: true }, { text: 'dikerjakan', highlight: true }, { text: 'hari', highlight: true }, { text: 'ini.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 15.0, t, 215, 27);
+
+      drawWatermark(c, 1145);
+    }
+
+    // =========================================================================
+    // EPISODE 08: GRAVITASI 5 TEMAN TERDEKAT (JANGKAR VS ELEVATOR)
+    // =========================================================================
+    function renderEp8(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#06070b');
+      bg.addColorStop(0.55, '#111521');
+      bg.addColorStop(1, '#06070a');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const lampLX = 190, lampRX = 530, lampY = 135;
+      const floorY = 910;
+      drawPendantLamp(c, lampLX, lampY, 0.72, 1, 260, floorY + 20);
+      drawPendantLamp(c, lampRX, lampY, 1.0, 1, 300, floorY + 20);
+
+      // Section Headers
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('LINGKARAN PENARIK TURUN', lampLX, 330);
+      c.fillStyle = '#f5b82e';
+      c.fillText('LINGKARAN PENGANGKAT NAIK', lampRX, 330);
+      c.restore();
+
+      function drawCircleFriendsScene(isReflection = false) {
+        // ---- LEFT SIDE: PULLED DOWN BY TOXIC / LAZY CIRCLE ----
+        const sinkProg = clamp((t - 2.0) / 9.0, 0, 1);
+        // Stops at 725 so it stays cleanly above the bottom stickmen's heads at 818!
+        const leftPlatY = lerp(595, 725, easeInOutCubic(sinkProg));
+
+        // Left Platform
+        roundRect(c, 75, leftPlatY, 230, 18, 5);
+        c.fillStyle = '#252b37';
+        c.fill();
+        c.strokeStyle = '#ef4444';
+        c.lineWidth = 2.5;
+        c.stroke();
+
+        // Main Left Stickman being dragged down
+        const lx = 190;
+        const lPose = drawWalkerPose(lx, leftPlatY, 0.88, 0, +1, false, {
+          lean: sinkProg * 22
+        });
+        drawStickman(c, lPose);
+
+        // Two Lazy Grey Companion Stickmen sitting below on floor pulling chains down
+        [110, 270].forEach((fx, idx) => {
+          const fHip = [fx, floorY - 18];
+          const fSh = [fx + (idx === 0 ? -6 : 6), floorY - 68];
+          const fHead = [fSh[0], floorY - 92];
+          const pullBob = Math.sin(t * 8 + idx * 2) * 6;
+
+          // Red Anchor Chains pulling platform down
+          c.save();
+          c.strokeStyle = '#ef4444';
+          c.lineWidth = 3.5;
+          c.setLineDash([6, 5]);
+          c.beginPath();
+          c.moveTo(fSh[0], fSh[1] - 12);
+          c.lineTo(lx + (idx === 0 ? -38 : 38), leftPlatY + 18);
+          c.stroke();
+          c.restore();
+
+          drawStickman(c, {
+            hip: fHip, shoulder: fSh, head: fHead, headR: 20,
+            lLeg: [fHip, [fx + 18, floorY - 10], [fx + 34, floorY - 4]],
+            rLeg: [fHip, [fx - 18, floorY - 10], [fx - 34, floorY - 4]],
+            lArm: [fSh, [fSh[0] + (idx === 0 ? 14 : -14), fSh[1] - 28 + pullBob], [lx + (idx === 0 ? -38 : 38), leftPlatY + 18]],
+            rArm: [fSh, [fSh[0] + (idx === 0 ? 18 : -18), fSh[1] - 22 + pullBob], [lx + (idx === 0 ? -32 : 32), leftPlatY + 18]],
+            limbW: 15, torsoW: 18,
+            frontCol: '#64748b', backCol: '#475569',
+            glow: 0
+          });
+        });
+
+        if (!isReflection) {
+          c.save();
+          roundRect(c, lx - 85, leftPlatY + 24, 170, 26, 6);
+          c.fillStyle = '#1f161b';
+          c.fill();
+          c.strokeStyle = '#ef4444';
+          c.lineWidth = 1.5;
+          c.stroke();
+          c.font = '800 11px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#fca5a5';
+          c.textAlign = 'center';
+          c.fillText('GOSIP • MALAS • PESIMIS', lx, leftPlatY + 41);
+          c.restore();
+        }
+
+        // ---- RIGHT SIDE: ELEVATED BY GROWTH-MINDED CIRCLE ----
+        const riseProg = clamp((t - 3.5) / 9.0, 0, 1);
+        const rightPlatY = lerp(745, 540, easeOutCubic(riseProg));
+
+        // Golden Elevator Platform
+        c.save();
+        if (riseProg > 0.2 && !isReflection) {
+          c.shadowColor = 'rgba(245, 184, 46, 0.55)';
+          c.shadowBlur = 22;
+        }
+        roundRect(c, 405, rightPlatY, 245, 20, 6);
+        c.fillStyle = '#f5b82e';
+        c.fill();
+        c.strokeStyle = '#090b0e';
+        c.lineWidth = 3;
+        c.stroke();
+        c.restore();
+
+        // 3 Glowing White Stickmen (Si Putih + Mentor + Partner) standing together on rising platform
+        const team = [
+          { x: 452, scale: 0.84, raise: false },
+          { x: 528, scale: 0.94, raise: true },
+          { x: 604, scale: 0.84, raise: false }
+        ];
+        team.forEach((m, idx) => {
+          const p = drawWalkerPose(m.x, rightPlatY, m.scale, t * 6 + idx, +1, true, { walking: false });
+          if (m.raise && t >= 11.5) {
+            p.lArm = [p.shoulder, [p.shoulder[0] - 24, p.shoulder[1] - 26], [p.shoulder[0] - 38, p.shoulder[1] - 54]];
+            p.rArm = [p.shoulder, [p.shoulder[0] + 24, p.shoulder[1] - 26], [p.shoulder[0] + 38, p.shoulder[1] - 54]];
+          } else {
+            p.lArm = [p.shoulder, [p.shoulder[0] - 22, p.shoulder[1] + 12], [p.shoulder[0] - 36, p.shoulder[1] + 4]];
+            p.rArm = [p.shoulder, [p.shoulder[0] + 22, p.shoulder[1] + 12], [p.shoulder[0] + 36, p.shoulder[1] + 4]];
+          }
+          drawStickman(c, p);
+        });
+
+        if (!isReflection) {
+          c.save();
+          c.strokeStyle = 'rgba(245, 184, 46, 0.55)';
+          c.lineWidth = 3;
+          for (let a = 0; a < 3; a++) {
+            const ax = 455 + a * 72;
+            const ay = rightPlatY + 68 + ((100 - t * 65 + a * 25) % 85);
+            c.beginPath();
+            c.moveTo(ax - 10, ay + 10);
+            c.lineTo(ax, ay);
+            c.lineTo(ax + 10, ay + 10);
+            c.stroke();
+          }
+
+          roundRect(c, 428, rightPlatY + 28, 200, 28, 6);
+          c.fillStyle = '#1e242d';
+          c.fill();
+          c.strokeStyle = '#f5b82e';
+          c.lineWidth = 2;
+          c.stroke();
+          c.font = '800 11px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#f5b82e';
+          c.textAlign = 'center';
+          c.fillText('MENTOR • KARYA • DISIPLIN', 528, rightPlatY + 46);
+          c.restore();
+        }
+      }
+
+      drawCircleFriendsScene(false);
+
+      // Speech Bubbles
+      if (t >= 2.2 && t < 5.5) {
+        const sc = t < 2.5 ? easeOutBack((t - 2.2) / 0.3) : (t > 5.2 ? 1 - (t - 5.2) / 0.3 : 1);
+        drawSpeechBubble(c, 185, 430, 'NGAPAIN CAPEK-CAPEK?', sc);
+      }
+      if (t >= 7.8 && t < 11.8) {
+        const sc = t < 8.1 ? easeOutBack((t - 7.8) / 0.3) : (t > 11.5 ? 1 - (t - 11.5) / 0.3 : 1);
+        drawSpeechBubble(c, 528, 395, 'KITA TUMBUH BERSAMA!', sc, true);
+      }
+
+      // Glossy Mirror Floor & Reflection
+      c.fillStyle = '#06070a';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = 'rgba(255,255,255,0.14)';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      c.save();
+      c.translate(0, floorY * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.15;
+      drawCircleFriendsScene(true);
+      c.restore();
+
+      const floorFade = c.createLinearGradient(0, floorY, 0, H);
+      floorFade.addColorStop(0, 'rgba(6, 7, 10, 0.25)');
+      floorFade.addColorStop(0.6, 'rgba(6, 7, 10, 0.94)');
+      floorFade.addColorStop(1, 'rgba(6, 7, 10, 1)');
+      c.fillStyle = floorFade;
+      c.fillRect(0, floorY, W, H - floorY);
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • LINGKARAN 5 TEMAN', '#08');
+
+      const quoteLines = [
+        [{ text: 'Kamu' }, { text: 'adalah' }, { text: 'cerminan' }, { text: 'dari' }],
+        [{ text: 'lima' }, { text: 'orang' }, { text: 'terdekatmu.' }, { text: 'Pilihlah', highlight: true }, { text: 'siapa', highlight: true }],
+        [{ text: 'yang', highlight: true }, { text: 'mempengaruhi', highlight: true }, { text: 'energimu.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 15.0, t, 215, 27);
+
+      drawWatermark(c, 1145);
+    }
+
+    // =========================================================================
+    // EPISODE 09: PARADOKS GUNUNG ES KEBERHASILAN (10% VS 90%)
+    // =========================================================================
+    function renderEp9(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#05080f');
+      bg.addColorStop(0.45, '#0c1829');
+      bg.addColorStop(1, '#040911');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const waterY = 595;
+
+      // Deep Ocean Background below waterline
+      const seaGrad = c.createLinearGradient(0, waterY, 0, H);
+      seaGrad.addColorStop(0, 'rgba(14, 38, 64, 0.85)');
+      seaGrad.addColorStop(0.6, 'rgba(7, 20, 36, 0.95)');
+      seaGrad.addColorStop(1, '#03070e');
+      c.fillStyle = seaGrad;
+      c.fillRect(0, waterY, W, H - waterY);
+
+      // ---- MASSIVE 90% SUBMERGED ICEBERG COLOSSUS (BELOW WATER) ----
+      const revealDeep = clamp((t - 6.2) / 6.0, 0.15, 1);
+      c.save();
+      c.beginPath();
+      c.moveTo(275, waterY);
+      c.lineTo(95, waterY + 105);
+      c.lineTo(75, waterY + 325);
+      c.lineTo(155, waterY + 445);
+      c.lineTo(565, waterY + 445);
+      c.lineTo(645, waterY + 325);
+      c.lineTo(625, waterY + 105);
+      c.lineTo(445, waterY);
+      c.closePath();
+
+      const subGrad = c.createLinearGradient(0, waterY, 0, waterY + 445);
+      subGrad.addColorStop(0, '#12314d');
+      subGrad.addColorStop(0.5, '#0b2136');
+      subGrad.addColorStop(1, '#071524');
+      c.fillStyle = subGrad;
+      c.fill();
+      c.strokeStyle = `rgba(56, 189, 248, ${0.35 + revealDeep * 0.5})`;
+      c.lineWidth = 3.5;
+      c.stroke();
+
+      // Golden Energy Vein connecting deep foundation to the summit trophy
+      if (t >= 7.0) {
+        const veinProg = clamp((t - 7.0) / 6.5, 0, 1);
+        c.save();
+        c.shadowColor = '#f5b82e';
+        c.shadowBlur = 18;
+        c.strokeStyle = 'rgba(245, 184, 46, 0.65)';
+        c.lineWidth = 4;
+        c.setLineDash([10, 6]);
+        c.beginPath();
+        c.moveTo(495, waterY + 380);
+        c.lineTo(495, lerp(waterY + 380, waterY, veinProg));
+        c.stroke();
+        c.restore();
+      }
+
+      // 3 X-Ray Underwater Work Tiers inside the Submerged Iceberg
+      const tiers = [
+        { y: waterY + 82, start: 7.2, title: '1.000 MALAM BELAJAR SENDIRIAN', sub: 'JAM 03:00 PAGI SAAT ORANG LAIN TIDUR' },
+        { y: waterY + 195, start: 9.2, title: '142 KALI GAGAL & PENOLAKAN', sub: 'BANGKIT LAGI TANPA TEPUK TANGAN' },
+        { y: waterY + 308, start: 11.2, title: 'DISIPLIN DI KEDALAMAN SUNYI', sub: '90% PONDASI YANG TAK PERNAH TERLIHAT' }
+      ];
+
+      tiers.forEach((tr) => {
+        const tp = clamp((t - tr.start) / 0.8, 0, 1);
+        if (tp > 0) {
+          c.save();
+          c.globalAlpha = easeOutCubic(tp);
+          roundRect(c, 130, tr.y - 32, 315, 70, 10);
+          c.fillStyle = 'rgba(15, 23, 42, 0.88)';
+          c.fill();
+          c.strokeStyle = '#f5b82e';
+          c.lineWidth = 2;
+          c.stroke();
+
+          c.font = '800 14px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#f5b82e';
+          c.textAlign = 'left';
+          c.fillText('★ ' + tr.title, 148, tr.y - 4);
+
+          c.font = '700 11px "Cascadia Mono", "Consolas", monospace';
+          c.fillStyle = '#cbd5e1';
+          c.fillText(tr.sub, 148, tr.y + 18);
+          c.restore();
+        }
+      });
+
+      // Right Underwater Stickman (Si Putih): Chiseling the deep golden foundation crystal in the abyss
+      if (t >= 7.0) {
+        const uwX = 545, uwY = waterY + 335;
+        const swing = Math.sin(t * 10) * 24;
+        const hip = [uwX, uwY - 68];
+        const shoulder = [uwX - 8, uwY - 128];
+        const head = [uwX - 14, uwY - 158];
+        const lLeg = [hip, [uwX - 20, uwY - 34], [uwX - 26, uwY]];
+        const rLeg = [hip, [uwX + 18, uwY - 34], [uwX + 24, uwY]];
+        const lArm = [shoulder, [uwX - 38, uwY - 112], [uwX - 62, uwY - 98]];
+        const rArm = [shoulder, [uwX - 34, uwY - 135 - swing * 0.5], [uwX - 64, uwY - 115 - swing]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 23,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 17, torsoW: 20,
+          frontCol: '#ffffff', backCol: '#cbd5e1',
+          glow: 0.55
+        });
+
+        c.save();
+        c.strokeStyle = '#f5b82e';
+        c.lineWidth = 4;
+        c.beginPath();
+        c.moveTo(rArm[2][0], rArm[2][1]);
+        c.lineTo(rArm[2][0] - 22, rArm[2][1] - 18);
+        c.stroke();
+
+        c.shadowColor = '#f5b82e';
+        c.shadowBlur = 22;
+        c.fillStyle = '#f5b82e';
+        c.beginPath();
+        c.moveTo(475, uwY);
+        c.lineTo(458, uwY - 52);
+        c.lineTo(478, uwY - 82);
+        c.lineTo(498, uwY - 52);
+        c.closePath();
+        c.fill();
+        c.restore();
+      }
+      c.restore();
+
+      // ---- 10% VISIBLE ICEBERG TIP ABOVE WATERLINE (positioned cleanly below quote!) ----
+      const tipY = 475;
+      c.save();
+      c.beginPath();
+      c.moveTo(360, tipY);
+      c.lineTo(445, waterY);
+      c.lineTo(275, waterY);
+      c.closePath();
+      c.fillStyle = '#e2e8f0';
+      c.fill();
+      c.strokeStyle = '#ffffff';
+      c.lineWidth = 3;
+      c.stroke();
+
+      c.font = '800 12px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#0f172a';
+      c.textAlign = 'center';
+      c.fillText('10% HASIL', 360, waterY - 20);
+      c.restore();
+
+      // Stickman on Summit holding Golden Trophy above water
+      {
+        const sx = 360, sy = tipY;
+        const hip = [sx, sy - 54];
+        const shoulder = [sx, sy - 106];
+        const head = [sx, sy - 134];
+        const lLeg = [hip, [sx - 15, sy - 26], [sx - 18, sy]];
+        const rLeg = [hip, [sx + 15, sy - 26], [sx + 18, sy]];
+        const lArm = [shoulder, [sx - 22, sy - 86], [sx - 28, sy - 66]];
+        const rArm = [shoulder, [sx + 24, sy - 122], [sx + 34, sy - 146]];
+
+        drawStickman(c, {
+          hip, shoulder, head, headR: 20,
+          lLeg, rLeg, lArm, rArm,
+          limbW: 15, torsoW: 18,
+          frontCol: '#ffffff', backCol: '#cbd5e1',
+          glow: 0.5
+        });
+
+        c.save();
+        c.shadowColor = '#f5b82e';
+        c.shadowBlur = 20;
+        roundRect(c, sx + 24, sy - 168, 20, 22, 4);
+        c.fillStyle = '#f5b82e';
+        c.fill();
+        c.restore();
+      }
+
+      // Left Spectator Pier above water pointing at the summit
+      c.save();
+      roundRect(c, 36, waterY - 18, 165, 18, 4);
+      c.fillStyle = '#334155';
+      c.fill();
+      const spPose = drawWalkerPose(115, waterY - 18, 0.82, 0, +1, false, { walking: false });
+      spPose.rArm = [spPose.shoulder, [145, waterY - 125], [178, waterY - 138]];
+      drawStickman(c, spPose);
+      c.restore();
+
+      if (t >= 2.0 && t < 6.4) {
+        const sc = t < 2.3 ? easeOutBack((t - 2.0) / 0.3) : (t > 6.1 ? 1 - (t - 6.1) / 0.3 : 1);
+        drawSpeechBubble(c, 165, waterY - 185, 'ENAK YA, DIA HOKI BANGET!', sc);
+      }
+
+      // Animated Glowing Ocean Surface Wave Line
+      c.save();
+      c.shadowColor = '#38bdf8';
+      c.shadowBlur = 12;
+      c.strokeStyle = '#38bdf8';
+      c.lineWidth = 4;
+      c.beginPath();
+      c.moveTo(0, waterY);
+      for (let x = 0; x <= W; x += 24) {
+        c.lineTo(x, waterY + Math.sin(t * 3.2 + x * 0.04) * 5);
+      }
+      c.stroke();
+      c.restore();
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • GUNUNG ES SUKSES', '#09');
+
+      const quoteLines = [
+        [{ text: 'Orang' }, { text: 'hanya' }, { text: 'melihat' }, { text: 'puncak' }, { text: 'kemenanganmu.' }],
+        [{ text: 'Mereka' }, { text: 'tak' }, { text: 'tahu' }, { text: 'dinginnya', highlight: true }, { text: 'lautan', highlight: true }],
+        [{ text: 'yang', highlight: true }, { text: 'kau', highlight: true }, { text: 'selami', highlight: true }, { text: 'sendirian.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 16.0, t, 198, 27);
+
+      drawWatermark(c, 1150);
+    }
+
+    // =========================================================================
+    // EPISODE 10: LILIN YANG MENERANGI SESAMA (GRAND FINALE SEASON 1)
+    // =========================================================================
+    function renderEp10(c, t) {
+      const bg = c.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#050608');
+      bg.addColorStop(0.55, '#10121a');
+      bg.addColorStop(1, '#040507');
+      c.fillStyle = bg;
+      c.fillRect(0, 0, W, H);
+
+      const floorY = 865;
+      const leftFlameAlive = clamp(1 - Math.max(0, (t - 4.2) / 2.2), 0, 1);
+
+      const litCount = 1 + (t >= 8.0 ? 1 : 0) + (t >= 10.0 ? 1 : 0) + (t >= 12.0 ? 1 : 0);
+      drawPendantLamp(c, 165, 135, 0.25 + leftFlameAlive * 0.55, 1, 230, floorY + 20);
+      drawPendantLamp(c, 495, 135, 0.65 + (litCount / 4) * 0.55, 1, 340, floorY + 20);
+
+      // Section Headers
+      c.save();
+      c.font = '700 18px "Cascadia Mono", "Consolas", monospace';
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.fillText('DISIMPAN SENDIRI (PADAM)', 165, 330);
+      c.fillStyle = '#f5b82e';
+      c.fillText('DIBAGIKAN KE SESAMA (ABADI)', 495, 330);
+      c.restore();
+
+      function drawTorchCandle(cx, cy, flameScale = 1.0) {
+        c.save();
+        roundRect(c, cx - 10, cy, 20, 62, 4);
+        c.fillStyle = '#f1f5f9';
+        c.fill();
+        c.strokeStyle = '#090b0e';
+        c.lineWidth = 2.5;
+        c.stroke();
+
+        roundRect(c, cx - 16, cy + 58, 32, 8, 3);
+        c.fillStyle = '#d97706';
+        c.fill();
+        c.stroke();
+
+        if (flameScale > 0.02) {
+          const flicker = 1 + Math.sin(t * 14 + cx) * 0.08;
+          const fs = flameScale * flicker;
+          c.shadowColor = '#f5b82e';
+          c.shadowBlur = 26 * fs;
+
+          c.beginPath();
+          c.moveTo(cx, cy - 4);
+          c.quadraticCurveTo(cx - 15 * fs, cy - 24 * fs, cx, cy - 46 * fs);
+          c.quadraticCurveTo(cx + 15 * fs, cy - 24 * fs, cx, cy - 4);
+          c.fillStyle = '#f5b82e';
+          c.fill();
+
+          c.beginPath();
+          c.moveTo(cx, cy - 6);
+          c.quadraticCurveTo(cx - 7 * fs, cy - 20 * fs, cx, cy - 34 * fs);
+          c.quadraticCurveTo(cx + 7 * fs, cy - 20 * fs, cx, cy - 6);
+          c.fillStyle = '#fffbeb';
+          c.fill();
+        }
+        c.restore();
+      }
+
+      function drawCandleScene(isReflection = false) {
+        // ---- LEFT SIDE: SELFISH STICKMAN TRAPPING CANDLE UNDER GLASS DOME ----
+        const pedLX = 185, pedLY = floorY - 115;
+        roundRect(c, pedLX - 38, pedLY, 76, 115, 6);
+        c.fillStyle = '#1e232d';
+        c.fill();
+        c.strokeStyle = '#090b0e';
+        c.lineWidth = 3;
+        c.stroke();
+
+        drawTorchCandle(pedLX, pedLY - 66, leftFlameAlive);
+
+        // Glass Dome Cloche lowered over the left candle at t >= 2.8s
+        const domeDrop = clamp((t - 2.5) / 1.2, 0, 1);
+        const domeY = pedLY - (1 - easeOutCubic(domeDrop)) * 85;
+        c.save();
+        c.beginPath();
+        c.arc(pedLX, domeY - 72, 42, Math.PI, 0);
+        c.lineTo(pedLX + 42, domeY);
+        c.lineTo(pedLX - 42, domeY);
+        c.closePath();
+        const smokeDark = clamp((t - 4.2) / 2.2, 0, 1);
+        c.fillStyle = `rgba(30, 36, 46, ${0.25 + smokeDark * 0.65})`;
+        c.fill();
+        c.strokeStyle = '#94a3b8';
+        c.lineWidth = 3;
+        c.stroke();
+        c.restore();
+
+        // Left Stickman standing guard over his trapped candle
+        const lx = 92;
+        const lHip = [lx, floorY - 76];
+        const lSh = [lx + 8, floorY - 142];
+        const lHead = [lx + 14, floorY - 175 + (leftFlameAlive <= 0 ? 10 : 0)];
+        drawStickman(c, {
+          hip: lHip, shoulder: lSh, head: lHead, headR: 25,
+          lLeg: [lHip, [lx - 18, floorY - 38], [lx - 22, floorY]],
+          rLeg: [lHip, [lx + 18, floorY - 38], [lx + 22, floorY]],
+          lArm: [lSh, [lx + 28, floorY - 122], [pedLX - 40, pedLY - 20]],
+          rArm: [lSh, [lx + 32, floorY - 132], [pedLX - 36, pedLY - 42]],
+          limbW: 18, torsoW: 21,
+          frontCol: '#858f99', backCol: '#5e666e',
+          glow: 0
+        });
+
+        // ---- RIGHT SIDE: SI PUTIH LIGHTING OTHER STICKMEN'S CANDLES ----
+        // Seamless full-canvas radial halo when all 4 candles are ablaze
+        if (t >= 12.2 && !isReflection) {
+          const bloom = clamp((t - 12.2) / 2.0, 0, 1);
+          c.save();
+          const g = c.createRadialGradient(505, floorY - 175, 10, 505, floorY - 175, 240);
+          g.addColorStop(0, `rgba(245, 184, 46, ${0.28 * bloom})`);
+          g.addColorStop(0.6, `rgba(245, 184, 46, ${0.10 * bloom})`);
+          g.addColorStop(1, 'rgba(245, 184, 46, 0)');
+          c.fillStyle = g;
+          c.fillRect(0, 0, W, floorY);
+          c.restore();
+        }
+
+        const bearers = [
+          { x: 355, igniteT: 0.0 },
+          { x: 458, igniteT: 7.8 },
+          { x: 558, igniteT: 10.0 },
+          { x: 652, igniteT: 12.0 }
+        ];
+
+        bearers.forEach((b, idx) => {
+          const isLit = t >= b.igniteT;
+          const fScale = isLit ? easeOutBack(clamp((t - b.igniteT) / 0.5, 0, 1)) : 0;
+
+          let reachLean = 0;
+          if (idx < 3) {
+            const nextT = bearers[idx + 1].igniteT;
+            if (t >= nextT - 0.8 && t < nextT + 0.6) {
+              reachLean = Math.sin(((t - (nextT - 0.8)) / 1.4) * Math.PI) * 18;
+            }
+          }
+
+          const bx = b.x + reachLean;
+          const hip = [bx, floorY - 74];
+          const shoulder = [bx + reachLean * 0.4, floorY - 140];
+          const head = [shoulder[0], floorY - 172];
+          const lLeg = [hip, [bx - 16, floorY - 36], [bx - 20, floorY]];
+          const rLeg = [hip, [bx + 16, floorY - 36], [bx + 20, floorY]];
+
+          const candleHandX = shoulder[0] + 28 + reachLean * 0.6;
+          const candleHandY = floorY - 128;
+          const lArm = [shoulder, [shoulder[0] - 16, floorY - 108], [shoulder[0] - 20, floorY - 84]];
+          const rArm = [shoulder, [shoulder[0] + 16, floorY - 118], [candleHandX, candleHandY]];
+
+          drawStickman(c, {
+            hip, shoulder, head, headR: 23,
+            lLeg, rLeg, lArm, rArm,
+            limbW: 17, torsoW: 20,
+            frontCol: isLit ? '#ffffff' : '#64748b',
+            backCol: isLit ? '#cbd5e1' : '#475569',
+            glow: isLit ? 0.5 : 0
+          });
+
+          drawTorchCandle(candleHandX, candleHandY - 52, fScale);
+        });
+      }
+
+      drawCandleScene(false);
+
+      // Speech Bubbles
+      if (t >= 2.0 && t < 4.8) {
+        const sc = t < 2.3 ? easeOutBack((t - 2.0) / 0.3) : (t > 4.5 ? 1 - (t - 4.5) / 0.3 : 1);
+        drawSpeechBubble(c, 155, floorY - 235, 'INI APIKU SENDIRI!', sc);
+      }
+      if (t >= 6.5 && t < 9.5) {
+        const sc = t < 6.8 ? easeOutBack((t - 6.5) / 0.3) : (t > 9.2 ? 1 - (t - 9.2) / 0.3 : 1);
+        drawSpeechBubble(c, 155, floorY - 235, 'LOH, KOK MATI?!', sc);
+      }
+      if (t >= 12.4 && t < 15.8) {
+        const sc = t < 12.7 ? easeOutBack((t - 12.4) / 0.3) : (t > 15.5 ? 1 - (t - 15.5) / 0.3 : 1);
+        drawSpeechBubble(c, 505, floorY - 255, 'TERANG BERSAMA!', sc, true);
+      }
+
+      // Glossy Mirror Floor & Reflection
+      c.fillStyle = '#050608';
+      c.fillRect(0, floorY, W, H - floorY);
+      c.strokeStyle = 'rgba(255,255,255,0.14)';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(W, floorY);
+      c.stroke();
+
+      c.save();
+      c.translate(0, floorY * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.16;
+      drawCandleScene(true);
+      c.restore();
+
+      const floorFade = c.createLinearGradient(0, floorY, 0, H);
+      floorFade.addColorStop(0, 'rgba(5, 6, 8, 0.22)');
+      floorFade.addColorStop(0.55, 'rgba(5, 6, 8, 0.94)');
+      floorFade.addColorStop(1, 'rgba(5, 6, 8, 1)');
+      c.fillStyle = floorFade;
+      c.fillRect(0, floorY, W, H - floorY);
+
+      drawTopBrandPill(c, 'GARIS PIKIRAN • LILIN KEBAJIKAN', '#10');
+
+      const quoteLines = [
+        [{ text: 'Berbagi' }, { text: 'cahaya' }, { text: 'takkan' }, { text: 'pernah' }],
+        [{ text: 'membuat' }, { text: 'lilinmu' }, { text: 'redup.' }, { text: 'Nilai' }, { text: 'hidupmu' }],
+        [{ text: 'diukur', highlight: true }, { text: 'dari', highlight: true }, { text: 'jiwa', highlight: true }, { text: 'yang', highlight: true }, { text: 'kau', highlight: true }, { text: 'terangi.', highlight: true }]
+      ];
+      drawQuoteReveal(c, quoteLines, 16.5, t, 215, 27);
+
+      drawWatermark(c, 1145);
+    }
+
+
+    // =========================================================================
+    // MASTER SCENE DISPATCHER
+    // =========================================================================
+    function renderSceneToCanvas(targetCtx, t, epKey = currentEpisode) {
+      targetCtx.clearRect(0, 0, W, H);
+      if (epKey === 'eps01') renderEp1(targetCtx, t);
+      else if (epKey === 'eps02') renderEp2(targetCtx, t);
+      else if (epKey === 'eps03') renderEp3(targetCtx, t);
+      else if (epKey === 'eps04') renderEp4(targetCtx, t);
+      else if (epKey === 'eps05') renderEp5(targetCtx, t);
+      else if (epKey === 'eps06') renderEp6(targetCtx, t);
+      else if (epKey === 'eps07') renderEp7(targetCtx, t);
+      else if (epKey === 'eps08') renderEp8(targetCtx, t);
+      else if (epKey === 'eps09') renderEp9(targetCtx, t);
+      else if (epKey === 'eps10') renderEp10(targetCtx, t);
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = (sec % 60).toFixed(1);
+      return `${m < 10 ? '0' + m : m}:${s < 10 ? '0' + s : s}`;
+    }
+
+    let curTime = 0;
+    let targetRenderFps = 30;
+    window.__SAFE_ZONE = false;
+    function drawSafeZoneOverlay(c) {
+      c.save();
+      c.strokeStyle = 'rgba(239, 68, 68, 0.85)'; c.lineWidth = 3; c.setLineDash([10, 6]);
+      c.strokeRect(18, 120, W - 124, H - 300);
+      c.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      c.fillRect(W - 106, 610, 106, 480);
+      c.fillRect(0, H - 175, W, 175);
+      c.setLineDash([]);
+      c.fillStyle = '#fecaca'; c.font = '800 13px monospace'; c.textAlign = 'left';
+      c.fillText('SAFE ZONE GUIDE (TIKTOK / REELS / SHORTS)', 26, 138);
+      c.fillText('CAPTION & NAV SAFE MARGIN', 26, H - 154);
+      c.restore();
+    }
+    function toggleRenderFps() {
+      targetRenderFps = targetRenderFps === 30 ? 60 : 30;
+      const b = document.getElementById('btn-fps');
+      if (b) {
+        b.textContent = targetRenderFps === 60 ? '⚡ 60 FPS: ON' : '⚡ 60 FPS: OFF (30)';
+        b.style.borderColor = targetRenderFps === 60 ? '#f5b82e' : '';
+      }
+    }
+    function toggleSafeZone() {
+      window.__SAFE_ZONE = !window.__SAFE_ZONE;
+      const b = document.getElementById('btn-safezone');
+      if (b) b.style.borderColor = window.__SAFE_ZONE ? '#ef4444' : '';
+      renderFrame(curTime);
+    }
+    function renderFrame(t) {
+      const m = EPISODE_META[currentEpisode];
+      curTime = clamp(t, 0, m.dur);
+      const camZoom = 1.008 + 0.012 * Math.sin(curTime * 0.45);
+      const camPanX = Math.cos(curTime * 0.35) * 3.0;
+      ctx.fillStyle = '#0b0e14';
+      ctx.fillRect(0, 0, W, H);
+      ctx.save();
+      ctx.translate(W / 2 + camPanX, H / 2);
+      ctx.scale(camZoom, camZoom);
+      ctx.translate(-W / 2, -H / 2);
+      renderSceneToCanvas(ctx, curTime, currentEpisode);
+      ctx.restore();
+      if (window.__SAFE_ZONE) drawSafeZoneOverlay(ctx);
+
+      const pct = (curTime / m.dur) * 100;
+      if (progressBar) progressBar.style.width = pct + '%';
+      if (timeDisplay) timeDisplay.textContent = `${formatTime(curTime)} / ${formatTime(m.dur)}`;
+
+      let activeIdx = 0;
+      for (let i = 0; i < m.shots.length; i++) {
+        if (curTime >= m.shots[i].start && curTime <= m.shots[i].end) {
+          activeIdx = i;
+          break;
+        }
+      }
+      if (shotLabel) shotLabel.textContent = `Babak ${activeIdx + 1} / ${m.shots.length}`;
+      const btns = document.querySelectorAll('.shot-pill-btn');
+      btns.forEach((b, idx) => b.classList.toggle('active', idx === activeIdx));
+    }
+
+    window.seekTo = function (t) {
+      renderFrame(t);
+      return true;
+    };
+
+    // =========================================================================
+    // STUDIO CONTROLS, TABS, AND LIVE WEB AUDIO ENGINE
+    // =========================================================================
+    let isPlaying = false;
+    let playRaf = null;
+    let lastTick = 0;
+    let audioCtx = null;
+
+    let bgmVolume = 0.80;
+    let sfxVolume = 0.90;
+    let currentBgmKey = 'bespoke';
+
+    const EPISODE_BESPOKE_SCORES = {
+      eps01: { title: 'Score Khusus Eps 01 (Arena)', src: 'assets/audio/score_eps01_arena.mp3' },
+      eps02: { title: 'Score Khusus Eps 02 (Gengsi)', src: 'assets/audio/score_eps02_gengsi.mp3' },
+      eps03: { title: 'Score Khusus Eps 03 (Konsistensi 1%)', src: 'assets/audio/score_eps03_konsisten.mp3' },
+      eps04: { title: 'Score Khusus Eps 04 (Gelas Kosong)', src: 'assets/audio/score_eps04_gelas.mp3' },
+      eps05: { title: 'Score Khusus Eps 05 (Lingkaran Kendali)', src: 'assets/audio/score_eps05_kendali.mp3' },
+      eps06: { title: 'Score Khusus Eps 06 (Pohon Bambu)', src: 'assets/audio/score_eps06_bambu.mp3' },
+      eps07: { title: 'Score Khusus Eps 07 (Aturan 5 Detik)', src: 'assets/audio/score_eps07_limadetik.mp3' },
+      eps08: { title: 'Score Khusus Eps 08 (5 Teman)', src: 'assets/audio/score_eps08_teman.mp3' },
+      eps09: { title: 'Score Khusus Eps 09 (Gunung Es)', src: 'assets/audio/score_eps09_gununges.mp3' },
+      eps10: { title: 'Score Khusus Eps 10 (Lilin Berbagi)', src: 'assets/audio/score_eps10_lilin.mp3' }
+    };
+
+    const BGM_TRACKS = {
+      threads: { title: 'Viral Stoic Piano (Ref Threads)', src: 'assets/audio/bgm_ref_threads_full.mp3' },
+      fajr: { title: 'Deep Nocturne / Refleksi', src: 'assets/audio/bgm_ref_fajr.mp3' },
+      snap1: { title: 'Atmospheric Ambient', src: 'assets/audio/bgm_snap1.mp3' }
+    };
+
+    const bgmPlayer = document.getElementById('bgm-player');
+
+    function syncBgmToEpisode() {
+      if (!bgmPlayer) return;
+      if (currentBgmKey === 'bespoke') {
+        const score = EPISODE_BESPOKE_SCORES[currentEpisode];
+        bgmPlayer.src = score.src;
+        const ind = document.getElementById('bgm-indicator');
+        if (ind) ind.textContent = '● AKTIF: ' + score.title;
+      }
+    }
+
+    function setBgmTrack(key) {
+      currentBgmKey = key;
+      if (!bgmPlayer) return;
+
+      if (key === 'bespoke') {
+        const score = EPISODE_BESPOKE_SCORES[currentEpisode];
+        bgmPlayer.src = score.src;
+        const ind = document.getElementById('bgm-indicator');
+        if (ind) ind.textContent = '● AKTIF: ' + score.title;
+      } else {
+        const track = BGM_TRACKS[key];
+        if (!track) return;
+        bgmPlayer.src = track.src;
+        const ind = document.getElementById('bgm-indicator');
+        if (ind) ind.textContent = '● AKTIF: ' + track.title;
+      }
+
+      bgmPlayer.currentTime = curTime;
+      if (isPlaying) {
+        bgmPlayer.play().catch(e => console.warn(e));
+      }
+      ['bespoke', 'threads', 'fajr', 'snap1'].forEach(k => {
+        const p = document.getElementById('pill-' + k);
+        if (p) p.classList.toggle('active', k === key);
+      });
+    }
+
+    function loadCustomBgm(ev) {
+      const file = ev.target.files[0];
+      if (!file || !bgmPlayer) return;
+      const url = URL.createObjectURL(file);
+      bgmPlayer.src = url;
+      bgmPlayer.currentTime = curTime;
+      if (isPlaying) bgmPlayer.play().catch(e => console.warn(e));
+      ['bespoke', 'threads', 'fajr', 'snap1'].forEach(k => {
+        const p = document.getElementById('pill-' + k);
+        if (p) p.classList.remove('active');
+      });
+      document.getElementById('bgm-indicator').textContent = '● AKTIF: ' + file.name;
+    }
+
+    function updateBgmVolume(val) {
+      bgmVolume = parseFloat(val);
+      if (bgmPlayer) bgmPlayer.volume = bgmVolume;
+      document.getElementById('bgm-vol-val').textContent = Math.round(bgmVolume * 100) + '%';
+    }
+
+    function updateSfxVolume(val) {
+      sfxVolume = parseFloat(val);
+      const el = document.getElementById('sfx-vol-val');
+      if (el) el.textContent = Math.round(sfxVolume * 100) + '%';
+    }
+
+    function initAudioEngine() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+      }
+    }
+
+    function playWebAudioSfx(type, pitch = 1.0, gainVal = 0.5) {
+      if (!audioCtx || sfxVolume <= 0) return;
+      const now = audioCtx.currentTime;
+      if (type === 'ding') {
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc1.frequency.setValueAtTime(1046.5 * pitch, now);
+        osc2.frequency.setValueAtTime(2093.0 * pitch, now);
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.exponentialRampToValueAtTime(0.35 * gainVal, now + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0005, now + 1.2);
+        osc1.connect(g); osc2.connect(g); g.connect(audioCtx.destination);
+        osc1.start(now); osc2.start(now);
+        osc1.stop(now + 1.25); osc2.stop(now + 1.25);
+      } else if (type === 'pop') {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.frequency.setValueAtTime(280 * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime(760 * pitch, now + 0.08);
+        g.gain.setValueAtTime(0.3 * gainVal, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+        osc.connect(g); g.connect(audioCtx.destination);
+        osc.start(now); osc.stop(now + 0.085);
+      } else if (type === 'chisel') {
+        const bufferSize = audioCtx.sampleRate * 0.09;
+        const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.25));
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buffer;
+        const g = audioCtx.createGain();
+        g.gain.setValueAtTime(0.4 * gainVal, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        const clink = audioCtx.createOscillator();
+        clink.frequency.setValueAtTime(1850 * pitch, now);
+        const cg = audioCtx.createGain();
+        cg.gain.setValueAtTime(0.2 * gainVal, now);
+        cg.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+        clink.connect(cg); cg.connect(audioCtx.destination);
+        noise.connect(g); g.connect(audioCtx.destination);
+        noise.start(now); clink.start(now);
+        noise.stop(now + 0.095); clink.stop(now + 0.07);
+      } else if (type === 'card' || type === 'tear') {
+        const bufferSize = audioCtx.sampleRate * 0.12;
+        const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.4));
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buffer;
+        const g = audioCtx.createGain();
+        g.gain.setValueAtTime(0.35 * gainVal, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+        noise.connect(g); g.connect(audioCtx.destination);
+        noise.start(now); noise.stop(now + 0.13);
+      }
+    }
+
+    const EPISODE_CUES = {
+      eps01: [
+        { t: 0.20, type: 'pop', pitch: 0.9 },
+        { t: 0.60, type: 'pop', pitch: 1.1 },
+        { t: 2.60, type: 'pop', pitch: 1.0 },
+        { t: 5.60, type: 'pop', pitch: 1.05 },
+        { t: 8.60, type: 'pop', pitch: 1.15 },
+        { t: 11.40, type: 'ding', pitch: 1.15 }
+      ],
+      eps02: [
+        { t: 0.20, type: 'pop', pitch: 0.9 },
+        { t: 2.50, type: 'card', pitch: 0.8 },
+        { t: 5.50, type: 'card', pitch: 0.75 },
+        { t: 8.50, type: 'card', pitch: 0.7 },
+        { t: 11.80, type: 'ding', pitch: 1.05 }
+      ],
+      eps03: [
+        { t: 0.20, type: 'pop', pitch: 0.9 },
+        { t: 4.80, type: 'card', pitch: 0.65 },
+        { t: 9.80, type: 'card', pitch: 0.6 },
+        { t: 14.50, type: 'ding', pitch: 1.25 }
+      ],
+      eps04: [
+        { t: 0.20, type: 'pop', pitch: 0.9 },
+        { t: 2.60, type: 'pop', pitch: 0.95 },
+        { t: 7.50, type: 'ding', pitch: 1.0 },
+        { t: 13.00, type: 'ding', pitch: 1.2 }
+      ]
+    };
+    for (let i = 0; i < 24; i++) {
+      EPISODE_CUES.eps01.push({ t: 1.8 + i * 0.40, type: 'chisel', pitch: 0.95 + (i % 4) * 0.05, gain: 0.45 });
+    }
+    for (let t = 1.8; t < 14.5; t += 0.42) {
+      EPISODE_CUES.eps03.push({ t, type: 'tear', pitch: 0.9 + ((t * 10) % 4) * 0.06, gain: 0.35 });
+    }
+
+    function triggerPreviewSfx(prevT, nextT) {
+      if (currentBgmKey === 'bespoke') return; // Foley SFX are already mastered into the bespoke track!
+      if (sfxVolume <= 0 || !audioCtx) return;
+      const cues = EPISODE_CUES[currentEpisode] || [];
+      cues.forEach(c => {
+        if (c.t >= prevT && c.t < nextT) {
+          playWebAudioSfx(c.type, c.pitch || 1.0, (c.gain || 0.6) * sfxVolume);
+        }
+      });
+    }
+
+    function startBgMusic() {
+      initAudioEngine();
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      if (bgmPlayer) {
+        bgmPlayer.volume = bgmVolume;
+        bgmPlayer.currentTime = curTime % (bgmPlayer.duration || 60);
+        bgmPlayer.play().catch(e => console.warn('Audio play auto-block:', e));
+      }
+    }
+
+    function stopBgMusic() {
+      if (bgmPlayer) bgmPlayer.pause();
+    }
+
+    function togglePlayPreview() {
+      const btn = document.getElementById('btn-preview');
+      if (isPlaying) {
+        isPlaying = false;
+        stopBgMusic();
+        if (playRaf) cancelAnimationFrame(playRaf);
+        btn.textContent = '▶ Putar Audio + Animasi';
+        statusBadge.textContent = 'DIJEDA';
+      } else {
+        const m = EPISODE_META[currentEpisode];
+        if (curTime >= m.dur - 0.1) curTime = 0;
+        isPlaying = true;
+        startBgMusic();
+        btn.textContent = '⏸ Jeda Animasi';
+        statusBadge.textContent = '▶ MEMUTAR PREVIEW...';
+        lastTick = performance.now();
+        function step(now) {
+          if (!isPlaying) return;
+          const dt = (now - lastTick) / 1000;
+          lastTick = now;
+          const nextT = curTime + dt;
+          triggerPreviewSfx(curTime, nextT);
+          if (nextT >= m.dur) {
+            renderFrame(0);
+            curTime = 0;
+            if (bgmPlayer) bgmPlayer.currentTime = 0;
+          } else {
+            renderFrame(nextT);
+          }
+          playRaf = requestAnimationFrame(step);
+        }
+        playRaf = requestAnimationFrame(step);
+      }
+    }
+
+    function seekTimeline(e) {
+      const m = EPISODE_META[currentEpisode];
+      const rect = e.currentTarget.getBoundingClientRect();
+      const pct = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+      renderFrame(pct * m.dur);
+      if (bgmPlayer) {
+        bgmPlayer.currentTime = curTime % (bgmPlayer.duration || 60);
+      }
+    }
+
+    function rebuildShotButtons() {
+      const m = EPISODE_META[currentEpisode];
+      const wrap = document.getElementById('shot-buttons');
+      wrap.innerHTML = '';
+      m.shots.forEach((sh, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'shot-pill-btn' + (i === 0 ? ' active' : '');
+        btn.innerHTML = `<div class="shot-pill-title">${sh.title}</div><div class="shot-pill-sub">${formatTime(sh.start)} — ${sh.desc}</div>`;
+        btn.onclick = () => {
+          renderFrame(sh.start + 0.2);
+        };
+        wrap.appendChild(btn);
+      });
+    }
+
+    function switchEpisode(epKey) {
+      if (isPlaying) togglePlayPreview();
+      currentEpisode = epKey;
+      const m = EPISODE_META[epKey];
+      window.DURATION = m.dur;
+      syncBgmToEpisode();
+      if (bgmPlayer) bgmPlayer.currentTime = 0;
+
+      Object.keys(EPISODE_META).forEach(k => {
+        const tab = document.getElementById('tab-' + k);
+        const badge = document.getElementById('badge-' + k);
+        const km = EPISODE_META[k];
+        if (k === epKey) {
+          tab.classList.add('active');
+          badge.style.color = '#f5b82e';
+          badge.textContent = `● AKTIF (${km.dur.toFixed(1)}s)`;
+        } else {
+          tab.classList.remove('active');
+          badge.style.color = '#94a3b8';
+          badge.textContent = `SIAP (${km.dur.toFixed(1)}s)`;
+        }
+      });
+
+      document.getElementById('panel-ep-title').textContent = `Kontrol Produksi · Episode 0${m.num} (${m.title})`;
+      document.getElementById('contact-main-title').innerHTML = m.quoteHtml;
+      rebuildShotButtons();
+      renderFrame(m.dur * 0.78);
+      if (document.getElementById('view-contact').style.display === 'flex') buildContactSheet();
+      if (document.getElementById('view-sb').style.display === 'flex') buildStoryboard16();
+    }
+
+    function switchTab(tab) {
+      document.getElementById('tab-btn-studio').classList.toggle('active', tab === 'studio');
+      document.getElementById('tab-btn-contact').classList.toggle('active', tab === 'contact');
+      document.getElementById('tab-btn-sb').classList.toggle('active', tab === 'sb');
+
+      document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+      document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+      document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+
+      if (tab === 'contact') buildContactSheet();
+      if (tab === 'sb') buildStoryboard16();
+    }
+
+    function buildContactSheet() {
+      const m = EPISODE_META[currentEpisode];
+      const container = document.getElementById('contact-grid-container');
+      container.innerHTML = '';
+      const step = m.dur / 9;
+      for (let i = 0; i < 9; i++) {
+        const t = Number(Math.min(m.dur - 0.3, i * step + 0.8).toFixed(1));
+        const sh = m.shots.find(s => t >= s.start && t <= s.end) || m.shots[m.shots.length - 1];
+        const card = document.createElement('div');
+        card.className = 'contact-card';
+        card.onclick = () => {
+          switchTab('studio');
+          renderFrame(t);
+        };
+        card.innerHTML = `
+          <div class="contact-badge">PANEL 0${i + 1} · ${formatTime(t)}</div>
+          <div class="contact-img-wrap"><canvas width="360" height="480"></canvas></div>
+          <div class="contact-cap-title">${sh.title}</div>
+          <div class="contact-cap-sub">${sh.desc}</div>
+        `;
+        container.appendChild(card);
+        const cv = card.querySelector('canvas');
+        const off = document.createElement('canvas');
+        off.width = 720; off.height = 1280;
+        renderSceneToCanvas(off.getContext('2d'), t, currentEpisode);
+        cv.getContext('2d').drawImage(off, 0, 120, 720, 960, 0, 0, 360, 480);
+      }
+    }
+
+    function buildStoryboard16() {
+      const m = EPISODE_META[currentEpisode];
+      document.getElementById('sb-main-title').textContent = `Garis Pikiran · 16 Frame Kunci (${currentEpisode.toUpperCase()} - ${m.title})`;
+      const container = document.getElementById('sb-grid-container');
+      container.innerHTML = '';
+
+      const step = m.dur / 16;
+      const tags = ['aksi', 'fokus', 'aksi', 'jeda', 'aksi', 'fokus', 'aksi', 'fokus', 'aksi', 'jeda', 'fokus', 'aksi', 'fokus', 'aksi', 'fokus', 'jeda'];
+
+      for (let i = 0; i < 16; i++) {
+        const t = Number(Math.min(m.dur - 0.2, i * step + 0.5).toFixed(1));
+        const sh = m.shots.find(s => t >= s.start && t <= s.end) || m.shots[m.shots.length - 1];
+        const tag = tags[i];
+        const card = document.createElement('div');
+        card.className = 'sb-card';
+        card.onclick = () => {
+          switchTab('studio');
+          renderFrame(t);
+        };
+        card.innerHTML = `
+          <div class="sb-canvas-wrap"><canvas width="270" height="480"></canvas></div>
+          <div class="sb-info">
+            <div class="sb-time-row">
+              <span class="sb-time">#${i + 1 < 10 ? '0' + (i + 1) : i + 1} · ${formatTime(t)}</span>
+              <span class="sb-tag ${tag}">${tag.toUpperCase()}</span>
+            </div>
+            <div class="sb-desc">${sh.title} — ${sh.desc}</div>
+          </div>
+        `;
+        container.appendChild(card);
+        const cv = card.querySelector('canvas');
+        const off = document.createElement('canvas');
+        off.width = 720; off.height = 1280;
+        renderSceneToCanvas(off.getContext('2d'), t, currentEpisode);
+        cv.getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    async function startFullRender() {
+      const m = EPISODE_META[currentEpisode];
+      const stream = canvas.captureStream(targetRenderFps);
+      const rec = new MediaRecorder(stream, { mimeType: 'video/webm' });
+      const chunks = [];
+      rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+      rec.onstop = () => {
+        const blob = new Blob(chunks, { type: 'video/webm' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `04_garis_pikiran_${currentEpisode}_${targetRenderFps}fps.webm`;
+        a.click();
+        statusBadge.textContent = '✓ VIDEO TERSIMPAN!';
+        document.getElementById('btn-render').disabled = false;
+      };
+      document.getElementById('btn-render').disabled = true;
+      statusBadge.textContent = `🔴 MERENDER ${targetRenderFps}FPS...`;
+      curTime = 0;
+      rec.start(200);
+      const t0 = performance.now();
+      function tick(now) {
+        const elapsed = (now - t0) / 1000;
+        if (elapsed < m.dur) {
+          renderFrame(elapsed);
+          requestAnimationFrame(tick);
+        } else {
+          rec.stop();
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+
+    window.renderFrame = renderFrame;
+    window.switchEpisode = switchEpisode;
+    window.toggleRenderFps = toggleRenderFps;
+    window.toggleSafeZone = toggleSafeZone;
+    window.getActiveData = () => EPISODE_META[currentEpisode];
+    window.EPISODE_META = EPISODE_META;
+
+    // Initialize Studio on load
+    rebuildShotButtons();
+    renderFrame(14.5);
+  </script>
+</body>
+
+</html>

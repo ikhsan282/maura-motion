@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2.5D Character Viewer - Si Putih & Si Abu (04-garis-pikiran)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d1015;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 14px 24px;
+      background: #161b22;
+      border-bottom: 2px solid #30363d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 10;
+    }
+    header h1 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #f5b82e;
+    }
+    header .subtitle {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    #stage-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: radial-gradient(circle at 50% 45%, #171c26 0%, #090b0f 75%);
+    }
+    canvas {
+      border: 2px solid #30363d;
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.75);
+      background: #08090c;
+      max-height: 78vh;
+      width: auto;
+    }
+    #ui-panel {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(22, 27, 34, 0.94);
+      border: 2px solid #30363d;
+      padding: 12px 20px;
+      border-radius: 12px;
+      display: flex;
+      gap: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      z-index: 10;
+    }
+    .panel-section {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .panel-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #f5b82e;
+      font-weight: 800;
+    }
+    .btn-group {
+      display: flex;
+      gap: 6px;
+    }
+    button {
+      background: #0d1015;
+      border: 1.5px solid #30363d;
+      color: #f1f5f9;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    button:hover, button.active {
+      background: #f5b82e;
+      color: #0d1015;
+      border-color: #f5b82e;
+    }
+    .color-legend {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      background: rgba(22, 27, 34, 0.9);
+      border: 1.5px solid #30363d;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+    .color-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Character Rig Viewer 2.5D - Si Putih (Mindset Sadar) & Si Abu (Jebakan Ego)</h1>
+      <div class="subtitle">04-garis-pikiran (@garispikiran) · Panduan Rigging Stickman Dark Mode</div>
+    </div>
+    <div style="font-size: 12px; color: #f5b82e; font-family: monospace; font-weight: 800;">2.5D Canvas Rig + Mirror Floor</div>
+  </header>
+
+  <div id="stage-wrap">
+    <canvas id="viewer-canvas" width="900" height="560"></canvas>
+
+    <div class="color-legend">
+      <div style="font-weight: 800; margin-bottom: 4px; color: #f5b82e;">Palet Warna Resmi @garispikiran:</div>
+      <div class="color-item"><span class="swatch" style="background: #FFFFFF;"></span> #FFFFFF (Si Putih - Badan Depan)</div>
+      <div class="color-item"><span class="swatch" style="background: #B8C0CC;"></span> #B8C0CC (Si Putih - Sendi Belakang 2.5D)</div>
+      <div class="color-item"><span class="swatch" style="background: #858F99;"></span> #858F99 (Si Abu - Karakter Pembanding)</div>
+      <div class="color-item"><span class="swatch" style="background: #F5B82E;"></span> #F5B82E (Golden Wisdom Highlight)</div>
+    </div>
+
+    <div id="ui-panel">
+      <div class="panel-section">
+        <span class="panel-title">Pose Si Putih (Kanan)</span>
+        <div class="btn-group">
+          <button id="p-sculpt" class="active" onclick="setWhiteMode('sculpt')">Memahat Berlian</button>
+          <button id="p-walk" onclick="setWhiteMode('walk')">Jalan Ringan</button>
+          <button id="p-coffee" onclick="setWhiteMode('coffee')">Ngopi Tenang</button>
+        </div>
+      </div>
+      <div class="panel-section">
+        <span class="panel-title">Pose Si Abu (Kiri)</span>
+        <div class="btn-group">
+          <button id="g-point" class="active" onclick="setGreyMode('point')">Menunjuk / Komentar</button>
+          <button id="g-heavy" onclick="setGreyMode('heavy')">Pikul Batu Gengsi</button>
+          <button id="g-arrogant" onclick="setGreyMode('arrogant')">Angkuh (Silang Tangan)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const cv = document.getElementById('viewer-canvas');
+    const c = cv.getContext('2d');
+    let whiteMode = 'sculpt';
+    let greyMode = 'point';
+
+    function setWhiteMode(m) {
+      whiteMode = m;
+      ['sculpt', 'walk', 'coffee'].forEach(k => document.getElementById('p-' + k).classList.toggle('active', k === m));
+    }
+    function setGreyMode(m) {
+      greyMode = m;
+      ['point', 'heavy', 'arrogant'].forEach(k => document.getElementById('g-' + k).classList.toggle('active', k === m));
+    }
+
+    function drawLimb(ctx, pts, width, fillCol, outlineCol = '#080a0d', outExtra = 7) {
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+      ctx.strokeStyle = outlineCol;
+      ctx.lineWidth = width + outExtra;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+      ctx.strokeStyle = fillCol;
+      ctx.lineWidth = width;
+      ctx.stroke();
+    }
+
+    function drawStickman(ctx, pose) {
+      ctx.save();
+      if (pose.glow) {
+        ctx.shadowColor = 'rgba(255,255,255,0.45)';
+        ctx.shadowBlur = 22;
+      }
+      drawLimb(ctx, pose.lLeg, 20, pose.backCol);
+      drawLimb(ctx, pose.lArm, 18, pose.backCol);
+      drawLimb(ctx, [pose.hip, pose.shoulder], 24, pose.frontCol);
+
+      const [hx, hy] = pose.head;
+      ctx.beginPath();
+      ctx.arc(hx, hy, 31, 0, Math.PI * 2);
+      ctx.fillStyle = '#080a0d';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(hx, hy, 27, 0, Math.PI * 2);
+      ctx.fillStyle = pose.frontCol;
+      ctx.fill();
+      ctx.shadowBlur = 0;
+
+      drawLimb(ctx, pose.rLeg, 20, pose.frontCol);
+      drawLimb(ctx, pose.rArm, 18, pose.frontCol);
+      ctx.restore();
+    }
+
+    function loop(now) {
+      const t = now / 1000;
+      c.fillStyle = '#090b10';
+      c.fillRect(0, 0, 900, 560);
+
+      const floorY = 430;
+      c.strokeStyle = '#262c36';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(0, floorY);
+      c.lineTo(900, floorY);
+      c.stroke();
+
+      // Left: Si Abu
+      const gx = 280;
+      const gLean = greyMode === 'heavy' ? 28 : 0;
+      const gHip = [gx, floorY - 82];
+      const gShoulder = [gx + gLean, floorY - 154 + (greyMode === 'heavy' ? 12 : 0)];
+      const gHead = [gShoulder[0] + 6, gShoulder[1] - 38];
+      const gStride = greyMode === 'heavy' ? Math.sin(t * 4) * 18 : 0;
+      const gLLeg = [gHip, [gx - gStride * 0.5, floorY - 40], [gx - gStride, floorY]];
+      const gRLeg = [gHip, [gx + gStride * 0.5, floorY - 40], [gx + gStride, floorY]];
+      let gLArm, gRArm;
+      if (greyMode === 'point') {
+        gLArm = [gShoulder, [gx - 18, floorY - 115], [gx - 12, floorY - 85]];
+        gRArm = [gShoulder, [gx + 35, floorY - 150], [gx + 75, floorY - 158 + Math.sin(t * 9) * 8]];
+      } else if (greyMode === 'heavy') {
+        gLArm = [gShoulder, [gShoulder[0] - 10, gShoulder[1] - 20], [gShoulder[0] - 25, gShoulder[1] - 35]];
+        gRArm = [gShoulder, [gShoulder[0] + 8, gShoulder[1] - 18], [gShoulder[0] - 18, gShoulder[1] - 32]];
+      } else {
+        gLArm = [gShoulder, [gx + 28, floorY - 120], [gx - 5, floorY - 115]];
+        gRArm = [gShoulder, [gx + 24, floorY - 115], [gx - 8, floorY - 122]];
+      }
+      drawStickman(c, {
+        hip: gHip, shoulder: gShoulder, head: gHead,
+        lLeg: gLLeg, rLeg: gRLeg, lArm: gLArm, rArm: gRArm,
+        frontCol: '#858f99', backCol: '#5e666e', glow: false
+      });
+
+      // Right: Si Putih
+      const wx = 620;
+      const wStride = whiteMode === 'walk' ? Math.sin(t * 7) * 24 : 0;
+      const wHip = [wx, floorY - 82];
+      const wShoulder = [wx, floorY - 154];
+      const wHead = [wx, floorY - 192];
+      const wLLeg = [wHip, [wx - wStride * 0.5, floorY - 40], [wx - wStride, floorY]];
+      const wRLeg = [wHip, [wx + wStride * 0.5, floorY - 40], [wx + wStride, floorY]];
+      let wLArm, wRArm;
+      if (whiteMode === 'sculpt') {
+        const swing = Math.sin(t * 14) * 22;
+        wLArm = [wShoulder, [wx - 34, floorY - 130], [wx - 58, floorY - 125]];
+        wRArm = [wShoulder, [wx - 28, floorY - 155 - swing * 0.5], [wx - 62, floorY - 150 - swing]];
+      } else if (whiteMode === 'walk') {
+        wLArm = [wShoulder, [wx + wStride * 0.4, floorY - 120], [wx + wStride * 0.7, floorY - 90]];
+        wRArm = [wShoulder, [wx - wStride * 0.4, floorY - 120], [wx - wStride * 0.7, floorY - 90]];
+      } else {
+        wLArm = [wShoulder, [wx - 20, floorY - 120], [wx - 15, floorY - 95]];
+        wRArm = [wShoulder, [wx - 26, floorY - 135], [wx - 38, floorY - 162]];
+      }
+      drawStickman(c, {
+        hip: wHip, shoulder: wShoulder, head: wHead,
+        lLeg: wLLeg, rLeg: wRLeg, lArm: wLArm, rArm: wRArm,
+        frontCol: '#ffffff', backCol: '#b8c0cc', glow: true
+      });
+
+      c.font = '800 15px monospace';
+      c.fillStyle = '#94a3b8';
+      c.textAlign = 'center';
+      c.fillText('SI ABU (JEBAKAN EGO)', gx, 65);
+      c.fillStyle = '#f5b82e';
+      c.fillText('SI PUTIH (MINDSET SADAR)', wx, 65);
+
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>
+
