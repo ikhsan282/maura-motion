@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JELAJAH ANTARIKSA · Studio Animasi Edukasi Anak (Milo)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f172a; color: #f8fafc;
+      font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px; gap: 16px;
+    }
+    header {
+      width: 100%; max-width: 1240px; background: #1e293b; border: 2px solid #334155;
+      padding: 16px 24px; border-radius: 16px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+    }
+    header h1 { font-size: 20px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
+    .badge-acc {
+      background: #6366f1; color: #ffffff; font-size: 11px; font-weight: 800;
+      padding: 4px 10px; border-radius: 8px; letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .nav-tabs { display: flex; gap: 8px; background: #0f172a; padding: 5px; border-radius: 12px; border: 1.5px solid #334155; }
+    .tab-btn {
+      padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 800; cursor: pointer;
+      border: none; background: transparent; color: #94a3b8; transition: all 0.15s;
+    }
+    .tab-btn.active { background: #6366f1; color: #ffffff; }
+    .status-badge {
+      padding: 6px 14px; background: rgba(255,255,255,0.08); border: 1.5px solid #6366f1;
+      border-radius: 8px; font-family: monospace; font-size: 12px; font-weight: 800; color: #e2e8f0;
+    }
+
+    .episode-bar {
+      width: 100%; max-width: 1240px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    @media (max-width: 780px) { .episode-bar { grid-template-columns: 1fr; } }
+    .ep-tab {
+      background: #1e293b; border: 2px solid #334155; border-radius: 14px; padding: 14px 18px;
+      cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 4px; transition: all 0.15s;
+    }
+    .ep-tab:hover { border-color: #6366f1; }
+    .ep-tab.active { border-color: #6366f1; background: #263349; box-shadow: 0 6px 18px rgba(0,0,0,0.3); }
+    .ep-tab-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 900; color: #6366f1; font-family: monospace; }
+    .ep-tab-title { font-size: 14px; font-weight: 800; color: #f8fafc; }
+
+    .workspace {
+      display: grid; grid-template-columns: 390px 1fr; gap: 28px; width: 100%; max-width: 1240px; align-items: start;
+    }
+    @media (max-width: 920px) { .workspace { grid-template-columns: 1fr; justify-items: center; } }
+    .device-frame {
+      width: 372px; height: 660px; background: #020617; border-radius: 28px; overflow: hidden;
+      border: 4px solid #334155; box-shadow: 0 16px 40px rgba(0,0,0,0.6); position: relative;
+    }
+    #stage { width: 100%; height: 100%; display: block; }
+
+    .control-card {
+      background: #1e293b; border: 2px solid #334155; border-radius: 16px; padding: 24px;
+      display: flex; flex-direction: column; gap: 18px; width: 100%;
+    }
+    .section-title {
+      font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #cbd5e1; font-weight: 800;
+      border-bottom: 1.5px solid #334155; padding-bottom: 8px; display: flex; justify-content: space-between;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    button.ctrl-btn {
+      padding: 12px 20px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer;
+      display: flex; align-items: center; gap: 8px; border: 2px solid #0f172a; box-shadow: 3px 3px 0 #0f172a;
+      transition: transform 0.1s;
+    }
+    button.ctrl-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #0f172a; }
+    .btn-play { background: #10b981; color: #052e16; }
+    .btn-render { background: #6366f1; color: #ffffff; }
+
+    .timeline-box {
+      background: #0f172a; border: 1.5px solid #334155; border-radius: 12px; padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .progress-track { width: 100%; height: 12px; background: #334155; border-radius: 6px; overflow: hidden; cursor: pointer; }
+    .progress-fill { height: 100%; background: #6366f1; width: 0%; }
+    .sliders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slider-item { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: #94a3b8; font-weight: 700; }
+    .slider-item input { accent-color: #6366f1; cursor: pointer; }
+
+    .shot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .shot-grid { grid-template-columns: repeat(2, 1fr); } }
+    .shot-btn {
+      background: #0f172a; border: 1.5px solid #334155; color: #cbd5e1; border-radius: 10px; padding: 9px 10px;
+      font-size: 11.5px; font-weight: 800; cursor: pointer; text-align: left; transition: all 0.12s;
+    }
+    .shot-btn:hover { border-color: #6366f1; }
+    .shot-btn.active { background: #6366f1; border-color: #6366f1; color: #ffffff; }
+
+    .sheet-view { display: none; width: 100%; max-width: 1240px; flex-direction: column; gap: 18px; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .sheet-card {
+      background: #1e293b; border: 2px solid #334155; border-radius: 14px; overflow: hidden; cursor: pointer;
+      display: flex; flex-direction: column; transition: transform 0.12s;
+    }
+    .sheet-card:hover { transform: translateY(-2px); border-color: #6366f1; }
+    .sheet-card canvas { width: 100%; height: auto; display: block; background: #020617; }
+    .sheet-info { padding: 10px 12px; font-size: 12px; font-weight: 800; color: #e2e8f0; }
+    .sheet-sub { font-size: 11px; color: #94a3b8; margin-top: 2px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐱 JELAJAH ANTARIKSA <span class="badge-acc">MASKOT: Milo</span></h1>
+    <div class="nav-tabs">
+      <button id="tab-btn-studio" class="tab-btn active" onclick="switchTab('studio')">🎬 Studio Video</button>
+      <button id="tab-btn-contact" class="tab-btn" onclick="switchTab('contact')">🖼️ Lembar Kontak</button>
+      <button id="tab-btn-sb" class="tab-btn" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+    </div>
+    <div id="status-badge" class="status-badge">SIAP PREVIEW</div>
+  </header>
+
+  <div class="episode-bar">
+    <button id="ep-tab-eps01" class="ep-tab active" onclick="switchEpisode('eps01')">
+      <div class="ep-tab-top"><span>EPS 01 · TRAILER GAYA REF</span><span id="dur-eps01">33.3s</span></div>
+      <div class="ep-tab-title">Episode 01 · Jelajah Antariksa (Trailer Seri)</div>
+    </button>
+    <button id="ep-tab-eps02" class="ep-tab" onclick="switchEpisode('eps02')">
+      <div class="ep-tab-top"><span>EPS02 · MATERI LENGKAP</span><span id="dur-eps02">42.8s</span></div>
+      <div class="ep-tab-title">Episode 02 · Rahasia Cincin Es Planet Saturnus</div>
+    </button>
+    <button id="ep-tab-eps03" class="ep-tab" onclick="switchEpisode('eps03')">
+      <div class="ep-tab-top"><span>EPS03 · MATERI LENGKAP</span><span id="dur-eps03">45.1s</span></div>
+      <div class="ep-tab-title">Episode 03 · Matahari: Bintang Raksasa Muat 1,3 Juta Bumi</div>
+    </button>
+  </div>
+
+  <div id="view-studio" class="workspace">
+    <div class="device-frame"><canvas id="stage" width="720" height="1280"></canvas></div>
+    <div class="control-card">
+      <div class="section-title"><span id="panel-title">Episode 01</span><span id="time-display">00:00 / 00:00</span></div>
+      <div class="btn-row">
+        <button id="btn-play" class="ctrl-btn btn-play" onclick="togglePlay()">▶ Putar Audio + Animasi</button>
+        <button id="btn-render" class="ctrl-btn btn-render" onclick="startFastRender()">🔴 Render Video & Audio (.webm)</button>
+        <button id="btn-safezone" class="ctrl-btn" style="background:#1e293b;color:#cbd5e1;" onclick="toggleSafeZone()">📱 Safe Zone</button>
+      </div>
+      <div class="timeline-box">
+        <div class="progress-track" onclick="seekTimeline(event)"><div id="progress-fill" class="progress-fill"></div></div>
+        <div class="sliders">
+          <label class="slider-item">🎙️ Volume VO <input type="range" min="0" max="100" value="100" oninput="setVol('vo', this.value)"></label>
+          <label class="slider-item">🎵 Musik Ceria <input type="range" min="0" max="100" value="30" oninput="setVol('bgm', this.value)"></label>
+          <label class="slider-item">✨ SFX Kartun <input type="range" min="0" max="100" value="65" oninput="setVol('sfx', this.value)"></label>
+        </div>
+      </div>
+      <div class="section-title"><span>Lompat Babak (Shot Pills)</span><span id="shot-label">-</span></div>
+      <div id="shot-grid" class="shot-grid"></div>
+    </div>
+  </div>
+
+  <div id="view-contact" class="sheet-view">
+    <div class="section-title"><span id="contact-title">Lembar Kontak 10 Panel</span><span>KLIK KARTU UNTUK LOMPAT</span></div>
+    <div id="contact-grid" class="sheet-grid"></div>
+  </div>
+
+  <div id="view-sb" class="sheet-view">
+    <div class="section-title"><span id="sb-title">Storyboard 16 Frame Kunci</span><span>KLIK FRAME UNTUK PREVIEW</span></div>
+    <div id="sb-grid" class="sheet-grid"></div>
+  </div>
+
+  <script src="assets_bundle.js"></script>
+  <script>
+    const ACC_DIR = "08-jelajah-antariksa";
+    const STUDIO_META = {"dir":"08-jelajah-antariksa","brand":"JELAJAH ANTARIKSA","seriesBadge":"EDUKASI 5–10 THN","emoji":"🐱","mascotName":"Milo si Kucing Astronot","mascotShort":"Milo","handle":"@jelajahantariksa.id","voice":"id-ID-ArdiNeural","episodes":{"eps01":{"id":"eps01","folder":"eps01-trailer-antariksa","title":"Episode 01 · Jelajah Antariksa (Trailer Seri)","headerBadge":"TRAILER SERI","dur":33.26,"shots":[{"id":1,"start":0,"end":9.47,"title":"01 · Halo Milo si Kucing Astronot"},{"id":2,"start":9.47,"end":22.58,"title":"02 · 8 Planet & Bonus Kosmik"},{"id":3,"start":22.58,"end":27.76,"title":"03 · Kartu Fakta & Kuis Mini"},{"id":4,"start":27.76,"end":33.26,"title":"04 · Counter 11 Video CTA"}],"words":[{"idx":0,"word":"Halo","start":0.098,"end":0.353},{"idx":1,"word":"Ayah","start":0.353,"end":0.839},{"idx":2,"word":"Bunda","start":1.059,"end":1.614},{"idx":3,"word":"dan","start":1.846,"end":2.066},{"idx":4,"word":"teman-teman","start":2.066,"end":2.436},{"idx":5,"word":"kecil","start":2.436,"end":2.899},{"idx":6,"word":"Suka","start":3.673,"end":3.997},{"idx":7,"word":"luar","start":3.997,"end":4.182},{"idx":8,"word":"angkasa","start":4.182,"end":4.795},{"idx":9,"word":"Ikut","start":5.569,"end":5.835},{"idx":10,"word":"Milo","start":5.835,"end":6.124},{"idx":11,"word":"si","start":6.125,"end":6.252},{"idx":12,"word":"kucing","start":6.252,"end":6.472},{"idx":13,"word":"astronot","start":6.472,"end":6.912},{"idx":14,"word":"berpetualang","start":6.912,"end":7.409},{"idx":15,"word":"dalam","start":7.409,"end":7.606},{"idx":16,"word":"seri","start":7.606,"end":7.803},{"idx":17,"word":"Jelajah","start":7.803,"end":8.185},{"idx":18,"word":"Antariksa","start":8.185,"end":8.833},{"idx":19,"word":"Kenalan","start":9.618,"end":9.931},{"idx":20,"word":"dengan","start":9.931,"end":10.116},{"idx":21,"word":"delapan","start":10.116,"end":10.44},{"idx":22,"word":"planet","start":10.44,"end":10.683},{"idx":23,"word":"seru","start":10.683,"end":11.088},{"idx":24,"word":"Merkurius","start":11.331,"end":12.025},{"idx":25,"word":"Venus","start":12.245,"end":12.801},{"idx":26,"word":"Bumi","start":13.032,"end":13.565},{"idx":27,"word":"Mars","start":13.808,"end":14.294},{"idx":28,"word":"Jupiter","start":14.491,"end":15.127},{"idx":29,"word":"Saturnus","start":15.336,"end":16.042},{"idx":30,"word":"Uranus","start":16.215,"end":16.782},{"idx":31,"word":"dan","start":16.968,"end":17.199},{"idx":32,"word":"Neptunus","start":17.199,"end":17.836},{"idx":33,"word":"Plus","start":18.623,"end":18.843},{"idx":34,"word":"bonus","start":18.843,"end":19.109},{"idx":35,"word":"Bulan","start":19.109,"end":19.583},{"idx":36,"word":"bintang","start":19.826,"end":20.139},{"idx":37,"word":"berkelip","start":20.139,"end":20.59},{"idx":38,"word":"dan","start":20.799,"end":21.007},{"idx":39,"word":"komet","start":21.007,"end":21.25},{"idx":40,"word":"berekor","start":21.25,"end":21.528},{"idx":41,"word":"terang","start":21.528,"end":21.944},{"idx":42,"word":"Tiap","start":22.732,"end":22.905},{"idx":43,"word":"episode","start":22.905,"end":23.345},{"idx":44,"word":"ada","start":23.345,"end":23.507},{"idx":45,"word":"fakta","start":23.507,"end":23.762},{"idx":46,"word":"seru","start":23.762,"end":24.178},{"idx":47,"word":"kartu","start":24.421,"end":24.687},{"idx":48,"word":"tahukah","start":24.688,"end":25.012},{"idx":49,"word":"kamu","start":25.012,"end":25.463},{"idx":50,"word":"dan","start":25.718,"end":25.926},{"idx":51,"word":"kuis","start":25.926,"end":26.146},{"idx":52,"word":"mini","start":26.146,"end":26.389},{"idx":53,"word":"yang","start":26.389,"end":26.481},{"idx":54,"word":"menyenangkan","start":26.482,"end":27.13},{"idx":55,"word":"Sebelas","start":27.907,"end":28.289},{"idx":56,"word":"video","start":28.289,"end":28.578},{"idx":57,"word":"petualangan","start":28.578,"end":29.006},{"idx":58,"word":"angkasa","start":29.006,"end":29.412},{"idx":59,"word":"sudah","start":29.412,"end":29.643},{"idx":60,"word":"menunggu","start":29.643,"end":30.164},{"idx":61,"word":"Ayo","start":30.94,"end":31.23},{"idx":62,"word":"tonton","start":31.23,"end":31.577},{"idx":63,"word":"sekarang","start":31.577,"end":31.878},{"idx":64,"word":"juga","start":31.878,"end":32.364}]},"eps02":{"id":"eps02","folder":"eps02-cincin-es-saturnus","title":"Episode 02 · Rahasia Cincin Es Planet Saturnus","headerBadge":"PLANET · SATURNUS","dur":42.8,"shots":[{"id":1,"start":0,"end":6.69,"title":"01 · Hook Saturnus Bercincin"},{"id":2,"start":6.69,"end":13.3,"title":"02 · Muat 760 Planet Bumi!"},{"id":3,"start":13.3,"end":20.3,"title":"03 · Rahasia Cincin Es & Batu"},{"id":4,"start":20.3,"end":28.58,"title":"04 · Planet Bisa Mengapung!"},{"id":5,"start":28.58,"end":35.67,"title":"05 · Kuis Cincin Saturnus (3-2-1)"},{"id":6,"start":35.67,"end":42.8,"title":"06 · Jawaban & CTA Planet Favorit"}],"words":[{"idx":0,"word":"Siapa","start":0.098,"end":0.457},{"idx":1,"word":"yang","start":0.457,"end":0.584},{"idx":2,"word":"tak","start":0.584,"end":0.7},{"idx":3,"word":"kagum","start":0.7,"end":0.978},{"idx":4,"word":"melihat","start":0.978,"end":1.232},{"idx":5,"word":"cincin","start":1.232,"end":1.556},{"idx":6,"word":"raksasa","start":1.556,"end":1.927},{"idx":7,"word":"planet","start":1.927,"end":2.17},{"idx":8,"word":"Saturnus","start":2.17,"end":2.795},{"idx":9,"word":"Ayo","start":3.567,"end":3.821},{"idx":10,"word":"terbang","start":3.821,"end":4.122},{"idx":11,"word":"mendekat","start":4.122,"end":4.423},{"idx":12,"word":"bersama","start":4.423,"end":4.747},{"idx":13,"word":"Milo","start":4.747,"end":5.037},{"idx":14,"word":"si","start":5.037,"end":5.164},{"idx":15,"word":"kucing","start":5.164,"end":5.407},{"idx":16,"word":"astronot","start":5.407,"end":6.055},{"idx":17,"word":"Saturnus","start":6.84,"end":7.35},{"idx":18,"word":"adalah","start":7.35,"end":7.616},{"idx":19,"word":"planet","start":7.616,"end":7.847},{"idx":20,"word":"terbesar","start":7.847,"end":8.171},{"idx":21,"word":"kedua","start":8.171,"end":8.449},{"idx":22,"word":"di","start":8.449,"end":8.53},{"idx":23,"word":"tata","start":8.53,"end":8.715},{"idx":24,"word":"surya","start":8.715,"end":9.213},{"idx":25,"word":"ukurannya","start":9.479,"end":9.884},{"idx":26,"word":"cukup","start":9.884,"end":10.162},{"idx":27,"word":"untuk","start":10.162,"end":10.347},{"idx":28,"word":"menampung","start":10.347,"end":10.706},{"idx":29,"word":"tujuh","start":10.706,"end":10.938},{"idx":30,"word":"ratus","start":10.938,"end":11.169},{"idx":31,"word":"enam","start":11.169,"end":11.354},{"idx":32,"word":"puluh","start":11.354,"end":11.528},{"idx":33,"word":"planet","start":11.528,"end":11.759},{"idx":34,"word":"Bumi","start":11.759,"end":12.014},{"idx":35,"word":"di","start":12.014,"end":12.095},{"idx":36,"word":"dalamnya","start":12.095,"end":12.662},{"idx":37,"word":"Tapi","start":13.449,"end":13.657},{"idx":38,"word":"cincin","start":13.657,"end":13.993},{"idx":39,"word":"berkilaunya","start":13.993,"end":14.456},{"idx":40,"word":"bukanlah","start":14.456,"end":14.803},{"idx":41,"word":"lingkaran","start":14.803,"end":15.127},{"idx":42,"word":"padat","start":15.127,"end":15.602},{"idx":43,"word":"melainkan","start":15.868,"end":16.25},{"idx":44,"word":"miliaran","start":16.25,"end":16.609},{"idx":45,"word":"bongkahan","start":16.609,"end":17.002},{"idx":46,"word":"es","start":17.002,"end":17.176},{"idx":47,"word":"air","start":17.176,"end":17.361},{"idx":48,"word":"murni","start":17.361,"end":17.732},{"idx":49,"word":"dan","start":17.732,"end":17.893},{"idx":50,"word":"debu","start":17.893,"end":18.067},{"idx":51,"word":"angkasa","start":18.067,"end":18.472},{"idx":52,"word":"yang","start":18.472,"end":18.611},{"idx":53,"word":"berputar","start":18.611,"end":18.97},{"idx":54,"word":"bersamaan","start":18.97,"end":19.676},{"idx":55,"word":"Fakta","start":20.453,"end":20.812},{"idx":56,"word":"paling","start":20.812,"end":21.009},{"idx":57,"word":"serunya","start":21.009,"end":21.599},{"idx":58,"word":"massa","start":21.854,"end":22.108},{"idx":59,"word":"jenis","start":22.108,"end":22.317},{"idx":60,"word":"Saturnus","start":22.317,"end":22.745},{"idx":61,"word":"lebih","start":22.745,"end":22.918},{"idx":62,"word":"ringan","start":22.919,"end":23.138},{"idx":63,"word":"dari","start":23.138,"end":23.277},{"idx":64,"word":"air","start":23.277,"end":23.752},{"idx":65,"word":"Seandainya","start":24.527,"end":25.118},{"idx":66,"word":"ada","start":25.118,"end":25.268},{"idx":67,"word":"kolam","start":25.268,"end":25.465},{"idx":68,"word":"raksasa","start":25.465,"end":25.847},{"idx":69,"word":"di","start":25.847,"end":25.916},{"idx":70,"word":"angkasa","start":25.916,"end":26.495},{"idx":71,"word":"Saturnus","start":26.75,"end":27.224},{"idx":72,"word":"bisa","start":27.224,"end":27.398},{"idx":73,"word":"mengapung","start":27.398,"end":27.953},{"idx":74,"word":"Sekarang","start":28.729,"end":29.099},{"idx":75,"word":"kuis","start":29.099,"end":29.331},{"idx":76,"word":"antariksa","start":29.331,"end":29.736},{"idx":77,"word":"Milo","start":29.736,"end":30.164},{"idx":78,"word":"Terbuat","start":30.939,"end":31.31},{"idx":79,"word":"dari","start":31.31,"end":31.46},{"idx":80,"word":"apakah","start":31.46,"end":31.761},{"idx":81,"word":"cincin","start":31.761,"end":32.039},{"idx":82,"word":"Saturnus","start":32.039,"end":32.71},{"idx":83,"word":"Tiga","start":33.486,"end":34.053},{"idx":84,"word":"dua","start":34.273,"end":34.782},{"idx":85,"word":"satu","start":34.967,"end":35.546},{"idx":86,"word":"Dari","start":36.323,"end":36.589},{"idx":87,"word":"bongkahan","start":36.589,"end":36.96},{"idx":88,"word":"es","start":36.96,"end":37.18},{"idx":89,"word":"dan","start":37.18,"end":37.342},{"idx":90,"word":"batu","start":37.342,"end":37.828},{"idx":91,"word":"Mantap","start":38.603,"end":39.344},{"idx":92,"word":"Tulis","start":40.118,"end":40.419},{"idx":93,"word":"planet","start":40.419,"end":40.686},{"idx":94,"word":"favoritmu","start":40.686,"end":41.206},{"idx":95,"word":"di","start":41.206,"end":41.299},{"idx":96,"word":"komentar","start":41.299,"end":41.901}]},"eps03":{"id":"eps03","folder":"eps03-bintang-terdekat-matahari","title":"Episode 03 · Matahari: Bintang Raksasa Muat 1,3 Juta Bumi","headerBadge":"BINTANG · MATAHARI","dur":45.09,"shots":[{"id":1,"start":0,"end":8.61,"title":"01 · Hook Matahari Sang Bintang"},{"id":2,"start":8.61,"end":14.26,"title":"02 · Muat 1,3 Juta Planet Bumi!"},{"id":3,"start":14.26,"end":22.15,"title":"03 · Panas Ekstrem 15 Juta °C"},{"id":4,"start":22.15,"end":29.84,"title":"04 · Perjalanan Cahaya 8 Menit 20s"},{"id":5,"start":29.84,"end":37.99,"title":"05 · Kuis Antariksa Milo (3-2-1)"},{"id":6,"start":37.99,"end":45.09,"title":"06 · Jawaban & CTA Komentar"}],"words":[{"idx":0,"word":"Tahukah","start":0.098,"end":0.503},{"idx":1,"word":"kamu","start":0.503,"end":0.677},{"idx":2,"word":"Matahari","start":0.677,"end":1.093},{"idx":3,"word":"yang","start":1.093,"end":1.186},{"idx":4,"word":"menyinari","start":1.186,"end":1.522},{"idx":5,"word":"bumi","start":1.522,"end":1.765},{"idx":6,"word":"tiap","start":1.765,"end":1.962},{"idx":7,"word":"pagi","start":1.962,"end":2.205},{"idx":8,"word":"sebenarnya","start":2.205,"end":2.702},{"idx":9,"word":"adalah","start":2.702,"end":2.957},{"idx":10,"word":"bintang","start":2.957,"end":3.223},{"idx":11,"word":"raksasa","start":3.223,"end":3.64},{"idx":12,"word":"paling","start":3.64,"end":3.837},{"idx":13,"word":"dekat","start":3.837,"end":4.045},{"idx":14,"word":"dengan","start":4.045,"end":4.23},{"idx":15,"word":"kita","start":4.23,"end":4.658},{"idx":16,"word":"Yuk","start":5.43,"end":5.65},{"idx":17,"word":"terbang","start":5.65,"end":5.916},{"idx":18,"word":"melihatnya","start":5.916,"end":6.344},{"idx":19,"word":"bersama","start":6.344,"end":6.68},{"idx":20,"word":"Milo","start":6.68,"end":6.969},{"idx":21,"word":"si","start":6.969,"end":7.097},{"idx":22,"word":"kucing","start":7.097,"end":7.328},{"idx":23,"word":"astronot","start":7.328,"end":7.976},{"idx":24,"word":"Ukuran","start":8.762,"end":9.039},{"idx":25,"word":"Matahari","start":9.039,"end":9.398},{"idx":26,"word":"luar","start":9.398,"end":9.583},{"idx":27,"word":"biasa","start":9.583,"end":9.861},{"idx":28,"word":"besar","start":9.861,"end":10.301},{"idx":29,"word":"di","start":10.556,"end":10.671},{"idx":30,"word":"dalamnya","start":10.671,"end":11.007},{"idx":31,"word":"bisa","start":11.007,"end":11.204},{"idx":32,"word":"menampung","start":11.204,"end":11.574},{"idx":33,"word":"satu","start":11.574,"end":11.84},{"idx":34,"word":"koma","start":11.84,"end":12.014},{"idx":35,"word":"tiga","start":12.014,"end":12.245},{"idx":36,"word":"juta","start":12.245,"end":12.454},{"idx":37,"word":"planet","start":12.454,"end":12.72},{"idx":38,"word":"Bumi","start":12.72,"end":12.928},{"idx":39,"word":"sekaligus","start":12.928,"end":13.623},{"idx":40,"word":"Suhunya","start":14.41,"end":14.745},{"idx":41,"word":"pun","start":14.745,"end":14.919},{"idx":42,"word":"bikin","start":14.919,"end":15.104},{"idx":43,"word":"melongo","start":15.104,"end":15.602},{"idx":44,"word":"bagian","start":15.857,"end":16.227},{"idx":45,"word":"permukaannya","start":16.227,"end":16.713},{"idx":46,"word":"sepanas","start":16.713,"end":17.095},{"idx":47,"word":"lima","start":17.095,"end":17.268},{"idx":48,"word":"ribu","start":17.268,"end":17.431},{"idx":49,"word":"lima","start":17.431,"end":17.593},{"idx":50,"word":"ratus","start":17.593,"end":17.836},{"idx":51,"word":"derajat","start":17.836,"end":18.16},{"idx":52,"word":"Celsius","start":18.16,"end":18.738},{"idx":53,"word":"sementara","start":18.982,"end":19.363},{"idx":54,"word":"inti","start":19.363,"end":19.56},{"idx":55,"word":"pusatnya","start":19.56,"end":19.965},{"idx":56,"word":"mencapai","start":19.965,"end":20.301},{"idx":57,"word":"lima","start":20.301,"end":20.498},{"idx":58,"word":"belas","start":20.498,"end":20.729},{"idx":59,"word":"juta","start":20.729,"end":20.937},{"idx":60,"word":"derajat","start":20.938,"end":21.516},{"idx":61,"word":"Hebatnya","start":22.303,"end":22.674},{"idx":62,"word":"lagi","start":22.674,"end":23.16},{"idx":63,"word":"cahaya","start":23.461,"end":23.785},{"idx":64,"word":"Matahari","start":23.785,"end":24.155},{"idx":65,"word":"menempuh","start":24.155,"end":24.444},{"idx":66,"word":"jarak","start":24.444,"end":24.699},{"idx":67,"word":"seratus","start":24.699,"end":25.023},{"idx":68,"word":"lima","start":25.023,"end":25.174},{"idx":69,"word":"puluh","start":25.174,"end":25.324},{"idx":70,"word":"juta","start":25.324,"end":25.532},{"idx":71,"word":"kilometer","start":25.532,"end":26.042},{"idx":72,"word":"dan","start":26.042,"end":26.204},{"idx":73,"word":"sampai","start":26.204,"end":26.505},{"idx":74,"word":"ke","start":26.505,"end":26.597},{"idx":75,"word":"jendela","start":26.597,"end":26.887},{"idx":76,"word":"rumahmu","start":26.887,"end":27.292},{"idx":77,"word":"hanya","start":27.292,"end":27.546},{"idx":78,"word":"dalam","start":27.546,"end":27.743},{"idx":79,"word":"delapan","start":27.743,"end":28.009},{"idx":80,"word":"menit","start":28.009,"end":28.241},{"idx":81,"word":"dua","start":28.241,"end":28.38},{"idx":82,"word":"puluh","start":28.38,"end":28.518},{"idx":83,"word":"detik","start":28.518,"end":28.704},{"idx":84,"word":"saja","start":28.704,"end":29.213},{"idx":85,"word":"Sekarang","start":29.99,"end":30.361},{"idx":86,"word":"kuis","start":30.361,"end":30.592},{"idx":87,"word":"antariksa","start":30.592,"end":30.997},{"idx":88,"word":"Milo","start":30.997,"end":31.437},{"idx":89,"word":"Berapa","start":32.213,"end":32.526},{"idx":90,"word":"lama","start":32.526,"end":32.769},{"idx":91,"word":"waktu","start":32.769,"end":33.012},{"idx":92,"word":"cahaya","start":33.012,"end":33.313},{"idx":93,"word":"Matahari","start":33.313,"end":33.753},{"idx":94,"word":"sampai","start":33.753,"end":34.007},{"idx":95,"word":"ke","start":34.007,"end":34.088},{"idx":96,"word":"Bumi","start":34.088,"end":34.528},{"idx":97,"word":"Tiga","start":35.303,"end":35.87},{"idx":98,"word":"dua","start":36.09,"end":36.599},{"idx":99,"word":"satu","start":36.784,"end":37.363},{"idx":100,"word":"Jawabannya","start":38.138,"end":38.787},{"idx":101,"word":"delapan","start":38.787,"end":39.087},{"idx":102,"word":"menit","start":39.087,"end":39.319},{"idx":103,"word":"dua","start":39.319,"end":39.458},{"idx":104,"word":"puluh","start":39.458,"end":39.632},{"idx":105,"word":"detik","start":39.632,"end":40.094},{"idx":106,"word":"Keren","start":40.871,"end":41.45},{"idx":107,"word":"Tulis","start":42.224,"end":42.525},{"idx":108,"word":"benda","start":42.525,"end":42.757},{"idx":109,"word":"langit","start":42.757,"end":42.988},{"idx":110,"word":"favoritmu","start":42.988,"end":43.509},{"idx":111,"word":"di","start":43.509,"end":43.601},{"idx":112,"word":"komentar","start":43.601,"end":44.192}]}},"sfxCues":{"eps01":[{"t":0.25,"type":"sparkle","pitch":1},{"t":9.55,"type":"pop","pitch":1.08},{"t":10.87,"type":"pop","pitch":1.12},{"t":12.07,"type":"pop","pitch":1.24},{"t":22.66,"type":"pop","pitch":1.16},{"t":23.98,"type":"pop","pitch":1.12},{"t":25.18,"type":"pop","pitch":1.24},{"t":27.84,"type":"pop","pitch":1},{"t":28.01,"type":"cheer","pitch":1.1}],"eps02":[{"t":0.25,"type":"sparkle","pitch":1},{"t":6.77,"type":"pop","pitch":1.08},{"t":13.38,"type":"pop","pitch":1.16},{"t":20.38,"type":"pop","pitch":1},{"t":28.66,"type":"pop","pitch":1.08},{"t":32.17,"type":"tick","pitch":0.95},{"t":32.89,"type":"tick","pitch":1.0699999999999998},{"t":33.61,"type":"tick","pitch":1.19},{"t":35.75,"type":"pop","pitch":1.16},{"t":35.92,"type":"ding","pitch":1.1}],"eps03":[{"t":0.25,"type":"sparkle","pitch":1},{"t":8.69,"type":"pop","pitch":1.08},{"t":14.34,"type":"pop","pitch":1.16},{"t":22.23,"type":"pop","pitch":1},{"t":29.92,"type":"pop","pitch":1.08},{"t":34.49,"type":"tick","pitch":0.95},{"t":35.21,"type":"tick","pitch":1.0699999999999998},{"t":35.93,"type":"tick","pitch":1.19},{"t":38.07,"type":"pop","pitch":1.16},{"t":38.24,"type":"ding","pitch":1.1}]}};
+    const canvas = document.getElementById('stage');
+    const ctx = canvas.getContext('2d');
+    const statusBadge = document.getElementById('status-badge');
+    const timeDisplay = document.getElementById('time-display');
+    const progressFill = document.getElementById('progress-fill');
+    const shotLabel = document.getElementById('shot-label');
+
+    
+    const W = 720, H = 1280;
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOutCubic = t => { t = clamp(t, 0, 1); return 1 - Math.pow(1 - t, 3); };
+    const easeInOutCubic = t => { t = clamp(t, 0, 1); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; };
+    function popScale(t, t0, dur = 0.36) {
+      const p = clamp((t - t0) / dur, 0, 1);
+      if (p <= 0) return 0;
+      const c1 = 1.70158, c3 = c1 + 1;
+      return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2);
+    }
+
+    function rr(c, x, y, w, h, r) {
+      const rad = Math.min(r, w / 2, h / 2);
+      c.beginPath();
+      c.moveTo(x + rad, y);
+      c.lineTo(x + w - rad, y);
+      c.quadraticCurveTo(x + w, y, x + w, y + rad);
+      c.lineTo(x + w, y + h - rad);
+      c.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
+      c.lineTo(x + rad, y + h);
+      c.quadraticCurveTo(x, y + h, x, y + h - rad);
+      c.lineTo(x, y + rad);
+      c.quadraticCurveTo(x, y, x + rad, y);
+      c.closePath();
+    }
+
+    function isVoiceSpeaking(t) {
+      const ws = window.__ACTIVE_WORDS;
+      if (!ws || !ws.length) return false;
+      for (let i = 0; i < ws.length; i++) {
+        const w = ws[i];
+        if (t >= w.start - 0.03 && t <= w.end + 0.05) return true;
+        if (w.start > t + 0.1) break;
+      }
+      return false;
+    }
+
+    function drawSafeZoneOverlay(c) {
+      c.save();
+      c.strokeStyle = 'rgba(239, 68, 68, 0.85)';
+      c.lineWidth = 3;
+      c.setLineDash([10, 6]);
+      // Top UI notch safe line, right sidebar action icons, and bottom caption bar zone
+      c.strokeRect(18, 120, W - 124, H - 300);
+      c.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      c.fillRect(W - 106, 610, 106, 480);
+      c.fillRect(0, H - 175, W, 175);
+      c.setLineDash([]);
+      c.fillStyle = '#fecaca';
+      c.font = '800 13px monospace';
+      c.textAlign = 'left';
+      c.fillText('SAFE ZONE GUIDE (TIKTOK / REELS / SHORTS)', 26, 138);
+      c.fillText('UI LIKE/SHARE AREA', W - 100, 600);
+      c.fillText('CAPTION & NAV SAFE MARGIN', 26, H - 154);
+      c.restore();
+    }
+
+    function drawWrappedText(c, text, cx, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '';
+      const lines = [];
+      for (const w of words) {
+        const test = line ? line + ' ' + w : w;
+        if (c.measureText(test).width > maxW && line) {
+          lines.push(line);
+          line = w;
+        } else {
+          line = test;
+        }
+      }
+      if (line) lines.push(line);
+      lines.forEach((ln, idx) => c.fillText(ln, cx, y + idx * lineH));
+      return lines.length;
+    }
+
+    // -------------------------------------------------------------------------
+    // 1. TOP SERIES FLOATING PILL & CAPTIONS
+    // -------------------------------------------------------------------------
+    function drawTopPill(c, brand, badgeText, emoji, accentColor, isDarkBg) {
+      c.save();
+      const brandFont = '900 16px "Segoe UI", system-ui, sans-serif';
+      const tagFont = '800 12px "Segoe UI", system-ui, sans-serif';
+      c.font = brandFont;
+      const titleW = c.measureText(brand).width;
+      c.font = tagFont;
+      const tagW = c.measureText(badgeText).width + 26;
+      const totalW = 46 + titleW + 14 + tagW + 16;
+      const px = (W - totalW) / 2, py = 54, ph = 46;
+
+      c.shadowColor = isDarkBg ? 'rgba(0,0,0,0.45)' : 'rgba(15, 23, 42, 0.14)';
+      c.shadowBlur = 16;
+      c.shadowOffsetY = 5;
+      c.fillStyle = isDarkBg ? 'rgba(30, 27, 75, 0.92)' : '#ffffff';
+      rr(c, px, py, totalW, ph, 23);
+      c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+
+      if (isDarkBg) {
+        c.strokeStyle = 'rgba(255,255,255,0.22)';
+        c.lineWidth = 1.5;
+        c.stroke();
+      }
+
+      // Emoji on left
+      c.font = '20px "Segoe UI Emoji", "Apple Color Emoji", sans-serif';
+      c.textAlign = 'left'; c.textBaseline = 'middle';
+      c.fillText(emoji, px + 15, py + ph / 2 + 1);
+
+      // Brand title
+      c.font = brandFont;
+      c.fillStyle = isDarkBg ? '#f8fafc' : '#0f172a';
+      c.fillText(brand, px + 46, py + ph / 2 + 1);
+
+      // Colored right tag pill
+      const bx = px + 46 + titleW + 14, bw = tagW, bh = 28;
+      c.fillStyle = accentColor;
+      rr(c, bx, py + (ph - bh) / 2, bw, bh, 14);
+      c.fill();
+      c.font = tagFont;
+      c.fillStyle = '#ffffff';
+      c.textAlign = 'center';
+      c.fillText(badgeText, bx + bw / 2, py + ph / 2 + 1);
+      c.restore();
+    }
+
+    function drawSafeCaptionBox(c, words, timeSec, isDarkBg, accentCol) {
+      if (!words || !words.length) return;
+      // Group words into natural chunks of max ~6 words or <= 36 chars
+      const chunks = [];
+      let cur = [];
+      let curChars = 0;
+      for (const w of words) {
+        if (cur.length >= 6 || (cur.length > 0 && curChars + w.word.length > 34)) {
+          chunks.push(cur);
+          cur = [w];
+          curChars = w.word.length;
+        } else {
+          cur.push(w);
+          curChars += w.word.length + 1;
+        }
+      }
+      if (cur.length) chunks.push(cur);
+
+      const activeChunk = chunks.find((ch, i) => {
+        const nextStart = i + 1 < chunks.length ? chunks[i + 1][0].start : 9999;
+        return timeSec >= ch[0].start - 0.12 && timeSec < nextStart - 0.05;
+      }) || (timeSec < chunks[0][0].start ? chunks[0] : chunks[chunks.length - 1]);
+
+      c.save();
+      c.font = '800 24px "Nunito", "Segoe UI", system-ui, sans-serif';
+      // Wrap activeChunk into max 2 lines inside box
+      const maxTextW = 540;
+      const lines = [[]];
+      let lw = 0;
+      activeChunk.forEach(w => {
+        const ww = c.measureText(w.word + ' ').width;
+        if (lw + ww > maxTextW && lines[lines.length - 1].length > 0) {
+          lines.push([w]);
+          lw = ww;
+        } else {
+          lines[lines.length - 1].push(w);
+          lw += ww;
+        }
+      });
+
+      const boxW = 604;
+      const lineH = 34;
+      const padY = 20;
+      const boxH = lines.length * lineH + padY * 2;
+      const bx = (W - boxW) / 2;
+      const by = 1098 - boxH / 2;
+
+      c.shadowColor = isDarkBg ? 'rgba(0,0,0,0.45)' : 'rgba(15, 23, 42, 0.14)';
+      c.shadowBlur = 18;
+      c.shadowOffsetY = 6;
+      c.fillStyle = isDarkBg ? 'rgba(255, 255, 255, 0.94)' : 'rgba(255, 255, 255, 0.96)';
+      rr(c, bx, by, boxW, boxH, 22);
+      c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+
+      c.strokeStyle = isDarkBg ? 'rgba(199, 210, 254, 0.6)' : 'rgba(203, 213, 225, 0.85)';
+      c.lineWidth = 2;
+      c.stroke();
+
+      c.textBaseline = 'middle';
+      c.textAlign = 'left';
+      lines.forEach((lnWords, li) => {
+        const fullTxt = lnWords.map(w => w.word).join(' ');
+        const fullW = c.measureText(fullTxt).width;
+        let curX = W / 2 - fullW / 2;
+        const curY = by + padY + lineH / 2 + li * lineH;
+
+        lnWords.forEach((w, wi) => {
+          const isActive = timeSec >= w.start - 0.04 && timeSec <= w.end + 0.08;
+          const wordStr = w.word;
+          const wordW = c.measureText(wordStr).width;
+          if (isActive) {
+            const wProg = clamp((timeSec - w.start) / Math.max(0.08, (w.end - w.start) * 0.45), 0, 1);
+            c.save();
+            c.fillStyle = accentCol + '2a';
+            rr(c, curX - 5, curY - 17, wordW + 10, 32, 7);
+            c.fill();
+            c.fillStyle = accentCol;
+            rr(c, curX - 3, curY + 11, Math.max(6, (wordW + 6) * wProg), 3.5, 2);
+            c.fill();
+            c.fillText(wordStr, curX, curY - 1.5);
+            c.restore();
+          } else {
+            c.fillStyle = '#334155';
+            c.fillText(wordStr, curX, curY);
+          }
+          curX += wordW + c.measureText(' ').width;
+        });
+      });
+      c.restore();
+    }
+
+    // -------------------------------------------------------------------------
+    // 2. THEMATIC ANIMATED 2D VECTOR BACKGROUNDS (5 ACCOUNTS)
+    // -------------------------------------------------------------------------
+    function drawAccountBackground(c, accDir, t) {
+      c.save();
+      if (accDir === '05-keliling-nusantara') {
+        // Warm tropical sky -> turquoise undulating sea -> cute green archipelago islands
+        const sky = c.createLinearGradient(0, 0, 0, 1020);
+        sky.addColorStop(0, '#eef7ff');
+        sky.addColorStop(0.65, '#fefce8');
+        sky.addColorStop(1, '#fef3c7');
+        c.fillStyle = sky; c.fillRect(0, 0, W, H);
+
+        // Glowing warm sun top-right
+        const pulse = 1 + Math.sin(t * 2.2) * 0.03;
+        c.fillStyle = 'rgba(253, 224, 71, 0.25)';
+        c.beginPath(); c.arc(595, 165, 118 * pulse, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fde047';
+        c.beginPath(); c.arc(595, 165, 82, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#facc15';
+        c.beginPath(); c.arc(595, 165, 68, 0, Math.PI * 2); c.fill();
+
+        // Soft drifting clouds
+        [ [145 + (t * 8) % 60, 225, 1], [410 - (t * 6) % 50, 345, 0.75] ].forEach(([cx, cy, s]) => {
+          c.fillStyle = 'rgba(255,255,255,0.86)';
+          c.beginPath();
+          c.arc(cx, cy, 24 * s, 0, Math.PI * 2);
+          c.arc(cx + 22 * s, cy - 8 * s, 28 * s, 0, Math.PI * 2);
+          c.arc(cx + 46 * s, cy, 22 * s, 0, Math.PI * 2);
+          c.fill();
+        });
+
+        // Archipelago floating islands near horizon (y ~ 900..1020)
+        const islands = [[125, 965, 84], [360, 995, 48], [600, 955, 76]];
+        islands.forEach(([ix, iy, iw], idx) => {
+          const bob = Math.sin(t * 1.4 + idx) * 3;
+          c.fillStyle = '#22c55e';
+          c.beginPath(); c.ellipse(ix, iy + bob, iw, 22, 0, Math.PI, 0); c.closePath(); c.fill();
+          c.fillStyle = '#86efac';
+          c.beginPath(); c.ellipse(ix, iy + bob, iw * 0.85, 8, 0, Math.PI, 0); c.fill();
+          // Tiny waving palm tree
+          c.strokeStyle = '#92400e'; c.lineWidth = 4; c.lineCap = 'round';
+          c.beginPath(); c.moveTo(ix, iy + bob - 16); c.quadraticCurveTo(ix + 4, iy + bob - 38, ix + 8, iy + bob - 54); c.stroke();
+          c.fillStyle = '#16a34a';
+          [-0.7, 0, 0.7].forEach(ang => {
+            c.save(); c.translate(ix + 8, iy + bob - 54); c.rotate(ang + Math.sin(t * 2 + idx) * 0.08);
+            c.beginPath(); c.ellipse(10, 0, 14, 5, 0, 0, Math.PI * 2); c.fill();
+            c.restore();
+          });
+        });
+
+        // Layered turquoise ocean waves at bottom
+        c.fillStyle = '#38bdf8';
+        c.beginPath(); c.moveTo(0, 1015);
+        for (let x = 0; x <= W; x += 24) c.lineTo(x, 1015 + Math.sin(x * 0.025 + t * 2.5) * 9);
+        c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+
+        c.fillStyle = '#0ea5e9';
+        c.beginPath(); c.moveTo(0, 1075);
+        for (let x = 0; x <= W; x += 24) c.lineTo(x, 1075 + Math.cos(x * 0.022 - t * 2.1) * 10);
+        c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+
+      } else if (accDir === '06-logika-angka-ceria') {
+        // Pastel lavender notebook paper grid + faint floating geometric shapes/digits
+        c.fillStyle = '#faf8ff'; c.fillRect(0, 0, W, H);
+        // Horizontal pale violet lines
+        c.strokeStyle = 'rgba(139, 92, 246, 0.10)'; c.lineWidth = 1.5;
+        for (let y = 120; y < 1030; y += 44) {
+          c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke();
+        }
+        // Subtle pink vertical notebook margin line
+        c.strokeStyle = 'rgba(244, 114, 182, 0.22)'; c.lineWidth = 2;
+        c.beginPath(); c.moveTo(64, 0); c.lineTo(64, 1030); c.stroke();
+
+        // Floating pastel numbers/shapes quietly bobbing
+        const doodles = [
+          { ch: '2', x: 115, y: 210, col: 'rgba(139, 92, 246, 0.16)', sz: 54 },
+          { ch: '5', x: 605, y: 245, col: 'rgba(245, 158, 11, 0.18)', sz: 56 },
+          { ch: '△', x: 145, y: 495, col: 'rgba(236, 72, 153, 0.14)', sz: 62 },
+          { ch: '○', x: 595, y: 540, col: 'rgba(14, 165, 233, 0.15)', sz: 62 },
+          { ch: '7', x: 110, y: 810, col: 'rgba(16, 185, 129, 0.15)', sz: 52 },
+          { ch: '□', x: 615, y: 825, col: 'rgba(139, 92, 246, 0.14)', sz: 58 }
+        ];
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        doodles.forEach((d, i) => {
+          c.font = '900 ' + d.sz + 'px "Nunito", sans-serif';
+          c.fillStyle = d.col;
+          c.fillText(d.ch, d.x, d.y + Math.sin(t * 1.3 + i) * 7);
+        });
+
+        // Soft lavender wave footer strip
+        c.fillStyle = '#ddd6fe';
+        c.fillRect(0, 1015, W, H - 1015);
+        c.fillStyle = '#c4b5fd';
+        c.fillRect(0, 1015, W, 8);
+
+      } else if (accDir === '07-fabel-satwa-seru') {
+        // Warm golden savanna/jungle sky + layered grass hills + acacia silhouette
+        const sky = c.createLinearGradient(0, 0, 0, 1020);
+        sky.addColorStop(0, '#eefcf3');
+        sky.addColorStop(0.55, '#fefce8');
+        sky.addColorStop(1, '#fef08a');
+        c.fillStyle = sky; c.fillRect(0, 0, W, H);
+
+        // Glowing warm sun
+        c.fillStyle = 'rgba(250, 204, 21, 0.22)';
+        c.beginPath(); c.arc(590, 175, 108 + Math.sin(t * 2) * 3, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(590, 175, 72, 0, Math.PI * 2); c.fill();
+
+        // Stylized acacia/jungle trees in background
+        [[115, 960, 0.9], [610, 950, 1.05]].forEach(([tx, ty, s], i) => {
+          c.fillStyle = 'rgba(101, 163, 13, 0.35)';
+          c.fillRect(tx - 6 * s, ty - 110 * s, 12 * s, 110 * s);
+          c.beginPath(); c.ellipse(tx, ty - 115 * s, 68 * s, 20 * s, Math.sin(t + i) * 0.03, 0, Math.PI * 2); c.fill();
+        });
+
+        // Rolling savanna hills
+        c.fillStyle = '#84cc16';
+        c.beginPath(); c.moveTo(0, 995); c.quadraticCurveTo(220, 935, 450, 980); c.quadraticCurveTo(600, 1010, W, 960);
+        c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+
+        c.fillStyle = '#22c55e';
+        c.beginPath(); c.moveTo(0, 1030); c.quadraticCurveTo(360, 985, W, 1035);
+        c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+
+        // Tiny foreground grass tufts
+        c.strokeStyle = '#15803d'; c.lineWidth = 3; c.lineCap = 'round';
+        for (let gx = 45; gx < W; gx += 78) {
+          c.beginPath();
+          c.moveTo(gx, 1055); c.lineTo(gx - 5, 1038);
+          c.moveTo(gx, 1055); c.lineTo(gx + 6, 1040);
+          c.stroke();
+        }
+
+      } else if (accDir === '08-jelajah-antariksa') {
+        // Deep cosmic indigo-purple space gradient + glowing nebula orbs + twinkling stars
+        const bg = c.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#120e3d');
+        bg.addColorStop(0.5, '#1e1b5e');
+        bg.addColorStop(1, '#261f70');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+
+        // Soft glowing nebula clouds
+        const n1 = c.createRadialGradient(180, 420, 20, 180, 420, 260);
+        n1.addColorStop(0, 'rgba(139, 92, 246, 0.24)'); n1.addColorStop(1, 'rgba(0,0,0,0)');
+        c.fillStyle = n1; c.fillRect(0, 150, 500, 550);
+
+        const n2 = c.createRadialGradient(540, 740, 20, 540, 740, 280);
+        n2.addColorStop(0, 'rgba(56, 189, 248, 0.20)'); n2.addColorStop(1, 'rgba(0,0,0,0)');
+        c.fillStyle = n2; c.fillRect(240, 440, 480, 600);
+
+        // Procedural stars with subtle twinkle
+        for (let i = 0; i < 48; i++) {
+          const sx = (i * 157 + 43) % W;
+          const sy = (i * 227 + 61) % H;
+          const sr = (i % 3 === 0) ? 2.6 : 1.5;
+          const tw = 0.35 + 0.65 * Math.abs(Math.sin(t * 1.8 + i * 0.7));
+          c.fillStyle = i % 5 === 0 ? 'rgba(253, 224, 71, ' + tw + ')' : 'rgba(255, 255, 255, ' + tw + ')';
+          c.beginPath(); c.arc(sx, sy, sr, 0, Math.PI * 2); c.fill();
+        }
+
+      } else if (accDir === '09-lab-sains-kecil') {
+        // Pastel bright kids lab room + wooden wall shelves + test tubes + chalkboard + oak desk
+        const wall = c.createLinearGradient(0, 0, 0, 1020);
+        wall.addColorStop(0, '#eef7ff');
+        wall.addColorStop(1, '#f8fafc');
+        c.fillStyle = wall; c.fillRect(0, 0, W, H);
+
+        // Small chalkboard top center
+        c.fillStyle = '#78350f'; rr(c, 212, 114, 296, 116, 10); c.fill();
+        c.fillStyle = '#14532d'; rr(c, 222, 124, 276, 96, 6); c.fill();
+        c.fillStyle = '#f8fafc'; c.font = '800 18px "Nunito", monospace'; c.textAlign = 'center';
+        c.fillText('H2O + CO2', 360, 160);
+        c.font = '700 13px "Nunito", sans-serif'; c.fillStyle = '#bbf7d0';
+        c.fillText('air + gas = gelembung!', 360, 192);
+
+        // Side wooden shelves + colorful bubbling test tubes
+        [34, 526].forEach((sx, si) => {
+          c.fillStyle = '#d97706'; rr(c, sx, 224, 160, 10, 4); c.fill();
+          const cols = si === 0 ? ['#ef4444', '#0ea5e9', '#10b981'] : ['#8b5cf6', '#f59e0b', '#ec4899'];
+          cols.forEach((col, ti) => {
+            const tx = sx + 22 + ti * 46;
+            c.fillStyle = '#ffffff'; c.strokeStyle = '#94a3b8'; c.lineWidth = 2;
+            rr(c, tx, 152, 22, 70, 10); c.fill(); c.stroke();
+            c.fillStyle = col;
+            rr(c, tx + 2, 182, 18, 38, 8); c.fill();
+          });
+        });
+
+        // Oak laboratory desk floor at bottom
+        c.fillStyle = '#b45309'; c.fillRect(0, 1005, W, H - 1005);
+        c.fillStyle = '#d97706'; c.fillRect(0, 1005, W, 14);
+        c.strokeStyle = 'rgba(0,0,0,0.08)'; c.lineWidth = 2;
+        for (let ly = 1045; ly < H; ly += 32) {
+          c.beginPath(); c.moveTo(0, ly); c.lineTo(W, ly); c.stroke();
+        }
+      }
+      c.restore();
+    }
+
+    // -------------------------------------------------------------------------
+    // 3. 5 BRAND-NEW KAWAII MASCOTS (100% VECTOR CANVAS 2D)
+    // -------------------------------------------------------------------------
+    function drawKawaiiFace(c, yEye, eyeGap, blink, mood, cheekCol = '#fda4af') {
+      // Blush cheeks
+      c.fillStyle = cheekCol;
+      c.beginPath(); c.ellipse(-eyeGap - 10, yEye + 14, 11, 6, 0, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.ellipse(eyeGap + 10, yEye + 14, 11, 6, 0, 0, Math.PI * 2); c.fill();
+
+      // Eyes (blink aware)
+      if (blink) {
+        c.strokeStyle = '#0f172a'; c.lineWidth = 4; c.lineCap = 'round';
+        [-eyeGap, eyeGap].forEach(ex => {
+          c.beginPath(); c.arc(ex, yEye + 2, 8, Math.PI, 0); c.stroke();
+        });
+      } else {
+        [-eyeGap, eyeGap].forEach(ex => {
+          c.fillStyle = '#0f172a';
+          c.beginPath(); c.arc(ex, yEye, 8.5, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff';
+          c.beginPath(); c.arc(ex - 2.8, yEye - 3, 3, 0, Math.PI * 2); c.fill();
+        });
+      }
+
+      // Expressive mouth (lip-synced dynamically to VO words!)
+      c.strokeStyle = '#0f172a'; c.lineWidth = 3.2; c.lineCap = 'round';
+      const curT = window.__CUR_TIME || 0;
+      const speaking = isVoiceSpeaking(curT);
+      if (mood === 'wow') {
+        c.fillStyle = '#e11d48';
+        const rx = speaking ? (7 + Math.sin(curT * 20) * 1.8) : 8;
+        const ry = speaking ? (7 + Math.abs(Math.cos(curT * 20)) * 4.5) : 10;
+        c.beginPath(); c.ellipse(0, yEye + 19, rx, ry, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+      } else if (speaking) {
+        const openR = 5.5 + Math.abs(Math.sin(curT * 21)) * 6.5;
+        c.fillStyle = '#e11d48';
+        c.beginPath(); c.ellipse(0, yEye + 17, 10, openR, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        c.fillStyle = '#fda4af';
+        c.beginPath(); c.ellipse(0, yEye + 17 + openR * 0.35, 6, Math.max(2, openR * 0.4), 0, 0, Math.PI); c.fill();
+      } else {
+        c.fillStyle = '#fb7185';
+        c.beginPath(); c.arc(0, yEye + 13, 10.5, 0, Math.PI); c.closePath(); c.fill(); c.stroke();
+      }
+    }
+
+    function drawMascot(c, mascotId, x, y, scale, t, mood = 'happy') {
+      const bob = Math.sin(t * 3.1) * 7;
+      const wave = Math.sin(t * 5.2) * 0.25;
+      const blink = (t % 3.8) > 3.64;
+
+      c.save();
+      c.translate(x, y + bob);
+      c.scale(scale, scale);
+
+      // Soft ground shadow (stays steady under mascot)
+      c.fillStyle = 'rgba(15, 23, 42, 0.14)';
+      c.beginPath(); c.ellipse(0, 115 - bob * 0.6, 56, 12, 0, 0, Math.PI * 2); c.fill();
+
+      if (mascotId === 'komo') {
+        // KOMO SI KOMODO PETUALANG (05-keliling-nusantara)
+        // Cute curved komodo tail behind right
+        c.fillStyle = '#65a30d';
+        c.beginPath(); c.moveTo(28, 45); c.quadraticCurveTo(96, 52 + Math.sin(t * 4) * 8, 86, 18); c.quadraticCurveTo(64, 34, 34, 24); c.closePath(); c.fill();
+        // Little tail crest spikes
+        c.fillStyle = '#eab308';
+        [[56, 36], [70, 30]].forEach(([sx, sy]) => {
+          c.beginPath(); c.arc(sx, sy, 5, 0, Math.PI * 2); c.fill();
+        });
+        // Plump body + cream tummy stripes
+        c.fillStyle = '#84cc16'; c.beginPath(); c.ellipse(0, 35, 48, 56, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ecfccb'; c.beginPath(); c.ellipse(0, 42, 32, 42, 0, 0, Math.PI * 2); c.fill();
+        c.strokeStyle = '#bef264'; c.lineWidth = 3;
+        [24, 42, 60].forEach(sy => { c.beginPath(); c.moveTo(-20, sy); c.lineTo(20, sy); c.stroke(); });
+        // Explorer arms
+        c.fillStyle = '#65a30d';
+        c.save(); c.translate(-44, 25); c.rotate(-0.4 + wave);
+        c.beginPath(); c.ellipse(-10, 0, 18, 11, 0, 0, Math.PI * 2); c.fill(); c.restore();
+        c.save(); c.translate(44, 25); c.rotate(0.4 - wave);
+        c.beginPath(); c.ellipse(10, 0, 18, 11, 0, 0, Math.PI * 2); c.fill(); c.restore();
+        // Explorer feet
+        c.fillStyle = '#4d7c0f';
+        c.beginPath(); c.ellipse(-24, 92, 16, 10, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(24, 92, 16, 10, 0, 0, Math.PI * 2); c.fill();
+        // Cute Red & White Explorer Scarf around neck
+        c.fillStyle = '#ef4444'; rr(c, -36, -12, 72, 16, 8); c.fill();
+        c.fillStyle = '#ffffff'; c.fillRect(-14, -12, 28, 16);
+        c.fillStyle = '#dc2626';
+        c.save(); c.translate(22, -2); c.rotate(0.2 + wave * 0.4);
+        rr(c, 0, 0, 14, 28, 6); c.fill(); c.restore();
+        // Rounded friendly lizard head
+        c.fillStyle = '#84cc16';
+        c.beginPath(); c.ellipse(0, -40, 50, 40, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#bef264'; c.beginPath(); c.ellipse(0, -28, 42, 22, 0, 0, Math.PI * 2); c.fill();
+        drawKawaiiFace(c, -45, 21, blink, mood, '#fda4af');
+        // Explorer Safari Hat
+        c.fillStyle = '#d97706'; c.beginPath(); c.ellipse(0, -72, 56, 12, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#f59e0b'; rr(c, -34, -104, 68, 34, 14); c.fill();
+        c.fillStyle = '#ef4444'; c.fillRect(-34, -80, 68, 8);
+
+      } else if (mascotId === 'bubu') {
+        // BUBU SI BURUNG HANTU PINTAR (06-logika-angka-ceria)
+        // Wing flaps
+        c.fillStyle = '#6d28d9';
+        c.save(); c.translate(-46, 26); c.rotate(-0.35 + wave);
+        c.beginPath(); c.ellipse(-12, 6, 20, 32, 0.3, 0, Math.PI * 2); c.fill(); c.restore();
+        c.save(); c.translate(46, 26); c.rotate(0.35 - wave);
+        c.beginPath(); c.ellipse(12, 6, 20, 32, -0.3, 0, Math.PI * 2); c.fill();
+        // Golden Star Wand in right wing
+        c.strokeStyle = '#f59e0b'; c.lineWidth = 4; c.beginPath(); c.moveTo(18, 0); c.lineTo(36, -34); c.stroke();
+        c.fillStyle = '#fde047'; c.beginPath(); c.arc(38, -38, 12, 0, Math.PI * 2); c.fill();
+        c.restore();
+        // Chubby purple owl body + feathered belly
+        c.fillStyle = '#7c3aed';
+        c.beginPath(); c.ellipse(0, 12, 52, 68, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ede9fe';
+        c.beginPath(); c.ellipse(0, 34, 36, 40, 0, 0, Math.PI * 2); c.fill();
+        // Cute feather v-marks on belly
+        c.strokeStyle = '#a78bfa'; c.lineWidth = 2.5;
+        [[-14, 24], [14, 24], [0, 42]].forEach(([fx, fy]) => {
+          c.beginPath(); c.moveTo(fx - 6, fy); c.lineTo(fx, fy + 5); c.lineTo(fx + 6, fy); c.stroke();
+        });
+        // Feet claws
+        c.fillStyle = '#f59e0b';
+        [-18, 18].forEach(fx => { c.beginPath(); c.ellipse(fx, 82, 14, 8, 0, 0, Math.PI * 2); c.fill(); });
+        // Owl ear tufts
+        c.fillStyle = '#5b21b6';
+        c.beginPath(); c.moveTo(-42, -32); c.lineTo(-54, -68); c.lineTo(-18, -48); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(42, -32); c.lineTo(54, -68); c.lineTo(18, -48); c.closePath(); c.fill();
+        // Creamy face disc around eyes
+        c.fillStyle = '#f5f3ff';
+        c.beginPath(); c.arc(-20, -24, 24, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.arc(20, -24, 24, 0, Math.PI * 2); c.fill();
+        drawKawaiiFace(c, -26, 20, blink, mood, '#f9a8d4');
+        // Golden Triangle Beak
+        c.fillStyle = '#f59e0b';
+        c.beginPath(); c.moveTo(-8, -16); c.lineTo(8, -16); c.lineTo(0, -4); c.closePath(); c.fill();
+        // Golden Round Glasses
+        c.strokeStyle = '#fbbf24'; c.lineWidth = 4.5;
+        c.beginPath(); c.arc(-20, -26, 21, 0, Math.PI * 2); c.stroke();
+        c.beginPath(); c.arc(20, -26, 21, 0, Math.PI * 2); c.stroke();
+        c.beginPath(); c.moveTo(-2, -26); c.lineTo(2, -26); c.stroke();
+        // Graduation Scholar Cap
+        c.fillStyle = '#1e1b4b';
+        rr(c, -24, -68, 48, 16, 4); c.fill();
+        c.beginPath(); c.moveTo(0, -88); c.lineTo(44, -74); c.lineTo(0, -60); c.lineTo(-44, -74); c.closePath(); c.fill();
+        c.strokeStyle = '#facc15'; c.lineWidth = 3;
+        c.beginPath(); c.moveTo(32, -74); c.quadraticCurveTo(42, -55, 38, -42); c.stroke();
+
+      } else if (mascotId === 'tiko') {
+        // TIKO SI ORANGUTAN RIMBA (07-fabel-satwa-seru)
+        // Cute fluffy brown-orange arms waving
+        c.fillStyle = '#ea580c';
+        c.save(); c.translate(-44, 26); c.rotate(-0.45 + wave);
+        rr(c, -26, -10, 32, 18, 9); c.fill(); c.restore();
+        c.save(); c.translate(44, 26); c.rotate(0.45 - wave);
+        rr(c, -6, -10, 32, 18, 9); c.fill(); c.restore();
+        // Chubby body
+        c.fillStyle = '#ea580c'; c.beginPath(); c.ellipse(0, 36, 46, 52, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fed7aa'; c.beginPath(); c.ellipse(0, 42, 30, 36, 0, 0, Math.PI * 2); c.fill();
+        // Cute ranger vest / canteen strap
+        c.fillStyle = '#16a34a'; rr(c, -42, 8, 16, 46, 6); c.fill(); rr(c, 26, 8, 16, 46, 6); c.fill();
+        // Feet
+        c.fillStyle = '#c2410c';
+        [-22, 22].forEach(fx => { c.beginPath(); c.ellipse(fx, 88, 15, 9, 0, 0, Math.PI * 2); c.fill(); });
+        // Ears + big round head + peach face mask
+        c.fillStyle = '#ea580c';
+        [-48, 48].forEach(ex => { c.beginPath(); c.arc(ex, -36, 13, 0, Math.PI * 2); c.fill(); });
+        c.beginPath(); c.ellipse(0, -34, 48, 44, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fed7aa';
+        c.beginPath(); c.ellipse(-15, -40, 18, 18, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(15, -40, 18, 18, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(0, -20, 32, 22, 0, 0, Math.PI * 2); c.fill();
+        drawKawaiiFace(c, -38, 17, blink, mood, '#fda4af');
+        // Green Explorer Cap + tuft
+        c.fillStyle = '#15803d'; c.beginPath(); c.ellipse(0, -68, 52, 11, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#22c55e'; rr(c, -32, -96, 64, 30, 14); c.fill();
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(0, -82, 7, 0, Math.PI * 2); c.fill();
+
+      } else if (mascotId === 'milo') {
+        // MILO SI KUCING ASTRONOT (08-jelajah-antariksa)
+        // Little rocket jetpack flame behind Milo
+        c.fillStyle = '#64748b'; rr(c, -42, 6, 84, 58, 12); c.fill();
+        c.fillStyle = '#fb923c';
+        c.beginPath(); c.ellipse(-28, 70 + Math.sin(t * 14) * 5, 10, 18, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(28, 70 + Math.cos(t * 14) * 5, 10, 18, 0, 0, Math.PI * 2); c.fill();
+        // White & teal sleek spacesuit body
+        c.fillStyle = '#f8fafc'; rr(c, -38, 8, 76, 68, 22); c.fill();
+        c.fillStyle = '#0ea5e9'; rr(c, -34, 24, 68, 14, 6); c.fill();
+        // Gold star badge on chest
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(0, 50, 10, 0, Math.PI * 2); c.fill();
+        // Spacesuit arms & boots
+        c.fillStyle = '#f8fafc';
+        c.save(); c.translate(-42, 24); c.rotate(-0.45 + wave); rr(c, -22, -8, 28, 16, 8); c.fill(); c.restore();
+        c.save(); c.translate(42, 24); c.rotate(0.45 - wave); rr(c, -6, -8, 28, 16, 8); c.fill(); c.restore();
+        c.fillStyle = '#0284c7';
+        [-18, 18].forEach(bx => { rr(c, bx - 12, 74, 24, 16, 8); c.fill(); });
+        // Ginger kitten ears + head inside glowing transparent helmet!
+        c.fillStyle = '#fb923c';
+        c.beginPath(); c.moveTo(-36, -54); c.lineTo(-42, -86); c.lineTo(-14, -68); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(36, -54); c.lineTo(42, -86); c.lineTo(14, -68); c.closePath(); c.fill();
+        c.beginPath(); c.ellipse(0, -36, 44, 38, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffedd5'; c.beginPath(); c.ellipse(0, -24, 34, 24, 0, 0, Math.PI * 2); c.fill();
+        // Cat whiskers + triangle nose + face
+        drawKawaiiFace(c, -40, 18, blink, mood, '#fda4af');
+        c.strokeStyle = '#9a3412'; c.lineWidth = 2;
+        c.beginPath(); c.moveTo(-32, -28); c.lineTo(-46, -32); c.moveTo(-32, -22); c.lineTo(-46, -22); c.stroke();
+        c.beginPath(); c.moveTo(32, -28); c.lineTo(46, -32); c.moveTo(32, -22); c.lineTo(46, -22); c.stroke();
+        // Transparent glass space helmet bubble & highlight crescent
+        c.strokeStyle = '#38bdf8'; c.lineWidth = 4.5;
+        c.fillStyle = 'rgba(186, 230, 253, 0.16)';
+        c.beginPath(); c.arc(0, -40, 58, 0, Math.PI * 2); c.fill(); c.stroke();
+        c.strokeStyle = 'rgba(255, 255, 255, 0.65)'; c.lineWidth = 4; c.lineCap = 'round';
+        c.beginPath(); c.arc(0, -40, 48, -2.5, -1.7); c.stroke();
+
+      } else if (mascotId === 'lumi') {
+        // LUMI SI RUBAH LAB (09-lab-sains-kecil)
+        // Fluffy fox tail wagging behind
+        c.save(); c.translate(34, 48); c.rotate(Math.sin(t * 3.8) * 0.18);
+        c.fillStyle = '#e11d48'; c.beginPath(); c.ellipse(36, -8, 34, 18, -0.4, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fef3c7'; c.beginPath(); c.ellipse(58, -18, 16, 12, -0.4, 0, Math.PI * 2); c.fill();
+        c.restore();
+        // White lab coat over fox chest
+        c.fillStyle = '#ffffff'; c.strokeStyle = '#cbd5e1'; c.lineWidth = 2.5;
+        rr(c, -42, 4, 84, 78, 16); c.fill(); c.stroke();
+        c.fillStyle = '#06b6d4'; c.fillRect(14, 24, 16, 10);
+        // Fox arms + glowing flask in right hand
+        c.fillStyle = '#ffffff';
+        c.save(); c.translate(-42, 22); c.rotate(-0.4 + wave); rr(c, -22, -8, 26, 15, 7); c.fill(); c.stroke(); c.restore();
+        c.save(); c.translate(42, 22); c.rotate(0.25 - wave * 0.4); rr(c, -4, -8, 26, 15, 7); c.fill(); c.stroke();
+        // Bubbling Erlenmeyer flask held safely
+        c.fillStyle = 'rgba(56, 189, 248, 0.85)'; c.strokeStyle = '#0f172a'; c.lineWidth = 2;
+        c.beginPath(); c.moveTo(14, -22); c.lineTo(24, -22); c.lineTo(34, 6); c.lineTo(4, 6); c.closePath(); c.fill(); c.stroke();
+        c.fillStyle = '#67e8f9'; c.beginPath(); c.arc(19, -28 - (t * 25) % 12, 4, 0, Math.PI * 2); c.fill();
+        c.restore();
+        // Feet
+        c.fillStyle = '#9f1239';
+        [-18, 18].forEach(fx => { c.beginPath(); c.ellipse(fx, 86, 13, 8, 0, 0, Math.PI * 2); c.fill(); });
+        // Pointy fox ears & coral head
+        c.fillStyle = '#e11d48';
+        c.beginPath(); c.moveTo(-40, -48); c.lineTo(-46, -92); c.lineTo(-12, -68); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(40, -48); c.lineTo(46, -92); c.lineTo(12, -68); c.closePath(); c.fill();
+        c.fillStyle = '#fef3c7';
+        c.beginPath(); c.moveTo(-36, -54); c.lineTo(-40, -82); c.lineTo(-18, -66); c.closePath(); c.fill();
+        c.beginPath(); c.moveTo(36, -54); c.lineTo(40, -82); c.lineTo(18, -66); c.closePath(); c.fill();
+        c.fillStyle = '#e11d48';
+        c.beginPath(); c.ellipse(0, -38, 48, 38, 0, 0, Math.PI * 2); c.fill();
+        // Cream fox cheek tufts
+        c.fillStyle = '#fef3c7';
+        c.beginPath(); c.ellipse(-26, -24, 22, 16, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(26, -24, 22, 16, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(0, -18, 22, 14, 0, 0, Math.PI * 2); c.fill();
+        drawKawaiiFace(c, -40, 18, blink, mood, '#fda4af');
+        // Safety sky-blue Lab Goggles perched cleanly!
+        c.strokeStyle = '#0284c7'; c.lineWidth = 4;
+        c.fillStyle = 'rgba(125, 211, 252, 0.35)';
+        rr(c, -40, -54, 34, 26, 10); c.fill(); c.stroke();
+        rr(c, 6, -54, 34, 26, 10); c.fill(); c.stroke();
+        c.beginPath(); c.moveTo(-6, -42); c.lineTo(6, -42); c.stroke();
+      }
+      c.restore();
+    }
+
+    // -------------------------------------------------------------------------
+    // 4. KAWAII VECTOR ICONS FOR 3-COLUMN SHOWCASE CARDS
+    // -------------------------------------------------------------------------
+    function drawTinySmile(c, y) {
+      c.fillStyle = '#0f172a';
+      c.beginPath(); c.arc(-7, y, 2.2, 0, Math.PI * 2); c.arc(7, y, 2.2, 0, Math.PI * 2); c.fill();
+      c.strokeStyle = '#0f172a'; c.lineWidth = 2;
+      c.beginPath(); c.arc(0, y + 3, 4.5, 0, Math.PI); c.stroke();
+    }
+
+    function drawVectorIcon(c, iconId, cx, cy, t) {
+      c.save();
+      c.translate(cx, cy);
+      if (iconId === 'monas') {
+        c.fillStyle = '#e2e8f0'; c.fillRect(-26, 22, 52, 16);
+        c.fillStyle = '#f8fafc'; c.strokeStyle = '#94a3b8'; c.lineWidth = 2;
+        c.beginPath(); c.moveTo(-11, 22); c.lineTo(-6, -34); c.lineTo(6, -34); c.lineTo(11, 22); c.closePath(); c.fill(); c.stroke();
+        c.fillStyle = '#fbbf24'; c.beginPath(); c.ellipse(0, -44, 6, 12, 0, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, 2);
+      } else if (iconId === 'bali') {
+        c.fillStyle = '#9a3412';
+        [-8, -22, -36].forEach((py, idx) => {
+          const w = 36 - idx * 8;
+          c.beginPath(); c.moveTo(-w, py + 12); c.lineTo(0, py); c.lineTo(w, py + 12); c.closePath(); c.fill();
+        });
+        c.fillStyle = '#b45309'; c.fillRect(-24, 4, 48, 30);
+        c.fillStyle = '#fef3c7'; rr(c, -15, 8, 30, 22, 4); c.fill();
+        drawTinySmile(c, 16);
+      } else if (iconId === 'candi') {
+        c.fillStyle = '#94a3b8';
+        c.fillRect(-36, 18, 72, 16); c.fillRect(-26, 2, 52, 16); c.fillRect(-16, -12, 32, 14);
+        c.fillStyle = '#cbd5e1'; c.beginPath(); c.arc(0, -24, 16, Math.PI, 0); c.fill();
+        c.fillRect(-4, -46, 8, 12);
+        drawTinySmile(c, 12);
+      } else if (iconId === 'toba') {
+        c.fillStyle = '#0ea5e9'; c.beginPath(); c.ellipse(0, 14, 44, 22, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#22c55e'; c.beginPath(); c.ellipse(0, 6, 26, 12, 0, Math.PI, 0); c.fill();
+        c.fillStyle = '#ef4444'; c.fillRect(14, 12, 14, 6);
+        drawTinySmile(c, 16);
+      } else if (iconId === 'bunaken') {
+        c.fillStyle = '#0284c7'; rr(c, -42, -32, 84, 64, 12); c.fill();
+        c.fillStyle = '#f43f5e'; c.beginPath(); c.arc(-22, 20, 12, Math.PI, 0); c.fill();
+        c.fillStyle = '#fb923c'; c.beginPath(); c.ellipse(8, -2, 18, 11, 0, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.moveTo(24, -2); c.lineTo(36, -11); c.lineTo(36, 7); c.closePath(); c.fill();
+        c.fillStyle = '#ffffff'; c.fillRect(2, -13, 5, 22);
+      } else if (iconId === 'rajaampat') {
+        c.fillStyle = '#06b6d4'; c.beginPath(); c.ellipse(0, 20, 44, 16, 0, 0, Math.PI * 2); c.fill();
+        [[-22, 2, 16], [8, 6, 20], [28, -2, 14]].forEach(([ix, iy, h]) => {
+          c.fillStyle = '#16a34a'; c.beginPath(); c.arc(ix, iy, h, Math.PI, 0); c.closePath(); c.fill();
+        });
+        drawTinySmile(c, 18);
+      } else if (iconId === 'lingkaran') {
+        c.fillStyle = '#38bdf8'; c.beginPath(); c.arc(0, 0, 34, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -2);
+      } else if (iconId === 'segitiga') {
+        c.fillStyle = '#f87171'; c.beginPath(); c.moveTo(0, -34); c.lineTo(36, 30); c.lineTo(-36, 30); c.closePath(); c.fill();
+        drawTinySmile(c, 6);
+      } else if (iconId === 'persegi') {
+        c.fillStyle = '#4ade80'; rr(c, -32, -32, 64, 64, 12); c.fill();
+        drawTinySmile(c, -2);
+      } else if (iconId === 'jam') {
+        c.fillStyle = '#6366f1'; c.beginPath(); c.arc(0, 0, 36, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(0, 0, 29, 0, Math.PI * 2); c.fill();
+        c.strokeStyle = '#ef4444'; c.lineWidth = 4; c.lineCap = 'round';
+        c.beginPath(); c.moveTo(0, 0); c.lineTo(14, -8); c.stroke();
+        c.strokeStyle = '#0f172a'; c.lineWidth = 3;
+        c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -21); c.stroke();
+      } else if (iconId === 'singa') {
+        c.fillStyle = '#d97706'; c.beginPath(); c.arc(0, 0, 36, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fbbf24'; c.beginPath(); c.arc(0, 2, 26, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#d97706'; c.beginPath(); c.arc(-20, -22, 8, 0, Math.PI * 2); c.arc(20, -22, 8, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, 0);
+      } else if (iconId === 'gajah') {
+        c.fillStyle = '#94a3b8';
+        c.beginPath(); c.ellipse(-28, 0, 14, 24, 0.2, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.ellipse(28, 0, 14, 24, -0.2, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#cbd5e1'; c.beginPath(); c.arc(0, 0, 26, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#94a3b8'; rr(c, -6, 6, 12, 24, 6); c.fill();
+        drawTinySmile(c, -4);
+      } else if (iconId === 'lumba') {
+        c.fillStyle = '#0ea5e9';
+        c.beginPath(); c.ellipse(0, 2, 34, 20, -0.2, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.moveTo(-4, -14); c.lineTo(8, -28); c.lineTo(14, -12); c.closePath(); c.fill();
+        drawTinySmile(c, 0);
+      } else if (iconId === 'hantu') {
+        c.fillStyle = '#92400e'; c.beginPath(); c.ellipse(0, 4, 28, 32, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fef3c7'; c.beginPath(); c.arc(-11, -6, 11, 0, Math.PI * 2); c.arc(11, -6, 11, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -6);
+      } else if (iconId === 'pinguin') {
+        c.fillStyle = '#1e293b'; c.beginPath(); c.ellipse(0, 2, 26, 34, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.ellipse(0, 8, 17, 24, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#f59e0b'; c.beginPath(); c.moveTo(-6, -2); c.lineTo(6, -2); c.lineTo(0, 6); c.closePath(); c.fill();
+        drawTinySmile(c, -10);
+      } else if (iconId === 'jerapah') {
+        c.fillStyle = '#facc15'; rr(c, -12, -24, 24, 56, 10); c.fill();
+        c.beginPath(); c.arc(0, -24, 18, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#b45309'; c.beginPath(); c.arc(-5, 6, 4, 0, Math.PI * 2); c.arc(4, 20, 5, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -26);
+      } else if (iconId === 'gunung') {
+        c.fillStyle = '#92400e'; c.beginPath(); c.moveTo(-40, 32); c.lineTo(-14, -18); c.lineTo(14, -18); c.lineTo(40, 32); c.closePath(); c.fill();
+        c.fillStyle = '#ef4444'; c.beginPath(); c.arc(0, -24, 14, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#f97316'; c.beginPath(); c.arc(-6, -16, 7, 0, Math.PI * 2); c.arc(6, -14, 6, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, 8);
+      } else if (iconId === 'balon') {
+        c.fillStyle = '#e2e8f0'; rr(c, -14, 12, 28, 22, 6); c.fill();
+        c.fillStyle = '#f43f5e'; c.beginPath(); c.arc(0, -12, 26, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -12);
+      } else if (iconId === 'pelangi') {
+        c.fillStyle = '#ffffff'; c.strokeStyle = '#cbd5e1'; c.lineWidth = 3;
+        c.beginPath(); c.ellipse(0, 4, 42, 26, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        ['#ef4444', '#facc15', '#38bdf8', '#a855f7'].forEach((col, i) => {
+          c.fillStyle = col; c.beginPath(); c.arc(-18 + i * 12, 4, 7, 0, Math.PI * 2); c.fill();
+        });
+      } else if (iconId === 'telur') {
+        c.fillStyle = 'rgba(56,189,248,0.45)'; c.strokeStyle = '#0284c7'; c.lineWidth = 2;
+        rr(c, -26, -24, 52, 60, 8); c.fill(); c.stroke();
+        c.fillStyle = '#fef3c7'; c.beginPath(); c.ellipse(0, -2 + Math.sin(t * 3) * 3, 14, 18, 0, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -2);
+      } else if (iconId === 'roketbalon') {
+        c.strokeStyle = '#64748b'; c.lineWidth = 2; c.beginPath(); c.moveTo(-42, 0); c.lineTo(42, 0); c.stroke();
+        c.fillStyle = '#facc15'; c.beginPath(); c.ellipse(4, 0, 26, 15, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ef4444'; c.fillRect(-26, -6, 10, 12);
+        drawTinySmile(c, -2);
+      } else if (iconId === 'bunga') {
+        c.strokeStyle = '#16a34a'; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, 34); c.stroke();
+        c.fillStyle = '#ec4899';
+        for (let a = 0; a < 5; a++) {
+          const ang = (a * Math.PI * 2) / 5;
+          c.beginPath(); c.arc(Math.cos(ang) * 16, -8 + Math.sin(ang) * 16, 11, 0, Math.PI * 2); c.fill();
+        }
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(0, -8, 12, 0, Math.PI * 2); c.fill();
+        drawTinySmile(c, -8);
+      }
+      c.restore();
+    }
+
+    function drawShowcaseRow(c, cards, yTop, startTime, interval, t, accentCol) {
+      const cardW = 196, cardH = 220, gap = 22;
+      const startX = (W - (cards.length * cardW + (cards.length - 1) * gap)) / 2;
+      cards.forEach((item, idx) => {
+        const s = popScale(t, startTime + idx * interval, 0.34);
+        if (s <= 0) return;
+        const cx = startX + idx * (cardW + gap) + cardW / 2;
+        const cy = yTop + cardH / 2;
+        c.save();
+        c.translate(cx, cy);
+        c.scale(s, s);
+        c.shadowColor = 'rgba(15, 23, 42, 0.14)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
+        c.fillStyle = '#ffffff';
+        rr(c, -cardW / 2, -cardH / 2, cardW, cardH, 24);
+        c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.strokeStyle = 'rgba(203, 213, 225, 0.7)'; c.lineWidth = 1.5; c.stroke();
+
+        // Kawaii vector icon
+        drawVectorIcon(c, item.icon, 0, -24, t);
+
+        // Label badge pill at bottom of card
+        const pillW = 152, pillH = 34;
+        c.fillStyle = (item.col || accentCol) + '1e';
+        rr(c, -pillW / 2, 52, pillW, pillH, 12);
+        c.fill();
+        c.font = '800 15px "Nunito", "Segoe UI", sans-serif';
+        c.fillStyle = item.col || accentCol;
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(item.label, 0, 69);
+        c.restore();
+      });
+    }
+
+    function drawPlanetCircle(c, p, cx, cy, r, t) {
+      c.save(); c.translate(cx, cy);
+      if (p.ring) {
+        c.strokeStyle = 'rgba(253, 224, 71, 0.72)'; c.lineWidth = 7;
+        c.beginPath(); c.ellipse(0, 0, r * 1.65, r * 0.42, -0.25, 0, Math.PI * 2); c.stroke();
+      }
+      const grad = c.createRadialGradient(-r * 0.3, -r * 0.3, r * 0.15, 0, 0, r);
+      grad.addColorStop(0, p.c1); grad.addColorStop(1, p.c2);
+      c.fillStyle = grad;
+      c.beginPath(); c.arc(0, 0, r, 0, Math.PI * 2); c.fill();
+      if (p.land) {
+        c.fillStyle = '#22c55e';
+        c.beginPath(); c.arc(-r * 0.25, -r * 0.1, r * 0.36, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.arc(r * 0.3, r * 0.2, r * 0.28, 0, Math.PI * 2); c.fill();
+      }
+      if (p.spot) {
+        c.fillStyle = 'rgba(239, 68, 68, 0.65)';
+        c.beginPath(); c.ellipse(r * 0.28, r * 0.25, r * 0.26, r * 0.14, 0, 0, Math.PI * 2); c.fill();
+      }
+      drawTinySmile(c, 2);
+      c.restore();
+    }
+
+    function drawQuizBox(c, question, ansText, tStart, tCountdown, tReveal, tNow, isDarkBg, accentCol) {
+      const pCard = popScale(tNow, tStart, 0.36);
+      if (pCard <= 0) return;
+
+      c.save();
+      c.translate(W / 2, 430);
+      c.scale(pCard, pCard);
+      c.shadowColor = 'rgba(15, 23, 42, 0.18)'; c.shadowBlur = 22; c.shadowOffsetY = 8;
+      c.fillStyle = isDarkBg ? 'rgba(255,255,255,0.97)' : '#ffffff';
+      rr(c, -280, -100, 560, 200, 26); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.strokeStyle = accentCol; c.lineWidth = 3; c.stroke();
+
+      c.fillStyle = accentCol; c.font = '800 15px "Nunito", sans-serif'; c.textAlign = 'center';
+      c.fillText('? KUIS KILAT', 0, -56);
+      c.fillStyle = '#0f172a'; c.font = '900 28px "Nunito", sans-serif';
+      drawWrappedText(c, question, 0, -8, 490, 36);
+      // Animated quiz progress bar inside bottom edge of question card
+      const qProg = clamp((tNow - tStart) / Math.max(0.5, tReveal - tStart), 0, 1);
+      c.fillStyle = '#e2e8f0'; rr(c, -220, 74, 440, 10, 5); c.fill();
+      c.fillStyle = qProg >= 0.99 ? '#10b981' : accentCol;
+      rr(c, -220, 74, Math.max(10, 440 * qProg), 10, 5); c.fill();
+      c.restore();
+
+      // 3 - 2 - 1 Animated Bouncing Badges
+      [3, 2, 1].forEach((num, idx) => {
+        const dt = tCountdown + idx * 0.72;
+        const s = popScale(tNow, dt, 0.28);
+        if (s <= 0) return;
+        const bx = W / 2 + (idx - 1) * 95;
+        const by = 605;
+        c.save(); c.translate(bx, by); c.scale(s, s);
+        c.fillStyle = num === 1 ? '#ef4444' : '#f97316';
+        c.beginPath(); c.arc(0, 0, 32, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '900 28px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(String(num), 0, 2);
+        c.restore();
+      });
+
+      // Green Checkmark Answer Card Reveal
+      const rS = popScale(tNow, tReveal, 0.36);
+      if (rS > 0) {
+        c.save(); c.translate(W / 2, 708); c.scale(rS, rS);
+        c.fillStyle = '#10b981';
+        rr(c, -255, -46, 510, 92, 22); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText('✓ ' + ansText, 0, 2);
+        c.restore();
+      }
+    }
+
+    function drawClosingPlayCard(c, titleLine1, titleLine2, ctaLabel, accentCol, t, startT, isDarkBg) {
+      const sTitle = popScale(t, startT, 0.34);
+      const sPlay = popScale(t, startT + 0.3, 0.38);
+      const sCta = popScale(t, startT + 0.6, 0.36);
+
+      c.save();
+      c.translate(W / 2, 285);
+      c.scale(sTitle, sTitle);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = '900 44px "Nunito", sans-serif';
+      c.fillStyle = isDarkBg ? '#ffffff' : '#0f172a';
+      c.fillText(titleLine1, 0, -24);
+      c.fillStyle = isDarkBg ? '#facc15' : accentCol;
+      c.fillText(titleLine2, 0, 30);
+      c.restore();
+
+      if (sPlay > 0) {
+        const pulse = 1 + Math.sin(t * 5) * 0.05;
+        c.save(); c.translate(W / 2, 435); c.scale(sPlay * pulse, sPlay * pulse);
+        c.fillStyle = 'rgba(239, 68, 68, 0.22)'; c.beginPath(); c.arc(0, 0, 68, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ef4444'; c.beginPath(); c.arc(0, 0, 52, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.moveTo(-12, -20); c.lineTo(24, 0); c.lineTo(-12, 20); c.closePath(); c.fill();
+        c.restore();
+      }
+
+      if (sCta > 0) {
+        c.save(); c.translate(W / 2, 545); c.scale(sCta, sCta);
+        c.shadowColor = 'rgba(245, 158, 11, 0.4)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+        c.fillStyle = '#f59e0b';
+        rr(c, -268, -31, 536, 62, 31); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.fillStyle = '#ffffff'; c.font = '900 18.5px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(ctaLabel, 0, 2);
+        c.restore();
+      }
+    }
+  
+    
+    function drawHeadline(c, line1, line2, yTop, isDarkBg, accentCol, popT, tNow) {
+      const s = popScale(tNow, popT, 0.35);
+      if (s <= 0) return;
+      c.save();
+      c.translate(W / 2, yTop);
+      c.scale(s, s);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = '900 40px "Nunito", "Segoe UI", sans-serif';
+      c.fillStyle = isDarkBg ? '#ffffff' : '#0f172a';
+      c.fillText(line1, 0, 0);
+      if (line2) {
+        c.fillStyle = isDarkBg ? '#facc15' : accentCol;
+        c.fillText(line2, 0, 50);
+      }
+      c.restore();
+    }
+
+    function drawFeaturePillsRow(c, pills, yTop, startT, tNow) {
+      // Auto wrap 2 pills per row cleanly centered
+      const pillW = 248, pillH = 52, gapX = 18, gapY = 16;
+      pills.forEach((p, idx) => {
+        const s = popScale(tNow, startT + idx * 0.55, 0.32);
+        if (s <= 0) return;
+        const row = Math.floor(idx / 2);
+        const isLastOdd = idx === pills.length - 1 && pills.length % 2 === 1;
+        const colIdx = idx % 2;
+        const px = isLastOdd ? W / 2 : (W / 2 + (colIdx === 0 ? -(pillW / 2 + gapX / 2) : (pillW / 2 + gapX / 2)));
+        const py = yTop + row * (pillH + gapY);
+
+        c.save(); c.translate(px, py); c.scale(s, s);
+        c.shadowColor = 'rgba(15, 23, 42, 0.12)'; c.shadowBlur = 12; c.shadowOffsetY = 4;
+        c.fillStyle = '#ffffff';
+        rr(c, -pillW / 2, -pillH / 2, pillW, pillH, 16); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.strokeStyle = 'rgba(203, 213, 225, 0.8)'; c.lineWidth = 1.5; c.stroke();
+
+        c.font = '20px "Segoe UI Emoji", "Apple Color Emoji", sans-serif'; c.textAlign = 'left'; c.textBaseline = 'middle';
+        c.fillText(p.icon, -pillW / 2 + 16, 1);
+        c.font = '800 18px "Nunito", sans-serif'; c.fillStyle = '#1e293b';
+        c.fillText(p.text, -pillW / 2 + 52, 1);
+        c.restore();
+      });
+    }
+
+    function drawChecklistBoxRow(c, items, yTop, startT, tNow, accentCol) {
+      const boxW = 590, boxH = 88, gap = 16;
+      items.forEach((it, i) => {
+        const s = popScale(tNow, startT + i * 0.5, 0.32);
+        if (s <= 0) return;
+        const cy = yTop + i * (boxH + gap);
+        c.save(); c.translate(W / 2, cy); c.scale(s, s);
+        c.shadowColor = 'rgba(15, 23, 42, 0.10)'; c.shadowBlur = 14; c.shadowOffsetY = 4;
+        c.fillStyle = '#ffffff'; rr(c, -boxW / 2, -boxH / 2, boxW, boxH, 18); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.strokeStyle = 'rgba(203, 213, 225, 0.75)'; c.lineWidth = 1.5; c.stroke();
+
+        c.fillStyle = it.col || accentCol;
+        rr(c, -boxW / 2 + 16, -24, 48, 48, 12); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(it.badge, -boxW / 2 + 40, 1);
+
+        c.textAlign = 'left'; c.font = '800 17px "Nunito", sans-serif'; c.fillStyle = it.col || accentCol;
+        c.fillText(it.title, -boxW / 2 + 80, -12);
+        c.font = '600 14.5px "Nunito", sans-serif'; c.fillStyle = '#475569';
+        c.fillText(it.sub, -boxW / 2 + 80, 14);
+        c.restore();
+      });
+    }
+
+    // Main Dispatcher
+    function renderKidsEpisodeFrame(c, accDir, epKey, timeSec, meta) {
+      const ep = meta.episodes[epKey];
+      window.__CUR_TIME = timeSec;
+      window.__ACTIVE_WORDS = ep.words;
+      const shots = ep.shots;
+      const shot = shots.find(s => timeSec >= s.start && timeSec < s.end) || shots[shots.length - 1];
+      const st = clamp(timeSec - shot.start, 0, shot.end - shot.start);
+      const u = clamp(st / Math.max(0.1, shot.end - shot.start), 0, 1);
+      const isDarkBg = accDir === '08-jelajah-antariksa';
+      const accentMap = {
+        '05-keliling-nusantara': '#e11d48',
+        '06-logika-angka-ceria': '#7c3aed',
+        '07-fabel-satwa-seru': '#16a34a',
+        '08-jelajah-antariksa': '#6366f1',
+        '09-lab-sains-kecil': '#0284c7'
+      };
+      const accentCol = accentMap[accDir] || '#0ea5e9';
+
+      // 1. Background
+      drawAccountBackground(c, accDir, timeSec);
+
+      // 2. Top Series Pill
+      drawTopPill(c, meta.brand, meta.seriesBadge, meta.emoji, accentCol, isDarkBg);
+
+      // 3. Episode Scene Rendering with Anti-PPT Camera Breathing & Act Entrance Slide
+      const sid = shot.id;
+      const camScale = 1.008 + 0.012 * Math.sin(timeSec * 0.85);
+      const camPanX = Math.cos(timeSec * 0.55) * 4;
+      const enterEase = easeOutCubic(clamp(st / 0.24, 0, 1));
+      const slideY = (sid > 1) ? (1 - enterEase) * 18 : 0;
+      c.save();
+      c.translate(W / 2 + camPanX, 540 + slideY);
+      c.scale(camScale, camScale);
+      c.translate(-W / 2, -540);
+      if (sid > 1 && st < 0.24) {
+        const wProg = clamp(st / 0.24, 0, 1);
+        c.fillStyle = accentCol + '1e';
+        rr(c, -40 + wProg * (W + 80) * 0.25, 118, W * (1 - wProg * 0.85), 14, 7);
+        c.fill();
+      }
+      if (accDir === '05-keliling-nusantara') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, 'SELAMAT DATANG DI', 'JEJAK NUSANTARA!', 185, false, '#0f172a', 0.1, st);
+            const ms = popScale(timeSec, 0.7, 0.45);
+            if (ms > 0) drawMascot(c, 'komo', W / 2, 540, 1.55 * ms, timeSec, 'happy');
+          } else if (sid === 2) {
+            drawHeadline(c, 'BERKELILING KE', 'TEMPAT-TEMPAT HEBAT!', 185, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'monas', label: 'JAKARTA', col: '#0284c7' },
+              { icon: 'bali', label: 'BALI', col: '#b45309' },
+              { icon: 'candi', label: 'YOGYAKARTA', col: '#475569' }
+            ], 340, shot.start + 0.35, 1.25, timeSec, accentCol);
+            drawMascot(c, 'komo', 135, 760, 0.85, timeSec, 'teach');
+          } else if (sid === 3) {
+            drawHeadline(c, 'DAN MASIH', 'BANYAK LAGI! ✨', 185, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'toba', label: 'DANAU TOBA', col: '#0284c7' },
+              { icon: 'bunaken', label: 'BUNAKEN', col: '#0369a1' },
+              { icon: 'rajaampat', label: 'RAJA AMPAT', col: '#16a34a' }
+            ], 340, shot.start + 0.35, 1.25, timeSec, accentCol);
+          } else if (sid === 4) {
+            drawHeadline(c, '11 VIDEO SERU!', null, 200, false, '#ea580c', shot.start, timeSec);
+            drawFeaturePillsRow(c, [
+              { icon: '🧭', text: '8 Ikon Pulau' },
+              { icon: '✨', text: 'Fakta Seru' },
+              { icon: '⭐', text: 'TAHUKAH KAMU' },
+              { icon: '❓', text: 'Kuis Mini' },
+              { icon: '🎁', text: '2 Video Bonus' }
+            ], 320, shot.start + 0.3, timeSec);
+            const ms = popScale(timeSec, shot.start + 0.6, 0.4);
+            if (ms > 0) drawMascot(c, 'komo', W / 2, 745, 1.35 * ms, timeSec, 'happy');
+          } else {
+            drawClosingPlayCard(c, 'JEJAK', 'NUSANTARA', '11 VIDEO SERU — TONTON SEKARANG!', accentCol, timeSec, shot.start, false);
+            drawMascot(c, 'komo', 220, 775, 1.25, timeSec, 'cheer');
+            c.save(); c.translate(505, 755); c.scale(1.65, 1.65); drawVectorIcon(c, 'monas', 0, 0, timeSec); c.restore();
+          }
+        } else if (epKey === 'eps02') {
+          // 05 EPS 02: Misteri Emas 38 Kg di Puncak Monas
+          if (sid === 1) {
+            drawHeadline(c, 'PUNCAK MONAS', 'TERBUAT DARI APA?', 185, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'komo', 210, 560, 1.35, timeSec, 'wow');
+            c.save(); c.translate(505, 520); c.scale(2.8, 2.8); drawVectorIcon(c, 'monas', 0, 0, timeSec); c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'TINGGI MONAS', '132 METER!', 185, false, '#0284c7', shot.start, timeSec);
+            // Comparison: 40-story building vs Monas 132m
+            const grow = easeOutCubic(clamp(st / 1.4, 0, 1));
+            c.save();
+            // White card frame
+            c.fillStyle = 'rgba(255,255,255,0.94)'; rr(c, 75, 295, 570, 535, 26); c.fill();
+            c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+            // 40-story building left
+            const bh = 340 * grow;
+            c.fillStyle = '#94a3b8'; rr(c, 165, 725 - bh, 120, bh, 10); c.fill();
+            c.fillStyle = '#e0f2fe';
+            for (let wy = 725 - bh + 20; wy < 705; wy += 28) {
+              for (let wx = 182; wx <= 248; wx += 32) c.fillRect(wx, wy, 20, 14);
+            }
+            c.fillStyle = '#334155'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('Gedung 40 Lt', 225, 765);
+            // Monas right glowing
+            const mh = 360 * grow;
+            c.fillStyle = '#f1f5f9'; c.strokeStyle = '#475569'; c.lineWidth = 3;
+            c.beginPath(); c.moveTo(465, 725); c.lineTo(482, 725 - mh + 34); c.lineTo(508, 725 - mh + 34); c.lineTo(525, 725); c.closePath(); c.fill(); c.stroke();
+            c.fillStyle = '#facc15'; c.beginPath(); c.ellipse(495, 725 - mh + 16, 12, 24, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#dc2626'; c.font = '900 26px "Nunito", sans-serif'; c.fillText('132 M', 495, 765);
+            c.restore();
+          } else if (sid === 3) {
+            drawHeadline(c, 'LIDAH API', 'EMAS MURNI 38 KG!', 185, false, '#d97706', shot.start, timeSec);
+            c.save(); c.translate(W / 2, 560);
+            const sp = 1 + Math.sin(timeSec * 4) * 0.05;
+            c.fillStyle = 'rgba(250, 204, 21, 0.25)'; c.beginPath(); c.arc(0, -40, 145 * sp, 0, Math.PI * 2); c.fill();
+            // Giant glowing golden flame
+            c.fillStyle = '#f59e0b'; c.beginPath(); c.moveTo(0, -195); c.bezierCurveTo(95, -90, 82, 35, 0, 55); c.bezierCurveTo(-82, 35, -95, -90, 0, -195); c.fill();
+            c.fillStyle = '#fde047'; c.beginPath(); c.moveTo(0, -155); c.bezierCurveTo(55, -75, 48, 22, 0, 38); c.bezierCurveTo(-48, 22, -55, -75, 0, -155); c.fill();
+            c.fillStyle = '#e2e8f0'; rr(c, -82, 48, 164, 34, 10); c.fill();
+            c.fillStyle = '#ffffff'; rr(c, -155, 115, 310, 62, 18); c.fill();
+            c.fillStyle = '#b45309'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('38 KG = BERAT 1 ANAK SD!', 0, 152);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'MUSEUM SEJARAH', '51 JENDELA DIORAMA', 185, false, '#0f172a', shot.start, timeSec);
+            // Animated diorama window grid counting cleanly
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 85, 310, 550, 440, 26); c.fill();
+            const cols = 6, rows = 4;
+            const visibleCount = Math.floor(easeOutCubic(clamp(st / 2.2, 0, 1)) * 24);
+            for (let i = 0; i < 24; i++) {
+              const r = Math.floor(i / cols), cc = i % cols;
+              const wx = 122 + cc * 82, wy = 345 + r * 74;
+              c.fillStyle = i < visibleCount ? (i % 2 === 0 ? '#f59e0b' : '#38bdf8') : '#e2e8f0';
+              rr(c, wx, wy, 66, 54, 10); c.fill();
+            }
+            c.fillStyle = accentCol; rr(c, 200, 660, 320, 56, 16); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('TOTAL: ' + Math.round(51 * easeOutCubic(clamp(st / 2.2, 0, 1))) + ' DIORAMA', 360, 695);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Berapa tinggi tugu Monas di Jakarta?', '132 METER!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'komo', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Berapa tinggi tugu Monas di Jakarta?', '132 METER!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'komo', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        } else {
+          // 05 EPS 03: Misteri Pulau Samosir di Tengah Danau Toba
+          if (sid === 1) {
+            drawHeadline(c, 'PULAU DI TENGAH', 'DANAU RAKSASA? 🌊', 185, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'komo', 205, 560, 1.35, timeSec, 'wow');
+            c.save(); c.translate(505, 520); c.scale(2.8, 2.8); drawVectorIcon(c, 'toba', 0, 0, timeSec); c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'DANAU VULKANIK', 'PANJANG 100 KM!', 185, false, '#0284c7', shot.start, timeSec);
+            c.save(); c.fillStyle = 'rgba(255,255,255,0.95)'; rr(c, 80, 305, 560, 490, 26); c.fill();
+            c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#0ea5e9'; c.beginPath(); c.ellipse(360, 495, 225, 118, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#22c55e'; c.beginPath(); c.ellipse(360, 495, 108, 48, -0.15, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('SAMOSIR', 360, 501);
+            c.strokeStyle = '#dc2626'; c.lineWidth = 4;
+            c.beginPath(); c.moveTo(135, 650); c.lineTo(585, 650); c.stroke();
+            c.fillStyle = '#dc2626'; c.font = '900 22px "Nunito", sans-serif';
+            c.fillText('◄━━ PANJANG: 100 KILOMETER! ━━►', 360, 692);
+            c.fillStyle = '#0284c7'; rr(c, 155, 720, 410, 46, 14); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '800 17px "Nunito", sans-serif';
+            c.fillText('DANAU VULKANIK TERBESAR DI DUNIA', 360, 749);
+            c.restore();
+          } else if (sid === 3) {
+            drawHeadline(c, 'KALDERA PURBA', '74 RIBU TAHUN LALU!', 185, false, '#dc2626', shot.start, timeSec);
+            c.save(); c.fillStyle = 'rgba(255,255,255,0.95)'; rr(c, 80, 305, 560, 490, 26); c.fill();
+            // Step 1: Super Volcano left
+            c.fillStyle = '#78350f'; c.beginPath(); c.moveTo(115, 620); c.lineTo(185, 445); c.lineTo(245, 445); c.lineTo(315, 620); c.closePath(); c.fill();
+            for (let p = 0; p < 10; p++) {
+              const prog = (timeSec * 1.3 + p * 0.14) % 1;
+              c.fillStyle = p % 2 === 0 ? '#ef4444' : '#f59e0b';
+              c.beginPath(); c.arc(215 + Math.sin(p * 2.5) * 45 * prog, 435 - prog * 90, 12 * (1 - prog * 0.4), 0, Math.PI * 2); c.fill();
+            }
+            c.fillStyle = '#dc2626'; c.font = '900 18px "Nunito", sans-serif'; c.textAlign = 'center'; c.fillText('1. LETUSAN SUPER', 215, 665);
+            // Arrow center
+            c.fillStyle = '#0284c7'; c.font = '900 36px "Nunito", sans-serif'; c.fillText('➔', 360, 535);
+            // Step 2: Caldera Lake right
+            c.fillStyle = '#15803d'; rr(c, 405, 455, 195, 165, 22); c.fill();
+            c.fillStyle = '#38bdf8'; c.beginPath(); c.ellipse(502, 535, 76, 46, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#22c55e'; c.beginPath(); c.ellipse(502, 535, 32, 18, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#0284c7'; c.font = '900 18px "Nunito", sans-serif'; c.fillText('2. TERISI AIR HUJAN', 502, 665);
+            c.fillStyle = '#475569'; c.font = '800 18px "Nunito", sans-serif'; c.fillText('TERJADI 74.000 TAHUN SILAM', 360, 745);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'PULAU SAMOSIR', 'SELUAS SINGAPURA!', 185, false, '#16a34a', shot.start, timeSec);
+            c.save(); c.fillStyle = 'rgba(255,255,255,0.95)'; rr(c, 80, 305, 560, 490, 26); c.fill();
+            c.fillStyle = '#dcfce7'; rr(c, 110, 340, 235, 290, 20); c.fill();
+            c.fillStyle = '#16a34a'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center'; c.fillText('PULAU SAMOSIR', 228, 390);
+            c.font = '900 38px "Nunito", sans-serif'; c.fillText('~640 km²', 228, 455);
+            // Cute Batak Rumah Bolon curved horn roof silhouette
+            c.fillStyle = '#92400e'; c.beginPath(); c.moveTo(160, 545); c.quadraticCurveTo(228, 575, 296, 545); c.lineTo(278, 590); c.lineTo(178, 590); c.closePath(); c.fill();
+            c.fillStyle = '#fef3c7'; rr(c, 184, 588, 88, 28, 6); c.fill();
+
+            c.fillStyle = '#e0f2fe'; rr(c, 375, 340, 235, 290, 20); c.fill();
+            c.fillStyle = '#0284c7'; c.font = '900 22px "Nunito", sans-serif'; c.fillText('SINGAPURA', 492, 390);
+            c.font = '900 38px "Nunito", sans-serif'; c.fillText('~730 km²', 492, 455);
+            c.font = '44px "Segoe UI Emoji", sans-serif'; c.fillText('🏙️', 492, 565);
+
+            c.fillStyle = '#ea580c'; rr(c, 150, 675, 420, 62, 18); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 20px "Nunito", sans-serif';
+            c.fillText('HAMPIR SAMA BESARNYA! ✨', 360, 712);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Apa nama pulau cantik di tengah Danau Toba?', 'PULAU SAMOSIR!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'komo', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Apa nama pulau cantik di tengah Danau Toba?', 'PULAU SAMOSIR!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'komo', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        }
+      } else if (accDir === '06-logika-angka-ceria') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, 'DUNIA ANGKA CERIA ✨', 'SERI ANAK 5–10 TAHUN', 185, false, accentCol, shot.start, timeSec);
+            // Bouncing smiling numbers 1, 2, 3
+            [1, 2, 3].forEach((n, i) => {
+              const ns = popScale(timeSec, 0.8 + i * 0.45, 0.34);
+              if (ns <= 0) return;
+              c.save(); c.translate(190 + i * 170, 385); c.scale(ns, ns);
+              c.fillStyle = ['#ef4444', '#0ea5e9', '#f59e0b'][i];
+              c.font = '900 92px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText(String(n), 0, 0);
+              drawTinySmile(c, -6);
+              c.restore();
+            });
+            drawMascot(c, 'bubu', W / 2, 650, 1.45, timeSec, 'happy');
+          } else if (sid === 2) {
+            drawHeadline(c, 'PARADE ANGKA', '& BENTUK! ✨', 185, false, accentCol, shot.start, timeSec);
+            // Numbers 1..5 pill strip
+            const nums = ['1', '2', '3', '4', '5'];
+            nums.forEach((n, i) => {
+              const s = popScale(timeSec, shot.start + i * 0.32, 0.28);
+              if (s <= 0) return;
+              c.save(); c.translate(120 + i * 120, 325); c.scale(s, s);
+              c.fillStyle = ['#ef4444', '#0ea5e9', '#f59e0b', '#10b981', '#ec4899'][i];
+              c.font = '900 58px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText(n, 0, 0);
+              c.restore();
+            });
+            drawShowcaseRow(c, [
+              { icon: 'lingkaran', label: 'LINGKARAN', col: '#0284c7' },
+              { icon: 'segitiga', label: 'SEGITIGA', col: '#dc2626' },
+              { icon: 'jam', label: 'WAKTU', col: '#6d28d9' }
+            ], 425, shot.start + 1.8, 0.8, timeSec, accentCol);
+            const bs = popScale(timeSec, shot.start + 4.4, 0.36);
+            if (bs > 0) {
+              c.save(); c.translate(W / 2, 745); c.scale(bs, bs);
+              c.fillStyle = accentCol; rr(c, -155, -30, 310, 60, 30); c.fill();
+              c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText('11 VIDEO SERU 🎬', 0, 2);
+              c.restore();
+            }
+          } else if (sid === 3) {
+            drawHeadline(c, 'KEUNGGULAN', 'SERI INI ✨', 185, false, accentCol, shot.start, timeSec);
+            drawChecklistBoxRow(c, [
+              { badge: '123', title: 'ANIMASI MENGHITUNG JELAS', sub: 'Benda muncul satu per satu sambil dihitung.', col: '#0ea5e9' },
+              { badge: '⭐', title: 'FAKTA SERU TIAP EPISODE', sub: 'Angka dan bentuk mudah diingat anak.', col: '#f59e0b' },
+              { badge: '?', title: 'KUIS MINI INTERAKTIF', sub: 'Pertanyaan ringan melatih logika seru.', col: '#7c3aed' }
+            ], 350, shot.start + 0.3, timeSec, accentCol);
+            // Animated Equation card ⭐⭐ + ⭐⭐⭐ = 5
+            const eqS = popScale(timeSec, shot.start + 2.0, 0.34);
+            if (eqS > 0) {
+              c.save(); c.translate(W / 2, 715); c.scale(eqS, eqS);
+              c.fillStyle = '#ffffff'; rr(c, -250, -56, 500, 112, 22); c.fill();
+              c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+              c.font = '800 32px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillStyle = '#0f172a';
+              c.fillText('⭐⭐  +  ⭐⭐⭐  =', -48, 0);
+              c.fillStyle = '#10b981'; c.beginPath(); c.arc(145, 0, 34, 0, Math.PI * 2); c.fill();
+              c.fillStyle = '#ffffff'; c.fillText('5', 145, 2);
+              c.restore();
+            }
+          } else {
+            drawClosingPlayCard(c, 'DUNIA ANGKA', 'CERIA ✨', '11 VIDEO SERU — TONTON SEKARANG!', accentCol, timeSec, shot.start, false);
+            drawMascot(c, 'bubu', 225, 765, 1.25, timeSec, 'cheer');
+            c.save(); c.translate(495, 745);
+            c.fillStyle = '#fde047'; c.beginPath(); c.arc(0, 0, 56, 0, Math.PI * 2); c.fill();
+            drawTinySmile(c, 0);
+            c.restore();
+          }
+        } else if (epKey === 'eps02') {
+          // 06 EPS 02: Membaca Jam & Sudut Bentuk
+          if (sid === 1) {
+            drawHeadline(c, 'CARA MEMBACA', 'JAM DINDING BULAT', 185, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'bubu', 200, 570, 1.35, timeSec, 'wow');
+            c.save(); c.translate(500, 540); c.scale(3.1, 3.1); drawVectorIcon(c, 'jam', 0, 0, timeSec); c.restore();
+          } else if (sid === 2 || sid === 3) {
+            drawHeadline(c, sid === 2 ? 'DUA JARUM AJAIB' : 'PUKUL 03:00 VS 03:30', sid === 2 ? 'JAM & MENIT' : 'KELIPATAN 5 MENIT', 185, false, accentCol, shot.start, timeSec);
+            // Big interactive analog clock
+            const minAngle = sid === 2 ? (timeSec * 1.4) : (u < 0.5 ? -Math.PI / 2 : Math.PI / 2);
+            const hourAngle = sid === 2 ? 0.5 : (u < 0.5 ? 0 : 0.26);
+            c.save(); c.translate(W / 2, 545);
+            c.shadowColor = 'rgba(109,40,217,0.18)'; c.shadowBlur = 24;
+            c.fillStyle = accentCol; c.beginPath(); c.arc(0, 0, 175, 0, Math.PI * 2); c.fill();
+            c.shadowBlur = 0;
+            c.fillStyle = '#ffffff'; c.beginPath(); c.arc(0, 0, 152, 0, Math.PI * 2); c.fill();
+            for (let n = 1; n <= 12; n++) {
+              const a = (n - 3) * (Math.PI / 6);
+              c.fillStyle = '#1e293b'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText(String(n), Math.cos(a) * 122, Math.sin(a) * 122);
+            }
+            // Minute hand (Blue Long)
+            c.strokeStyle = '#0284c7'; c.lineWidth = 8; c.lineCap = 'round';
+            c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(minAngle) * 104, Math.sin(minAngle) * 104); c.stroke();
+            // Hour hand (Red Short)
+            c.strokeStyle = '#ef4444'; c.lineWidth = 11;
+            c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(hourAngle) * 72, Math.sin(hourAngle) * 72); c.stroke();
+            c.fillStyle = '#0f172a'; c.beginPath(); c.arc(0, 0, 10, 0, Math.PI * 2); c.fill();
+            c.restore();
+            // Legend pill under clock
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 95, 760, 530, 58, 18); c.fill();
+            c.font = '800 19px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillStyle = '#ef4444'; c.fillText('● Jarum Pendek = Jam', 235, 795);
+            c.fillStyle = '#0284c7'; c.fillText('● Panjang = Menit', 490, 795);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'KENALI SUDUT', 'BANGUN DATAR!', 185, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'lingkaran', label: '0 SUDUT', col: '#0284c7' },
+              { icon: 'persegi', label: '4 SUDUT', col: '#16a34a' },
+              { icon: 'segitiga', label: '3 SUDUT', col: '#dc2626' }
+            ], 360, shot.start + 0.2, 0.9, timeSec, accentCol);
+            drawMascot(c, 'bubu', W / 2, 750, 1.15, timeSec, 'teach');
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Jarum pendek di 9, panjang di 12: Jam berapa?', 'TEPAT PUKUL 09:00!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'bubu', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Jarum pendek di 9, panjang di 12: Jam berapa?', 'TEPAT PUKUL 09:00!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'bubu', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        } else {
+          // 06 EPS 03: Rahasia Membagi Pizza: Pecahan 1/2 & 1/4
+          if (sid === 1) {
+            drawHeadline(c, 'BAGI 1 PIZZA UTUH', 'KE 4 TEMAN ADIL? 🍕', 185, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'bubu', 195, 570, 1.32, timeSec, 'wow');
+            c.save(); c.translate(505, 535);
+            c.fillStyle = '#d97706'; c.beginPath(); c.arc(0, 0, 118, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#fde047'; c.beginPath(); c.arc(0, 0, 98, 0, Math.PI * 2); c.fill();
+            [[-42, -32], [35, -45], [-25, 38], [46, 26], [4, -4]].forEach(([px, py]) => {
+              c.fillStyle = '#ef4444'; c.beginPath(); c.arc(px, py, 16, 0, Math.PI * 2); c.fill();
+            });
+            c.fillStyle = '#ffffff'; rr(c, -82, 132, 164, 46, 14); c.fill();
+            c.fillStyle = accentCol; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center'; c.fillText('1 LOYANG UTUH', 0, 161);
+            c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'POTONG JADI 2:', 'SETENGAH (½)!', 185, false, '#ea580c', shot.start, timeSec);
+            const sep = 14 + easeOutCubic(clamp(st / 1.2, 0, 1)) * 28;
+            c.save();
+            // Left half pizza & Right half pizza
+            [-1, 1].forEach(dir => {
+              c.save(); c.translate(W / 2 + dir * sep, 515);
+              c.beginPath();
+              if (dir < 0) c.arc(0, 0, 140, Math.PI / 2, Math.PI * 1.5);
+              else c.arc(0, 0, 140, -Math.PI / 2, Math.PI / 2);
+              c.closePath(); c.fillStyle = '#d97706'; c.fill();
+              c.beginPath();
+              if (dir < 0) c.arc(0, 0, 118, Math.PI / 2, Math.PI * 1.5);
+              else c.arc(0, 0, 118, -Math.PI / 2, Math.PI / 2);
+              c.closePath(); c.fillStyle = '#fde047'; c.fill();
+              c.fillStyle = '#ffffff'; rr(c, dir * 56 - 42, -26, 84, 52, 14); c.fill();
+              c.fillStyle = '#ea580c'; c.font = '900 32px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText('½', dir * 56, 2);
+              c.restore();
+            });
+            c.fillStyle = '#ffffff'; rr(c, 120, 710, 480, 62, 18); c.fill();
+            c.fillStyle = accentCol; c.font = '900 21px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('1 DARI 2 POTONG SAMA BESAR!', W / 2, 748);
+            c.restore();
+          } else if (sid === 3) {
+            drawHeadline(c, 'KENALI BAGIAN', 'ANGKA PECAHAN!', 185, false, accentCol, shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 80, 315, 560, 450, 26); c.fill();
+            c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+            // Big fraction 1 / 2
+            c.fillStyle = '#0284c7'; c.beginPath(); c.arc(205, 455, 58, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 58px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+            c.fillText('1', 205, 458);
+            c.fillStyle = '#0f172a'; rr(c, 130, 535, 150, 10, 5); c.fill();
+            c.fillStyle = '#7c3aed'; c.beginPath(); c.arc(205, 625, 58, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ffffff'; c.fillText('2', 205, 628);
+
+            c.textAlign = 'left';
+            c.fillStyle = '#0284c7'; rr(c, 305, 415, 295, 82, 18); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.fillText('PEMBILANG', 330, 444);
+            c.font = '700 15px "Nunito", sans-serif'; c.fillText('Bagian yang diambil', 330, 472);
+
+            c.fillStyle = '#7c3aed'; rr(c, 305, 585, 295, 82, 18); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.fillText('PENYEBUT', 330, 614);
+            c.font = '700 15px "Nunito", sans-serif'; c.fillText('Total semua potongan', 330, 642);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'POTONG 4 SAMA:', 'SEPEREMPAT (¼)!', 185, false, '#10b981', shot.start, timeSec);
+            const sep = 14 + easeOutCubic(clamp(st / 1.1, 0, 1)) * 22;
+            const quads = [
+              { dx: -1, dy: -1, a0: Math.PI, a1: Math.PI * 1.5, col: '#f59e0b' },
+              { dx: 1, dy: -1, a0: Math.PI * 1.5, a1: Math.PI * 2, col: '#ec4899' },
+              { dx: 1, dy: 1, a0: 0, a1: Math.PI * 0.5, col: '#0ea5e9' },
+              { dx: -1, dy: 1, a0: Math.PI * 0.5, a1: Math.PI, col: '#10b981' }
+            ];
+            quads.forEach(q => {
+              c.save(); c.translate(W / 2 + q.dx * sep, 490 + q.dy * sep);
+              c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, 128, q.a0, q.a1); c.closePath();
+              c.fillStyle = q.col; c.fill();
+              c.fillStyle = '#ffffff'; c.font = '900 28px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText('¼', q.dx * 58, q.dy * 54);
+              c.restore();
+            });
+            drawMascot(c, 'bubu', W / 2, 775, 1.02, timeSec, 'cheer');
+          } else if (sid === 5) {
+            drawQuizBox(c, '1 roti dibagi 4 sama besar, 1 bagian disebut berapa?', 'SEPEREMPAT (¼)!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'bubu', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, '1 roti dibagi 4 sama besar, 1 bagian disebut berapa?', 'SEPEREMPAT (¼)!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'bubu', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        }
+      } else if (accDir === '07-fabel-satwa-seru') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, 'SELAMAT DATANG DI', 'ENSIKLOPEDIA SATWA! 🐾', 185, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'tiko', W / 2, 540, 1.55, timeSec, 'happy');
+          } else if (sid === 2) {
+            drawHeadline(c, 'BERKENALAN DENGAN', 'SATWA HEBAT! 👋', 185, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'singa', label: 'SINGA', col: '#b45309' },
+              { icon: 'gajah', label: 'GAJAH', col: '#475569' },
+              { icon: 'lumba', label: 'LUMBA-LUMBA', col: '#0284c7' }
+            ], 340, shot.start + 0.3, 1.2, timeSec, accentCol);
+            drawMascot(c, 'tiko', 135, 760, 0.85, timeSec, 'teach');
+          } else if (sid === 3) {
+            drawHeadline(c, 'DAN MASIH', 'BANYAK LAGI! ✨', 185, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'hantu', label: 'BURUNG HANTU', col: '#92400e' },
+              { icon: 'pinguin', label: 'PINGUIN', col: '#1e293b' },
+              { icon: 'jerapah', label: 'JERAPAH', col: '#ca8a04' }
+            ], 340, shot.start + 0.3, 1.2, timeSec, accentCol);
+          } else if (sid === 4) {
+            drawHeadline(c, '11 VIDEO SERU!', null, 200, false, '#ea580c', shot.start, timeSec);
+            drawFeaturePillsRow(c, [
+              { icon: '🦁', text: '8 Hewan Hebat' },
+              { icon: '✨', text: 'Fakta Seru' },
+              { icon: '⭐', text: 'TAHUKAH KAMU' },
+              { icon: '❓', text: 'Kuis Mini' },
+              { icon: '🎁', text: '2 Video Bonus' }
+            ], 320, shot.start + 0.3, timeSec);
+            drawMascot(c, 'tiko', W / 2, 745, 1.35, timeSec, 'happy');
+          } else {
+            drawClosingPlayCard(c, 'ENSIKLOPEDIA', 'SATWA 🐾', '11 VIDEO SERU — TONTON SEKARANG!', accentCol, timeSec, shot.start, false);
+            drawMascot(c, 'tiko', 220, 775, 1.25, timeSec, 'cheer');
+            c.save(); c.translate(505, 760); c.scale(2.1, 2.1); drawVectorIcon(c, 'singa', 0, 0, timeSec); c.restore();
+          }
+        } else if (epKey === 'eps02') {
+          // 07 EPS 02: Rahasia 7 Tulang Leher Jerapah
+          if (sid === 1) {
+            drawHeadline(c, 'ADA BERAPA TULANG', 'LEHER JERAPAH?', 185, false, '#ca8a04', shot.start, timeSec);
+            drawMascot(c, 'tiko', 195, 570, 1.35, timeSec, 'wow');
+            c.save(); c.translate(500, 540); c.scale(3.0, 3.0); drawVectorIcon(c, 'jerapah', 0, 0, timeSec); c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'TINGGI 5,5 METER', 'SETARA BUS TINGKAT!', 185, false, accentCol, shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 85, 305, 550, 495, 26); c.fill();
+            // Double-decker red bus vs Tall Giraffe
+            c.fillStyle = '#ef4444'; rr(c, 130, 465, 210, 260, 20); c.fill();
+            c.fillStyle = '#bae6fd';
+            for (let b = 0; b < 3; b++) { rr(c, 148 + b * 62, 495, 48, 52, 8); c.fill(); rr(c, 148 + b * 62, 585, 48, 52, 8); c.fill(); }
+            c.fillStyle = '#1e293b'; c.beginPath(); c.arc(178, 730, 26, 0, Math.PI * 2); c.arc(292, 730, 26, 0, Math.PI * 2); c.fill();
+            // Tall Giraffe
+            c.fillStyle = '#facc15'; rr(c, 455, 355, 44, 240, 14); c.fill(); rr(c, 445, 560, 110, 95, 24); c.fill();
+            c.fillRect(455, 650, 18, 95); c.fillRect(525, 650, 18, 95);
+            c.beginPath(); c.arc(482, 345, 32, 0, Math.PI * 2); c.fill(); drawTinySmile(c, 345);
+            c.fillStyle = '#16a34a'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('5,5 METER!', 500, 775);
+            c.restore();
+          } else if (sid === 3) {
+            drawHeadline(c, 'FAKTA AJAIB:', 'SAMA-SAMA 7 RUAS!', 185, false, '#0284c7', shot.start, timeSec);
+            c.save(); c.fillStyle = '#0f172a'; rr(c, 85, 305, 550, 495, 26); c.fill();
+            c.fillStyle = '#facc15'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('MANUSIA (7 RUAS)', 225, 350);
+            c.fillText('JERAPAH (7 RUAS x 25 CM)', 480, 350);
+            // X-ray neck bones comparison
+            for (let v = 0; v < 7; v++) {
+              c.fillStyle = '#38bdf8'; rr(c, 200, 430 + v * 28, 50, 18, 6); c.fill();
+              c.fillStyle = '#4ade80'; rr(c, 440, 390 + v * 48, 82, 34, 8); c.fill();
+            }
+            c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif';
+            c.fillText('7 TULANG LEHER!', 360, 765);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'LIDAH UNGU 45 CM', 'TAHAN DURI & MATAHARI!', 185, false, '#7e22ce', shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 95, 325, 530, 440, 26); c.fill();
+            c.fillStyle = '#facc15'; c.beginPath(); c.arc(240, 540, 88, 0, Math.PI * 2); c.fill();
+            // Long purple tongue reaching acacia leaf
+            c.strokeStyle = '#7e22ce'; c.lineWidth = 24; c.lineCap = 'round';
+            c.beginPath(); c.moveTo(295, 565); c.quadraticCurveTo(385, 545, 470, 495); c.stroke();
+            c.fillStyle = '#16a34a'; c.beginPath(); c.ellipse(500, 480, 56, 30, 0.3, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#7e22ce'; c.font = '900 24px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('PANJANG LIDAH: 45 CM!', 360, 710);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Berapa jumlah ruas tulang leher jerapah?', 'BENAR, 7 RUAS!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'tiko', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Berapa jumlah ruas tulang leher jerapah?', 'BENAR, 7 RUAS!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'tiko', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        } else {
+          // 07 EPS 03: Cara Lumba-Lumba Melihat Memakai Suara (Ekolokasi)
+          if (sid === 1) {
+            drawHeadline(c, 'MELIHAT PAKAI SUARA', 'DI LAUT GELAP? 🐬', 185, false, '#0284c7', shot.start, timeSec);
+            drawMascot(c, 'tiko', 195, 570, 1.35, timeSec, 'wow');
+            c.save(); c.translate(505, 535); c.scale(2.8, 2.8); drawVectorIcon(c, 'lumba', 0, 0, timeSec); c.restore();
+          } else if (sid === 2 || sid === 3) {
+            drawHeadline(c, sid === 2 ? 'SONAR ALAMI:' : 'GEMA MEMANTUL', sid === 2 ? 'EKOLOKASI! 🔊' : 'JADI PETA 3D!', 185, false, '#0284c7', shot.start, timeSec);
+            c.save();
+            c.fillStyle = '#0f172a'; rr(c, 80, 310, 560, 455, 26); c.fill();
+            // Cute Dolphin inside dark underwater panel
+            c.save(); c.translate(215, 515); c.scale(2.1, 2.1); drawVectorIcon(c, 'lumba', 0, 0, timeSec); c.restore();
+            // Glowing melon highlight dot on forehead
+            c.fillStyle = '#fde047'; c.beginPath(); c.arc(248, 496, 11 + Math.sin(timeSec * 8) * 3, 0, Math.PI * 2); c.fill();
+            // Expanding cyan sonar pulses
+            for (let w = 0; w < 4; w++) {
+              const p = ((timeSec * 1.1 + w * 0.25) % 1);
+              c.strokeStyle = 'rgba(56, 189, 248, ' + ((1 - p) * 0.9) + ')'; c.lineWidth = 4;
+              c.beginPath(); c.arc(255, 500, 35 + p * 185, -0.45, 0.45); c.stroke();
+            }
+            if (sid === 3) {
+              // Returning golden echoes from cute fish target!
+              for (let w = 0; w < 3; w++) {
+                const p = ((timeSec * 1.1 + w * 0.33) % 1);
+                c.strokeStyle = 'rgba(250, 204, 21, ' + ((1 - p) * 0.85) + ')'; c.lineWidth = 3.5; c.setLineDash([6, 6]);
+                c.beginPath(); c.arc(495, 505, 30 + p * 165, Math.PI - 0.45, Math.PI + 0.45); c.stroke(); c.setLineDash([]);
+              }
+              // Target glowing box + fish
+              c.strokeStyle = '#4ade80'; c.lineWidth = 3; rr(c, 450, 455, 120, 100, 14); c.stroke();
+              c.fillStyle = '#fb923c'; c.beginPath(); c.ellipse(505, 505, 30, 18, 0, 0, Math.PI * 2); c.fill();
+              c.beginPath(); c.moveTo(532, 505); c.lineTo(552, 488); c.lineTo(552, 522); c.closePath(); c.fill();
+            }
+            c.fillStyle = sid === 2 ? '#0284c7' : '#16a34a'; rr(c, 155, 675, 410, 56, 16); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText(sid === 2 ? 'MELON MENGIRIM BUNYI KLIK!' : 'TERDETEKSI SEBAGAI PETA 3D ✓', 360, 710);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'TIDUR UNIK:', 'SEPARUH OTAK AKTIF!', 185, false, '#7c3aed', shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 85, 315, 550, 455, 26); c.fill();
+            c.fillStyle = '#cbd5e1'; rr(c, 125, 385, 215, 240, 80); c.fill();
+            c.fillStyle = '#475569'; c.font = '900 24px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('Zzz...', 232, 485);
+            c.font = '800 18px "Nunito", sans-serif'; c.fillText('OTAK KIRI TIDUR', 232, 545);
+
+            c.fillStyle = '#bbf7d0'; rr(c, 380, 385, 215, 240, 80); c.fill();
+            c.fillStyle = '#15803d'; c.font = '900 24px "Nunito", sans-serif'; c.fillText('ON ✓', 488, 485);
+            c.font = '800 18px "Nunito", sans-serif'; c.fillText('KANAN NAIK NAPAS', 488, 545);
+
+            c.fillStyle = '#7c3aed'; rr(c, 150, 675, 420, 56, 16); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 19px "Nunito", sans-serif';
+            c.fillText('TETAP WASPADA DI PERMUKAAN!', 360, 710);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Apa nama kemampuan melihat memakai pantulan suara?', 'EKOLOKASI!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'tiko', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Apa nama kemampuan melihat memakai pantulan suara?', 'EKOLOKASI!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'tiko', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        }
+      } else if (accDir === '08-jelajah-antariksa') {
+        const planets = [
+          { name: 'Merkurius', c1: '#e2e8f0', c2: '#64748b' },
+          { name: 'Venus', c1: '#fde047', c2: '#d97706' },
+          { name: 'Bumi', c1: '#38bdf8', c2: '#0284c7', land: true },
+          { name: 'Mars', c1: '#fb7185', c2: '#b91c1c' },
+          { name: 'Jupiter', c1: '#fed7aa', c2: '#c2410c', spot: true },
+          { name: 'Saturnus', c1: '#fef08a', c2: '#ca8a04', ring: true },
+          { name: 'Uranus', c1: '#a5f3fc', c2: '#0891b2' },
+          { name: 'Neptunus', c1: '#60a5fa', c2: '#1d4ed8' }
+        ];
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, 'Suka Luar', 'Angkasa? 🚀', 200, true, '#facc15', shot.start, timeSec);
+            drawMascot(c, 'milo', 225, 530, 1.45, timeSec, 'happy');
+            drawPlanetCircle(c, planets[2], 510, 445, 54, timeSec);
+            drawPlanetCircle(c, planets[5], 505, 620, 48, timeSec);
+          } else if (sid === 2) {
+            drawHeadline(c, '8 Planet Seru!', null, 185, true, '#facc15', shot.start, timeSec);
+            planets.forEach((p, idx) => {
+              const s = popScale(timeSec, shot.start + idx * 0.75, 0.32);
+              if (s <= 0) return;
+              const row = Math.floor(idx / 4), col = idx % 4;
+              const px = 126 + col * 156, py = 355 + row * 195;
+              c.save(); c.translate(px, py); c.scale(s, s);
+              drawPlanetCircle(c, p, 0, -10, 44, timeSec);
+              c.fillStyle = '#f8fafc'; c.font = '800 17px "Nunito", sans-serif'; c.textAlign = 'center';
+              c.fillText(p.name, 0, 56);
+              c.restore();
+            });
+            const bs = popScale(timeSec, shot.start + 7.2, 0.34);
+            if (bs > 0) {
+              c.save(); c.translate(W / 2, 745); c.scale(bs, bs);
+              c.fillStyle = '#fb7185'; rr(c, -238, -28, 476, 56, 28); c.fill();
+              c.fillStyle = '#ffffff'; c.font = '800 18.5px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText('+ BONUS: Bulan, Bintang & Komet ✨', 0, 1);
+              c.restore();
+            }
+          } else if (sid === 3) {
+            drawHeadline(c, 'Kenapa Seru?', null, 195, true, '#facc15', shot.start, timeSec);
+            drawChecklistBoxRow(c, [
+              { badge: '★', title: 'Fakta Seru', sub: 'Ilmu planet dibuat gampang & seru!', col: '#f59e0b' },
+              { badge: '😮', title: 'Tahukah Kamu', sub: 'Fakta kosmik yang bikin melongo!', col: '#38bdf8' },
+              { badge: '?', title: 'Kuis Mini', sub: 'Uji ingatan di akhir tiap episode.', col: '#f43f5e' }
+            ], 345, shot.start + 0.3, timeSec, '#6366f1');
+          } else {
+            // Kinetic Counter 0 -> 11 VIDEO SERU + Milo floating
+            const cnt = Math.round(11 * easeOutCubic(clamp(st / 1.4, 0, 1)));
+            c.save(); c.textAlign = 'center'; c.textBaseline = 'middle';
+            c.fillStyle = '#fb923c'; c.font = '900 112px "Nunito", sans-serif';
+            c.fillText(String(cnt), W / 2, 235);
+            c.fillStyle = '#ffffff'; c.font = '900 38px "Nunito", sans-serif';
+            c.fillText('VIDEO SERU!', W / 2, 330);
+            c.restore();
+            drawMascot(c, 'milo', W / 2, 540, 1.35, timeSec, 'cheer');
+            const ctaS = popScale(timeSec, shot.start + 1.5, 0.36);
+            if (ctaS > 0) {
+              c.save(); c.translate(W / 2, 745); c.scale(ctaS, ctaS);
+              c.fillStyle = '#fb7185'; rr(c, -210, -34, 420, 68, 34); c.fill();
+              c.fillStyle = '#ffffff'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText('▶ TONTON SEKARANG', 0, 2);
+              c.restore();
+            }
+          }
+        } else if (epKey === 'eps02') {
+          // 08 EPS 02: Rahasia Cincin Es Saturnus
+          if (sid === 1) {
+            drawHeadline(c, 'RAHASIA CINCIN', 'PLANET SATURNUS!', 185, true, '#facc15', shot.start, timeSec);
+            drawMascot(c, 'milo', 210, 560, 1.35, timeSec, 'wow');
+            drawPlanetCircle(c, planets[5], 500, 520, 95, timeSec);
+          } else if (sid === 2) {
+            drawHeadline(c, 'BESARNYA MUAT', '760 PLANET BUMI!', 185, true, '#38bdf8', shot.start, timeSec);
+            drawPlanetCircle(c, planets[5], W / 2, 500, 125, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; c.font = '900 26px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('1 SATURNUS  =  760 x', W / 2 - 36, 735); c.restore();
+            drawPlanetCircle(c, planets[2], W / 2 + 165, 728, 28, timeSec);
+          } else if (sid === 3) {
+            drawHeadline(c, 'TERBUAT DARI', 'MILIARAN BONGKAHAN ES!', 185, true, '#38bdf8', shot.start, timeSec);
+            drawPlanetCircle(c, planets[5], W / 2, 520, 105, timeSec);
+            // Orbiting sparkling ice crystals
+            for (let i = 0; i < 16; i++) {
+              const ang = timeSec * 1.4 + i * (Math.PI / 8);
+              const ix = W / 2 + Math.cos(ang) * 195;
+              const iy = 520 + Math.sin(ang) * 65;
+              c.fillStyle = i % 2 === 0 ? '#bae6fd' : '#e0f2fe';
+              c.fillRect(ix - 7, iy - 7, 14, 14);
+            }
+          } else if (sid === 4) {
+            drawHeadline(c, 'BISA MENGAPUNG', 'DI KOLAM RAKSASA!', 185, true, '#38bdf8', shot.start, timeSec);
+            // Cosmic pool showing Saturn floating on blue surface
+            c.save();
+            c.fillStyle = 'rgba(56, 189, 248, 0.35)'; rr(c, 85, 515, 550, 250, 26); c.fill();
+            c.strokeStyle = '#38bdf8'; c.lineWidth = 3; c.stroke();
+            drawPlanetCircle(c, planets[5], W / 2, 505 + Math.sin(timeSec * 3) * 10, 86, timeSec);
+            c.fillStyle = '#fef08a'; c.font = '900 22px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('MASSA JENIS 0,69 < AIR 1,0!', W / 2, 725);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Terbuat dari apakah cincin planet Saturnus?', 'BONGKAHAN ES & BATU!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, true, '#6366f1');
+            drawMascot(c, 'milo', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Terbuat dari apakah cincin planet Saturnus?', 'BONGKAHAN ES & BATU!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, true, '#6366f1');
+            drawMascot(c, 'milo', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        } else {
+          // 08 EPS 03: Matahari Bintang Terdekat Muat 1,3 Juta Bumi
+          const drawSunBall = (cx, cy, rad) => {
+            c.save(); c.translate(cx, cy);
+            const pulse = 1 + Math.sin(timeSec * 3.5) * 0.04;
+            c.fillStyle = 'rgba(250, 204, 21, 0.24)'; c.beginPath(); c.arc(0, 0, rad * 1.32 * pulse, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#f97316'; c.beginPath(); c.arc(0, 0, rad, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#fde047'; c.beginPath(); c.arc(0, 0, rad * 0.84, 0, Math.PI * 2); c.fill();
+            c.restore();
+          };
+          if (sid === 1) {
+            drawHeadline(c, 'MATAHARI ADALAH', 'BINTANG RAKSASA! ☀️', 185, true, '#facc15', shot.start, timeSec);
+            drawMascot(c, 'milo', 205, 555, 1.35, timeSec, 'wow');
+            drawSunBall(505, 520, 92);
+          } else if (sid === 2) {
+            drawHeadline(c, 'BESARNYA MUAT', '1,3 JUTA PLANET BUMI!', 185, true, '#fb923c', shot.start, timeSec);
+            drawSunBall(W / 2, 495, 138);
+            c.save(); c.fillStyle = '#ffffff'; c.font = '900 24px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('1 MATAHARI  =  1.300.000 x', W / 2 - 42, 745); c.restore();
+            drawPlanetCircle(c, planets[2], W / 2 + 185, 738, 28, timeSec);
+          } else if (sid === 3) {
+            drawHeadline(c, 'PANAS EKSTREM:', 'INTI 15 JUTA °C!', 185, true, '#facc15', shot.start, timeSec);
+            c.save(); c.translate(W / 2, 495);
+            c.fillStyle = '#ea580c'; c.beginPath(); c.arc(0, 0, 155, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#facc15'; c.beginPath(); c.arc(0, 0, 102, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#fef9c3'; c.beginPath(); c.arc(0, 0, 52, 0, Math.PI * 2); c.fill();
+            c.restore();
+            c.save();
+            c.fillStyle = '#ea580c'; rr(c, 130, 685, 460, 48, 16); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center'; c.fillText('PERMUKAAN: 5.500°C', W / 2, 716);
+            c.fillStyle = '#fde047'; rr(c, 130, 745, 460, 48, 16); c.fill();
+            c.fillStyle = '#78350f'; c.fillText('INTI PUSAT: 15.000.000°C 🔥', W / 2, 776);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'JARAK 150 JUTA KM:', '8 MENIT 20 DETIK!', 185, true, '#38bdf8', shot.start, timeSec);
+            drawSunBall(155, 505, 68);
+            drawPlanetCircle(c, planets[2], 565, 505, 42, timeSec);
+            c.save();
+            c.strokeStyle = 'rgba(250, 204, 21, 0.4)'; c.lineWidth = 4; c.setLineDash([10, 10]);
+            c.beginPath(); c.moveTo(235, 505); c.lineTo(505, 505); c.stroke(); c.setLineDash([]);
+            for (let f = 0; f < 3; f++) {
+              const px = 235 + (((timeSec * 0.9 + f * 0.33) % 1) * 265);
+              c.fillStyle = '#fde047'; c.beginPath(); c.arc(px, 505, 11, 0, Math.PI * 2); c.fill();
+            }
+            c.fillStyle = '#0284c7'; rr(c, 135, 665, 450, 60, 18); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 21px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('⚡ SAMPAI BUMI HANYA 8M 20D!', W / 2, 702);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Berapa lama cahaya Matahari sampai ke Bumi?', '8 MENIT 20 DETIK!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, true, '#6366f1');
+            drawMascot(c, 'milo', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Berapa lama cahaya Matahari sampai ke Bumi?', '8 MENIT 20 DETIK!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, true, '#6366f1');
+            drawMascot(c, 'milo', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        }
+      } else if (accDir === '09-lab-sains-kecil') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, 'SELAMAT DATANG DI', 'LAB SAINS KECIL! 🔬', 295, false, accentCol, shot.start, timeSec);
+            drawMascot(c, 'lumi', W / 2, 595, 1.5, timeSec, 'happy');
+          } else if (sid === 2) {
+            drawHeadline(c, 'PERCOBAAN SERU', 'YANG AMAN! 🧪', 295, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'gunung', label: 'GUNUNG MELETUS', col: '#b45309' },
+              { icon: 'balon', label: 'BALON MENGEMBANG', col: '#e11d48' },
+              { icon: 'pelangi', label: 'SUSU PELANGI', col: '#0284c7' }
+            ], 405, shot.start + 0.3, 1.2, timeSec, accentCol);
+          } else if (sid === 3) {
+            drawHeadline(c, 'DAN MASIH', 'BANYAK LAGI! ✨', 295, false, accentCol, shot.start, timeSec);
+            drawShowcaseRow(c, [
+              { icon: 'telur', label: 'TELUR MENGAPUNG', col: '#0284c7' },
+              { icon: 'roketbalon', label: 'ROKET BALON', col: '#d97706' },
+              { icon: 'bunga', label: 'BUNGA WARNA', col: '#ec4899' }
+            ], 405, shot.start + 0.3, 1.2, timeSec, accentCol);
+          } else if (sid === 4) {
+            drawHeadline(c, '11 VIDEO SERU!', null, 295, false, '#ea580c', shot.start, timeSec);
+            drawFeaturePillsRow(c, [
+              { icon: '🧪', text: '8 Percobaan Seru' },
+              { icon: '📋', text: 'Langkah Jelas' },
+              { icon: '⭐', text: 'Fakta Seru' },
+              { icon: '❓', text: 'Kuis Mini' },
+              { icon: '🛡️', text: 'Dampingi Ortu' }
+            ], 370, shot.start + 0.3, timeSec);
+            drawMascot(c, 'lumi', W / 2, 760, 1.25, timeSec, 'happy');
+          } else {
+            drawClosingPlayCard(c, 'LAB SAINS', 'KECIL! 🔬', '11 VIDEO SERU — TONTON SEKARANG!', accentCol, timeSec, shot.start + 0.1, false);
+            drawMascot(c, 'lumi', 220, 775, 1.25, timeSec, 'cheer');
+            c.save(); c.translate(505, 755); c.scale(2.0, 2.0); drawVectorIcon(c, 'gunung', 0, 0, timeSec); c.restore();
+          }
+        } else if (epKey === 'eps02') {
+          // 09 EPS 02: Gunung Meletus Soda & Cuka
+          if (sid === 1) {
+            drawHeadline(c, 'GUNUNG MELETUS', 'AMAN TANPA API! 🌋', 295, false, '#dc2626', shot.start, timeSec);
+            drawMascot(c, 'lumi', 200, 610, 1.35, timeSec, 'wow');
+            c.save(); c.translate(500, 580); c.scale(2.6, 2.6); drawVectorIcon(c, 'gunung', 0, 0, timeSec); c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'SIAPKAN 3 BAHAN', 'AMAN DI DAPUR!', 295, false, accentCol, shot.start, timeSec);
+            drawChecklistBoxRow(c, [
+              { badge: '1', title: '2 SENDOK SODA KUE', sub: 'Bubuk basa putih yang mudah ditemukan.', col: '#0284c7' },
+              { badge: '2', title: 'PEWARNA MERAH', sub: 'Membuat busa tampak seperti lava seru.', col: '#ef4444' },
+              { badge: '3', title: '½ GELAS CUKA DAPUR', sub: 'Cairan asam pemicu reaksi meluap!', col: '#f59e0b' }
+            ], 440, shot.start + 0.25, timeSec, accentCol);
+          } else if (sid === 3) {
+            drawHeadline(c, 'TUANG CUKA →', 'LAVA MELUAP DERAS!', 295, false, '#dc2626', shot.start, timeSec);
+            c.save(); c.translate(W / 2, 620);
+            c.fillStyle = '#92400e'; c.beginPath(); c.moveTo(-145, 130); c.lineTo(-48, -65); c.lineTo(48, -65); c.lineTo(145, 130); c.closePath(); c.fill();
+            // Animated foam bubbles bursting upward!
+            for (let b = 0; b < 18; b++) {
+              const prog = ((timeSec * 1.4 + b * 0.13) % 1);
+              const bx = Math.sin(b * 3.1) * (15 + prog * 90);
+              const by = -75 - prog * 150 + prog * prog * 125;
+              const br = 10 + (1 - prog) * 14;
+              c.fillStyle = b % 3 === 0 ? '#fca5a5' : '#ef4444';
+              c.beginPath(); c.arc(bx, by, br, 0, Math.PI * 2); c.fill();
+            }
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'RAHASIA SAINS:', 'REAKSI GAS CO2!', 295, false, '#059669', shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 75, 420, 570, 320, 26); c.fill();
+            c.strokeStyle = '#059669'; c.lineWidth = 3; c.stroke();
+            c.font = '900 23px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillStyle = '#0284c7'; c.fillText('SODA KUE (Basa)', 215, 515);
+            c.fillStyle = '#0f172a'; c.fillText('+', 365, 515);
+            c.fillStyle = '#f59e0b'; c.fillText('CUKA (Asam)', 500, 515);
+            c.fillStyle = '#059669'; rr(c, 150, 580, 420, 88, 22); c.fill();
+            c.fillStyle = '#ffffff'; c.fillText('GAS KARBON DIOKSIDA!', 378, 632);
+            // Vector fizzy bubbles on left inside green pill
+            c.fillStyle = '#bae6fd';
+            [[182, 628, 10], [198, 610, 7], [202, 642, 6]].forEach(([bx, by, br]) => {
+              c.beginPath(); c.arc(bx, by + Math.sin(timeSec * 5 + bx) * 3, br, 0, Math.PI * 2); c.fill();
+            });
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Gas apa yang mendorong busa keluar?', 'KARBON DIOKSIDA (CO2)!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'lumi', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Gas apa yang mendorong busa keluar?', 'KARBON DIOKSIDA (CO2)!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'lumi', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        } else {
+          // 09 EPS 03: Sulap Telur Mengapung Pakai Air Garam
+          if (sid === 1) {
+            drawHeadline(c, 'SULAP SAINS:', 'TELUR MENGAPUNG? 🥚', 295, false, '#0284c7', shot.start, timeSec);
+            drawMascot(c, 'lumi', 200, 610, 1.35, timeSec, 'wow');
+            c.save(); c.translate(500, 580); c.scale(2.6, 2.6); drawVectorIcon(c, 'telur', 0, 0, timeSec); c.restore();
+          } else if (sid === 2) {
+            drawHeadline(c, 'SIAPKAN 3 BAHAN', 'DI DAPUR RUMAH!', 295, false, accentCol, shot.start, timeSec);
+            drawChecklistBoxRow(c, [
+              { badge: '1', title: '2 GELAS AIR BENING', sub: 'Gelas tinggi agar posisi telur mudah diamati.', col: '#0284c7' },
+              { badge: '2', title: '2 BUTIR TELUR MENTAH', sub: 'Gunakan telur segar ukuran seimbang.', col: '#f59e0b' },
+              { badge: '3', title: '4 SENDOK GARAM DAPUR', sub: 'Membuat air tawar menjadi jauh lebih padat!', col: '#059669' }
+            ], 440, shot.start + 0.25, timeSec, accentCol);
+          } else if (sid === 3) {
+            drawHeadline(c, 'AIR TAWAR VS', 'LARUTAN GARAM!', 295, false, '#0284c7', shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 75, 410, 570, 390, 26); c.fill();
+            c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+            // Left Beaker: Freshwater -> Egg sunk
+            c.fillStyle = '#bae6fd'; rr(c, 130, 480, 175, 220, 14); c.fill();
+            c.strokeStyle = '#0284c7'; c.lineWidth = 4; rr(c, 130, 455, 175, 245, 14); c.stroke();
+            c.fillStyle = '#fde68a'; c.beginPath(); c.ellipse(217, 668, 30, 22, 0.2, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ef4444'; rr(c, 115, 725, 205, 44, 12); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 15px "Nunito", sans-serif'; c.textAlign = 'center'; c.fillText('AIR TAWAR: TENGGELAM ↓', 217, 753);
+            // Right Beaker: Saltwater -> Egg floating high!
+            c.fillStyle = '#e0f2fe'; rr(c, 415, 480, 175, 220, 14); c.fill();
+            for (let g = 0; g < 16; g++) {
+              c.fillStyle = '#ffffff'; c.beginPath(); c.arc(432 + (g % 5) * 35, 515 + Math.floor(g / 5) * 48, 4, 0, Math.PI * 2); c.fill();
+            }
+            c.strokeStyle = '#059669'; c.lineWidth = 4; rr(c, 415, 455, 175, 245, 14); c.stroke();
+            c.fillStyle = '#fde68a'; c.beginPath(); c.ellipse(502, 518 + Math.sin(timeSec * 3.5) * 8, 30, 22, -0.1, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#059669'; rr(c, 400, 725, 205, 44, 12); c.fill();
+            c.fillStyle = '#ffffff'; c.fillText('GARAM: MENGAPUNG ↑', 502, 753);
+            c.restore();
+          } else if (sid === 4) {
+            drawHeadline(c, 'MASSA JENIS AIR', 'NAIK JADI BERAT!', 295, false, '#059669', shot.start, timeSec);
+            c.save(); c.fillStyle = '#ffffff'; rr(c, 75, 420, 570, 340, 26); c.fill();
+            c.strokeStyle = '#059669'; c.lineWidth = 3; c.stroke();
+            c.fillStyle = '#e0f2fe'; rr(c, 115, 460, 490, 165, 20); c.fill();
+            c.fillStyle = '#fde68a'; c.beginPath(); c.ellipse(360, 525, 44, 32, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#059669'; c.font = '900 28px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('⬆  DAYA DORONG KE ATAS!  ⬆', 360, 600);
+            c.fillStyle = '#059669'; rr(c, 130, 650, 460, 66, 18); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 20px "Nunito", sans-serif';
+            c.fillText('AIR GARAM > BERAT TELUR (LAUT MATI!)', 360, 690);
+            c.restore();
+          } else if (sid === 5) {
+            drawQuizBox(c, 'Bahan dapur apa yang membuat telur mengapung?', 'GARAM DAPUR!', shot.start, shot.end - 3.5, shot.end + 10, timeSec, false, accentCol);
+            drawMascot(c, 'lumi', 145, 865, 0.92, timeSec, 'teach');
+          } else {
+            drawQuizBox(c, 'Bahan dapur apa yang membuat telur mengapung?', 'GARAM DAPUR!', shot.start - 5, shot.start - 3.5, shot.start + 0.25, timeSec, false, accentCol);
+            drawMascot(c, 'lumi', W / 2, 875, 0.95, timeSec, 'cheer');
+          }
+        }
+      }
+
+      c.restore();
+
+      // 4. Word-Synced Rounded White Caption Capsule Pill (Bottom Safe Zone)
+      drawSafeCaptionBox(c, ep.words, timeSec, isDarkBg, accentCol);
+      if (window.__SAFE_ZONE) drawSafeZoneOverlay(c);
+    }
+  
+
+    let currentEpisode = 'eps01';
+    let curTime = 0;
+    let isPlaying = false;
+    let isRendering = false;
+    let playRaf = null;
+    let lastTick = 0;
+
+    // Audio WebAudio Engine (Offline CORS-Safe + Recordable Stream)
+    let audioCtx = null, masterOut = null, recDest = null;
+    let voGain = null, bgmGain = null, sfxGain = null;
+    let voBuffers = {}, bgmBuffer = null;
+    let activeVoNode = null, activeBgmNode = null;
+    let vols = { vo: 1.0, bgm: 0.30, sfx: 0.65 };
+
+    function setVol(kind, val) {
+      vols[kind] = Number(val) / 100;
+      if (kind === 'vo' && voGain) voGain.gain.value = vols.vo;
+      if (kind === 'bgm' && bgmGain) bgmGain.gain.value = vols.bgm;
+      if (kind === 'sfx' && sfxGain) sfxGain.gain.value = vols.sfx;
+    }
+
+    function dataUriToArrayBuffer(uri) {
+      const b64 = uri.split(',')[1];
+      const bin = atob(b64);
+      const len = bin.length;
+      const bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes.buffer;
+    }
+
+    async function ensureAudioReady() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+        masterOut = audioCtx.createGain();
+        recDest = audioCtx.createMediaStreamDestination();
+        masterOut.connect(audioCtx.destination);
+        masterOut.connect(recDest);
+
+        voGain = audioCtx.createGain(); voGain.gain.value = vols.vo; voGain.connect(masterOut);
+        bgmGain = audioCtx.createGain(); bgmGain.gain.value = vols.bgm; bgmGain.connect(masterOut);
+        sfxGain = audioCtx.createGain(); sfxGain.gain.value = vols.sfx; sfxGain.connect(masterOut);
+      }
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      if (!bgmBuffer && window.STUDIO_BGM) {
+        bgmBuffer = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_BGM));
+      }
+      if (!voBuffers[currentEpisode] && window.STUDIO_VO && window.STUDIO_VO[currentEpisode]) {
+        voBuffers[currentEpisode] = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_VO[currentEpisode]));
+      }
+    }
+
+    function playCartoonSfx(type, pitch = 1.0) {
+      if (!audioCtx || vols.sfx <= 0.01) return;
+      const now = audioCtx.currentTime;
+      if (type === 'pop') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(340 * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime(790 * pitch, now + 0.075);
+        g.gain.setValueAtTime(0.28, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.095);
+      } else if (type === 'tick') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(660 * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime(440 * pitch, now + 0.06);
+        g.gain.setValueAtTime(0.22, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.08);
+      } else if (type === 'sparkle' || type === 'ding' || type === 'cheer') {
+        const notes = type === 'cheer' ? [523.25, 659.25, 783.99, 1046.5] : [783.99, 1046.5, 1318.5];
+        notes.forEach((hz, idx) => {
+          const t0 = now + idx * 0.065;
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sine'; osc.frequency.setValueAtTime(hz * pitch, t0);
+          g.gain.setValueAtTime(0.001, t0);
+          g.gain.linearRampToValueAtTime(0.16, t0 + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.36);
+          osc.connect(g); g.connect(sfxGain); osc.start(t0); osc.stop(t0 + 0.38);
+        });
+      }
+    }
+
+    function triggerSfxWindow(prevT, nextT) {
+      const cues = (STUDIO_META.sfxCues && STUDIO_META.sfxCues[currentEpisode]) || [];
+      cues.forEach(c => { if (c.t >= prevT && c.t < nextT) playCartoonSfx(c.type, c.pitch || 1.0); });
+    }
+
+    function stopAudioNodes() {
+      try { if (activeVoNode) { activeVoNode.stop(); activeVoNode.disconnect(); } } catch {}
+      try { if (activeBgmNode) { activeBgmNode.stop(); activeBgmNode.disconnect(); } } catch {}
+      activeVoNode = null; activeBgmNode = null;
+    }
+
+    function startAudioNodes(offsetSec) {
+      stopAudioNodes();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      if (bgmBuffer) {
+        activeBgmNode = audioCtx.createBufferSource();
+        activeBgmNode.buffer = bgmBuffer;
+        activeBgmNode.loop = true;
+        activeBgmNode.connect(bgmGain);
+        activeBgmNode.start(now, offsetSec % bgmBuffer.duration);
+      }
+      if (voBuffers[currentEpisode] && offsetSec < voBuffers[currentEpisode].duration) {
+        activeVoNode = audioCtx.createBufferSource();
+        activeVoNode.buffer = voBuffers[currentEpisode];
+        activeVoNode.connect(voGain);
+        activeVoNode.start(now, offsetSec);
+      }
+    }
+
+    function fmtTime(s) {
+      const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+      return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    }
+
+    function renderFrame(timeSec) {
+      const ep = STUDIO_META.episodes[currentEpisode];
+      curTime = clamp(timeSec, 0, ep.dur);
+      renderKidsEpisodeFrame(ctx, ACC_DIR, currentEpisode, curTime, STUDIO_META);
+      timeDisplay.textContent = fmtTime(curTime) + ' / ' + fmtTime(ep.dur);
+      progressFill.style.width = ((curTime / ep.dur) * 100).toFixed(2) + '%';
+
+      const sh = ep.shots.find(s => curTime >= s.start && curTime < s.end) || ep.shots[ep.shots.length - 1];
+      shotLabel.textContent = sh.title;
+      ep.shots.forEach(s => {
+        const b = document.getElementById('shot-' + s.id);
+        if (b) b.classList.toggle('active', s.id === sh.id);
+      });
+    }
+
+    function getActiveData() { return STUDIO_META.episodes[currentEpisode]; }
+
+    function rebuildShots() {
+      const ep = getActiveData();
+      const wrap = document.getElementById('shot-grid');
+      wrap.innerHTML = '';
+      ep.shots.forEach(s => {
+        const b = document.createElement('button');
+        b.id = 'shot-' + s.id;
+        b.className = 'shot-btn';
+        b.textContent = s.title;
+        b.onclick = () => { renderFrame(s.start + 0.5); if (isPlaying) startAudioNodes(curTime); };
+        wrap.appendChild(b);
+      });
+    }
+
+    function switchEpisode(epKey) {
+      if (!STUDIO_META.episodes[epKey]) return;
+      if (isPlaying) togglePlay();
+      currentEpisode = epKey;
+      Object.keys(STUDIO_META.episodes).forEach(k => document.getElementById('ep-tab-' + k).classList.toggle('active', k === epKey));
+      const ep = getActiveData();
+      document.getElementById('panel-title').textContent = ep.title;
+      rebuildShots();
+      renderFrame(Math.min(1.5, ep.dur * 0.1));
+      if (document.getElementById('view-contact').style.display === 'flex') buildContactSheet();
+      if (document.getElementById('view-sb').style.display === 'flex') buildStoryboard16();
+    }
+
+    function switchTab(tab) {
+      ['studio', 'contact', 'sb'].forEach(k => {
+        document.getElementById('tab-btn-' + k).classList.toggle('active', k === tab);
+      });
+      document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+      document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+      document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+      if (tab === 'contact') buildContactSheet();
+      if (tab === 'sb') buildStoryboard16();
+    }
+
+    function buildContactSheet() {
+      const ep = getActiveData();
+      const grid = document.getElementById('contact-grid');
+      grid.innerHTML = '';
+      document.getElementById('contact-title').textContent = 'Lembar Kontak · ' + ep.title;
+      for (let i = 0; i < 10; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 10, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div');
+        card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderKidsEpisodeFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function buildStoryboard16() {
+      const ep = getActiveData();
+      const grid = document.getElementById('sb-grid');
+      grid.innerHTML = '';
+      document.getElementById('sb-title').textContent = 'Storyboard 16 Frame · ' + ep.title;
+      for (let i = 0; i < 16; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 16, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div');
+        card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">#' + String(i + 1).padStart(2, '0') + ' · ' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderKidsEpisodeFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function applyLiveBgmDuck(t) {
+      if (!bgmGain || !audioCtx) return;
+      const speaking = typeof isVoiceSpeaking === 'function' && isVoiceSpeaking(t);
+      const target = speaking ? vols.bgm * 0.52 : vols.bgm;
+      bgmGain.gain.setTargetAtTime(target, audioCtx.currentTime, speaking ? 0.08 : 0.22);
+    }
+
+    async function togglePlay() {
+      const btn = document.getElementById('btn-play');
+      if (isPlaying) {
+        isPlaying = false;
+        stopAudioNodes();
+        if (playRaf) cancelAnimationFrame(playRaf);
+        btn.textContent = '▶ Putar Audio + Animasi';
+        statusBadge.textContent = 'JEDA';
+      } else {
+        await ensureAudioReady();
+        const ep = getActiveData();
+        if (curTime >= ep.dur - 0.1) curTime = 0;
+        isPlaying = true;
+        btn.textContent = '⏸ Jeda Animasi';
+        statusBadge.textContent = '▶ MEMUTAR (' + currentEpisode.toUpperCase() + ')';
+        startAudioNodes(curTime);
+        lastTick = performance.now();
+        function step(now) {
+          if (!isPlaying) return;
+          const dt = Math.min(0.1, (now - lastTick) / 1000);
+          lastTick = now;
+          const nextT = curTime + dt;
+          triggerSfxWindow(curTime, nextT);
+          applyLiveBgmDuck(nextT);
+          if (nextT >= ep.dur) {
+            togglePlay();
+            renderFrame(0);
+            statusBadge.textContent = 'SELESAI';
+            return;
+          }
+          renderFrame(nextT);
+          playRaf = requestAnimationFrame(step);
+        }
+        playRaf = requestAnimationFrame(step);
+      }
+    }
+
+    function seekTimeline(e) {
+      const ep = getActiveData();
+      const rect = e.currentTarget.getBoundingClientRect();
+      const pct = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+      renderFrame(pct * ep.dur);
+      if (isPlaying) startAudioNodes(curTime);
+    }
+
+    async function startFastRender() {
+      if (isRendering) return;
+      if (isPlaying) togglePlay();
+      await ensureAudioReady();
+      const ep = getActiveData();
+      isRendering = true;
+      document.getElementById('btn-render').disabled = true;
+      statusBadge.textContent = '🔴 MERENDER ' + currentEpisode.toUpperCase() + '...';
+
+      const canvasStream = canvas.captureStream(30);
+      const tracks = [...canvasStream.getVideoTracks(), ...recDest.stream.getAudioTracks()];
+      const mixedStream = new MediaStream(tracks);
+      const mimeType = MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus') ? 'video/webm;codecs=vp9,opus' : 'video/webm';
+      const rec = new MediaRecorder(mixedStream, { mimeType, videoBitsPerSecond: 4000000 });
+      const chunks = [];
+      rec.ondataavailable = ev => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+      rec.onstop = () => {
+        stopAudioNodes();
+        const blob = new Blob(chunks, { type: mimeType });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = ACC_DIR + '_' + currentEpisode + '.webm';
+        a.click();
+        isRendering = false;
+        document.getElementById('btn-render').disabled = false;
+        statusBadge.textContent = '✓ SELESAI WEBM';
+      };
+
+      renderFrame(0);
+      startAudioNodes(0);
+      rec.start();
+      const tStart = performance.now();
+      let prevT = 0;
+      const timer = setInterval(() => {
+        const elapsed = (performance.now() - tStart) / 1000;
+        triggerSfxWindow(prevT, elapsed);
+        applyLiveBgmDuck(elapsed);
+        prevT = elapsed;
+        if (elapsed >= ep.dur) {
+          renderFrame(ep.dur);
+          clearInterval(timer);
+          rec.stop();
+          return;
+        }
+        renderFrame(elapsed);
+      }, 33);
+    }
+
+    window.switchEpisode = switchEpisode;
+    window.switchTab = switchTab;
+    window.renderFrame = renderFrame;
+    window.getActiveData = getActiveData;
+    window.togglePlay = togglePlay;
+    window.toggleSafeZone = function() {
+      window.__SAFE_ZONE = !window.__SAFE_ZONE;
+      const b = document.getElementById('btn-safezone');
+      if (b) { b.style.background = window.__SAFE_ZONE ? '#ef4444' : '#1e293b'; b.style.color = '#ffffff'; }
+      renderFrame(curTime);
+    };
+    window.startFastRender = startFastRender;
+    window.STUDIO_META = STUDIO_META;
+
+    rebuildShots();
+    renderFrame(1.4);
+  </script>
+</body>
+</html>

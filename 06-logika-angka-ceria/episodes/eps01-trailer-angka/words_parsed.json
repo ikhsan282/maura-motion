@@ -1,0 +1,434 @@
+[
+  {
+    "idx": 0,
+    "word": "Dunia",
+    "start": 0.1,
+    "end": 0.544
+  },
+  {
+    "idx": 1,
+    "word": "Angka",
+    "start": 0.544,
+    "end": 0.836
+  },
+  {
+    "idx": 2,
+    "word": "Ceria",
+    "start": 0.836,
+    "end": 1.268
+  },
+  {
+    "idx": 3,
+    "word": "adalah",
+    "start": 1.268,
+    "end": 1.654
+  },
+  {
+    "idx": 4,
+    "word": "seri",
+    "start": 1.654,
+    "end": 1.957
+  },
+  {
+    "idx": 5,
+    "word": "belajar",
+    "start": 1.957,
+    "end": 2.436
+  },
+  {
+    "idx": 6,
+    "word": "untuk",
+    "start": 2.436,
+    "end": 2.81
+  },
+  {
+    "idx": 7,
+    "word": "anak",
+    "start": 2.81,
+    "end": 3.114
+  },
+  {
+    "idx": 8,
+    "word": "usia",
+    "start": 3.114,
+    "end": 3.464
+  },
+  {
+    "idx": 9,
+    "word": "lima",
+    "start": 3.465,
+    "end": 3.932
+  },
+  {
+    "idx": 10,
+    "word": "sampai",
+    "start": 3.932,
+    "end": 4.422
+  },
+  {
+    "idx": 11,
+    "word": "sepuluh",
+    "start": 4.422,
+    "end": 4.89
+  },
+  {
+    "idx": 12,
+    "word": "tahun",
+    "start": 4.89,
+    "end": 5.439
+  },
+  {
+    "idx": 13,
+    "word": "Bersama",
+    "start": 6.218,
+    "end": 6.744
+  },
+  {
+    "idx": 14,
+    "word": "Bubu",
+    "start": 6.744,
+    "end": 7.129
+  },
+  {
+    "idx": 15,
+    "word": "si",
+    "start": 7.129,
+    "end": 7.316
+  },
+  {
+    "idx": 16,
+    "word": "burung",
+    "start": 7.316,
+    "end": 7.643
+  },
+  {
+    "idx": 17,
+    "word": "hantu",
+    "start": 7.643,
+    "end": 7.982
+  },
+  {
+    "idx": 18,
+    "word": "pintar",
+    "start": 7.982,
+    "end": 8.543
+  },
+  {
+    "idx": 19,
+    "word": "anak",
+    "start": 8.87,
+    "end": 9.185
+  },
+  {
+    "idx": 20,
+    "word": "belajar",
+    "start": 9.185,
+    "end": 9.513
+  },
+  {
+    "idx": 21,
+    "word": "berhitung",
+    "start": 9.513,
+    "end": 10.073
+  },
+  {
+    "idx": 22,
+    "word": "dan",
+    "start": 10.073,
+    "end": 10.225
+  },
+  {
+    "idx": 23,
+    "word": "mengenal",
+    "start": 10.225,
+    "end": 10.576
+  },
+  {
+    "idx": 24,
+    "word": "bentuk",
+    "start": 10.576,
+    "end": 11.113
+  },
+  {
+    "idx": 25,
+    "word": "dengan",
+    "start": 11.113,
+    "end": 11.452
+  },
+  {
+    "idx": 26,
+    "word": "cara",
+    "start": 11.452,
+    "end": 11.756
+  },
+  {
+    "idx": 27,
+    "word": "yang",
+    "start": 11.756,
+    "end": 11.931
+  },
+  {
+    "idx": 28,
+    "word": "seru",
+    "start": 11.931,
+    "end": 12.375
+  },
+  {
+    "idx": 29,
+    "word": "Ada",
+    "start": 13.157,
+    "end": 13.508
+  },
+  {
+    "idx": 30,
+    "word": "sebelas",
+    "start": 13.508,
+    "end": 13.893
+  },
+  {
+    "idx": 31,
+    "word": "video",
+    "start": 13.893,
+    "end": 14.302
+  },
+  {
+    "idx": 32,
+    "word": "seru",
+    "start": 14.302,
+    "end": 14.77
+  },
+  {
+    "idx": 33,
+    "word": "angka",
+    "start": 15.167,
+    "end": 15.482
+  },
+  {
+    "idx": 34,
+    "word": "satu",
+    "start": 15.482,
+    "end": 15.844
+  },
+  {
+    "idx": 35,
+    "word": "sampai",
+    "start": 15.844,
+    "end": 16.183
+  },
+  {
+    "idx": 36,
+    "word": "sepuluh",
+    "start": 16.183,
+    "end": 16.837
+  },
+  {
+    "idx": 37,
+    "word": "bentuk",
+    "start": 17.153,
+    "end": 17.608
+  },
+  {
+    "idx": 38,
+    "word": "di",
+    "start": 17.608,
+    "end": 17.69
+  },
+  {
+    "idx": 39,
+    "word": "sekitar",
+    "start": 17.69,
+    "end": 18.052
+  },
+  {
+    "idx": 40,
+    "word": "kita",
+    "start": 18.052,
+    "end": 18.578
+  },
+  {
+    "idx": 41,
+    "word": "penjumlahan",
+    "start": 18.87,
+    "end": 19.793
+  },
+  {
+    "idx": 42,
+    "word": "pengurangan",
+    "start": 20.05,
+    "end": 20.903
+  },
+  {
+    "idx": 43,
+    "word": "pola",
+    "start": 21.183,
+    "end": 21.744
+  },
+  {
+    "idx": 44,
+    "word": "mengenal",
+    "start": 22.001,
+    "end": 22.41
+  },
+  {
+    "idx": 45,
+    "word": "waktu",
+    "start": 22.41,
+    "end": 22.947
+  },
+  {
+    "idx": 46,
+    "word": "dan",
+    "start": 23.216,
+    "end": 23.461
+  },
+  {
+    "idx": 47,
+    "word": "uang",
+    "start": 23.461,
+    "end": 24.08
+  },
+  {
+    "idx": 48,
+    "word": "Setiap",
+    "start": 24.863,
+    "end": 25.342
+  },
+  {
+    "idx": 49,
+    "word": "episode",
+    "start": 25.342,
+    "end": 25.961
+  },
+  {
+    "idx": 50,
+    "word": "dilengkapi",
+    "start": 25.961,
+    "end": 26.51
+  },
+  {
+    "idx": 51,
+    "word": "animasi",
+    "start": 26.51,
+    "end": 27.024
+  },
+  {
+    "idx": 52,
+    "word": "berhitung",
+    "start": 27.024,
+    "end": 27.527
+  },
+  {
+    "idx": 53,
+    "word": "yang",
+    "start": 27.527,
+    "end": 27.678
+  },
+  {
+    "idx": 54,
+    "word": "jelas",
+    "start": 27.678,
+    "end": 28.157
+  },
+  {
+    "idx": 55,
+    "word": "fakta",
+    "start": 28.438,
+    "end": 28.835
+  },
+  {
+    "idx": 56,
+    "word": "seru",
+    "start": 28.835,
+    "end": 29.302
+  },
+  {
+    "idx": 57,
+    "word": "dan",
+    "start": 29.571,
+    "end": 29.828
+  },
+  {
+    "idx": 58,
+    "word": "kuis",
+    "start": 29.828,
+    "end": 30.19
+  },
+  {
+    "idx": 59,
+    "word": "mini",
+    "start": 30.19,
+    "end": 30.692
+  },
+  {
+    "idx": 60,
+    "word": "Sebelas",
+    "start": 31.475,
+    "end": 31.966
+  },
+  {
+    "idx": 61,
+    "word": "video",
+    "start": 31.966,
+    "end": 32.281
+  },
+  {
+    "idx": 62,
+    "word": "logika",
+    "start": 32.281,
+    "end": 32.83
+  },
+  {
+    "idx": 63,
+    "word": "dan",
+    "start": 32.83,
+    "end": 33.041
+  },
+  {
+    "idx": 64,
+    "word": "angka",
+    "start": 33.041,
+    "end": 33.508
+  },
+  {
+    "idx": 65,
+    "word": "sudah",
+    "start": 33.508,
+    "end": 33.8
+  },
+  {
+    "idx": 66,
+    "word": "siap",
+    "start": 33.8,
+    "end": 34.174
+  },
+  {
+    "idx": 67,
+    "word": "Ayo",
+    "start": 34.957,
+    "end": 35.272
+  },
+  {
+    "idx": 68,
+    "word": "tonton",
+    "start": 35.272,
+    "end": 35.774
+  },
+  {
+    "idx": 69,
+    "word": "bersama",
+    "start": 35.774,
+    "end": 36.218
+  },
+  {
+    "idx": 70,
+    "word": "Bubu",
+    "start": 36.218,
+    "end": 36.604
+  },
+  {
+    "idx": 71,
+    "word": "sekarang",
+    "start": 36.604,
+    "end": 37.305
+  }
+]

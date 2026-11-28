@@ -1,0 +1,584 @@
+[
+  {
+    "idx": 0,
+    "word": "Siapa",
+    "start": 0.098,
+    "end": 0.457
+  },
+  {
+    "idx": 1,
+    "word": "yang",
+    "start": 0.457,
+    "end": 0.584
+  },
+  {
+    "idx": 2,
+    "word": "tak",
+    "start": 0.584,
+    "end": 0.7
+  },
+  {
+    "idx": 3,
+    "word": "kagum",
+    "start": 0.7,
+    "end": 0.978
+  },
+  {
+    "idx": 4,
+    "word": "melihat",
+    "start": 0.978,
+    "end": 1.232
+  },
+  {
+    "idx": 5,
+    "word": "cincin",
+    "start": 1.232,
+    "end": 1.556
+  },
+  {
+    "idx": 6,
+    "word": "raksasa",
+    "start": 1.556,
+    "end": 1.927
+  },
+  {
+    "idx": 7,
+    "word": "planet",
+    "start": 1.927,
+    "end": 2.17
+  },
+  {
+    "idx": 8,
+    "word": "Saturnus",
+    "start": 2.17,
+    "end": 2.795
+  },
+  {
+    "idx": 9,
+    "word": "Ayo",
+    "start": 3.567,
+    "end": 3.821
+  },
+  {
+    "idx": 10,
+    "word": "terbang",
+    "start": 3.821,
+    "end": 4.122
+  },
+  {
+    "idx": 11,
+    "word": "mendekat",
+    "start": 4.122,
+    "end": 4.423
+  },
+  {
+    "idx": 12,
+    "word": "bersama",
+    "start": 4.423,
+    "end": 4.747
+  },
+  {
+    "idx": 13,
+    "word": "Milo",
+    "start": 4.747,
+    "end": 5.037
+  },
+  {
+    "idx": 14,
+    "word": "si",
+    "start": 5.037,
+    "end": 5.164
+  },
+  {
+    "idx": 15,
+    "word": "kucing",
+    "start": 5.164,
+    "end": 5.407
+  },
+  {
+    "idx": 16,
+    "word": "astronot",
+    "start": 5.407,
+    "end": 6.055
+  },
+  {
+    "idx": 17,
+    "word": "Saturnus",
+    "start": 6.84,
+    "end": 7.35
+  },
+  {
+    "idx": 18,
+    "word": "adalah",
+    "start": 7.35,
+    "end": 7.616
+  },
+  {
+    "idx": 19,
+    "word": "planet",
+    "start": 7.616,
+    "end": 7.847
+  },
+  {
+    "idx": 20,
+    "word": "terbesar",
+    "start": 7.847,
+    "end": 8.171
+  },
+  {
+    "idx": 21,
+    "word": "kedua",
+    "start": 8.171,
+    "end": 8.449
+  },
+  {
+    "idx": 22,
+    "word": "di",
+    "start": 8.449,
+    "end": 8.53
+  },
+  {
+    "idx": 23,
+    "word": "tata",
+    "start": 8.53,
+    "end": 8.715
+  },
+  {
+    "idx": 24,
+    "word": "surya",
+    "start": 8.715,
+    "end": 9.213
+  },
+  {
+    "idx": 25,
+    "word": "ukurannya",
+    "start": 9.479,
+    "end": 9.884
+  },
+  {
+    "idx": 26,
+    "word": "cukup",
+    "start": 9.884,
+    "end": 10.162
+  },
+  {
+    "idx": 27,
+    "word": "untuk",
+    "start": 10.162,
+    "end": 10.347
+  },
+  {
+    "idx": 28,
+    "word": "menampung",
+    "start": 10.347,
+    "end": 10.706
+  },
+  {
+    "idx": 29,
+    "word": "tujuh",
+    "start": 10.706,
+    "end": 10.938
+  },
+  {
+    "idx": 30,
+    "word": "ratus",
+    "start": 10.938,
+    "end": 11.169
+  },
+  {
+    "idx": 31,
+    "word": "enam",
+    "start": 11.169,
+    "end": 11.354
+  },
+  {
+    "idx": 32,
+    "word": "puluh",
+    "start": 11.354,
+    "end": 11.528
+  },
+  {
+    "idx": 33,
+    "word": "planet",
+    "start": 11.528,
+    "end": 11.759
+  },
+  {
+    "idx": 34,
+    "word": "Bumi",
+    "start": 11.759,
+    "end": 12.014
+  },
+  {
+    "idx": 35,
+    "word": "di",
+    "start": 12.014,
+    "end": 12.095
+  },
+  {
+    "idx": 36,
+    "word": "dalamnya",
+    "start": 12.095,
+    "end": 12.662
+  },
+  {
+    "idx": 37,
+    "word": "Tapi",
+    "start": 13.449,
+    "end": 13.657
+  },
+  {
+    "idx": 38,
+    "word": "cincin",
+    "start": 13.657,
+    "end": 13.993
+  },
+  {
+    "idx": 39,
+    "word": "berkilaunya",
+    "start": 13.993,
+    "end": 14.456
+  },
+  {
+    "idx": 40,
+    "word": "bukanlah",
+    "start": 14.456,
+    "end": 14.803
+  },
+  {
+    "idx": 41,
+    "word": "lingkaran",
+    "start": 14.803,
+    "end": 15.127
+  },
+  {
+    "idx": 42,
+    "word": "padat",
+    "start": 15.127,
+    "end": 15.602
+  },
+  {
+    "idx": 43,
+    "word": "melainkan",
+    "start": 15.868,
+    "end": 16.25
+  },
+  {
+    "idx": 44,
+    "word": "miliaran",
+    "start": 16.25,
+    "end": 16.609
+  },
+  {
+    "idx": 45,
+    "word": "bongkahan",
+    "start": 16.609,
+    "end": 17.002
+  },
+  {
+    "idx": 46,
+    "word": "es",
+    "start": 17.002,
+    "end": 17.176
+  },
+  {
+    "idx": 47,
+    "word": "air",
+    "start": 17.176,
+    "end": 17.361
+  },
+  {
+    "idx": 48,
+    "word": "murni",
+    "start": 17.361,
+    "end": 17.732
+  },
+  {
+    "idx": 49,
+    "word": "dan",
+    "start": 17.732,
+    "end": 17.893
+  },
+  {
+    "idx": 50,
+    "word": "debu",
+    "start": 17.893,
+    "end": 18.067
+  },
+  {
+    "idx": 51,
+    "word": "angkasa",
+    "start": 18.067,
+    "end": 18.472
+  },
+  {
+    "idx": 52,
+    "word": "yang",
+    "start": 18.472,
+    "end": 18.611
+  },
+  {
+    "idx": 53,
+    "word": "berputar",
+    "start": 18.611,
+    "end": 18.97
+  },
+  {
+    "idx": 54,
+    "word": "bersamaan",
+    "start": 18.97,
+    "end": 19.676
+  },
+  {
+    "idx": 55,
+    "word": "Fakta",
+    "start": 20.453,
+    "end": 20.812
+  },
+  {
+    "idx": 56,
+    "word": "paling",
+    "start": 20.812,
+    "end": 21.009
+  },
+  {
+    "idx": 57,
+    "word": "serunya",
+    "start": 21.009,
+    "end": 21.599
+  },
+  {
+    "idx": 58,
+    "word": "massa",
+    "start": 21.854,
+    "end": 22.108
+  },
+  {
+    "idx": 59,
+    "word": "jenis",
+    "start": 22.108,
+    "end": 22.317
+  },
+  {
+    "idx": 60,
+    "word": "Saturnus",
+    "start": 22.317,
+    "end": 22.745
+  },
+  {
+    "idx": 61,
+    "word": "lebih",
+    "start": 22.745,
+    "end": 22.918
+  },
+  {
+    "idx": 62,
+    "word": "ringan",
+    "start": 22.919,
+    "end": 23.138
+  },
+  {
+    "idx": 63,
+    "word": "dari",
+    "start": 23.138,
+    "end": 23.277
+  },
+  {
+    "idx": 64,
+    "word": "air",
+    "start": 23.277,
+    "end": 23.752
+  },
+  {
+    "idx": 65,
+    "word": "Seandainya",
+    "start": 24.527,
+    "end": 25.118
+  },
+  {
+    "idx": 66,
+    "word": "ada",
+    "start": 25.118,
+    "end": 25.268
+  },
+  {
+    "idx": 67,
+    "word": "kolam",
+    "start": 25.268,
+    "end": 25.465
+  },
+  {
+    "idx": 68,
+    "word": "raksasa",
+    "start": 25.465,
+    "end": 25.847
+  },
+  {
+    "idx": 69,
+    "word": "di",
+    "start": 25.847,
+    "end": 25.916
+  },
+  {
+    "idx": 70,
+    "word": "angkasa",
+    "start": 25.916,
+    "end": 26.495
+  },
+  {
+    "idx": 71,
+    "word": "Saturnus",
+    "start": 26.75,
+    "end": 27.224
+  },
+  {
+    "idx": 72,
+    "word": "bisa",
+    "start": 27.224,
+    "end": 27.398
+  },
+  {
+    "idx": 73,
+    "word": "mengapung",
+    "start": 27.398,
+    "end": 27.953
+  },
+  {
+    "idx": 74,
+    "word": "Sekarang",
+    "start": 28.729,
+    "end": 29.099
+  },
+  {
+    "idx": 75,
+    "word": "kuis",
+    "start": 29.099,
+    "end": 29.331
+  },
+  {
+    "idx": 76,
+    "word": "antariksa",
+    "start": 29.331,
+    "end": 29.736
+  },
+  {
+    "idx": 77,
+    "word": "Milo",
+    "start": 29.736,
+    "end": 30.164
+  },
+  {
+    "idx": 78,
+    "word": "Terbuat",
+    "start": 30.939,
+    "end": 31.31
+  },
+  {
+    "idx": 79,
+    "word": "dari",
+    "start": 31.31,
+    "end": 31.46
+  },
+  {
+    "idx": 80,
+    "word": "apakah",
+    "start": 31.46,
+    "end": 31.761
+  },
+  {
+    "idx": 81,
+    "word": "cincin",
+    "start": 31.761,
+    "end": 32.039
+  },
+  {
+    "idx": 82,
+    "word": "Saturnus",
+    "start": 32.039,
+    "end": 32.71
+  },
+  {
+    "idx": 83,
+    "word": "Tiga",
+    "start": 33.486,
+    "end": 34.053
+  },
+  {
+    "idx": 84,
+    "word": "dua",
+    "start": 34.273,
+    "end": 34.782
+  },
+  {
+    "idx": 85,
+    "word": "satu",
+    "start": 34.967,
+    "end": 35.546
+  },
+  {
+    "idx": 86,
+    "word": "Dari",
+    "start": 36.323,
+    "end": 36.589
+  },
+  {
+    "idx": 87,
+    "word": "bongkahan",
+    "start": 36.589,
+    "end": 36.96
+  },
+  {
+    "idx": 88,
+    "word": "es",
+    "start": 36.96,
+    "end": 37.18
+  },
+  {
+    "idx": 89,
+    "word": "dan",
+    "start": 37.18,
+    "end": 37.342
+  },
+  {
+    "idx": 90,
+    "word": "batu",
+    "start": 37.342,
+    "end": 37.828
+  },
+  {
+    "idx": 91,
+    "word": "Mantap",
+    "start": 38.603,
+    "end": 39.344
+  },
+  {
+    "idx": 92,
+    "word": "Tulis",
+    "start": 40.118,
+    "end": 40.419
+  },
+  {
+    "idx": 93,
+    "word": "planet",
+    "start": 40.419,
+    "end": 40.686
+  },
+  {
+    "idx": 94,
+    "word": "favoritmu",
+    "start": 40.686,
+    "end": 41.206
+  },
+  {
+    "idx": 95,
+    "word": "di",
+    "start": 41.206,
+    "end": 41.299
+  },
+  {
+    "idx": 96,
+    "word": "komentar",
+    "start": 41.299,
+    "end": 41.901
+  }
+]

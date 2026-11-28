@@ -1,0 +1,1528 @@
+{
+  "Metadata": [
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 3240830,
+        "text": {
+          "Text": "Halo",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 19907406,
+        "text": {
+          "Text": "Halo petualang kecil!",
+          "Length": 21,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 4240830,
+        "Duration": 3587910,
+        "text": {
+          "Text": "petualang",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 7828750,
+        "Duration": 4861250,
+        "text": {
+          "Text": "kecil",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 20388750,
+        "Duration": 4050830,
+        "text": {
+          "Text": "Tahukah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 24440000,
+        "Duration": 2083330,
+        "text": {
+          "Text": "kamu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 26523330,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ada",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 28027910,
+        "Duration": 2546250,
+        "text": {
+          "Text": "danau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 30574160,
+        "Duration": 3935000,
+        "text": {
+          "Text": "raksasa",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 34509160,
+        "Duration": 578750,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 35087910,
+        "Duration": 4282500,
+        "text": {
+          "Text": "Sumatera",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 39370410,
+        "Duration": 1388750,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 40759160,
+        "Duration": 462909,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 41222080,
+        "Duration": 3703750,
+        "text": {
+          "Text": "tengahnya",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 44925830,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ada",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 46430410,
+        "Duration": 1967500,
+        "text": {
+          "Text": "pulau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 48398330,
+        "Duration": 2777500,
+        "text": {
+          "Text": "besar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 20407406,
+        "Duration": 46972220,
+        "text": {
+          "Text": "Tahukah kamu ada danau raksasa di Sumatera yang di tengahnya ada pulau besar bernama Samosir?",
+          "Length": 93,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 51175830,
+        "Duration": 2893330,
+        "text": {
+          "Text": "bernama",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 54069580,
+        "Duration": 5787080,
+        "text": {
+          "Text": "Samosir",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 67629580,
+        "Duration": 2546250,
+        "text": {
+          "Text": "Yuk",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 70175830,
+        "Duration": 2777910,
+        "text": {
+          "Text": "tanya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 72953750,
+        "Duration": 1967500,
+        "text": {
+          "Text": "Komo",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 67379626,
+        "Duration": 22124999,
+        "text": {
+          "Text": "Yuk tanya Komo si Komodo!",
+          "Length": 25,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 74921250,
+        "Duration": 1157500,
+        "text": {
+          "Text": "si",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 76078750,
+        "Duration": 5671250,
+        "text": {
+          "Text": "Komodo",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 89583330,
+        "Duration": 7060000,
+        "text": {
+          "Text": "Faktanya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 99305410,
+        "Duration": 2893330,
+        "text": {
+          "Text": "Danau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 102199160,
+        "Duration": 3009160,
+        "text": {
+          "Text": "Toba",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 105208330,
+        "Duration": 2546250,
+        "text": {
+          "Text": "adalah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 107754580,
+        "Duration": 2662080,
+        "text": {
+          "Text": "danau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 110416660,
+        "Duration": 3472080,
+        "text": {
+          "Text": "vulkanik",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 113888750,
+        "Duration": 3587910,
+        "text": {
+          "Text": "terbesar",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 117476660,
+        "Duration": 925830,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 118402910,
+        "Duration": 5092500,
+        "text": {
+          "Text": "dunia",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 126041660,
+        "Duration": 4513750,
+        "text": {
+          "Text": "panjangnya",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 130555410,
+        "Duration": 3356660,
+        "text": {
+          "Text": "mencapai",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 89504626,
+        "Duration": 61074071,
+        "text": {
+          "Text": "Faktanya, Danau Toba adalah danau vulkanik terbesar di dunia, panjangnya mencapai seratus kilometer!",
+          "Length": 100,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 133912080,
+        "Duration": 3240830,
+        "text": {
+          "Text": "seratus",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 137152910,
+        "Duration": 6134160,
+        "text": {
+          "Text": "kilometer",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 151157500,
+        "Duration": 2083330,
+        "text": {
+          "Text": "Tujuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 153240830,
+        "Duration": 1504580,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 154745410,
+        "Duration": 1967500,
+        "text": {
+          "Text": "empat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 156712910,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ribu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 158217500,
+        "Duration": 2315000,
+        "text": {
+          "Text": "tahun",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 160532500,
+        "Duration": 4282500,
+        "text": {
+          "Text": "lalu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 167708330,
+        "Duration": 2546250,
+        "text": {
+          "Text": "gunung",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 170254580,
+        "Duration": 1736250,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 171990830,
+        "Duration": 2777500,
+        "text": {
+          "Text": "purba",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 174768330,
+        "Duration": 2662080,
+        "text": {
+          "Text": "meletus",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 177430410,
+        "Duration": 2083330,
+        "text": {
+          "Text": "super",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 179513750,
+        "Duration": 3356660,
+        "text": {
+          "Text": "dahsyat",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 182870410,
+        "Duration": 2430410,
+        "text": {
+          "Text": "lalu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 185300830,
+        "Duration": 3240830,
+        "text": {
+          "Text": "membentuk",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 188541660,
+        "Duration": 3240830,
+        "text": {
+          "Text": "cekungan",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 191782500,
+        "Duration": 4629580,
+        "text": {
+          "Text": "raksasa",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 196412080,
+        "Duration": 1504580,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 197916660,
+        "Duration": 2777910,
+        "text": {
+          "Text": "terisi",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 150578697,
+        "Duration": 65046293,
+        "text": {
+          "Text": "Tujuh puluh empat ribu tahun lalu, gunung api purba meletus super dahsyat lalu membentuk cekungan raksasa yang terisi air hujan.",
+          "Length": 128,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 200694580,
+        "Duration": 2314580,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 203009160,
+        "Duration": 5324160,
+        "text": {
+          "Text": "hujan",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 216203750,
+        "Duration": 3703750,
+        "text": {
+          "Text": "Hebatnya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 219907500,
+        "Duration": 4745410,
+        "text": {
+          "Text": "lagi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 227430410,
+        "Duration": 3125000,
+        "text": {
+          "Text": "dasar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 230555410,
+        "Duration": 2546250,
+        "text": {
+          "Text": "danau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 233101660,
+        "Duration": 3240830,
+        "text": {
+          "Text": "terangkat",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 236342500,
+        "Duration": 578750,
+        "text": {
+          "Text": "ke",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 236921250,
+        "Duration": 2893330,
+        "text": {
+          "Text": "atas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 239815000,
+        "Duration": 1967500,
+        "text": {
+          "Text": "hingga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 241782500,
+        "Duration": 2893330,
+        "text": {
+          "Text": "muncul",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 244675830,
+        "Duration": 1851660,
+        "text": {
+          "Text": "Pulau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 246527910,
+        "Duration": 4166660,
+        "text": {
+          "Text": "Samosir",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 250694580,
+        "Duration": 1388750,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 252083330,
+        "Duration": 3819580,
+        "text": {
+          "Text": "luasnya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 255902910,
+        "Duration": 3240410,
+        "text": {
+          "Text": "hampir",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 259143330,
+        "Duration": 3125000,
+        "text": {
+          "Text": "menyamai",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 215624991,
+        "Duration": 62268516,
+        "text": {
+          "Text": "Hebatnya lagi, dasar danau terangkat ke atas hingga muncul Pulau Samosir yang luasnya hampir menyamai negara Singapura!",
+          "Length": 119,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 262268330,
+        "Duration": 2315000,
+        "text": {
+          "Text": "negara",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 264583330,
+        "Duration": 6018330,
+        "text": {
+          "Text": "Singapura",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 278375000,
+        "Duration": 1504580,
+        "text": {
+          "Text": "Di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 279879580,
+        "Duration": 1967500,
+        "text": {
+          "Text": "sana",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 281847080,
+        "Duration": 1967500,
+        "text": {
+          "Text": "suku",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 283815000,
+        "Duration": 3240410,
+        "text": {
+          "Text": "Batak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 287055410,
+        "Duration": 3240830,
+        "text": {
+          "Text": "tinggal",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 290296250,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 291106660,
+        "Duration": 2314580,
+        "text": {
+          "Text": "rumah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 293421250,
+        "Duration": 2315000,
+        "text": {
+          "Text": "adat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 295736250,
+        "Duration": 2777500,
+        "text": {
+          "Text": "Bolon",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 298513750,
+        "Duration": 3240830,
+        "text": {
+          "Text": "beratap",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 277893507,
+        "Duration": 39370368,
+        "text": {
+          "Text": "Di sana suku Batak tinggal di rumah adat Bolon beratap melengkung indah.",
+          "Length": 72,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 301754580,
+        "Duration": 3125000,
+        "text": {
+          "Text": "melengkung",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 304879580,
+        "Duration": 4861250,
+        "text": {
+          "Text": "indah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 317504580,
+        "Duration": 3935000,
+        "text": {
+          "Text": "Sekarang",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 321440000,
+        "Duration": 2198750,
+        "text": {
+          "Text": "kuis",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 323638750,
+        "Duration": 2430410,
+        "text": {
+          "Text": "kilat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 317263876,
+        "Duration": 22578702,
+        "text": {
+          "Text": "Sekarang kuis kilat dari Komo!",
+          "Length": 30,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 326069580,
+        "Duration": 1620410,
+        "text": {
+          "Text": "dari",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 327690000,
+        "Duration": 4513750,
+        "text": {
+          "Text": "Komo",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 339949160,
+        "Duration": 2777500,
+        "text": {
+          "Text": "Apa",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 342726660,
+        "Duration": 1851660,
+        "text": {
+          "Text": "nama",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 344578750,
+        "Duration": 1851660,
+        "text": {
+          "Text": "pulau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 346430410,
+        "Duration": 3703750,
+        "text": {
+          "Text": "cantik",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 350134160,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 350944580,
+        "Duration": 1967500,
+        "text": {
+          "Text": "tengah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 339842579,
+        "Duration": 27537035,
+        "text": {
+          "Text": "Apa nama pulau cantik di tengah Danau Toba?",
+          "Length": 43,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 352912080,
+        "Duration": 2199160,
+        "text": {
+          "Text": "Danau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 355111250,
+        "Duration": 4745410,
+        "text": {
+          "Text": "Toba",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 367611250,
+        "Duration": 5671250,
+        "text": {
+          "Text": "Tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 367379615,
+        "Duration": 28356480,
+        "text": {
+          "Text": "Tiga, dua, satu!",
+          "Length": 16,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 375481660,
+        "Duration": 5092500,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 382425830,
+        "Duration": 5787080,
+        "text": {
+          "Text": "satu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 395967500,
+        "Duration": 6365830,
+        "text": {
+          "Text": "Jawabannya",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 395736095,
+        "Duration": 22569443,
+        "text": {
+          "Text": "Jawabannya Pulau Samosir!",
+          "Length": 25,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 402333330,
+        "Duration": 2083330,
+        "text": {
+          "Text": "Pulau",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 418305538,
+        "Duration": 13550925,
+        "text": {
+          "Text": "Keren!",
+          "Length": 6,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 404416660,
+        "Duration": 6365830,
+        "text": {
+          "Text": "Samosir",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 418546250,
+        "Duration": 5671250,
+        "text": {
+          "Text": "Keren",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 431962910,
+        "Duration": 2662080,
+        "text": {
+          "Text": "Tulis",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 434625000,
+        "Duration": 2893330,
+        "text": {
+          "Text": "daerah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 437518330,
+        "Duration": 2199160,
+        "text": {
+          "Text": "asal",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 439717500,
+        "Duration": 1736250,
+        "text": {
+          "Text": "orang",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 441453750,
+        "Duration": 3240830,
+        "text": {
+          "Text": "tuamu",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 444694580,
+        "Duration": 1041660,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 445736250,
+        "Duration": 2198750,
+        "text": {
+          "Text": "kolom",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 431856464,
+        "Duration": 30546295,
+        "text": {
+          "Text": "Tulis daerah asal orang tuamu di kolom komentar ya.",
+          "Length": 51,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 447935000,
+        "Duration": 3587910,
+        "text": {
+          "Text": "komentar",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 451523330,
+        "Duration": 3356660,
+        "text": {
+          "Text": "ya",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    }
+  ]
+}

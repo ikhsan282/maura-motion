@@ -1,0 +1,1468 @@
+{
+  "Metadata": [
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 3356660,
+        "text": {
+          "Text": "Lihat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 4356660,
+        "Duration": 3819160,
+        "text": {
+          "Text": "lehernya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 8175830,
+        "Duration": 1157500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 9333330,
+        "Duration": 2315000,
+        "text": {
+          "Text": "super",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 25810184,
+        "text": {
+          "Text": "Lihat lehernya yang super panjang itu!",
+          "Length": 38,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 11648330,
+        "Duration": 2777500,
+        "text": {
+          "Text": "panjang",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 14425830,
+        "Duration": 4166660,
+        "text": {
+          "Text": "itu",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 26291660,
+        "Duration": 4398330,
+        "text": {
+          "Text": "Kira-kira",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 30690000,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ada",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 32194580,
+        "Duration": 2314580,
+        "text": {
+          "Text": "berapa",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 34509160,
+        "Duration": 1851660,
+        "text": {
+          "Text": "ruas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 36361250,
+        "Duration": 2546250,
+        "text": {
+          "Text": "tulang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 38907500,
+        "Duration": 694160,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 26310184,
+        "Duration": 28800924,
+        "text": {
+          "Text": "Kira-kira ada berapa ruas tulang di leher jerapah?",
+          "Length": 50,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 39601660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "leher",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 41685000,
+        "Duration": 5902910,
+        "text": {
+          "Text": "jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 55342500,
+        "Duration": 2546250,
+        "text": {
+          "Text": "Mari",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 57888750,
+        "Duration": 2430410,
+        "text": {
+          "Text": "intip",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 60319580,
+        "Duration": 3472080,
+        "text": {
+          "Text": "bersama",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 63791660,
+        "Duration": 2315000,
+        "text": {
+          "Text": "Tiko",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 55111108,
+        "Duration": 25810184,
+        "text": {
+          "Text": "Mari intip bersama Tiko si orangutan!",
+          "Length": 37,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 66106660,
+        "Duration": 1041660,
+        "text": {
+          "Text": "si",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 67148330,
+        "Duration": 6250000,
+        "text": {
+          "Text": "orangutan",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 81152910,
+        "Duration": 4397910,
+        "text": {
+          "Text": "Jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 85550830,
+        "Duration": 2662080,
+        "text": {
+          "Text": "adalah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 88212910,
+        "Duration": 2430410,
+        "text": {
+          "Text": "hewan",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 90643330,
+        "Duration": 1736250,
+        "text": {
+          "Text": "darat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 92379580,
+        "Duration": 3472080,
+        "text": {
+          "Text": "tertinggi",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 95851660,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 96662080,
+        "Duration": 4513750,
+        "text": {
+          "Text": "bumi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 103953750,
+        "Duration": 3703750,
+        "text": {
+          "Text": "tingginya",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 107657500,
+        "Duration": 3356250,
+        "text": {
+          "Text": "mencapai",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 111013750,
+        "Duration": 2083330,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 113097080,
+        "Duration": 1620410,
+        "text": {
+          "Text": "koma",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 114717500,
+        "Duration": 1620410,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 116337910,
+        "Duration": 2777910,
+        "text": {
+          "Text": "meter",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 119115830,
+        "Duration": 2662080,
+        "text": {
+          "Text": "setara",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 80921293,
+        "Duration": 55324071,
+        "text": {
+          "Text": "Jerapah adalah hewan darat tertinggi di bumi, tingginya mencapai lima koma lima meter setara bus tingkat!",
+          "Length": 105,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 121777910,
+        "Duration": 1735830,
+        "text": {
+          "Text": "bus",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 123513750,
+        "Duration": 5208330,
+        "text": {
+          "Text": "tingkat",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 136574160,
+        "Duration": 1967500,
+        "text": {
+          "Text": "Tapi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 138541660,
+        "Duration": 3125000,
+        "text": {
+          "Text": "tahukah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 141666660,
+        "Duration": 4398330,
+        "text": {
+          "Text": "kamu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 148611250,
+        "Duration": 3125000,
+        "text": {
+          "Text": "jumlah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 151736250,
+        "Duration": 2083330,
+        "text": {
+          "Text": "tulang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 153819580,
+        "Duration": 1851660,
+        "text": {
+          "Text": "leher",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 155671250,
+        "Duration": 3819580,
+        "text": {
+          "Text": "jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 159490830,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 160879580,
+        "Duration": 3587910,
+        "text": {
+          "Text": "manusia",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 164467500,
+        "Duration": 3240830,
+        "text": {
+          "Text": "ternyata",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 167708330,
+        "Duration": 1967500,
+        "text": {
+          "Text": "sama",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 169675830,
+        "Duration": 4861250,
+        "text": {
+          "Text": "persis",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 176620410,
+        "Duration": 2430410,
+        "text": {
+          "Text": "hanya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 179050830,
+        "Duration": 2546250,
+        "text": {
+          "Text": "tujuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 136245364,
+        "Duration": 58893516,
+        "text": {
+          "Text": "Tapi tahukah kamu, jumlah tulang leher jerapah dan manusia ternyata sama persis: hanya tujuh ruas saja!",
+          "Length": 103,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 181597080,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ruas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 183101660,
+        "Duration": 4745410,
+        "text": {
+          "Text": "saja",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 195620410,
+        "Duration": 6712910,
+        "text": {
+          "Text": "Bedanya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 205111250,
+        "Duration": 2662080,
+        "text": {
+          "Text": "satu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 207773330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "ruas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 209625000,
+        "Duration": 2199160,
+        "text": {
+          "Text": "tulang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 211824160,
+        "Duration": 2546250,
+        "text": {
+          "Text": "leher",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 214370410,
+        "Duration": 3125000,
+        "text": {
+          "Text": "jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 217495410,
+        "Duration": 4861250,
+        "text": {
+          "Text": "panjangnya",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 222356660,
+        "Duration": 2546250,
+        "text": {
+          "Text": "bisa",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 224902910,
+        "Duration": 1504580,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 226407500,
+        "Duration": 1851660,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 195138881,
+        "Duration": 49208331,
+        "text": {
+          "Text": "Bedanya, satu ruas tulang leher jerapah panjangnya bisa dua puluh lima sentimeter.",
+          "Length": 82,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 228259160,
+        "Duration": 1736250,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 229995410,
+        "Duration": 6828750,
+        "text": {
+          "Text": "sentimeter",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 244675830,
+        "Duration": 3703750,
+        "text": {
+          "Text": "Hebatnya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 248379580,
+        "Duration": 4745410,
+        "text": {
+          "Text": "lagi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 256018330,
+        "Duration": 3703750,
+        "text": {
+          "Text": "jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 259722080,
+        "Duration": 1967500,
+        "text": {
+          "Text": "punya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 261690000,
+        "Duration": 1851660,
+        "text": {
+          "Text": "lidah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 263541660,
+        "Duration": 1620410,
+        "text": {
+          "Text": "ungu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 265162080,
+        "Duration": 2083330,
+        "text": {
+          "Text": "gelap",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 267245410,
+        "Duration": 4166660,
+        "text": {
+          "Text": "sepanjang",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 271412080,
+        "Duration": 1967500,
+        "text": {
+          "Text": "empat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 273379580,
+        "Duration": 1504580,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 274884160,
+        "Duration": 1504580,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 276388750,
+        "Duration": 5092500,
+        "text": {
+          "Text": "sentimeter",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 281481660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "agar",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 283565000,
+        "Duration": 2314580,
+        "text": {
+          "Text": "tahan",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 285879580,
+        "Duration": 1388750,
+        "text": {
+          "Text": "duri",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 287268330,
+        "Duration": 3819580,
+        "text": {
+          "Text": "tajam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 291087910,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 244347212,
+        "Duration": 63638886,
+        "text": {
+          "Text": "Hebatnya lagi, jerapah punya lidah ungu gelap sepanjang empat puluh lima sentimeter agar tahan duri tajam dan sinar matahari!",
+          "Length": 125,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 292476660,
+        "Duration": 2430410,
+        "text": {
+          "Text": "sinar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 294907500,
+        "Duration": 5787080,
+        "text": {
+          "Text": "matahari",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 308486250,
+        "Duration": 4976660,
+        "text": {
+          "Text": "Waktunya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 307986098,
+        "Duration": 20175925,
+        "text": {
+          "Text": "Waktunya kuis Tiko!",
+          "Length": 19,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 313462910,
+        "Duration": 2199160,
+        "text": {
+          "Text": "kuis",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 315662080,
+        "Duration": 4745410,
+        "text": {
+          "Text": "Tiko",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 328152910,
+        "Duration": 3587910,
+        "text": {
+          "Text": "Berapa",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 331740830,
+        "Duration": 2777500,
+        "text": {
+          "Text": "jumlah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 334518330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "ruas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 336370410,
+        "Duration": 2314580,
+        "text": {
+          "Text": "tulang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 328162024,
+        "Duration": 26148147,
+        "text": {
+          "Text": "Berapa jumlah ruas tulang leher jerapah?",
+          "Length": 40,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 338685000,
+        "Duration": 2083330,
+        "text": {
+          "Text": "leher",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 340768330,
+        "Duration": 5902910,
+        "text": {
+          "Text": "jerapah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 354416660,
+        "Duration": 5671250,
+        "text": {
+          "Text": "Tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 354310171,
+        "Duration": 28231480,
+        "text": {
+          "Text": "Tiga, dua, satu!",
+          "Length": 16,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 362287080,
+        "Duration": 5092500,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 369231660,
+        "Duration": 5787080,
+        "text": {
+          "Text": "satu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 382791660,
+        "Duration": 5671250,
+        "text": {
+          "Text": "Benar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 382541651,
+        "Duration": 23513887,
+        "text": {
+          "Text": "Benar, tujuh ruas!",
+          "Length": 18,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 390662080,
+        "Duration": 3009160,
+        "text": {
+          "Text": "tujuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 393671250,
+        "Duration": 4629580,
+        "text": {
+          "Text": "ruas",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 406037080,
+        "Duration": 3240830,
+        "text": {
+          "Text": "Sama",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 409277910,
+        "Duration": 3125000,
+        "text": {
+          "Text": "seperti",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 412402910,
+        "Duration": 2546250,
+        "text": {
+          "Text": "leher",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 406055539,
+        "Duration": 21740739,
+        "text": {
+          "Text": "Sama seperti leher kita lho.",
+          "Length": 28,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 414949160,
+        "Duration": 2199160,
+        "text": {
+          "Text": "kita",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 417148330,
+        "Duration": 3125000,
+        "text": {
+          "Text": "lho",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 428027910,
+        "Duration": 3587910,
+        "text": {
+          "Text": "Follow",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 431615830,
+        "Duration": 1967500,
+        "text": {
+          "Text": "untuk",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 433583330,
+        "Duration": 2777910,
+        "text": {
+          "Text": "fakta",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 436361250,
+        "Duration": 2893330,
+        "text": {
+          "Text": "satwa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 427796279,
+        "Duration": 26388887,
+        "text": {
+          "Text": "Follow untuk fakta satwa unik lainnya.",
+          "Length": 38,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 439254580,
+        "Duration": 2315000,
+        "text": {
+          "Text": "unik",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 441569580,
+        "Duration": 5092500,
+        "text": {
+          "Text": "lainnya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    }
+  ]
+}

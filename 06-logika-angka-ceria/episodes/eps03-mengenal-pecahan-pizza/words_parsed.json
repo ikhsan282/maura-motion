@@ -1,0 +1,668 @@
+[
+  {
+    "idx": 0,
+    "word": "Punya",
+    "start": 0.098,
+    "end": 0.576
+  },
+  {
+    "idx": 1,
+    "word": "satu",
+    "start": 0.577,
+    "end": 0.927
+  },
+  {
+    "idx": 2,
+    "word": "loyang",
+    "start": 0.927,
+    "end": 1.277
+  },
+  {
+    "idx": 3,
+    "word": "pizza",
+    "start": 1.277,
+    "end": 1.64
+  },
+  {
+    "idx": 4,
+    "word": "bulat",
+    "start": 1.64,
+    "end": 1.908
+  },
+  {
+    "idx": 5,
+    "word": "utuh",
+    "start": 1.908,
+    "end": 2.422
+  },
+  {
+    "idx": 6,
+    "word": "lalu",
+    "start": 2.761,
+    "end": 3.1
+  },
+  {
+    "idx": 7,
+    "word": "harus",
+    "start": 3.1,
+    "end": 3.485
+  },
+  {
+    "idx": 8,
+    "word": "dibagi",
+    "start": 3.485,
+    "end": 3.836
+  },
+  {
+    "idx": 9,
+    "word": "adil",
+    "start": 3.836,
+    "end": 4.303
+  },
+  {
+    "idx": 10,
+    "word": "ke",
+    "start": 4.303,
+    "end": 4.443
+  },
+  {
+    "idx": 11,
+    "word": "empat",
+    "start": 4.443,
+    "end": 4.747
+  },
+  {
+    "idx": 12,
+    "word": "teman",
+    "start": 4.747,
+    "end": 5.214
+  },
+  {
+    "idx": 13,
+    "word": "Ayo",
+    "start": 5.996,
+    "end": 6.382
+  },
+  {
+    "idx": 14,
+    "word": "belajar",
+    "start": 6.382,
+    "end": 6.779
+  },
+  {
+    "idx": 15,
+    "word": "pecahan",
+    "start": 6.779,
+    "end": 7.305
+  },
+  {
+    "idx": 16,
+    "word": "bersama",
+    "start": 7.305,
+    "end": 7.702
+  },
+  {
+    "idx": 17,
+    "word": "Bubu",
+    "start": 7.702,
+    "end": 8.122
+  },
+  {
+    "idx": 18,
+    "word": "si",
+    "start": 8.122,
+    "end": 8.309
+  },
+  {
+    "idx": 19,
+    "word": "burung",
+    "start": 8.309,
+    "end": 8.636
+  },
+  {
+    "idx": 20,
+    "word": "hantu",
+    "start": 8.636,
+    "end": 9.221
+  },
+  {
+    "idx": 21,
+    "word": "Saat",
+    "start": 10.003,
+    "end": 10.424
+  },
+  {
+    "idx": 22,
+    "word": "satu",
+    "start": 10.424,
+    "end": 10.739
+  },
+  {
+    "idx": 23,
+    "word": "pizza",
+    "start": 10.739,
+    "end": 11.066
+  },
+  {
+    "idx": 24,
+    "word": "utuh",
+    "start": 11.066,
+    "end": 11.417
+  },
+  {
+    "idx": 25,
+    "word": "dipotong",
+    "start": 11.417,
+    "end": 11.907
+  },
+  {
+    "idx": 26,
+    "word": "menjadi",
+    "start": 11.907,
+    "end": 12.258
+  },
+  {
+    "idx": 27,
+    "word": "dua",
+    "start": 12.258,
+    "end": 12.55
+  },
+  {
+    "idx": 28,
+    "word": "bagian",
+    "start": 12.55,
+    "end": 12.971
+  },
+  {
+    "idx": 29,
+    "word": "sama",
+    "start": 12.971,
+    "end": 13.263
+  },
+  {
+    "idx": 30,
+    "word": "besar",
+    "start": 13.263,
+    "end": 13.753
+  },
+  {
+    "idx": 31,
+    "word": "tiap",
+    "start": 14.08,
+    "end": 14.326
+  },
+  {
+    "idx": 32,
+    "word": "potong",
+    "start": 14.326,
+    "end": 14.7
+  },
+  {
+    "idx": 33,
+    "word": "disebut",
+    "start": 14.7,
+    "end": 15.05
+  },
+  {
+    "idx": 34,
+    "word": "satu",
+    "start": 15.05,
+    "end": 15.435
+  },
+  {
+    "idx": 35,
+    "word": "per",
+    "start": 15.435,
+    "end": 15.587
+  },
+  {
+    "idx": 36,
+    "word": "dua",
+    "start": 15.587,
+    "end": 15.938
+  },
+  {
+    "idx": 37,
+    "word": "atau",
+    "start": 15.938,
+    "end": 16.288
+  },
+  {
+    "idx": 38,
+    "word": "setengah",
+    "start": 16.288,
+    "end": 16.907
+  },
+  {
+    "idx": 39,
+    "word": "Angka",
+    "start": 17.69,
+    "end": 18.134
+  },
+  {
+    "idx": 40,
+    "word": "atas",
+    "start": 18.134,
+    "end": 18.485
+  },
+  {
+    "idx": 41,
+    "word": "namanya",
+    "start": 18.485,
+    "end": 18.858
+  },
+  {
+    "idx": 42,
+    "word": "pembilang",
+    "start": 18.858,
+    "end": 19.559
+  },
+  {
+    "idx": 43,
+    "word": "sedangkan",
+    "start": 19.875,
+    "end": 20.4
+  },
+  {
+    "idx": 44,
+    "word": "angka",
+    "start": 20.4,
+    "end": 20.739
+  },
+  {
+    "idx": 45,
+    "word": "bawah",
+    "start": 20.739,
+    "end": 21.113
+  },
+  {
+    "idx": 46,
+    "word": "adalah",
+    "start": 21.113,
+    "end": 21.534
+  },
+  {
+    "idx": 47,
+    "word": "jumlah",
+    "start": 21.534,
+    "end": 21.884
+  },
+  {
+    "idx": 48,
+    "word": "total",
+    "start": 21.884,
+    "end": 22.246
+  },
+  {
+    "idx": 49,
+    "word": "semua",
+    "start": 22.246,
+    "end": 22.608
+  },
+  {
+    "idx": 50,
+    "word": "potongan",
+    "start": 22.608,
+    "end": 23.122
+  },
+  {
+    "idx": 51,
+    "word": "yang",
+    "start": 23.122,
+    "end": 23.321
+  },
+  {
+    "idx": 52,
+    "word": "disebut",
+    "start": 23.321,
+    "end": 23.753
+  },
+  {
+    "idx": 53,
+    "word": "penyebut",
+    "start": 23.753,
+    "end": 24.232
+  },
+  {
+    "idx": 54,
+    "word": "Nah",
+    "start": 25.015,
+    "end": 25.284
+  },
+  {
+    "idx": 55,
+    "word": "kalau",
+    "start": 25.284,
+    "end": 25.587
+  },
+  {
+    "idx": 56,
+    "word": "satu",
+    "start": 25.587,
+    "end": 25.914
+  },
+  {
+    "idx": 57,
+    "word": "pizza",
+    "start": 25.915,
+    "end": 26.242
+  },
+  {
+    "idx": 58,
+    "word": "tadi",
+    "start": 26.242,
+    "end": 26.592
+  },
+  {
+    "idx": 59,
+    "word": "dipotong",
+    "start": 26.592,
+    "end": 27.001
+  },
+  {
+    "idx": 60,
+    "word": "lagi",
+    "start": 27.001,
+    "end": 27.363
+  },
+  {
+    "idx": 61,
+    "word": "menjadi",
+    "start": 27.363,
+    "end": 27.714
+  },
+  {
+    "idx": 62,
+    "word": "empat",
+    "start": 27.714,
+    "end": 28.134
+  },
+  {
+    "idx": 63,
+    "word": "bagian",
+    "start": 28.134,
+    "end": 28.508
+  },
+  {
+    "idx": 64,
+    "word": "sama",
+    "start": 28.508,
+    "end": 28.8
+  },
+  {
+    "idx": 65,
+    "word": "besar",
+    "start": 28.8,
+    "end": 29.291
+  },
+  {
+    "idx": 66,
+    "word": "maka",
+    "start": 29.641,
+    "end": 29.945
+  },
+  {
+    "idx": 67,
+    "word": "setiap",
+    "start": 29.945,
+    "end": 30.284
+  },
+  {
+    "idx": 68,
+    "word": "anak",
+    "start": 30.284,
+    "end": 30.692
+  },
+  {
+    "idx": 69,
+    "word": "mendapat",
+    "start": 30.693,
+    "end": 31.008
+  },
+  {
+    "idx": 70,
+    "word": "satu",
+    "start": 31.008,
+    "end": 31.393
+  },
+  {
+    "idx": 71,
+    "word": "per",
+    "start": 31.393,
+    "end": 31.58
+  },
+  {
+    "idx": 72,
+    "word": "empat",
+    "start": 31.58,
+    "end": 31.954
+  },
+  {
+    "idx": 73,
+    "word": "atau",
+    "start": 31.954,
+    "end": 32.293
+  },
+  {
+    "idx": 74,
+    "word": "seperempat",
+    "start": 32.293,
+    "end": 32.749
+  },
+  {
+    "idx": 75,
+    "word": "bagian",
+    "start": 32.749,
+    "end": 33.157
+  },
+  {
+    "idx": 76,
+    "word": "yang",
+    "start": 33.157,
+    "end": 33.321
+  },
+  {
+    "idx": 77,
+    "word": "sama",
+    "start": 33.321,
+    "end": 33.66
+  },
+  {
+    "idx": 78,
+    "word": "adilnya",
+    "start": 33.66,
+    "end": 34.349
+  },
+  {
+    "idx": 79,
+    "word": "Kuis",
+    "start": 35.132,
+    "end": 35.482
+  },
+  {
+    "idx": 80,
+    "word": "cepat",
+    "start": 35.482,
+    "end": 35.821
+  },
+  {
+    "idx": 81,
+    "word": "Bubu",
+    "start": 35.821,
+    "end": 36.37
+  },
+  {
+    "idx": 82,
+    "word": "Satu",
+    "start": 37.153,
+    "end": 37.62
+  },
+  {
+    "idx": 83,
+    "word": "roti",
+    "start": 37.62,
+    "end": 37.959
+  },
+  {
+    "idx": 84,
+    "word": "dipotong",
+    "start": 37.959,
+    "end": 38.426
+  },
+  {
+    "idx": 85,
+    "word": "empat",
+    "start": 38.426,
+    "end": 38.788
+  },
+  {
+    "idx": 86,
+    "word": "sama",
+    "start": 38.788,
+    "end": 39.104
+  },
+  {
+    "idx": 87,
+    "word": "besar",
+    "start": 39.104,
+    "end": 39.594
+  },
+  {
+    "idx": 88,
+    "word": "satu",
+    "start": 39.898,
+    "end": 40.284
+  },
+  {
+    "idx": 89,
+    "word": "bagiannya",
+    "start": 40.284,
+    "end": 40.856
+  },
+  {
+    "idx": 90,
+    "word": "disebut",
+    "start": 40.856,
+    "end": 41.277
+  },
+  {
+    "idx": 91,
+    "word": "berapa",
+    "start": 41.277,
+    "end": 41.802
+  },
+  {
+    "idx": 92,
+    "word": "Tiga",
+    "start": 42.585,
+    "end": 43.216
+  },
+  {
+    "idx": 93,
+    "word": "dua",
+    "start": 43.59,
+    "end": 44.162
+  },
+  {
+    "idx": 94,
+    "word": "satu",
+    "start": 44.443,
+    "end": 45.132
+  },
+  {
+    "idx": 95,
+    "word": "Jawabannya",
+    "start": 45.914,
+    "end": 46.627
+  },
+  {
+    "idx": 96,
+    "word": "satu",
+    "start": 46.627,
+    "end": 47.083
+  },
+  {
+    "idx": 97,
+    "word": "per",
+    "start": 47.083,
+    "end": 47.293
+  },
+  {
+    "idx": 98,
+    "word": "empat",
+    "start": 47.293,
+    "end": 47.69
+  },
+  {
+    "idx": 99,
+    "word": "atau",
+    "start": 47.69,
+    "end": 48.076
+  },
+  {
+    "idx": 100,
+    "word": "seperempat",
+    "start": 48.076,
+    "end": 48.695
+  },
+  {
+    "idx": 101,
+    "word": "Pintar",
+    "start": 49.475,
+    "end": 49.977
+  },
+  {
+    "idx": 102,
+    "word": "sekali",
+    "start": 49.977,
+    "end": 50.678
+  },
+  {
+    "idx": 103,
+    "word": "Ayo",
+    "start": 51.464,
+    "end": 51.779
+  },
+  {
+    "idx": 104,
+    "word": "praktik",
+    "start": 51.779,
+    "end": 52.316
+  },
+  {
+    "idx": 105,
+    "word": "bagi",
+    "start": 52.316,
+    "end": 52.55
+  },
+  {
+    "idx": 106,
+    "word": "kue",
+    "start": 52.55,
+    "end": 52.912
+  },
+  {
+    "idx": 107,
+    "word": "bersama",
+    "start": 52.912,
+    "end": 53.379
+  },
+  {
+    "idx": 108,
+    "word": "keluarga",
+    "start": 53.379,
+    "end": 53.975
+  },
+  {
+    "idx": 109,
+    "word": "di",
+    "start": 53.975,
+    "end": 54.15
+  },
+  {
+    "idx": 110,
+    "word": "rumah",
+    "start": 54.15,
+    "end": 54.653
+  }
+]

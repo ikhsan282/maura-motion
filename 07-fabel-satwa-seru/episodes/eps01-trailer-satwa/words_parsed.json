@@ -1,0 +1,410 @@
+[
+  {
+    "idx": 0,
+    "word": "Halo",
+    "start": 0.1,
+    "end": 0.401
+  },
+  {
+    "idx": 1,
+    "word": "teman-teman",
+    "start": 0.401,
+    "end": 1.095
+  },
+  {
+    "idx": 2,
+    "word": "Ini",
+    "start": 1.875,
+    "end": 2.072
+  },
+  {
+    "idx": 3,
+    "word": "Ensiklopedia",
+    "start": 2.072,
+    "end": 2.685
+  },
+  {
+    "idx": 4,
+    "word": "Satwa",
+    "start": 2.685,
+    "end": 3.241
+  },
+  {
+    "idx": 5,
+    "word": "seri",
+    "start": 3.518,
+    "end": 3.762
+  },
+  {
+    "idx": 6,
+    "word": "belajar",
+    "start": 3.762,
+    "end": 4.132
+  },
+  {
+    "idx": 7,
+    "word": "tentang",
+    "start": 4.132,
+    "end": 4.387
+  },
+  {
+    "idx": 8,
+    "word": "hewan-hewan",
+    "start": 4.387,
+    "end": 4.826
+  },
+  {
+    "idx": 9,
+    "word": "istimewa",
+    "start": 4.826,
+    "end": 5.336
+  },
+  {
+    "idx": 10,
+    "word": "bersama",
+    "start": 5.336,
+    "end": 5.683
+  },
+  {
+    "idx": 11,
+    "word": "Tiko",
+    "start": 5.683,
+    "end": 5.984
+  },
+  {
+    "idx": 12,
+    "word": "si",
+    "start": 5.984,
+    "end": 6.111
+  },
+  {
+    "idx": 13,
+    "word": "orangutan",
+    "start": 6.111,
+    "end": 6.516
+  },
+  {
+    "idx": 14,
+    "word": "rimba",
+    "start": 6.516,
+    "end": 7.002
+  },
+  {
+    "idx": 15,
+    "word": "Ada",
+    "start": 7.789,
+    "end": 7.986
+  },
+  {
+    "idx": 16,
+    "word": "singa",
+    "start": 7.986,
+    "end": 8.241
+  },
+  {
+    "idx": 17,
+    "word": "si",
+    "start": 8.241,
+    "end": 8.357
+  },
+  {
+    "idx": 18,
+    "word": "raja",
+    "start": 8.357,
+    "end": 8.565
+  },
+  {
+    "idx": 19,
+    "word": "savana",
+    "start": 8.565,
+    "end": 9.178
+  },
+  {
+    "idx": 20,
+    "word": "gajah",
+    "start": 9.433,
+    "end": 9.803
+  },
+  {
+    "idx": 21,
+    "word": "yang",
+    "start": 9.803,
+    "end": 9.919
+  },
+  {
+    "idx": 22,
+    "word": "besar",
+    "start": 9.919,
+    "end": 10.185
+  },
+  {
+    "idx": 23,
+    "word": "dan",
+    "start": 10.185,
+    "end": 10.347
+  },
+  {
+    "idx": 24,
+    "word": "lembut",
+    "start": 10.347,
+    "end": 10.741
+  },
+  {
+    "idx": 25,
+    "word": "dan",
+    "start": 10.972,
+    "end": 11.169
+  },
+  {
+    "idx": 26,
+    "word": "lumba-lumba",
+    "start": 11.169,
+    "end": 11.563
+  },
+  {
+    "idx": 27,
+    "word": "pintar",
+    "start": 11.563,
+    "end": 11.898
+  },
+  {
+    "idx": 28,
+    "word": "di",
+    "start": 11.898,
+    "end": 12.002
+  },
+  {
+    "idx": 29,
+    "word": "lautan",
+    "start": 12.002,
+    "end": 12.558
+  },
+  {
+    "idx": 30,
+    "word": "Ada",
+    "start": 13.345,
+    "end": 13.53
+  },
+  {
+    "idx": 31,
+    "word": "juga",
+    "start": 13.53,
+    "end": 13.75
+  },
+  {
+    "idx": 32,
+    "word": "burung",
+    "start": 13.75,
+    "end": 13.97
+  },
+  {
+    "idx": 33,
+    "word": "hantu",
+    "start": 13.97,
+    "end": 14.19
+  },
+  {
+    "idx": 34,
+    "word": "penjaga",
+    "start": 14.19,
+    "end": 14.537
+  },
+  {
+    "idx": 35,
+    "word": "malam",
+    "start": 14.537,
+    "end": 15.012
+  },
+  {
+    "idx": 36,
+    "word": "pinguin",
+    "start": 15.278,
+    "end": 15.602
+  },
+  {
+    "idx": 37,
+    "word": "perenang",
+    "start": 15.602,
+    "end": 15.868
+  },
+  {
+    "idx": 38,
+    "word": "kutub",
+    "start": 15.868,
+    "end": 16.25
+  },
+  {
+    "idx": 39,
+    "word": "dan",
+    "start": 16.493,
+    "end": 16.701
+  },
+  {
+    "idx": 40,
+    "word": "jerapah",
+    "start": 16.701,
+    "end": 17.06
+  },
+  {
+    "idx": 41,
+    "word": "yang",
+    "start": 17.06,
+    "end": 17.234
+  },
+  {
+    "idx": 42,
+    "word": "tinggi",
+    "start": 17.234,
+    "end": 17.488
+  },
+  {
+    "idx": 43,
+    "word": "menjulang",
+    "start": 17.488,
+    "end": 18.09
+  },
+  {
+    "idx": 44,
+    "word": "Setiap",
+    "start": 18.877,
+    "end": 19.19
+  },
+  {
+    "idx": 45,
+    "word": "episode",
+    "start": 19.19,
+    "end": 19.618
+  },
+  {
+    "idx": 46,
+    "word": "berisi",
+    "start": 19.618,
+    "end": 19.884
+  },
+  {
+    "idx": 47,
+    "word": "fakta",
+    "start": 19.884,
+    "end": 20.127
+  },
+  {
+    "idx": 48,
+    "word": "seru",
+    "start": 20.127,
+    "end": 20.544
+  },
+  {
+    "idx": 49,
+    "word": "tahukah",
+    "start": 20.799,
+    "end": 21.157
+  },
+  {
+    "idx": 50,
+    "word": "kamu",
+    "start": 21.157,
+    "end": 21.62
+  },
+  {
+    "idx": 51,
+    "word": "dan",
+    "start": 21.875,
+    "end": 22.095
+  },
+  {
+    "idx": 52,
+    "word": "kuis",
+    "start": 22.095,
+    "end": 22.315
+  },
+  {
+    "idx": 53,
+    "word": "mini",
+    "start": 22.315,
+    "end": 22.546
+  },
+  {
+    "idx": 54,
+    "word": "yang",
+    "start": 22.546,
+    "end": 22.639
+  },
+  {
+    "idx": 55,
+    "word": "mudah",
+    "start": 22.639,
+    "end": 22.893
+  },
+  {
+    "idx": 56,
+    "word": "diikuti",
+    "start": 22.893,
+    "end": 23.229
+  },
+  {
+    "idx": 57,
+    "word": "anak",
+    "start": 23.229,
+    "end": 23.611
+  },
+  {
+    "idx": 58,
+    "word": "Sebelas",
+    "start": 24.388,
+    "end": 24.77
+  },
+  {
+    "idx": 59,
+    "word": "video",
+    "start": 24.77,
+    "end": 25.048
+  },
+  {
+    "idx": 60,
+    "word": "satwa",
+    "start": 25.048,
+    "end": 25.326
+  },
+  {
+    "idx": 61,
+    "word": "hebat",
+    "start": 25.326,
+    "end": 25.65
+  },
+  {
+    "idx": 62,
+    "word": "sudah",
+    "start": 25.65,
+    "end": 25.87
+  },
+  {
+    "idx": 63,
+    "word": "siap",
+    "start": 25.87,
+    "end": 26.333
+  },
+  {
+    "idx": 64,
+    "word": "Silakan",
+    "start": 27.108,
+    "end": 27.513
+  },
+  {
+    "idx": 65,
+    "word": "ditonton",
+    "start": 27.513,
+    "end": 27.93
+  },
+  {
+    "idx": 66,
+    "word": "bersama",
+    "start": 27.93,
+    "end": 28.266
+  },
+  {
+    "idx": 67,
+    "word": "keluarga",
+    "start": 28.266,
+    "end": 28.879
+  }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "idx": 0,
+    "word": "Halo",
+    "start": 0.1,
+    "end": 0.424
+  },
+  {
+    "idx": 1,
+    "word": "petualang",
+    "start": 0.424,
+    "end": 0.783
+  },
+  {
+    "idx": 2,
+    "word": "kecil",
+    "start": 0.783,
+    "end": 1.269
+  },
+  {
+    "idx": 3,
+    "word": "Tahukah",
+    "start": 2.039,
+    "end": 2.444
+  },
+  {
+    "idx": 4,
+    "word": "kamu",
+    "start": 2.444,
+    "end": 2.652
+  },
+  {
+    "idx": 5,
+    "word": "ada",
+    "start": 2.652,
+    "end": 2.803
+  },
+  {
+    "idx": 6,
+    "word": "danau",
+    "start": 2.803,
+    "end": 3.057
+  },
+  {
+    "idx": 7,
+    "word": "raksasa",
+    "start": 3.057,
+    "end": 3.451
+  },
+  {
+    "idx": 8,
+    "word": "di",
+    "start": 3.451,
+    "end": 3.509
+  },
+  {
+    "idx": 9,
+    "word": "Sumatera",
+    "start": 3.509,
+    "end": 3.937
+  },
+  {
+    "idx": 10,
+    "word": "yang",
+    "start": 3.937,
+    "end": 4.076
+  },
+  {
+    "idx": 11,
+    "word": "di",
+    "start": 4.076,
+    "end": 4.122
+  },
+  {
+    "idx": 12,
+    "word": "tengahnya",
+    "start": 4.122,
+    "end": 4.493
+  },
+  {
+    "idx": 13,
+    "word": "ada",
+    "start": 4.493,
+    "end": 4.643
+  },
+  {
+    "idx": 14,
+    "word": "pulau",
+    "start": 4.643,
+    "end": 4.84
+  },
+  {
+    "idx": 15,
+    "word": "besar",
+    "start": 4.84,
+    "end": 5.118
+  },
+  {
+    "idx": 16,
+    "word": "bernama",
+    "start": 5.118,
+    "end": 5.407
+  },
+  {
+    "idx": 17,
+    "word": "Samosir",
+    "start": 5.407,
+    "end": 5.986
+  },
+  {
+    "idx": 18,
+    "word": "Yuk",
+    "start": 6.763,
+    "end": 7.018
+  },
+  {
+    "idx": 19,
+    "word": "tanya",
+    "start": 7.018,
+    "end": 7.295
+  },
+  {
+    "idx": 20,
+    "word": "Komo",
+    "start": 7.295,
+    "end": 7.492
+  },
+  {
+    "idx": 21,
+    "word": "si",
+    "start": 7.492,
+    "end": 7.608
+  },
+  {
+    "idx": 22,
+    "word": "Komodo",
+    "start": 7.608,
+    "end": 8.175
+  },
+  {
+    "idx": 23,
+    "word": "Faktanya",
+    "start": 8.958,
+    "end": 9.664
+  },
+  {
+    "idx": 24,
+    "word": "Danau",
+    "start": 9.931,
+    "end": 10.22
+  },
+  {
+    "idx": 25,
+    "word": "Toba",
+    "start": 10.22,
+    "end": 10.521
+  },
+  {
+    "idx": 26,
+    "word": "adalah",
+    "start": 10.521,
+    "end": 10.775
+  },
+  {
+    "idx": 27,
+    "word": "danau",
+    "start": 10.775,
+    "end": 11.042
+  },
+  {
+    "idx": 28,
+    "word": "vulkanik",
+    "start": 11.042,
+    "end": 11.389
+  },
+  {
+    "idx": 29,
+    "word": "terbesar",
+    "start": 11.389,
+    "end": 11.748
+  },
+  {
+    "idx": 30,
+    "word": "di",
+    "start": 11.748,
+    "end": 11.84
+  },
+  {
+    "idx": 31,
+    "word": "dunia",
+    "start": 11.84,
+    "end": 12.35
+  },
+  {
+    "idx": 32,
+    "word": "panjangnya",
+    "start": 12.604,
+    "end": 13.056
+  },
+  {
+    "idx": 33,
+    "word": "mencapai",
+    "start": 13.056,
+    "end": 13.391
+  },
+  {
+    "idx": 34,
+    "word": "seratus",
+    "start": 13.391,
+    "end": 13.715
+  },
+  {
+    "idx": 35,
+    "word": "kilometer",
+    "start": 13.715,
+    "end": 14.329
+  },
+  {
+    "idx": 36,
+    "word": "Tujuh",
+    "start": 15.116,
+    "end": 15.324
+  },
+  {
+    "idx": 37,
+    "word": "puluh",
+    "start": 15.324,
+    "end": 15.475
+  },
+  {
+    "idx": 38,
+    "word": "empat",
+    "start": 15.475,
+    "end": 15.671
+  },
+  {
+    "idx": 39,
+    "word": "ribu",
+    "start": 15.671,
+    "end": 15.822
+  },
+  {
+    "idx": 40,
+    "word": "tahun",
+    "start": 15.822,
+    "end": 16.053
+  },
+  {
+    "idx": 41,
+    "word": "lalu",
+    "start": 16.053,
+    "end": 16.482
+  },
+  {
+    "idx": 42,
+    "word": "gunung",
+    "start": 16.771,
+    "end": 17.025
+  },
+  {
+    "idx": 43,
+    "word": "api",
+    "start": 17.025,
+    "end": 17.199
+  },
+  {
+    "idx": 44,
+    "word": "purba",
+    "start": 17.199,
+    "end": 17.477
+  },
+  {
+    "idx": 45,
+    "word": "meletus",
+    "start": 17.477,
+    "end": 17.743
+  },
+  {
+    "idx": 46,
+    "word": "super",
+    "start": 17.743,
+    "end": 17.951
+  },
+  {
+    "idx": 47,
+    "word": "dahsyat",
+    "start": 17.951,
+    "end": 18.287
+  },
+  {
+    "idx": 48,
+    "word": "lalu",
+    "start": 18.287,
+    "end": 18.53
+  },
+  {
+    "idx": 49,
+    "word": "membentuk",
+    "start": 18.53,
+    "end": 18.854
+  },
+  {
+    "idx": 50,
+    "word": "cekungan",
+    "start": 18.854,
+    "end": 19.178
+  },
+  {
+    "idx": 51,
+    "word": "raksasa",
+    "start": 19.178,
+    "end": 19.641
+  },
+  {
+    "idx": 52,
+    "word": "yang",
+    "start": 19.641,
+    "end": 19.792
+  },
+  {
+    "idx": 53,
+    "word": "terisi",
+    "start": 19.792,
+    "end": 20.069
+  },
+  {
+    "idx": 54,
+    "word": "air",
+    "start": 20.069,
+    "end": 20.301
+  },
+  {
+    "idx": 55,
+    "word": "hujan",
+    "start": 20.301,
+    "end": 20.833
+  },
+  {
+    "idx": 56,
+    "word": "Hebatnya",
+    "start": 21.62,
+    "end": 21.991
+  },
+  {
+    "idx": 57,
+    "word": "lagi",
+    "start": 21.991,
+    "end": 22.465
+  },
+  {
+    "idx": 58,
+    "word": "dasar",
+    "start": 22.743,
+    "end": 23.056
+  },
+  {
+    "idx": 59,
+    "word": "danau",
+    "start": 23.056,
+    "end": 23.31
+  },
+  {
+    "idx": 60,
+    "word": "terangkat",
+    "start": 23.31,
+    "end": 23.634
+  },
+  {
+    "idx": 61,
+    "word": "ke",
+    "start": 23.634,
+    "end": 23.692
+  },
+  {
+    "idx": 62,
+    "word": "atas",
+    "start": 23.692,
+    "end": 23.981
+  },
+  {
+    "idx": 63,
+    "word": "hingga",
+    "start": 23.982,
+    "end": 24.178
+  },
+  {
+    "idx": 64,
+    "word": "muncul",
+    "start": 24.178,
+    "end": 24.468
+  },
+  {
+    "idx": 65,
+    "word": "Pulau",
+    "start": 24.468,
+    "end": 24.653
+  },
+  {
+    "idx": 66,
+    "word": "Samosir",
+    "start": 24.653,
+    "end": 25.069
+  },
+  {
+    "idx": 67,
+    "word": "yang",
+    "start": 25.069,
+    "end": 25.208
+  },
+  {
+    "idx": 68,
+    "word": "luasnya",
+    "start": 25.208,
+    "end": 25.59
+  },
+  {
+    "idx": 69,
+    "word": "hampir",
+    "start": 25.59,
+    "end": 25.914
+  },
+  {
+    "idx": 70,
+    "word": "menyamai",
+    "start": 25.914,
+    "end": 26.227
+  },
+  {
+    "idx": 71,
+    "word": "negara",
+    "start": 26.227,
+    "end": 26.458
+  },
+  {
+    "idx": 72,
+    "word": "Singapura",
+    "start": 26.458,
+    "end": 27.06
+  },
+  {
+    "idx": 73,
+    "word": "Di",
+    "start": 27.837,
+    "end": 27.988
+  },
+  {
+    "idx": 74,
+    "word": "sana",
+    "start": 27.988,
+    "end": 28.185
+  },
+  {
+    "idx": 75,
+    "word": "suku",
+    "start": 28.185,
+    "end": 28.381
+  },
+  {
+    "idx": 76,
+    "word": "Batak",
+    "start": 28.381,
+    "end": 28.706
+  },
+  {
+    "idx": 77,
+    "word": "tinggal",
+    "start": 28.706,
+    "end": 29.03
+  },
+  {
+    "idx": 78,
+    "word": "di",
+    "start": 29.03,
+    "end": 29.111
+  },
+  {
+    "idx": 79,
+    "word": "rumah",
+    "start": 29.111,
+    "end": 29.342
+  },
+  {
+    "idx": 80,
+    "word": "adat",
+    "start": 29.342,
+    "end": 29.574
+  },
+  {
+    "idx": 81,
+    "word": "Bolon",
+    "start": 29.574,
+    "end": 29.851
+  },
+  {
+    "idx": 82,
+    "word": "beratap",
+    "start": 29.851,
+    "end": 30.175
+  },
+  {
+    "idx": 83,
+    "word": "melengkung",
+    "start": 30.175,
+    "end": 30.488
+  },
+  {
+    "idx": 84,
+    "word": "indah",
+    "start": 30.488,
+    "end": 30.974
+  },
+  {
+    "idx": 85,
+    "word": "Sekarang",
+    "start": 31.75,
+    "end": 32.144
+  },
+  {
+    "idx": 86,
+    "word": "kuis",
+    "start": 32.144,
+    "end": 32.364
+  },
+  {
+    "idx": 87,
+    "word": "kilat",
+    "start": 32.364,
+    "end": 32.607
+  },
+  {
+    "idx": 88,
+    "word": "dari",
+    "start": 32.607,
+    "end": 32.769
+  },
+  {
+    "idx": 89,
+    "word": "Komo",
+    "start": 32.769,
+    "end": 33.22
+  },
+  {
+    "idx": 90,
+    "word": "Apa",
+    "start": 33.995,
+    "end": 34.273
+  },
+  {
+    "idx": 91,
+    "word": "nama",
+    "start": 34.273,
+    "end": 34.458
+  },
+  {
+    "idx": 92,
+    "word": "pulau",
+    "start": 34.458,
+    "end": 34.643
+  },
+  {
+    "idx": 93,
+    "word": "cantik",
+    "start": 34.643,
+    "end": 35.013
+  },
+  {
+    "idx": 94,
+    "word": "di",
+    "start": 35.013,
+    "end": 35.094
+  },
+  {
+    "idx": 95,
+    "word": "tengah",
+    "start": 35.094,
+    "end": 35.291
+  },
+  {
+    "idx": 96,
+    "word": "Danau",
+    "start": 35.291,
+    "end": 35.511
+  },
+  {
+    "idx": 97,
+    "word": "Toba",
+    "start": 35.511,
+    "end": 35.986
+  },
+  {
+    "idx": 98,
+    "word": "Tiga",
+    "start": 36.761,
+    "end": 37.328
+  },
+  {
+    "idx": 99,
+    "word": "dua",
+    "start": 37.548,
+    "end": 38.057
+  },
+  {
+    "idx": 100,
+    "word": "satu",
+    "start": 38.243,
+    "end": 38.821
+  },
+  {
+    "idx": 101,
+    "word": "Jawabannya",
+    "start": 39.597,
+    "end": 40.233
+  },
+  {
+    "idx": 102,
+    "word": "Pulau",
+    "start": 40.233,
+    "end": 40.442
+  },
+  {
+    "idx": 103,
+    "word": "Samosir",
+    "start": 40.442,
+    "end": 41.078
+  },
+  {
+    "idx": 104,
+    "word": "Keren",
+    "start": 41.855,
+    "end": 42.422
+  },
+  {
+    "idx": 105,
+    "word": "Tulis",
+    "start": 43.196,
+    "end": 43.462
+  },
+  {
+    "idx": 106,
+    "word": "daerah",
+    "start": 43.462,
+    "end": 43.752
+  },
+  {
+    "idx": 107,
+    "word": "asal",
+    "start": 43.752,
+    "end": 43.972
+  },
+  {
+    "idx": 108,
+    "word": "orang",
+    "start": 43.972,
+    "end": 44.145
+  },
+  {
+    "idx": 109,
+    "word": "tuamu",
+    "start": 44.145,
+    "end": 44.469
+  },
+  {
+    "idx": 110,
+    "word": "di",
+    "start": 44.469,
+    "end": 44.574
+  },
+  {
+    "idx": 111,
+    "word": "kolom",
+    "start": 44.574,
+    "end": 44.794
+  },
+  {
+    "idx": 112,
+    "word": "komentar",
+    "start": 44.794,
+    "end": 45.152
+  },
+  {
+    "idx": 113,
+    "word": "ya",
+    "start": 45.152,
+    "end": 45.488
+  }
+]

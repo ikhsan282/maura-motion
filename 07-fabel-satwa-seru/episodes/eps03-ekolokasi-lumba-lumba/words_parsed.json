@@ -1,0 +1,590 @@
+[
+  {
+    "idx": 0,
+    "word": "Bagaimana",
+    "start": 0.098,
+    "end": 0.607
+  },
+  {
+    "idx": 1,
+    "word": "lumba-lumba",
+    "start": 0.607,
+    "end": 1.082
+  },
+  {
+    "idx": 2,
+    "word": "bisa",
+    "start": 1.082,
+    "end": 1.279
+  },
+  {
+    "idx": 3,
+    "word": "berenang",
+    "start": 1.279,
+    "end": 1.533
+  },
+  {
+    "idx": 4,
+    "word": "ngebut",
+    "start": 1.533,
+    "end": 1.834
+  },
+  {
+    "idx": 5,
+    "word": "dan",
+    "start": 1.834,
+    "end": 1.962
+  },
+  {
+    "idx": 6,
+    "word": "menangkap",
+    "start": 1.962,
+    "end": 2.286
+  },
+  {
+    "idx": 7,
+    "word": "ikan",
+    "start": 2.286,
+    "end": 2.506
+  },
+  {
+    "idx": 8,
+    "word": "di",
+    "start": 2.506,
+    "end": 2.575
+  },
+  {
+    "idx": 9,
+    "word": "laut",
+    "start": 2.575,
+    "end": 2.783
+  },
+  {
+    "idx": 10,
+    "word": "gelap",
+    "start": 2.783,
+    "end": 3.05
+  },
+  {
+    "idx": 11,
+    "word": "tanpa",
+    "start": 3.05,
+    "end": 3.281
+  },
+  {
+    "idx": 12,
+    "word": "menabrak",
+    "start": 3.281,
+    "end": 3.582
+  },
+  {
+    "idx": 13,
+    "word": "karang",
+    "start": 3.582,
+    "end": 3.964
+  },
+  {
+    "idx": 14,
+    "word": "Yuk",
+    "start": 4.736,
+    "end": 4.956
+  },
+  {
+    "idx": 15,
+    "word": "intip",
+    "start": 4.956,
+    "end": 5.187
+  },
+  {
+    "idx": 16,
+    "word": "rahasianya",
+    "start": 5.187,
+    "end": 5.719
+  },
+  {
+    "idx": 17,
+    "word": "bersama",
+    "start": 5.719,
+    "end": 6.055
+  },
+  {
+    "idx": 18,
+    "word": "Tiko",
+    "start": 6.055,
+    "end": 6.298
+  },
+  {
+    "idx": 19,
+    "word": "si",
+    "start": 6.298,
+    "end": 6.402
+  },
+  {
+    "idx": 20,
+    "word": "orangutan",
+    "start": 6.402,
+    "end": 7.016
+  },
+  {
+    "idx": 21,
+    "word": "Ternyata",
+    "start": 7.791,
+    "end": 8.173
+  },
+  {
+    "idx": 22,
+    "word": "lumba-lumba",
+    "start": 8.173,
+    "end": 8.636
+  },
+  {
+    "idx": 23,
+    "word": "memiliki",
+    "start": 8.636,
+    "end": 8.983
+  },
+  {
+    "idx": 24,
+    "word": "kemampuan",
+    "start": 8.983,
+    "end": 9.365
+  },
+  {
+    "idx": 25,
+    "word": "super",
+    "start": 9.365,
+    "end": 9.631
+  },
+  {
+    "idx": 26,
+    "word": "bernama",
+    "start": 9.632,
+    "end": 9.967
+  },
+  {
+    "idx": 27,
+    "word": "ekolokasi",
+    "start": 9.967,
+    "end": 10.442
+  },
+  {
+    "idx": 28,
+    "word": "alias",
+    "start": 10.442,
+    "end": 10.812
+  },
+  {
+    "idx": 29,
+    "word": "melihat",
+    "start": 10.812,
+    "end": 11.101
+  },
+  {
+    "idx": 30,
+    "word": "memakai",
+    "start": 11.101,
+    "end": 11.379
+  },
+  {
+    "idx": 31,
+    "word": "suara",
+    "start": 11.379,
+    "end": 11.877
+  },
+  {
+    "idx": 32,
+    "word": "Dari",
+    "start": 12.662,
+    "end": 12.859
+  },
+  {
+    "idx": 33,
+    "word": "bagian",
+    "start": 12.859,
+    "end": 13.137
+  },
+  {
+    "idx": 34,
+    "word": "dahinya",
+    "start": 13.137,
+    "end": 13.449
+  },
+  {
+    "idx": 35,
+    "word": "yang",
+    "start": 13.449,
+    "end": 13.6
+  },
+  {
+    "idx": 36,
+    "word": "bundar",
+    "start": 13.6,
+    "end": 13.854
+  },
+  {
+    "idx": 37,
+    "word": "bernama",
+    "start": 13.854,
+    "end": 14.167
+  },
+  {
+    "idx": 38,
+    "word": "melon",
+    "start": 14.167,
+    "end": 14.63
+  },
+  {
+    "idx": 39,
+    "word": "lumba-lumba",
+    "start": 14.907,
+    "end": 15.347
+  },
+  {
+    "idx": 40,
+    "word": "mengirimkan",
+    "start": 15.347,
+    "end": 15.775
+  },
+  {
+    "idx": 41,
+    "word": "ratusan",
+    "start": 15.775,
+    "end": 16.123
+  },
+  {
+    "idx": 42,
+    "word": "bunyi",
+    "start": 16.123,
+    "end": 16.366
+  },
+  {
+    "idx": 43,
+    "word": "klik",
+    "start": 16.366,
+    "end": 16.586
+  },
+  {
+    "idx": 44,
+    "word": "sangat",
+    "start": 16.586,
+    "end": 16.817
+  },
+  {
+    "idx": 45,
+    "word": "cepat",
+    "start": 16.817,
+    "end": 17.037
+  },
+  {
+    "idx": 46,
+    "word": "lalu",
+    "start": 17.037,
+    "end": 17.199
+  },
+  {
+    "idx": 47,
+    "word": "pantulan",
+    "start": 17.199,
+    "end": 17.558
+  },
+  {
+    "idx": 48,
+    "word": "gemanya",
+    "start": 17.558,
+    "end": 17.859
+  },
+  {
+    "idx": 49,
+    "word": "kembali",
+    "start": 17.859,
+    "end": 18.218
+  },
+  {
+    "idx": 50,
+    "word": "menjadi",
+    "start": 18.218,
+    "end": 18.518
+  },
+  {
+    "idx": 51,
+    "word": "peta",
+    "start": 18.518,
+    "end": 18.704
+  },
+  {
+    "idx": 52,
+    "word": "tiga",
+    "start": 18.704,
+    "end": 18.947
+  },
+  {
+    "idx": 53,
+    "word": "dimensi",
+    "start": 18.947,
+    "end": 19.294
+  },
+  {
+    "idx": 54,
+    "word": "di",
+    "start": 19.294,
+    "end": 19.352
+  },
+  {
+    "idx": 55,
+    "word": "otaknya",
+    "start": 19.352,
+    "end": 19.907
+  },
+  {
+    "idx": 56,
+    "word": "Fakta",
+    "start": 20.694,
+    "end": 20.949
+  },
+  {
+    "idx": 57,
+    "word": "uniknya",
+    "start": 20.949,
+    "end": 21.238
+  },
+  {
+    "idx": 58,
+    "word": "lagi",
+    "start": 21.238,
+    "end": 21.701
+  },
+  {
+    "idx": 59,
+    "word": "saat",
+    "start": 21.979,
+    "end": 22.211
+  },
+  {
+    "idx": 60,
+    "word": "tidur",
+    "start": 22.211,
+    "end": 22.465
+  },
+  {
+    "idx": 61,
+    "word": "hanya",
+    "start": 22.465,
+    "end": 22.627
+  },
+  {
+    "idx": 62,
+    "word": "separuh",
+    "start": 22.627,
+    "end": 22.905
+  },
+  {
+    "idx": 63,
+    "word": "otak",
+    "start": 22.905,
+    "end": 23.113
+  },
+  {
+    "idx": 64,
+    "word": "lumba-lumba",
+    "start": 23.113,
+    "end": 23.553
+  },
+  {
+    "idx": 65,
+    "word": "yang",
+    "start": 23.553,
+    "end": 23.681
+  },
+  {
+    "idx": 66,
+    "word": "istirahat",
+    "start": 23.681,
+    "end": 24.143
+  },
+  {
+    "idx": 67,
+    "word": "agar",
+    "start": 24.143,
+    "end": 24.34
+  },
+  {
+    "idx": 68,
+    "word": "tetap",
+    "start": 24.34,
+    "end": 24.56
+  },
+  {
+    "idx": 69,
+    "word": "bisa",
+    "start": 24.56,
+    "end": 24.745
+  },
+  {
+    "idx": 70,
+    "word": "naik",
+    "start": 24.745,
+    "end": 24.942
+  },
+  {
+    "idx": 71,
+    "word": "bernapas",
+    "start": 24.942,
+    "end": 25.313
+  },
+  {
+    "idx": 72,
+    "word": "ke",
+    "start": 25.313,
+    "end": 25.37
+  },
+  {
+    "idx": 73,
+    "word": "permukaan",
+    "start": 25.37,
+    "end": 25.995
+  },
+  {
+    "idx": 74,
+    "word": "Waktunya",
+    "start": 26.775,
+    "end": 27.261
+  },
+  {
+    "idx": 75,
+    "word": "kuis",
+    "start": 27.261,
+    "end": 27.481
+  },
+  {
+    "idx": 76,
+    "word": "Tiko",
+    "start": 27.481,
+    "end": 27.955
+  },
+  {
+    "idx": 77,
+    "word": "Apa",
+    "start": 28.729,
+    "end": 29.006
+  },
+  {
+    "idx": 78,
+    "word": "nama",
+    "start": 29.006,
+    "end": 29.203
+  },
+  {
+    "idx": 79,
+    "word": "kemampuan",
+    "start": 29.203,
+    "end": 29.597
+  },
+  {
+    "idx": 80,
+    "word": "super",
+    "start": 29.597,
+    "end": 29.828
+  },
+  {
+    "idx": 81,
+    "word": "lumba-lumba",
+    "start": 29.828,
+    "end": 30.314
+  },
+  {
+    "idx": 82,
+    "word": "melihat",
+    "start": 30.314,
+    "end": 30.615
+  },
+  {
+    "idx": 83,
+    "word": "memakai",
+    "start": 30.615,
+    "end": 30.893
+  },
+  {
+    "idx": 84,
+    "word": "suara",
+    "start": 30.893,
+    "end": 31.402
+  },
+  {
+    "idx": 85,
+    "word": "Tiga",
+    "start": 32.178,
+    "end": 32.745
+  },
+  {
+    "idx": 86,
+    "word": "dua",
+    "start": 32.953,
+    "end": 33.462
+  },
+  {
+    "idx": 87,
+    "word": "satu",
+    "start": 33.648,
+    "end": 34.215
+  },
+  {
+    "idx": 88,
+    "word": "Jawabannya",
+    "start": 34.991,
+    "end": 35.593
+  },
+  {
+    "idx": 89,
+    "word": "ekolokasi",
+    "start": 35.593,
+    "end": 36.334
+  },
+  {
+    "idx": 90,
+    "word": "Hebat",
+    "start": 37.11,
+    "end": 37.446
+  },
+  {
+    "idx": 91,
+    "word": "sekali",
+    "start": 37.446,
+    "end": 37.99
+  },
+  {
+    "idx": 92,
+    "word": "Follow",
+    "start": 38.763,
+    "end": 39.122
+  },
+  {
+    "idx": 93,
+    "word": "untuk",
+    "start": 39.122,
+    "end": 39.307
+  },
+  {
+    "idx": 94,
+    "word": "fakta",
+    "start": 39.307,
+    "end": 39.562
+  },
+  {
+    "idx": 95,
+    "word": "satwa",
+    "start": 39.562,
+    "end": 39.886
+  },
+  {
+    "idx": 96,
+    "word": "menakjubkan",
+    "start": 39.886,
+    "end": 40.395
+  },
+  {
+    "idx": 97,
+    "word": "berikutnya",
+    "start": 40.395,
+    "end": 41.02
+  }
+]

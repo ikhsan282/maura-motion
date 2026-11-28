@@ -1,0 +1,440 @@
+[
+  {
+    "idx": 0,
+    "word": "Halo",
+    "start": 0.1,
+    "end": 0.401
+  },
+  {
+    "idx": 1,
+    "word": "teman-teman",
+    "start": 0.401,
+    "end": 1.095
+  },
+  {
+    "idx": 2,
+    "word": "Ini",
+    "start": 1.875,
+    "end": 2.06
+  },
+  {
+    "idx": 3,
+    "word": "Jejak",
+    "start": 2.06,
+    "end": 2.338
+  },
+  {
+    "idx": 4,
+    "word": "Nusantara",
+    "start": 2.338,
+    "end": 2.998
+  },
+  {
+    "idx": 5,
+    "word": "seri",
+    "start": 3.229,
+    "end": 3.484
+  },
+  {
+    "idx": 6,
+    "word": "belajar",
+    "start": 3.484,
+    "end": 3.877
+  },
+  {
+    "idx": 7,
+    "word": "tentang",
+    "start": 3.877,
+    "end": 4.155
+  },
+  {
+    "idx": 8,
+    "word": "pulau",
+    "start": 4.155,
+    "end": 4.63
+  },
+  {
+    "idx": 9,
+    "word": "kota",
+    "start": 4.873,
+    "end": 5.393
+  },
+  {
+    "idx": 10,
+    "word": "dan",
+    "start": 5.613,
+    "end": 5.822
+  },
+  {
+    "idx": 11,
+    "word": "keajaiban",
+    "start": 5.822,
+    "end": 6.285
+  },
+  {
+    "idx": 12,
+    "word": "negeri",
+    "start": 6.285,
+    "end": 6.47
+  },
+  {
+    "idx": 13,
+    "word": "kita",
+    "start": 6.47,
+    "end": 6.736
+  },
+  {
+    "idx": 14,
+    "word": "bersama",
+    "start": 6.736,
+    "end": 7.083
+  },
+  {
+    "idx": 15,
+    "word": "Komo",
+    "start": 7.083,
+    "end": 7.338
+  },
+  {
+    "idx": 16,
+    "word": "si",
+    "start": 7.338,
+    "end": 7.465
+  },
+  {
+    "idx": 17,
+    "word": "Komodo",
+    "start": 7.465,
+    "end": 7.812
+  },
+  {
+    "idx": 18,
+    "word": "petualang",
+    "start": 7.813,
+    "end": 8.403
+  },
+  {
+    "idx": 19,
+    "word": "Ada",
+    "start": 9.19,
+    "end": 9.375
+  },
+  {
+    "idx": 20,
+    "word": "Jakarta",
+    "start": 9.375,
+    "end": 9.792
+  },
+  {
+    "idx": 21,
+    "word": "dengan",
+    "start": 9.792,
+    "end": 10.012
+  },
+  {
+    "idx": 22,
+    "word": "Monas",
+    "start": 10.012,
+    "end": 10.301
+  },
+  {
+    "idx": 23,
+    "word": "yang",
+    "start": 10.301,
+    "end": 10.393
+  },
+  {
+    "idx": 24,
+    "word": "menjulang",
+    "start": 10.393,
+    "end": 10.938
+  },
+  {
+    "idx": 25,
+    "word": "Bali",
+    "start": 11.192,
+    "end": 11.447
+  },
+  {
+    "idx": 26,
+    "word": "pulau",
+    "start": 11.447,
+    "end": 11.678
+  },
+  {
+    "idx": 27,
+    "word": "dewata",
+    "start": 11.678,
+    "end": 12.245
+  },
+  {
+    "idx": 28,
+    "word": "dan",
+    "start": 12.523,
+    "end": 12.72
+  },
+  {
+    "idx": 29,
+    "word": "Yogyakarta",
+    "start": 12.72,
+    "end": 13.287
+  },
+  {
+    "idx": 30,
+    "word": "dengan",
+    "start": 13.287,
+    "end": 13.53
+  },
+  {
+    "idx": 31,
+    "word": "candi",
+    "start": 13.53,
+    "end": 13.819
+  },
+  {
+    "idx": 32,
+    "word": "yang",
+    "start": 13.819,
+    "end": 13.924
+  },
+  {
+    "idx": 33,
+    "word": "megah",
+    "start": 13.924,
+    "end": 14.387
+  },
+  {
+    "idx": 34,
+    "word": "Ada",
+    "start": 15.174,
+    "end": 15.359
+  },
+  {
+    "idx": 35,
+    "word": "juga",
+    "start": 15.359,
+    "end": 15.59
+  },
+  {
+    "idx": 36,
+    "word": "Danau",
+    "start": 15.59,
+    "end": 15.822
+  },
+  {
+    "idx": 37,
+    "word": "Toba",
+    "start": 15.822,
+    "end": 16.007
+  },
+  {
+    "idx": 38,
+    "word": "raksasa",
+    "start": 16.007,
+    "end": 16.655
+  },
+  {
+    "idx": 39,
+    "word": "Taman",
+    "start": 16.921,
+    "end": 17.187
+  },
+  {
+    "idx": 40,
+    "word": "Laut",
+    "start": 17.188,
+    "end": 17.396
+  },
+  {
+    "idx": 41,
+    "word": "Bunaken",
+    "start": 17.396,
+    "end": 17.951
+  },
+  {
+    "idx": 42,
+    "word": "dan",
+    "start": 18.229,
+    "end": 18.437
+  },
+  {
+    "idx": 43,
+    "word": "Raja",
+    "start": 18.438,
+    "end": 18.681
+  },
+  {
+    "idx": 44,
+    "word": "Ampat",
+    "start": 18.681,
+    "end": 18.958
+  },
+  {
+    "idx": 45,
+    "word": "yang",
+    "start": 18.958,
+    "end": 19.086
+  },
+  {
+    "idx": 46,
+    "word": "indah",
+    "start": 19.086,
+    "end": 19.352
+  },
+  {
+    "idx": 47,
+    "word": "di",
+    "start": 19.352,
+    "end": 19.433
+  },
+  {
+    "idx": 48,
+    "word": "Papua",
+    "start": 19.433,
+    "end": 19.954
+  },
+  {
+    "idx": 49,
+    "word": "Setiap",
+    "start": 20.741,
+    "end": 21.053
+  },
+  {
+    "idx": 50,
+    "word": "episode",
+    "start": 21.053,
+    "end": 21.482
+  },
+  {
+    "idx": 51,
+    "word": "berisi",
+    "start": 21.482,
+    "end": 21.748
+  },
+  {
+    "idx": 52,
+    "word": "fakta",
+    "start": 21.748,
+    "end": 22.002
+  },
+  {
+    "idx": 53,
+    "word": "seru",
+    "start": 22.002,
+    "end": 22.419
+  },
+  {
+    "idx": 54,
+    "word": "tahukah",
+    "start": 22.674,
+    "end": 23.032
+  },
+  {
+    "idx": 55,
+    "word": "kamu",
+    "start": 23.032,
+    "end": 23.495
+  },
+  {
+    "idx": 56,
+    "word": "dan",
+    "start": 23.75,
+    "end": 23.958
+  },
+  {
+    "idx": 57,
+    "word": "kuis",
+    "start": 23.958,
+    "end": 24.178
+  },
+  {
+    "idx": 58,
+    "word": "mini",
+    "start": 24.178,
+    "end": 24.41
+  },
+  {
+    "idx": 59,
+    "word": "yang",
+    "start": 24.41,
+    "end": 24.502
+  },
+  {
+    "idx": 60,
+    "word": "mudah",
+    "start": 24.502,
+    "end": 24.757
+  },
+  {
+    "idx": 61,
+    "word": "diikuti",
+    "start": 24.757,
+    "end": 25.093
+  },
+  {
+    "idx": 62,
+    "word": "anak",
+    "start": 25.093,
+    "end": 25.486
+  },
+  {
+    "idx": 63,
+    "word": "Sebelas",
+    "start": 26.263,
+    "end": 26.645
+  },
+  {
+    "idx": 64,
+    "word": "video",
+    "start": 26.645,
+    "end": 26.9
+  },
+  {
+    "idx": 65,
+    "word": "seru",
+    "start": 26.9,
+    "end": 27.097
+  },
+  {
+    "idx": 66,
+    "word": "sudah",
+    "start": 27.097,
+    "end": 27.317
+  },
+  {
+    "idx": 67,
+    "word": "siap",
+    "start": 27.317,
+    "end": 27.78
+  },
+  {
+    "idx": 68,
+    "word": "Ayo",
+    "start": 28.555,
+    "end": 28.868
+  },
+  {
+    "idx": 69,
+    "word": "berpetualang",
+    "start": 28.868,
+    "end": 29.365
+  },
+  {
+    "idx": 70,
+    "word": "sekarang",
+    "start": 29.365,
+    "end": 29.724
+  },
+  {
+    "idx": 71,
+    "word": "bersama",
+    "start": 29.724,
+    "end": 30.048
+  },
+  {
+    "idx": 72,
+    "word": "keluarga",
+    "start": 30.048,
+    "end": 30.673
+  }
+]
