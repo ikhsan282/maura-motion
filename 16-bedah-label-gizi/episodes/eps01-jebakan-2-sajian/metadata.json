@@ -1,0 +1,915 @@
+{
+  "dur": 40.04,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 7.42,
+      "title": "01 · Hook Angka Gula 14g",
+      "tag": "AUDIT LABEL"
+    },
+    {
+      "id": 2,
+      "start": 7.42,
+      "end": 18.8,
+      "title": "02 · Cek Jumlah Sajian/Kemasan",
+      "tag": "BARIS TERATAS"
+    },
+    {
+      "id": 3,
+      "start": 18.8,
+      "end": 22.77,
+      "title": "03 · 14g x 2 Sajian = 28 Gram!",
+      "tag": "HITUNGAN ASLI"
+    },
+    {
+      "id": 4,
+      "start": 22.77,
+      "end": 30.9,
+      "title": "04 · Setara 7 Sendok Teh Gula",
+      "tag": "TAKARI SENDOK"
+    },
+    {
+      "id": 5,
+      "start": 30.9,
+      "end": 36.03,
+      "title": "05 · Kalikan Sajian Sebelum Beli",
+      "tag": "ATURAN BELANJA"
+    },
+    {
+      "id": 6,
+      "start": 36.03,
+      "end": 40.04,
+      "title": "06 · CTA Cek Botol Dekatmu",
+      "tag": "PRAKTIK LANGSUNG"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Minum",
+      "lang": "id",
+      "start": 0.098,
+      "end": 0.376
+    },
+    {
+      "idx": 1,
+      "word": "satu",
+      "lang": "id",
+      "start": 0.376,
+      "end": 0.596
+    },
+    {
+      "idx": 2,
+      "word": "botol",
+      "lang": "id",
+      "start": 0.596,
+      "end": 0.85
+    },
+    {
+      "idx": 3,
+      "word": "teh",
+      "lang": "id",
+      "start": 0.85,
+      "end": 0.989
+    },
+    {
+      "idx": 4,
+      "word": "manis",
+      "lang": "id",
+      "start": 0.989,
+      "end": 1.244
+    },
+    {
+      "idx": 5,
+      "word": "kemasan",
+      "lang": "id",
+      "start": 1.244,
+      "end": 1.58
+    },
+    {
+      "idx": 6,
+      "word": "tertulis",
+      "lang": "id",
+      "start": 1.58,
+      "end": 1.938
+    },
+    {
+      "idx": 7,
+      "word": "gula",
+      "lang": "id",
+      "start": 1.938,
+      "end": 2.181
+    },
+    {
+      "idx": 8,
+      "word": "cuma",
+      "lang": "id",
+      "start": 2.182,
+      "end": 2.378
+    },
+    {
+      "idx": 9,
+      "word": "empat",
+      "lang": "id",
+      "start": 2.378,
+      "end": 2.575
+    },
+    {
+      "idx": 10,
+      "word": "belas",
+      "lang": "id",
+      "start": 2.575,
+      "end": 2.795
+    },
+    {
+      "idx": 11,
+      "word": "gram",
+      "lang": "id",
+      "start": 2.795,
+      "end": 3.177
+    },
+    {
+      "idx": 12,
+      "word": "aman",
+      "lang": "id",
+      "start": 3.397,
+      "end": 3.64
+    },
+    {
+      "idx": 13,
+      "word": "dong",
+      "lang": "id",
+      "start": 3.64,
+      "end": 3.929
+    },
+    {
+      "idx": 14,
+      "word": "Tunggu",
+      "lang": "id",
+      "start": 4.701,
+      "end": 4.932
+    },
+    {
+      "idx": 15,
+      "word": "dulu",
+      "lang": "id",
+      "start": 4.932,
+      "end": 5.361
+    },
+    {
+      "idx": 16,
+      "word": "balik",
+      "lang": "id",
+      "start": 5.615,
+      "end": 5.893
+    },
+    {
+      "idx": 17,
+      "word": "botolnya",
+      "lang": "id",
+      "start": 5.893,
+      "end": 6.252
+    },
+    {
+      "idx": 18,
+      "word": "sekarang",
+      "lang": "id",
+      "start": 6.252,
+      "end": 6.784
+    },
+    {
+      "idx": 19,
+      "word": "Kesalahan",
+      "lang": "id",
+      "start": 7.56,
+      "end": 8
+    },
+    {
+      "idx": 20,
+      "word": "terbanyak",
+      "lang": "id",
+      "start": 8,
+      "end": 8.312
+    },
+    {
+      "idx": 21,
+      "word": "pembeli",
+      "lang": "id",
+      "start": 8.312,
+      "end": 8.613
+    },
+    {
+      "idx": 22,
+      "word": "adalah",
+      "lang": "id",
+      "start": 8.613,
+      "end": 8.879
+    },
+    {
+      "idx": 23,
+      "word": "hanya",
+      "lang": "id",
+      "start": 8.879,
+      "end": 9.076
+    },
+    {
+      "idx": 24,
+      "word": "melihat",
+      "lang": "id",
+      "start": 9.076,
+      "end": 9.354
+    },
+    {
+      "idx": 25,
+      "word": "angka",
+      "lang": "id",
+      "start": 9.354,
+      "end": 9.562
+    },
+    {
+      "idx": 26,
+      "word": "gram",
+      "lang": "id",
+      "start": 9.562,
+      "end": 9.77
+    },
+    {
+      "idx": 27,
+      "word": "gula",
+      "lang": "id",
+      "start": 9.77,
+      "end": 10.071
+    },
+    {
+      "idx": 28,
+      "word": "tanpa",
+      "lang": "id",
+      "start": 10.071,
+      "end": 10.361
+    },
+    {
+      "idx": 29,
+      "word": "mengecek",
+      "lang": "id",
+      "start": 10.361,
+      "end": 10.685
+    },
+    {
+      "idx": 30,
+      "word": "baris",
+      "lang": "id",
+      "start": 10.685,
+      "end": 10.893
+    },
+    {
+      "idx": 31,
+      "word": "teratas",
+      "lang": "id",
+      "start": 10.893,
+      "end": 11.229
+    },
+    {
+      "idx": 32,
+      "word": "bertuliskan",
+      "lang": "id",
+      "start": 11.229,
+      "end": 11.761
+    },
+    {
+      "idx": 33,
+      "word": "Jumlah",
+      "lang": "id",
+      "start": 11.761,
+      "end": 12.016
+    },
+    {
+      "idx": 34,
+      "word": "Sajian",
+      "lang": "id",
+      "start": 12.016,
+      "end": 12.375
+    },
+    {
+      "idx": 35,
+      "word": "Per",
+      "lang": "id",
+      "start": 12.375,
+      "end": 12.456
+    },
+    {
+      "idx": 36,
+      "word": "Kemasan",
+      "lang": "id",
+      "start": 12.456,
+      "end": 13.011
+    },
+    {
+      "idx": 37,
+      "word": "Banyak",
+      "lang": "id",
+      "start": 13.787,
+      "end": 14.122
+    },
+    {
+      "idx": 38,
+      "word": "botol",
+      "lang": "id",
+      "start": 14.122,
+      "end": 14.354
+    },
+    {
+      "idx": 39,
+      "word": "ukuran",
+      "lang": "id",
+      "start": 14.354,
+      "end": 14.666
+    },
+    {
+      "idx": 40,
+      "word": "empat",
+      "lang": "id",
+      "start": 14.666,
+      "end": 14.875
+    },
+    {
+      "idx": 41,
+      "word": "ratus",
+      "lang": "id",
+      "start": 14.875,
+      "end": 15.152
+    },
+    {
+      "idx": 42,
+      "word": "lima",
+      "lang": "id",
+      "start": 15.152,
+      "end": 15.303
+    },
+    {
+      "idx": 43,
+      "word": "puluh",
+      "lang": "id",
+      "start": 15.303,
+      "end": 15.476
+    },
+    {
+      "idx": 44,
+      "word": "mililiter",
+      "lang": "id",
+      "start": 15.476,
+      "end": 15.916
+    },
+    {
+      "idx": 45,
+      "word": "ditulis",
+      "lang": "id",
+      "start": 15.916,
+      "end": 16.263
+    },
+    {
+      "idx": 46,
+      "word": "berisi",
+      "lang": "id",
+      "start": 16.263,
+      "end": 16.506
+    },
+    {
+      "idx": 47,
+      "word": "dua",
+      "lang": "id",
+      "start": 16.506,
+      "end": 16.807
+    },
+    {
+      "idx": 48,
+      "word": "atau",
+      "lang": "id",
+      "start": 16.807,
+      "end": 17.097
+    },
+    {
+      "idx": 49,
+      "word": "dua",
+      "lang": "id",
+      "start": 17.097,
+      "end": 17.294
+    },
+    {
+      "idx": 50,
+      "word": "setengah",
+      "lang": "id",
+      "start": 17.294,
+      "end": 17.583
+    },
+    {
+      "idx": 51,
+      "word": "sajian",
+      "lang": "id",
+      "start": 17.583,
+      "end": 18.162
+    },
+    {
+      "idx": 52,
+      "word": "Artinya",
+      "lang": "id",
+      "start": 18.937,
+      "end": 19.377
+    },
+    {
+      "idx": 53,
+      "word": "angka",
+      "lang": "id",
+      "start": 19.377,
+      "end": 19.62
+    },
+    {
+      "idx": 54,
+      "word": "empat",
+      "lang": "id",
+      "start": 19.62,
+      "end": 19.817
+    },
+    {
+      "idx": 55,
+      "word": "belas",
+      "lang": "id",
+      "start": 19.817,
+      "end": 20.048
+    },
+    {
+      "idx": 56,
+      "word": "gram",
+      "lang": "id",
+      "start": 20.048,
+      "end": 20.233
+    },
+    {
+      "idx": 57,
+      "word": "gula",
+      "lang": "id",
+      "start": 20.233,
+      "end": 20.372
+    },
+    {
+      "idx": 58,
+      "word": "itu",
+      "lang": "id",
+      "start": 20.372,
+      "end": 20.673
+    },
+    {
+      "idx": 59,
+      "word": "hanya",
+      "lang": "id",
+      "start": 20.673,
+      "end": 20.928
+    },
+    {
+      "idx": 60,
+      "word": "untuk",
+      "lang": "id",
+      "start": 20.928,
+      "end": 21.113
+    },
+    {
+      "idx": 61,
+      "word": "setengah",
+      "lang": "id",
+      "start": 21.113,
+      "end": 21.391
+    },
+    {
+      "idx": 62,
+      "word": "botol",
+      "lang": "id",
+      "start": 21.391,
+      "end": 21.611
+    },
+    {
+      "idx": 63,
+      "word": "saja",
+      "lang": "id",
+      "start": 21.611,
+      "end": 22.12
+    },
+    {
+      "idx": 64,
+      "word": "Begitu",
+      "lang": "id",
+      "start": 22.905,
+      "end": 23.218
+    },
+    {
+      "idx": 65,
+      "word": "kamu",
+      "lang": "id",
+      "start": 23.218,
+      "end": 23.38
+    },
+    {
+      "idx": 66,
+      "word": "habiskan",
+      "lang": "id",
+      "start": 23.38,
+      "end": 23.762
+    },
+    {
+      "idx": 67,
+      "word": "satu",
+      "lang": "id",
+      "start": 23.762,
+      "end": 23.947
+    },
+    {
+      "idx": 68,
+      "word": "botol",
+      "lang": "id",
+      "start": 23.947,
+      "end": 24.167
+    },
+    {
+      "idx": 69,
+      "word": "penuh",
+      "lang": "id",
+      "start": 24.167,
+      "end": 24.583
+    },
+    {
+      "idx": 70,
+      "word": "total",
+      "lang": "id",
+      "start": 24.826,
+      "end": 25.081
+    },
+    {
+      "idx": 71,
+      "word": "gula",
+      "lang": "id",
+      "start": 25.081,
+      "end": 25.278
+    },
+    {
+      "idx": 72,
+      "word": "yang",
+      "lang": "id",
+      "start": 25.278,
+      "end": 25.393
+    },
+    {
+      "idx": 73,
+      "word": "masuk",
+      "lang": "id",
+      "start": 25.393,
+      "end": 25.625
+    },
+    {
+      "idx": 74,
+      "word": "sebenarnya",
+      "lang": "id",
+      "start": 25.625,
+      "end": 26.042
+    },
+    {
+      "idx": 75,
+      "word": "dua",
+      "lang": "id",
+      "start": 26.042,
+      "end": 26.192
+    },
+    {
+      "idx": 76,
+      "word": "puluh",
+      "lang": "id",
+      "start": 26.192,
+      "end": 26.343
+    },
+    {
+      "idx": 77,
+      "word": "delapan",
+      "lang": "id",
+      "start": 26.343,
+      "end": 26.69
+    },
+    {
+      "idx": 78,
+      "word": "hingga",
+      "lang": "id",
+      "start": 26.69,
+      "end": 26.956
+    },
+    {
+      "idx": 79,
+      "word": "tiga",
+      "lang": "id",
+      "start": 26.956,
+      "end": 27.164
+    },
+    {
+      "idx": 80,
+      "word": "puluh",
+      "lang": "id",
+      "start": 27.164,
+      "end": 27.315
+    },
+    {
+      "idx": 81,
+      "word": "lima",
+      "lang": "id",
+      "start": 27.315,
+      "end": 27.477
+    },
+    {
+      "idx": 82,
+      "word": "gram",
+      "lang": "id",
+      "start": 27.477,
+      "end": 27.755
+    },
+    {
+      "idx": 83,
+      "word": "atau",
+      "lang": "id",
+      "start": 27.755,
+      "end": 28.021
+    },
+    {
+      "idx": 84,
+      "word": "setara",
+      "lang": "id",
+      "start": 28.021,
+      "end": 28.275
+    },
+    {
+      "idx": 85,
+      "word": "tujuh",
+      "lang": "id",
+      "start": 28.275,
+      "end": 28.53
+    },
+    {
+      "idx": 86,
+      "word": "sendok",
+      "lang": "id",
+      "start": 28.53,
+      "end": 28.808
+    },
+    {
+      "idx": 87,
+      "word": "teh",
+      "lang": "id",
+      "start": 28.808,
+      "end": 28.947
+    },
+    {
+      "idx": 88,
+      "word": "gula",
+      "lang": "id",
+      "start": 28.947,
+      "end": 29.109
+    },
+    {
+      "idx": 89,
+      "word": "penuh",
+      "lang": "id",
+      "start": 29.109,
+      "end": 29.387
+    },
+    {
+      "idx": 90,
+      "word": "dalam",
+      "lang": "id",
+      "start": 29.387,
+      "end": 29.595
+    },
+    {
+      "idx": 91,
+      "word": "sekali",
+      "lang": "id",
+      "start": 29.595,
+      "end": 29.838
+    },
+    {
+      "idx": 92,
+      "word": "minum",
+      "lang": "id",
+      "start": 29.838,
+      "end": 30.255
+    },
+    {
+      "idx": 93,
+      "word": "Mulai",
+      "lang": "id",
+      "start": 31.042,
+      "end": 31.227
+    },
+    {
+      "idx": 94,
+      "word": "sekarang",
+      "lang": "id",
+      "start": 31.227,
+      "end": 31.771
+    },
+    {
+      "idx": 95,
+      "word": "biasakan",
+      "lang": "id",
+      "start": 32.025,
+      "end": 32.465
+    },
+    {
+      "idx": 96,
+      "word": "kalikan",
+      "lang": "id",
+      "start": 32.465,
+      "end": 32.743
+    },
+    {
+      "idx": 97,
+      "word": "angka",
+      "lang": "id",
+      "start": 32.743,
+      "end": 32.928
+    },
+    {
+      "idx": 98,
+      "word": "gula",
+      "lang": "id",
+      "start": 32.928,
+      "end": 33.183
+    },
+    {
+      "idx": 99,
+      "word": "dengan",
+      "lang": "id",
+      "start": 33.183,
+      "end": 33.391
+    },
+    {
+      "idx": 100,
+      "word": "jumlah",
+      "lang": "id",
+      "start": 33.391,
+      "end": 33.623
+    },
+    {
+      "idx": 101,
+      "word": "sajian",
+      "lang": "id",
+      "start": 33.623,
+      "end": 34.039
+    },
+    {
+      "idx": 102,
+      "word": "sebelum",
+      "lang": "id",
+      "start": 34.039,
+      "end": 34.317
+    },
+    {
+      "idx": 103,
+      "word": "masuk",
+      "lang": "id",
+      "start": 34.317,
+      "end": 34.537
+    },
+    {
+      "idx": 104,
+      "word": "keranjang",
+      "lang": "id",
+      "start": 34.537,
+      "end": 34.838
+    },
+    {
+      "idx": 105,
+      "word": "belanja",
+      "lang": "id",
+      "start": 34.838,
+      "end": 35.382
+    },
+    {
+      "idx": 106,
+      "word": "Cek",
+      "lang": "id",
+      "start": 36.169,
+      "end": 36.331
+    },
+    {
+      "idx": 107,
+      "word": "botol",
+      "lang": "id",
+      "start": 36.331,
+      "end": 36.551
+    },
+    {
+      "idx": 108,
+      "word": "minuman",
+      "lang": "id",
+      "start": 36.551,
+      "end": 36.898
+    },
+    {
+      "idx": 109,
+      "word": "di",
+      "lang": "id",
+      "start": 36.898,
+      "end": 36.968
+    },
+    {
+      "idx": 110,
+      "word": "dekatmu",
+      "lang": "id",
+      "start": 36.968,
+      "end": 37.268
+    },
+    {
+      "idx": 111,
+      "word": "sekarang",
+      "lang": "id",
+      "start": 37.269,
+      "end": 37.824
+    },
+    {
+      "idx": 112,
+      "word": "ada",
+      "lang": "id",
+      "start": 38.067,
+      "end": 38.264
+    },
+    {
+      "idx": 113,
+      "word": "berapa",
+      "lang": "id",
+      "start": 38.264,
+      "end": 38.484
+    },
+    {
+      "idx": 114,
+      "word": "sajian",
+      "lang": "id",
+      "start": 38.484,
+      "end": 38.831
+    },
+    {
+      "idx": 115,
+      "word": "di",
+      "lang": "id",
+      "start": 38.831,
+      "end": 38.9
+    },
+    {
+      "idx": 116,
+      "word": "labelnya",
+      "lang": "id",
+      "start": 38.9,
+      "end": 39.514
+    }
+  ],
+  "hookB": {
+    "dur": 38.17,
+    "shots": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 5.57,
+        "title": "01 · Hook Angka Gula 14g",
+        "tag": "HOOK B · DATA"
+      },
+      {
+        "id": 2,
+        "start": 5.57,
+        "end": 16.93,
+        "title": "02 · Cek Jumlah Sajian/Kemasan",
+        "tag": "BARIS TERATAS"
+      },
+      {
+        "id": 3,
+        "start": 16.93,
+        "end": 20.9,
+        "title": "03 · 14g x 2 Sajian = 28 Gram!",
+        "tag": "HITUNGAN ASLI"
+      },
+      {
+        "id": 4,
+        "start": 20.9,
+        "end": 29.04,
+        "title": "04 · Setara 7 Sendok Teh Gula",
+        "tag": "TAKARI SENDOK"
+      },
+      {
+        "id": 5,
+        "start": 29.04,
+        "end": 34.17,
+        "title": "05 · Kalikan Sajian Sebelum Beli",
+        "tag": "ATURAN BELANJA"
+      },
+      {
+        "id": 6,
+        "start": 34.17,
+        "end": 38.17,
+        "title": "06 · CTA Cek Botol Dekatmu",
+        "tag": "PRAKTIK LANGSUNG"
+      }
+    ]
+  }
+}

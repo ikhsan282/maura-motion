@@ -1,0 +1,890 @@
+{
+  "dur": 44.4,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 7.59,
+      "title": "01 · Dua Botol Mirip Tapi Beda",
+      "tag": "DUEL RAK DINGIN"
+    },
+    {
+      "id": 2,
+      "start": 7.59,
+      "end": 11.79,
+      "title": "02 · Aturan Urutan Komposisi",
+      "tag": "BAHAN NOMOR 1"
+    },
+    {
+      "id": 3,
+      "start": 11.79,
+      "end": 20.66,
+      "title": "03 · Susu Segar + Bakteri Hidup",
+      "tag": "YOGURT ASLI"
+    },
+    {
+      "id": 4,
+      "start": 20.66,
+      "end": 30.34,
+      "title": "04 · Urutan #1 Air & #2 Gula!",
+      "tag": "MINUMAN RASA"
+    },
+    {
+      "id": 5,
+      "start": 30.34,
+      "end": 40.03,
+      "title": "05 · Cek Sebelum Masuk Keranjang",
+      "tag": "BEDA 3x GULA"
+    },
+    {
+      "id": 6,
+      "start": 40.03,
+      "end": 44.4,
+      "title": "06 · CTA Yogurt Favorit",
+      "tag": "PILIHAN SEHAT"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Jangan",
+      "lang": "id",
+      "start": 0.1,
+      "end": 0.482
+    },
+    {
+      "idx": 1,
+      "word": "tertukar",
+      "lang": "id",
+      "start": 0.482,
+      "end": 1.119
+    },
+    {
+      "idx": 2,
+      "word": "Dua",
+      "lang": "id",
+      "start": 1.898,
+      "end": 2.06
+    },
+    {
+      "idx": 3,
+      "word": "botol",
+      "lang": "id",
+      "start": 2.06,
+      "end": 2.338
+    },
+    {
+      "idx": 4,
+      "word": "di",
+      "lang": "id",
+      "start": 2.338,
+      "end": 2.419
+    },
+    {
+      "idx": 5,
+      "word": "rak",
+      "lang": "id",
+      "start": 2.419,
+      "end": 2.546
+    },
+    {
+      "idx": 6,
+      "word": "dingin",
+      "lang": "id",
+      "start": 2.546,
+      "end": 2.743
+    },
+    {
+      "idx": 7,
+      "word": "ini",
+      "lang": "id",
+      "start": 2.743,
+      "end": 2.986
+    },
+    {
+      "idx": 8,
+      "word": "sama-sama",
+      "lang": "id",
+      "start": 2.986,
+      "end": 3.438
+    },
+    {
+      "idx": 9,
+      "word": "bergambar",
+      "lang": "id",
+      "start": 3.438,
+      "end": 3.819
+    },
+    {
+      "idx": 10,
+      "word": "susu",
+      "lang": "id",
+      "start": 3.819,
+      "end": 4.051
+    },
+    {
+      "idx": 11,
+      "word": "fermentasi",
+      "lang": "id",
+      "start": 4.051,
+      "end": 4.78
+    },
+    {
+      "idx": 12,
+      "word": "tapi",
+      "lang": "id",
+      "start": 5.046,
+      "end": 5.278
+    },
+    {
+      "idx": 13,
+      "word": "kandungan",
+      "lang": "id",
+      "start": 5.278,
+      "end": 5.602
+    },
+    {
+      "idx": 14,
+      "word": "gizinya",
+      "lang": "id",
+      "start": 5.602,
+      "end": 5.984
+    },
+    {
+      "idx": 15,
+      "word": "bisa",
+      "lang": "id",
+      "start": 5.984,
+      "end": 6.181
+    },
+    {
+      "idx": 16,
+      "word": "bertolak",
+      "lang": "id",
+      "start": 6.181,
+      "end": 6.458
+    },
+    {
+      "idx": 17,
+      "word": "belakang",
+      "lang": "id",
+      "start": 6.458,
+      "end": 6.956
+    },
+    {
+      "idx": 18,
+      "word": "Kuncinya",
+      "lang": "id",
+      "start": 7.733,
+      "end": 8.173
+    },
+    {
+      "idx": 19,
+      "word": "selalu",
+      "lang": "id",
+      "start": 8.173,
+      "end": 8.428
+    },
+    {
+      "idx": 20,
+      "word": "baca",
+      "lang": "id",
+      "start": 8.428,
+      "end": 8.625
+    },
+    {
+      "idx": 21,
+      "word": "urutan",
+      "lang": "id",
+      "start": 8.625,
+      "end": 8.914
+    },
+    {
+      "idx": 22,
+      "word": "bahan",
+      "lang": "id",
+      "start": 8.914,
+      "end": 9.145
+    },
+    {
+      "idx": 23,
+      "word": "nomor",
+      "lang": "id",
+      "start": 9.145,
+      "end": 9.331
+    },
+    {
+      "idx": 24,
+      "word": "satu",
+      "lang": "id",
+      "start": 9.331,
+      "end": 9.539
+    },
+    {
+      "idx": 25,
+      "word": "tepat",
+      "lang": "id",
+      "start": 9.539,
+      "end": 9.863
+    },
+    {
+      "idx": 26,
+      "word": "setelah",
+      "lang": "id",
+      "start": 9.863,
+      "end": 10.129
+    },
+    {
+      "idx": 27,
+      "word": "tulisan",
+      "lang": "id",
+      "start": 10.129,
+      "end": 10.476
+    },
+    {
+      "idx": 28,
+      "word": "Komposisi",
+      "lang": "id",
+      "start": 10.476,
+      "end": 11.148
+    },
+    {
+      "idx": 29,
+      "word": "Pada",
+      "lang": "id",
+      "start": 11.933,
+      "end": 12.107
+    },
+    {
+      "idx": 30,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 12.107,
+      "end": 12.396
+    },
+    {
+      "idx": 31,
+      "word": "murni",
+      "lang": "id",
+      "start": 12.396,
+      "end": 12.697
+    },
+    {
+      "idx": 32,
+      "word": "atau",
+      "lang": "id",
+      "start": 12.697,
+      "end": 12.905
+    },
+    {
+      "idx": 33,
+      "word": "Greek",
+      "lang": "id",
+      "start": 12.905,
+      "end": 13.148
+    },
+    {
+      "idx": 34,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 13.148,
+      "end": 13.426
+    },
+    {
+      "idx": 35,
+      "word": "asli",
+      "lang": "id",
+      "start": 13.426,
+      "end": 13.935
+    },
+    {
+      "idx": 36,
+      "word": "bahan",
+      "lang": "id",
+      "start": 14.201,
+      "end": 14.456
+    },
+    {
+      "idx": 37,
+      "word": "pertama",
+      "lang": "id",
+      "start": 14.456,
+      "end": 14.745
+    },
+    {
+      "idx": 38,
+      "word": "yang",
+      "lang": "id",
+      "start": 14.745,
+      "end": 14.85
+    },
+    {
+      "idx": 39,
+      "word": "tertulis",
+      "lang": "id",
+      "start": 14.85,
+      "end": 15.231
+    },
+    {
+      "idx": 40,
+      "word": "adalah",
+      "lang": "id",
+      "start": 15.232,
+      "end": 15.486
+    },
+    {
+      "idx": 41,
+      "word": "susu",
+      "lang": "id",
+      "start": 15.486,
+      "end": 15.683
+    },
+    {
+      "idx": 42,
+      "word": "segar",
+      "lang": "id",
+      "start": 15.683,
+      "end": 16.007
+    },
+    {
+      "idx": 43,
+      "word": "atau",
+      "lang": "id",
+      "start": 16.007,
+      "end": 16.192
+    },
+    {
+      "idx": 44,
+      "word": "susu",
+      "lang": "id",
+      "start": 16.192,
+      "end": 16.435
+    },
+    {
+      "idx": 45,
+      "word": "skim",
+      "lang": "id",
+      "start": 16.435,
+      "end": 16.655
+    },
+    {
+      "idx": 46,
+      "word": "fermentasi",
+      "lang": "id",
+      "start": 16.655,
+      "end": 17.153
+    },
+    {
+      "idx": 47,
+      "word": "disertai",
+      "lang": "id",
+      "start": 17.153,
+      "end": 17.581
+    },
+    {
+      "idx": 48,
+      "word": "kultur",
+      "lang": "id",
+      "start": 17.581,
+      "end": 17.87
+    },
+    {
+      "idx": 49,
+      "word": "bakteri",
+      "lang": "id",
+      "start": 17.87,
+      "end": 18.218
+    },
+    {
+      "idx": 50,
+      "word": "aktif",
+      "lang": "id",
+      "start": 18.218,
+      "end": 18.507
+    },
+    {
+      "idx": 51,
+      "word": "hidup",
+      "lang": "id",
+      "start": 18.507,
+      "end": 18.808
+    },
+    {
+      "idx": 52,
+      "word": "dengan",
+      "lang": "id",
+      "start": 18.808,
+      "end": 19.051
+    },
+    {
+      "idx": 53,
+      "word": "gula",
+      "lang": "id",
+      "start": 19.051,
+      "end": 19.282
+    },
+    {
+      "idx": 54,
+      "word": "sangat",
+      "lang": "id",
+      "start": 19.282,
+      "end": 19.537
+    },
+    {
+      "idx": 55,
+      "word": "rendah",
+      "lang": "id",
+      "start": 19.537,
+      "end": 20.012
+    },
+    {
+      "idx": 56,
+      "word": "Sebaliknya",
+      "lang": "id",
+      "start": 20.799,
+      "end": 21.47
+    },
+    {
+      "idx": 57,
+      "word": "pada",
+      "lang": "id",
+      "start": 21.725,
+      "end": 21.91
+    },
+    {
+      "idx": 58,
+      "word": "produk",
+      "lang": "id",
+      "start": 21.91,
+      "end": 22.153
+    },
+    {
+      "idx": 59,
+      "word": "bertuliskan",
+      "lang": "id",
+      "start": 22.153,
+      "end": 22.604
+    },
+    {
+      "idx": 60,
+      "word": "minuman",
+      "lang": "id",
+      "start": 22.604,
+      "end": 22.882
+    },
+    {
+      "idx": 61,
+      "word": "rasa",
+      "lang": "id",
+      "start": 22.882,
+      "end": 23.09
+    },
+    {
+      "idx": 62,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 23.09,
+      "end": 23.553
+    },
+    {
+      "idx": 63,
+      "word": "komposisi",
+      "lang": "id",
+      "start": 23.831,
+      "end": 24.259
+    },
+    {
+      "idx": 64,
+      "word": "pertamanya",
+      "lang": "id",
+      "start": 24.259,
+      "end": 24.699
+    },
+    {
+      "idx": 65,
+      "word": "sering",
+      "lang": "id",
+      "start": 24.699,
+      "end": 24.896
+    },
+    {
+      "idx": 66,
+      "word": "kali",
+      "lang": "id",
+      "start": 24.896,
+      "end": 25.069
+    },
+    {
+      "idx": 67,
+      "word": "justru",
+      "lang": "id",
+      "start": 25.069,
+      "end": 25.382
+    },
+    {
+      "idx": 68,
+      "word": "air",
+      "lang": "id",
+      "start": 25.382,
+      "end": 25.567
+    },
+    {
+      "idx": 69,
+      "word": "lalu",
+      "lang": "id",
+      "start": 25.567,
+      "end": 25.822
+    },
+    {
+      "idx": 70,
+      "word": "diikuti",
+      "lang": "id",
+      "start": 25.822,
+      "end": 26.157
+    },
+    {
+      "idx": 71,
+      "word": "gula",
+      "lang": "id",
+      "start": 26.157,
+      "end": 26.412
+    },
+    {
+      "idx": 72,
+      "word": "di",
+      "lang": "id",
+      "start": 26.412,
+      "end": 26.493
+    },
+    {
+      "idx": 73,
+      "word": "urutan",
+      "lang": "id",
+      "start": 26.493,
+      "end": 26.771
+    },
+    {
+      "idx": 74,
+      "word": "kedua",
+      "lang": "id",
+      "start": 26.771,
+      "end": 27.072
+    },
+    {
+      "idx": 75,
+      "word": "sementara",
+      "lang": "id",
+      "start": 27.072,
+      "end": 27.419
+    },
+    {
+      "idx": 76,
+      "word": "susu",
+      "lang": "id",
+      "start": 27.419,
+      "end": 27.697
+    },
+    {
+      "idx": 77,
+      "word": "fermentasinya",
+      "lang": "id",
+      "start": 27.697,
+      "end": 28.356
+    },
+    {
+      "idx": 78,
+      "word": "hanya",
+      "lang": "id",
+      "start": 28.357,
+      "end": 28.588
+    },
+    {
+      "idx": 79,
+      "word": "sedikit",
+      "lang": "id",
+      "start": 28.588,
+      "end": 28.935
+    },
+    {
+      "idx": 80,
+      "word": "sebagai",
+      "lang": "id",
+      "start": 28.935,
+      "end": 29.201
+    },
+    {
+      "idx": 81,
+      "word": "perisa",
+      "lang": "id",
+      "start": 29.201,
+      "end": 29.699
+    },
+    {
+      "idx": 82,
+      "word": "Hasilnya",
+      "lang": "id",
+      "start": 30.476,
+      "end": 30.939
+    },
+    {
+      "idx": 83,
+      "word": "minuman",
+      "lang": "id",
+      "start": 30.939,
+      "end": 31.217
+    },
+    {
+      "idx": 84,
+      "word": "manis",
+      "lang": "id",
+      "start": 31.217,
+      "end": 31.449
+    },
+    {
+      "idx": 85,
+      "word": "rasa",
+      "lang": "id",
+      "start": 31.449,
+      "end": 31.657
+    },
+    {
+      "idx": 86,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 31.657,
+      "end": 32.039
+    },
+    {
+      "idx": 87,
+      "word": "bisa",
+      "lang": "id",
+      "start": 32.039,
+      "end": 32.27
+    },
+    {
+      "idx": 88,
+      "word": "mengandung",
+      "lang": "id",
+      "start": 32.27,
+      "end": 32.606
+    },
+    {
+      "idx": 89,
+      "word": "gula",
+      "lang": "id",
+      "start": 32.606,
+      "end": 32.826
+    },
+    {
+      "idx": 90,
+      "word": "tiga",
+      "lang": "id",
+      "start": 32.826,
+      "end": 33.069
+    },
+    {
+      "idx": 91,
+      "word": "kali",
+      "lang": "id",
+      "start": 33.069,
+      "end": 33.243
+    },
+    {
+      "idx": 92,
+      "word": "lipat",
+      "lang": "id",
+      "start": 33.243,
+      "end": 33.532
+    },
+    {
+      "idx": 93,
+      "word": "lebih",
+      "lang": "id",
+      "start": 33.532,
+      "end": 33.717
+    },
+    {
+      "idx": 94,
+      "word": "tinggi",
+      "lang": "id",
+      "start": 33.717,
+      "end": 34.006
+    },
+    {
+      "idx": 95,
+      "word": "dibanding",
+      "lang": "id",
+      "start": 34.007,
+      "end": 34.412
+    },
+    {
+      "idx": 96,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 34.412,
+      "end": 34.712
+    },
+    {
+      "idx": 97,
+      "word": "tawar",
+      "lang": "id",
+      "start": 34.712,
+      "end": 35.199
+    },
+    {
+      "idx": 98,
+      "word": "Jadi",
+      "lang": "id",
+      "start": 35.974,
+      "end": 36.344
+    },
+    {
+      "idx": 99,
+      "word": "selalu",
+      "lang": "id",
+      "start": 36.344,
+      "end": 36.622
+    },
+    {
+      "idx": 100,
+      "word": "pilih",
+      "lang": "id",
+      "start": 36.622,
+      "end": 36.877
+    },
+    {
+      "idx": 101,
+      "word": "kata",
+      "lang": "id",
+      "start": 36.877,
+      "end": 37.062
+    },
+    {
+      "idx": 102,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 37.062,
+      "end": 37.34
+    },
+    {
+      "idx": 103,
+      "word": "asli",
+      "lang": "id",
+      "start": 37.34,
+      "end": 37.687
+    },
+    {
+      "idx": 104,
+      "word": "dengan",
+      "lang": "id",
+      "start": 37.687,
+      "end": 37.907
+    },
+    {
+      "idx": 105,
+      "word": "susu",
+      "lang": "id",
+      "start": 37.907,
+      "end": 38.196
+    },
+    {
+      "idx": 106,
+      "word": "sebagai",
+      "lang": "id",
+      "start": 38.196,
+      "end": 38.509
+    },
+    {
+      "idx": 107,
+      "word": "bahan",
+      "lang": "id",
+      "start": 38.509,
+      "end": 38.752
+    },
+    {
+      "idx": 108,
+      "word": "nomor",
+      "lang": "id",
+      "start": 38.752,
+      "end": 38.925
+    },
+    {
+      "idx": 109,
+      "word": "satu",
+      "lang": "id",
+      "start": 38.925,
+      "end": 39.4
+    },
+    {
+      "idx": 110,
+      "word": "Tim",
+      "lang": "id",
+      "start": 40.175,
+      "end": 40.361
+    },
+    {
+      "idx": 111,
+      "word": "yogurt",
+      "lang": "id",
+      "start": 40.361,
+      "end": 40.65
+    },
+    {
+      "idx": 112,
+      "word": "tawar",
+      "lang": "id",
+      "start": 40.65,
+      "end": 40.986
+    },
+    {
+      "idx": 113,
+      "word": "atau",
+      "lang": "id",
+      "start": 40.986,
+      "end": 41.171
+    },
+    {
+      "idx": 114,
+      "word": "topping",
+      "lang": "id",
+      "start": 41.171,
+      "end": 41.449
+    },
+    {
+      "idx": 115,
+      "word": "buah",
+      "lang": "id",
+      "start": 41.449,
+      "end": 41.599
+    },
+    {
+      "idx": 116,
+      "word": "segar",
+      "lang": "id",
+      "start": 41.599,
+      "end": 42.05
+    },
+    {
+      "idx": 117,
+      "word": "Tulis",
+      "lang": "id",
+      "start": 42.827,
+      "end": 43.186
+    },
+    {
+      "idx": 118,
+      "word": "di",
+      "lang": "id",
+      "start": 43.186,
+      "end": 43.267
+    },
+    {
+      "idx": 119,
+      "word": "komentar",
+      "lang": "id",
+      "start": 43.267,
+      "end": 43.892
+    }
+  ],
+  "hookB": null
+}

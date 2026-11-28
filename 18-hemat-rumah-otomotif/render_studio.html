@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEMAT RUMAH & AUTO · Studio Konten 9:16</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #090d16; color: #f8fafc;
+      font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px; gap: 16px;
+    }
+    header {
+      width: 100%; max-width: 1240px; background: #131b2e; border: 2px solid #26344f;
+      padding: 16px 24px; border-radius: 16px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    }
+    header h1 { font-size: 20px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
+    .badge-acc {
+      background: #0284c7; color: #ffffff; font-size: 11px; font-weight: 900;
+      padding: 4px 10px; border-radius: 8px; letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .nav-tabs { display: flex; gap: 8px; background: #090d16; padding: 5px; border-radius: 12px; border: 1.5px solid #26344f; }
+    .tab-btn {
+      padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 800; cursor: pointer;
+      border: none; background: transparent; color: #94a3b8; transition: all 0.15s;
+    }
+    .tab-btn.active { background: #0284c7; color: #ffffff; }
+    .status-badge {
+      padding: 6px 14px; background: rgba(255,255,255,0.06); border: 1.5px solid #0284c7;
+      border-radius: 8px; font-family: monospace; font-size: 12px; font-weight: 800; color: #e2e8f0;
+    }
+    .episode-bar { width: 100%; max-width: 1240px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 780px) { .episode-bar { grid-template-columns: 1fr; } }
+    .ep-tab {
+      background: #131b2e; border: 2px solid #26344f; border-radius: 14px; padding: 14px 18px;
+      cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 4px; transition: all 0.15s;
+    }
+    .ep-tab:hover, .ep-tab.active { border-color: #0284c7; background: #1a2640; }
+    .ep-tab-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 900; color: #0284c7; font-family: monospace; }
+    .ep-tab-title { font-size: 14px; font-weight: 800; color: #f8fafc; }
+
+    .workspace { display: grid; grid-template-columns: 390px 1fr; gap: 28px; width: 100%; max-width: 1240px; align-items: start; }
+    @media (max-width: 920px) { .workspace { grid-template-columns: 1fr; justify-items: center; } }
+    .device-frame {
+      width: 372px; height: 660px; background: #020617; border-radius: 28px; overflow: hidden;
+      border: 4px solid #26344f; box-shadow: 0 18px 42px rgba(0,0,0,0.65); position: relative;
+    }
+    #stage { width: 100%; height: 100%; display: block; }
+    .control-card { background: #131b2e; border: 2px solid #26344f; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px; width: 100%; }
+    .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #cbd5e1; font-weight: 800; border-bottom: 1.5px solid #26344f; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    button.ctrl-btn { padding: 12px 20px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer; display: flex; align-items: center; gap: 8px; border: 2px solid #020617; box-shadow: 3px 3px 0 #020617; }
+    button.ctrl-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #020617; }
+    .btn-play { background: #10b981; color: #052e16; }
+    .btn-render { background: #0284c7; color: #ffffff; }
+    .hook-switch { display: flex; gap: 8px; background: #090d16; padding: 5px; border-radius: 10px; border: 1.5px solid #26344f; }
+    .hook-btn { padding: 6px 12px; border-radius: 7px; border: none; font-size: 11.5px; font-weight: 800; cursor: pointer; background: transparent; color: #94a3b8; }
+    .hook-btn.active { background: #f59e0b; color: #090d16; }
+
+    .timeline-box { background: #090d16; border: 1.5px solid #26344f; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .progress-track { width: 100%; height: 12px; background: #26344f; border-radius: 6px; overflow: hidden; cursor: pointer; }
+    .progress-fill { height: 100%; background: #0284c7; width: 0%; }
+    .sliders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slider-item { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: #94a3b8; font-weight: 700; }
+    .slider-item input { accent-color: #0284c7; cursor: pointer; }
+
+    .shot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .shot-grid { grid-template-columns: repeat(2, 1fr); } }
+    .shot-btn { background: #090d16; border: 1.5px solid #26344f; color: #cbd5e1; border-radius: 10px; padding: 9px 10px; font-size: 11.5px; font-weight: 800; cursor: pointer; text-align: left; }
+    .shot-btn:hover { border-color: #0284c7; }
+    .shot-btn.active { background: #0284c7; border-color: #0284c7; color: #ffffff; }
+
+    .sheet-view { display: none; width: 100%; max-width: 1240px; flex-direction: column; gap: 18px; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .sheet-card { background: #131b2e; border: 2px solid #26344f; border-radius: 14px; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; }
+    .sheet-card:hover { border-color: #0284c7; }
+    .sheet-card canvas { width: 100%; height: auto; display: block; background: #020617; }
+    .sheet-info { padding: 10px 12px; font-size: 12px; font-weight: 800; color: #e2e8f0; }
+    .sheet-sub { font-size: 11px; color: #94a3b8; margin-top: 2px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔧 HEMAT RUMAH & AUTO <span class="badge-acc">KALKULATOR PRAKTIS</span></h1>
+    <div class="nav-tabs">
+      <button id="tab-btn-studio" class="tab-btn active" onclick="switchTab('studio')">🎬 Studio Video</button>
+      <button id="tab-btn-contact" class="tab-btn" onclick="switchTab('contact')">🖼️ Lembar Kontak</button>
+      <button id="tab-btn-sb" class="tab-btn" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+    </div>
+    <div id="status-badge" class="status-badge">SIAP PREVIEW</div>
+  </header>
+
+  <div class="episode-bar">
+    <button id="ep-tab-eps01" class="ep-tab active" onclick="switchEpisode('eps01')">
+      <div class="ep-tab-top"><span>EPS01 · KALKULATOR PRAKTIS</span><span>43.2s · A/B HOOK</span></div>
+      <div class="ep-tab-title">Episode 01 · Token Listrik Boros Saat Tidur? Cek 3 Alat Standby Ini!</div>
+    </button>
+    <button id="ep-tab-eps02" class="ep-tab" onclick="switchEpisode('eps02')">
+      <div class="ep-tab-top"><span>EPS02 · KALKULATOR PRAKTIS</span><span>39.5s</span></div>
+      <div class="ep-tab-title">Episode 02 · Ban Kurang 5 PSI Diam-Diam Bikin Bensin Boros 6%!</div>
+    </button>
+    <button id="ep-tab-eps03" class="ep-tab" onclick="switchEpisode('eps03')">
+      <div class="ep-tab-top"><span>EPS03 · KALKULATOR PRAKTIS</span><span>37.4s</span></div>
+      <div class="ep-tab-title">Episode 03 · Setel AC 16°C Supaya Cepat Dingin? Fakta Kompresor!</div>
+    </button>
+  </div>
+
+  <div id="view-studio" class="workspace">
+    <div class="device-frame"><canvas id="stage" width="720" height="1280"></canvas></div>
+    <div class="control-card">
+      <div class="section-title"><span id="panel-title">Episode 01</span><span id="time-display">00:00 / 00:00</span></div>
+      <div class="btn-row">
+        <button id="btn-play" class="ctrl-btn btn-play" onclick="togglePlay()">▶ Putar Audio + Animasi</button>
+        <button id="btn-render" class="ctrl-btn btn-render" onclick="startFastRender()">🔴 Render Video & Audio (.webm)</button>
+        <button id="btn-safezone" class="ctrl-btn" style="background:#1e293b;color:#cbd5e1;" onclick="toggleSafeZone()">📱 Safe Zone</button>
+        <div id="hook-box" class="hook-switch">
+          <button id="hook-btn-A" class="hook-btn active" onclick="setHookVariant('A')">🔀 Hook A</button>
+          <button id="hook-btn-B" class="hook-btn" onclick="setHookVariant('B')">🔥 Hook B (Data)</button>
+        </div>
+      </div>
+      <div class="timeline-box">
+        <div class="progress-track" onclick="seekTimeline(event)"><div id="progress-fill" class="progress-fill"></div></div>
+        <div class="sliders">
+          <label class="slider-item">🎙️ Volume VO <input type="range" min="0" max="100" value="100" oninput="setVol('vo', this.value)"></label>
+          <label class="slider-item">🎵 Musik 44.1k <input type="range" min="0" max="100" value="28" oninput="setVol('bgm', this.value)"></label>
+          <label class="slider-item">🔊 UI SFX <input type="range" min="0" max="100" value="60" oninput="setVol('sfx', this.value)"></label>
+        </div>
+      </div>
+      <div class="section-title"><span>Lompat Babak</span><span id="shot-label">-</span></div>
+      <div id="shot-grid" class="shot-grid"></div>
+    </div>
+  </div>
+
+  <div id="view-contact" class="sheet-view">
+    <div class="section-title"><span id="contact-title">Lembar Kontak 10 Panel</span><span>KLIK PANEL UNTUK LOMPAT</span></div>
+    <div id="contact-grid" class="sheet-grid"></div>
+  </div>
+
+  <div id="view-sb" class="sheet-view">
+    <div class="section-title"><span id="sb-title">Storyboard 16 Frame Kunci</span><span>KLIK FRAME UNTUK PREVIEW</span></div>
+    <div id="sb-grid" class="sheet-grid"></div>
+  </div>
+
+  <script src="assets_bundle.js"></script>
+  <script>
+    const ACC_DIR = "18-hemat-rumah-otomotif";
+    const STUDIO_META = {"dir":"18-hemat-rumah-otomotif","lang":"id","styleFamily":"dual_battle","brand":"HEMAT RUMAH & AUTO","handle":"@hematrumah.auto","courseTag":"KALKULATOR PRAKTIS","mascotId":"bengko","mascotName":"Bengko si Kunci Pas Pintar","emoji":"🔧","accent":"#0284c7","voice":"id-ID-ArdiNeural","episodes":{"eps01":{"id":"eps01","folder":"eps01-vampir-listrik-malam","title":"Episode 01 · Token Listrik Boros Saat Tidur? Cek 3 Alat Standby Ini!","dur":43.22,"shots":[{"id":1,"start":0,"end":5.82,"title":"01 · Hook Meteran Listrik Malam","tag":"LISTRIK VAMPIR"},{"id":2,"start":5.82,"end":29.59,"title":"02 · Dispenser, STB, & Magic Com","tag":"3 VAMPIR UTAMA"},{"id":3,"start":29.59,"end":35.7,"title":"03 · Standby Boros Rp 80–100rb/Bln","tag":"KALKULATOR A VS B"},{"id":4,"start":35.7,"end":40.72,"title":"04 · Saklar Pintar Sebelum Tidur","tag":"SOLUSI STOP KONTAK"},{"id":5,"start":40.72,"end":43.22,"title":"05 · CTA Alat Lupa Cabut","tag":"AUDIT RUMAHMU"}],"words":[{"idx":0,"word":"Lampu","lang":"id","start":0.108,"end":0.362},{"idx":1,"word":"rumah","lang":"id","start":0.362,"end":0.606},{"idx":2,"word":"sudah","lang":"id","start":0.606,"end":0.791},{"idx":3,"word":"dimatikan","lang":"id","start":0.791,"end":1.173},{"idx":4,"word":"semua","lang":"id","start":1.173,"end":1.462},{"idx":5,"word":"saat","lang":"id","start":1.462,"end":1.659},{"idx":6,"word":"tidur","lang":"id","start":1.659,"end":1.856},{"idx":7,"word":"malam","lang":"id","start":1.856,"end":2.318},{"idx":8,"word":"tapi","lang":"id","start":2.585,"end":2.816},{"idx":9,"word":"kenapa","lang":"id","start":2.816,"end":3.059},{"idx":10,"word":"token","lang":"id","start":3.059,"end":3.268},{"idx":11,"word":"listrik","lang":"id","start":3.268,"end":3.58},{"idx":12,"word":"terasa","lang":"id","start":3.58,"end":3.869},{"idx":13,"word":"tetap","lang":"id","start":3.869,"end":4.089},{"idx":14,"word":"menyedot","lang":"id","start":4.089,"end":4.379},{"idx":15,"word":"pulsa","lang":"id","start":4.379,"end":4.622},{"idx":16,"word":"tiap","lang":"id","start":4.622,"end":4.795},{"idx":17,"word":"hari","lang":"id","start":4.795,"end":5.189},{"idx":18,"word":"Ini","lang":"id","start":5.963,"end":6.182},{"idx":19,"word":"disebut","lang":"id","start":6.182,"end":6.506},{"idx":20,"word":"beban","lang":"id","start":6.506,"end":6.738},{"idx":21,"word":"listrik","lang":"id","start":6.738,"end":7.016},{"idx":22,"word":"vampir","lang":"id","start":7.016,"end":7.282},{"idx":23,"word":"alias","lang":"id","start":7.282,"end":7.571},{"idx":24,"word":"konsumsi","lang":"id","start":7.571,"end":8.011},{"idx":25,"word":"daya","lang":"id","start":8.011,"end":8.208},{"idx":26,"word":"siaga","lang":"id","start":8.208,"end":8.613},{"idx":27,"word":"saat","lang":"id","start":8.613,"end":8.81},{"idx":28,"word":"perangkat","lang":"id","start":8.81,"end":9.111},{"idx":29,"word":"tampak","lang":"id","start":9.111,"end":9.342},{"idx":30,"word":"mati","lang":"id","start":9.342,"end":9.782},{"idx":31,"word":"Cek","lang":"id","start":10.557,"end":10.766},{"idx":32,"word":"tiga","lang":"id","start":10.766,"end":11.02},{"idx":33,"word":"sumber","lang":"id","start":11.02,"end":11.229},{"idx":34,"word":"utamanya","lang":"id","start":11.229,"end":11.68},{"idx":35,"word":"di","lang":"id","start":11.68,"end":11.784},{"idx":36,"word":"rumahmu","lang":"id","start":11.784,"end":12.351},{"idx":37,"word":"Pertama","lang":"id","start":13.137,"end":13.738},{"idx":38,"word":"dispenser","lang":"id","start":14.039,"end":14.502},{"idx":39,"word":"air","lang":"id","start":14.502,"end":14.676},{"idx":40,"word":"panas","lang":"id","start":14.676,"end":14.988},{"idx":41,"word":"yang","lang":"id","start":14.988,"end":15.104},{"idx":42,"word":"terus","lang":"id","start":15.104,"end":15.301},{"idx":43,"word":"menyalakan","lang":"id","start":15.301,"end":15.694},{"idx":44,"word":"pemanas","lang":"id","start":15.694,"end":15.995},{"idx":45,"word":"ulang","lang":"id","start":15.995,"end":16.238},{"idx":46,"word":"sepanjang","lang":"id","start":16.238,"end":16.632},{"idx":47,"word":"malam","lang":"id","start":16.632,"end":16.875},{"idx":48,"word":"memakan","lang":"id","start":16.875,"end":17.211},{"idx":49,"word":"sekitar","lang":"id","start":17.211,"end":17.569},{"idx":50,"word":"tujuh","lang":"id","start":17.569,"end":17.836},{"idx":51,"word":"puluh","lang":"id","start":17.836,"end":17.998},{"idx":52,"word":"watt","lang":"id","start":17.998,"end":18.16},{"idx":53,"word":"berulang","lang":"id","start":18.16,"end":18.449},{"idx":54,"word":"kali","lang":"id","start":18.449,"end":18.843},{"idx":55,"word":"Kedua","lang":"id","start":19.62,"end":20.164},{"idx":56,"word":"set-top","lang":"id","start":20.43,"end":20.754},{"idx":57,"word":"box","lang":"id","start":20.754,"end":20.962},{"idx":58,"word":"televisi","lang":"id","start":20.962,"end":21.356},{"idx":59,"word":"plus","lang":"id","start":21.356,"end":21.564},{"idx":60,"word":"router","lang":"id","start":21.564,"end":21.831},{"idx":61,"word":"yang","lang":"id","start":21.831,"end":21.981},{"idx":62,"word":"tetap","lang":"id","start":21.981,"end":22.201},{"idx":63,"word":"panas","lang":"id","start":22.201,"end":22.502},{"idx":64,"word":"dua","lang":"id","start":22.502,"end":22.641},{"idx":65,"word":"puluh","lang":"id","start":22.641,"end":22.791},{"idx":66,"word":"empat","lang":"id","start":22.791,"end":23.011},{"idx":67,"word":"jam","lang":"id","start":23.011,"end":23.196},{"idx":68,"word":"penuh","lang":"id","start":23.196,"end":23.601},{"idx":69,"word":"Ketiga","lang":"id","start":24.377,"end":24.99},{"idx":70,"word":"penanak","lang":"id","start":25.268,"end":25.581},{"idx":71,"word":"nasi","lang":"id","start":25.581,"end":25.789},{"idx":72,"word":"mode","lang":"id","start":25.789,"end":25.974},{"idx":73,"word":"penghangat","lang":"id","start":25.974,"end":26.298},{"idx":74,"word":"berjam-jam","lang":"id","start":26.298,"end":26.819},{"idx":75,"word":"yang","lang":"id","start":26.819,"end":26.935},{"idx":76,"word":"menghabiskan","lang":"id","start":26.935,"end":27.421},{"idx":77,"word":"daya","lang":"id","start":27.421,"end":27.606},{"idx":78,"word":"besar","lang":"id","start":27.606,"end":27.907},{"idx":79,"word":"meski","lang":"id","start":27.907,"end":28.162},{"idx":80,"word":"nasi","lang":"id","start":28.162,"end":28.381},{"idx":81,"word":"sedikit","lang":"id","start":28.381,"end":28.949},{"idx":82,"word":"Hitungannya","lang":"id","start":29.734,"end":30.231},{"idx":83,"word":"kalau","lang":"id","start":30.232,"end":30.417},{"idx":84,"word":"total","lang":"id","start":30.417,"end":30.694},{"idx":85,"word":"tujuh","lang":"id","start":30.694,"end":30.937},{"idx":86,"word":"puluh","lang":"id","start":30.938,"end":31.088},{"idx":87,"word":"watt","lang":"id","start":31.088,"end":31.25},{"idx":88,"word":"berjalan","lang":"id","start":31.25,"end":31.609},{"idx":89,"word":"non-stop","lang":"id","start":31.609,"end":31.944},{"idx":90,"word":"selama","lang":"id","start":31.944,"end":32.176},{"idx":91,"word":"sebulan","lang":"id","start":32.176,"end":32.708},{"idx":92,"word":"tagihan","lang":"id","start":32.998,"end":33.345},{"idx":93,"word":"ekstra","lang":"id","start":33.345,"end":33.634},{"idx":94,"word":"menembus","lang":"id","start":33.634,"end":33.97},{"idx":95,"word":"delapan","lang":"id","start":33.97,"end":34.236},{"idx":96,"word":"puluh","lang":"id","start":34.236,"end":34.398},{"idx":97,"word":"ribu","lang":"id","start":34.398,"end":34.56},{"idx":98,"word":"rupiah","lang":"id","start":34.56,"end":35.058},{"idx":99,"word":"Gunakan","lang":"id","start":35.835,"end":36.229},{"idx":100,"word":"stop","lang":"id","start":36.229,"end":36.437},{"idx":101,"word":"kontak","lang":"id","start":36.437,"end":36.657},{"idx":102,"word":"bersaklar","lang":"id","start":36.657,"end":37.131},{"idx":103,"word":"pada","lang":"id","start":37.132,"end":37.328},{"idx":104,"word":"rak","lang":"id","start":37.328,"end":37.444},{"idx":105,"word":"televisi","lang":"id","start":37.444,"end":37.988},{"idx":106,"word":"dan","lang":"id","start":37.988,"end":38.15},{"idx":107,"word":"matikan","lang":"id","start":38.15,"end":38.474},{"idx":108,"word":"pemanas","lang":"id","start":38.474,"end":38.821},{"idx":109,"word":"dispenser","lang":"id","start":38.821,"end":39.319},{"idx":110,"word":"sebelum","lang":"id","start":39.319,"end":39.62},{"idx":111,"word":"tidur","lang":"id","start":39.62,"end":40.083},{"idx":112,"word":"Alat","lang":"id","start":40.859,"end":41.114},{"idx":113,"word":"mana","lang":"id","start":41.114,"end":41.345},{"idx":114,"word":"yang","lang":"id","start":41.345,"end":41.473},{"idx":115,"word":"paling","lang":"id","start":41.473,"end":41.669},{"idx":116,"word":"sering","lang":"id","start":41.669,"end":41.866},{"idx":117,"word":"lupa","lang":"id","start":41.866,"end":42.051},{"idx":118,"word":"kamu","lang":"id","start":42.051,"end":42.225},{"idx":119,"word":"cabut","lang":"id","start":42.225,"end":42.769}],"hookAHeadline":["LAMPU SUDAH MATI,","KOK TOKEN MASIH BOROS?"],"hookB":{"dur":43.31,"shots":[{"id":1,"start":0,"end":5.92,"title":"01 · Hook Meteran Listrik Malam","tag":"HOOK B · DATA"},{"id":2,"start":5.92,"end":29.71,"title":"02 · Dispenser, STB, & Magic Com","tag":"3 VAMPIR UTAMA"},{"id":3,"start":29.71,"end":35.81,"title":"03 · Standby Boros Rp 80–100rb/Bln","tag":"KALKULATOR A VS B"},{"id":4,"start":35.81,"end":34.65,"title":"04 · Saklar Pintar Sebelum Tidur","tag":"SOLUSI STOP KONTAK"},{"id":5,"start":34.65,"end":43.31,"title":"05 · CTA Alat Lupa Cabut","tag":"AUDIT RUMAHMU"}],"words":[{"idx":0,"word":"Tiga","lang":"id","start":0.098,"end":0.341},{"idx":1,"word":"alat","lang":"id","start":0.341,"end":0.526},{"idx":2,"word":"rumah","lang":"id","start":0.526,"end":0.735},{"idx":3,"word":"tangga","lang":"id","start":0.735,"end":1.024},{"idx":4,"word":"dalam","lang":"id","start":1.024,"end":1.244},{"idx":5,"word":"kondisi","lang":"id","start":1.244,"end":1.533},{"idx":6,"word":"mati","lang":"id","start":1.533,"end":1.788},{"idx":7,"word":"di","lang":"id","start":1.788,"end":1.881},{"idx":8,"word":"ruang","lang":"id","start":1.881,"end":2.066},{"idx":9,"word":"tamu","lang":"id","start":2.066,"end":2.39},{"idx":10,"word":"bisa","lang":"id","start":2.39,"end":2.61},{"idx":11,"word":"menghabiskan","lang":"id","start":2.61,"end":3.142},{"idx":12,"word":"hingga","lang":"id","start":3.142,"end":3.397},{"idx":13,"word":"seratus","lang":"id","start":3.397,"end":3.721},{"idx":14,"word":"ribu","lang":"id","start":3.721,"end":3.894},{"idx":15,"word":"rupiah","lang":"id","start":3.894,"end":4.172},{"idx":16,"word":"sebulan","lang":"id","start":4.172,"end":4.519},{"idx":17,"word":"tanpa","lang":"id","start":4.519,"end":4.762},{"idx":18,"word":"menyala","lang":"id","start":4.763,"end":5.283},{"idx":19,"word":"Ini","lang":"id","start":6.055,"end":6.275},{"idx":20,"word":"disebut","lang":"id","start":6.275,"end":6.599},{"idx":21,"word":"beban","lang":"id","start":6.599,"end":6.831},{"idx":22,"word":"listrik","lang":"id","start":6.831,"end":7.108},{"idx":23,"word":"vampir","lang":"id","start":7.108,"end":7.375},{"idx":24,"word":"alias","lang":"id","start":7.375,"end":7.664},{"idx":25,"word":"konsumsi","lang":"id","start":7.664,"end":8.104},{"idx":26,"word":"daya","lang":"id","start":8.104,"end":8.3},{"idx":27,"word":"siaga","lang":"id","start":8.3,"end":8.717},{"idx":28,"word":"saat","lang":"id","start":8.717,"end":8.914},{"idx":29,"word":"perangkat","lang":"id","start":8.914,"end":9.215},{"idx":30,"word":"tampak","lang":"id","start":9.215,"end":9.446},{"idx":31,"word":"mati","lang":"id","start":9.446,"end":9.886},{"idx":32,"word":"Cek","lang":"id","start":10.662,"end":10.87},{"idx":33,"word":"tiga","lang":"id","start":10.87,"end":11.125},{"idx":34,"word":"sumber","lang":"id","start":11.125,"end":11.344},{"idx":35,"word":"utamanya","lang":"id","start":11.344,"end":11.796},{"idx":36,"word":"di","lang":"id","start":11.796,"end":11.9},{"idx":37,"word":"rumahmu","lang":"id","start":11.9,"end":12.467},{"idx":38,"word":"Pertama","lang":"id","start":13.252,"end":13.854},{"idx":39,"word":"dispenser","lang":"id","start":14.155,"end":14.618},{"idx":40,"word":"air","lang":"id","start":14.618,"end":14.792},{"idx":41,"word":"panas","lang":"id","start":14.792,"end":15.104},{"idx":42,"word":"yang","lang":"id","start":15.104,"end":15.22},{"idx":43,"word":"terus","lang":"id","start":15.22,"end":15.417},{"idx":44,"word":"menyalakan","lang":"id","start":15.417,"end":15.81},{"idx":45,"word":"pemanas","lang":"id","start":15.81,"end":16.111},{"idx":46,"word":"ulang","lang":"id","start":16.111,"end":16.354},{"idx":47,"word":"sepanjang","lang":"id","start":16.354,"end":16.748},{"idx":48,"word":"malam","lang":"id","start":16.748,"end":16.991},{"idx":49,"word":"memakan","lang":"id","start":16.991,"end":17.326},{"idx":50,"word":"sekitar","lang":"id","start":17.326,"end":17.685},{"idx":51,"word":"tujuh","lang":"id","start":17.685,"end":17.951},{"idx":52,"word":"puluh","lang":"id","start":17.951,"end":18.113},{"idx":53,"word":"watt","lang":"id","start":18.113,"end":18.275},{"idx":54,"word":"berulang","lang":"id","start":18.275,"end":18.565},{"idx":55,"word":"kali","lang":"id","start":18.565,"end":18.958},{"idx":56,"word":"Kedua","lang":"id","start":19.736,"end":20.28},{"idx":57,"word":"set-top","lang":"id","start":20.546,"end":20.87},{"idx":58,"word":"box","lang":"id","start":20.87,"end":21.078},{"idx":59,"word":"televisi","lang":"id","start":21.078,"end":21.472},{"idx":60,"word":"plus","lang":"id","start":21.472,"end":21.68},{"idx":61,"word":"router","lang":"id","start":21.68,"end":21.946},{"idx":62,"word":"yang","lang":"id","start":21.946,"end":22.097},{"idx":63,"word":"tetap","lang":"id","start":22.097,"end":22.317},{"idx":64,"word":"panas","lang":"id","start":22.317,"end":22.618},{"idx":65,"word":"dua","lang":"id","start":22.618,"end":22.756},{"idx":66,"word":"puluh","lang":"id","start":22.756,"end":22.907},{"idx":67,"word":"empat","lang":"id","start":22.907,"end":23.127},{"idx":68,"word":"jam","lang":"id","start":23.127,"end":23.312},{"idx":69,"word":"penuh","lang":"id","start":23.312,"end":23.717},{"idx":70,"word":"Ketiga","lang":"id","start":24.493,"end":25.106},{"idx":71,"word":"penanak","lang":"id","start":25.384,"end":25.696},{"idx":72,"word":"nasi","lang":"id","start":25.696,"end":25.905},{"idx":73,"word":"mode","lang":"id","start":25.905,"end":26.09},{"idx":74,"word":"penghangat","lang":"id","start":26.09,"end":26.414},{"idx":75,"word":"berjam-jam","lang":"id","start":26.414,"end":26.935},{"idx":76,"word":"yang","lang":"id","start":26.935,"end":27.05},{"idx":77,"word":"menghabiskan","lang":"id","start":27.05,"end":27.537},{"idx":78,"word":"daya","lang":"id","start":27.537,"end":27.722},{"idx":79,"word":"besar","lang":"id","start":27.722,"end":28.023},{"idx":80,"word":"meski","lang":"id","start":28.023,"end":28.277},{"idx":81,"word":"nasi","lang":"id","start":28.277,"end":28.497},{"idx":82,"word":"sedikit","lang":"id","start":28.497,"end":29.064},{"idx":83,"word":"Hitungannya","lang":"id","start":29.85,"end":30.347},{"idx":84,"word":"kalau","lang":"id","start":30.347,"end":30.532},{"idx":85,"word":"total","lang":"id","start":30.532,"end":30.81},{"idx":86,"word":"tujuh","lang":"id","start":30.81,"end":31.053},{"idx":87,"word":"puluh","lang":"id","start":31.053,"end":31.204},{"idx":88,"word":"watt","lang":"id","start":31.204,"end":31.366},{"idx":89,"word":"berjalan","lang":"id","start":31.366,"end":31.725},{"idx":90,"word":"non-stop","lang":"id","start":31.725,"end":32.06},{"idx":91,"word":"selama","lang":"id","start":32.06,"end":32.292},{"idx":92,"word":"sebulan","lang":"id","start":32.292,"end":32.824},{"idx":93,"word":"tagihan","lang":"id","start":33.113,"end":33.461},{"idx":94,"word":"ekstra","lang":"id","start":33.461,"end":33.75},{"idx":95,"word":"menembus","lang":"id","start":33.75,"end":34.086},{"idx":96,"word":"delapan","lang":"id","start":34.086,"end":34.352},{"idx":97,"word":"puluh","lang":"id","start":34.352,"end":34.514},{"idx":98,"word":"ribu","lang":"id","start":34.514,"end":34.676},{"idx":99,"word":"rupiah","lang":"id","start":34.676,"end":35.174},{"idx":100,"word":"Gunakan","lang":"id","start":35.951,"end":36.344},{"idx":101,"word":"stop","lang":"id","start":36.344,"end":36.553},{"idx":102,"word":"kontak","lang":"id","start":36.553,"end":36.773},{"idx":103,"word":"bersaklar","lang":"id","start":36.773,"end":37.247},{"idx":104,"word":"pada","lang":"id","start":37.247,"end":37.444},{"idx":105,"word":"rak","lang":"id","start":37.444,"end":37.56},{"idx":106,"word":"televisi","lang":"id","start":37.56,"end":38.104},{"idx":107,"word":"dan","lang":"id","start":38.104,"end":38.266},{"idx":108,"word":"matikan","lang":"id","start":38.266,"end":38.59},{"idx":109,"word":"pemanas","lang":"id","start":38.59,"end":38.937},{"idx":110,"word":"dispenser","lang":"id","start":38.937,"end":39.435},{"idx":111,"word":"sebelum","lang":"id","start":39.435,"end":39.736},{"idx":112,"word":"tidur","lang":"id","start":39.736,"end":40.199},{"idx":113,"word":"Alat","lang":"id","start":40.975,"end":41.23},{"idx":114,"word":"mana","lang":"id","start":41.23,"end":41.461},{"idx":115,"word":"yang","lang":"id","start":41.461,"end":41.588},{"idx":116,"word":"paling","lang":"id","start":41.588,"end":41.785},{"idx":117,"word":"sering","lang":"id","start":41.785,"end":41.982},{"idx":118,"word":"lupa","lang":"id","start":41.982,"end":42.167},{"idx":119,"word":"kamu","lang":"id","start":42.167,"end":42.341},{"idx":120,"word":"cabut","lang":"id","start":42.341,"end":42.885}],"headline":["RP 100RB/BULAN HILANG","SAAT KAMU TIDUR MALAM!"]},"chatUI":null,"battle":{"leftTitle":"NYALA STANDBY","leftVal":"Rp 95rb / bln","leftCol":"#dc2626","rightTitle":"SAKLAR OFF MALAM","rightVal":"Hemat 75% ✓","rightCol":"#059669"},"timeline":null,"rounds":null},"eps02":{"id":"eps02","folder":"eps02-tekanan-ban-boros-bensin","title":"Episode 02 · Ban Kurang 5 PSI Diam-Diam Bikin Bensin Boros 6%!","dur":39.47,"shots":[{"id":1,"start":0,"end":5.43,"title":"01 · Rute Sama Tapi Lebih Boros?","tag":"BENSIN CEPAT HABIS"},{"id":2,"start":5.43,"end":23.98,"title":"02 · Tapak Ban Melebar Berat","tag":"HAMBATAN GULIR"},{"id":3,"start":23.98,"end":30.58,"title":"03 · 26 PSI vs 33 PSI (+6% Boros)","tag":"DUEL TEKANAN BAN"},{"id":4,"start":30.58,"end":36.28,"title":"04 · Cek Pagi Saat Ban Dingin","tag":"RUTINITAS 2 MINGGU"},{"id":5,"start":36.28,"end":39.47,"title":"05 · CTA Cek Tekanan Ban","tag":"CEK KENDARAAN"}],"words":[{"idx":0,"word":"Merasa","lang":"id","start":0.098,"end":0.422},{"idx":1,"word":"bensin","lang":"id","start":0.422,"end":0.712},{"idx":2,"word":"motor","lang":"id","start":0.712,"end":1.024},{"idx":3,"word":"atau","lang":"id","start":1.024,"end":1.186},{"idx":4,"word":"mobil","lang":"id","start":1.186,"end":1.441},{"idx":5,"word":"lebih","lang":"id","start":1.441,"end":1.603},{"idx":6,"word":"cepat","lang":"id","start":1.603,"end":1.834},{"idx":7,"word":"habis","lang":"id","start":1.834,"end":2.077},{"idx":8,"word":"bulan","lang":"id","start":2.077,"end":2.262},{"idx":9,"word":"ini","lang":"id","start":2.263,"end":2.54},{"idx":10,"word":"padahal","lang":"id","start":2.54,"end":2.876},{"idx":11,"word":"rute","lang":"id","start":2.876,"end":3.073},{"idx":12,"word":"kantor","lang":"id","start":3.073,"end":3.327},{"idx":13,"word":"sama","lang":"id","start":3.327,"end":3.524},{"idx":14,"word":"persis","lang":"id","start":3.524,"end":4.033},{"idx":15,"word":"Coba","lang":"id","start":4.805,"end":5.083},{"idx":16,"word":"cek","lang":"id","start":5.083,"end":5.256},{"idx":17,"word":"tekanan","lang":"id","start":5.256,"end":5.569},{"idx":18,"word":"ban","lang":"id","start":5.569,"end":5.696},{"idx":19,"word":"sekarang","lang":"id","start":5.696,"end":6.24},{"idx":20,"word":"Ban","lang":"id","start":7.016,"end":7.236},{"idx":21,"word":"yang","lang":"id","start":7.236,"end":7.351},{"idx":22,"word":"terlihat","lang":"id","start":7.351,"end":7.675},{"idx":23,"word":"masih","lang":"id","start":7.675,"end":7.895},{"idx":24,"word":"bulat","lang":"id","start":7.895,"end":8.104},{"idx":25,"word":"di","lang":"id","start":8.104,"end":8.162},{"idx":26,"word":"mata","lang":"id","start":8.162,"end":8.451},{"idx":27,"word":"ternyata","lang":"id","start":8.451,"end":8.879},{"idx":28,"word":"bisa","lang":"id","start":8.879,"end":9.087},{"idx":29,"word":"sudah","lang":"id","start":9.088,"end":9.284},{"idx":30,"word":"kempes","lang":"id","start":9.284,"end":9.562},{"idx":31,"word":"lima","lang":"id","start":9.562,"end":9.851},{"idx":32,"word":"hingga","lang":"id","start":9.851,"end":10.118},{"idx":33,"word":"delapan","lang":"id","start":10.118,"end":10.407},{"idx":34,"word":"PSI","lang":"id","start":10.407,"end":10.777},{"idx":35,"word":"di","lang":"id","start":10.777,"end":10.87},{"idx":36,"word":"bawah","lang":"id","start":10.87,"end":11.078},{"idx":37,"word":"standar","lang":"id","start":11.078,"end":11.344},{"idx":38,"word":"pabrikan","lang":"id","start":11.344,"end":11.912},{"idx":39,"word":"Ketika","lang":"id","start":12.697,"end":12.963},{"idx":40,"word":"tekanan","lang":"id","start":12.963,"end":13.264},{"idx":41,"word":"ban","lang":"id","start":13.264,"end":13.414},{"idx":42,"word":"turun","lang":"id","start":13.414,"end":13.843},{"idx":43,"word":"permukaan","lang":"id","start":14.132,"end":14.525},{"idx":44,"word":"karet","lang":"id","start":14.525,"end":14.745},{"idx":45,"word":"yang","lang":"id","start":14.745,"end":14.85},{"idx":46,"word":"menempel","lang":"id","start":14.85,"end":15.127},{"idx":47,"word":"aspal","lang":"id","start":15.127,"end":15.405},{"idx":48,"word":"melebar","lang":"id","start":15.405,"end":15.764},{"idx":49,"word":"sehingga","lang":"id","start":15.764,"end":16.088},{"idx":50,"word":"hambatan","lang":"id","start":16.088,"end":16.424},{"idx":51,"word":"gulir","lang":"id","start":16.424,"end":16.725},{"idx":52,"word":"atau","lang":"id","start":16.725,"end":16.956},{"idx":53,"word":"rolling","lang":"id","start":16.956,"end":17.176},{"idx":54,"word":"resistance","lang":"id","start":17.176,"end":17.674},{"idx":55,"word":"meningkat","lang":"id","start":17.674,"end":17.986},{"idx":56,"word":"drastis","lang":"id","start":17.986,"end":18.623},{"idx":57,"word":"Mesin","lang":"id","start":19.4,"end":19.678},{"idx":58,"word":"kendaraan","lang":"id","start":19.678,"end":20.083},{"idx":59,"word":"terpaksa","lang":"id","start":20.083,"end":20.465},{"idx":60,"word":"menyemprotkan","lang":"id","start":20.465,"end":20.974},{"idx":61,"word":"bahan","lang":"id","start":20.974,"end":21.182},{"idx":62,"word":"bakar","lang":"id","start":21.182,"end":21.425},{"idx":63,"word":"lebih","lang":"id","start":21.425,"end":21.622},{"idx":64,"word":"banyak","lang":"id","start":21.622,"end":21.969},{"idx":65,"word":"untuk","lang":"id","start":21.969,"end":22.201},{"idx":66,"word":"mendorong","lang":"id","start":22.201,"end":22.479},{"idx":67,"word":"bobot","lang":"id","start":22.479,"end":22.768},{"idx":68,"word":"yang","lang":"id","start":22.768,"end":22.884},{"idx":69,"word":"sama","lang":"id","start":22.884,"end":23.347},{"idx":70,"word":"Riset","lang":"id","start":24.122,"end":24.435},{"idx":71,"word":"efisiensi","lang":"id","start":24.435,"end":24.944},{"idx":72,"word":"bahan","lang":"id","start":24.944,"end":25.245},{"idx":73,"word":"bakar","lang":"id","start":25.245,"end":25.476},{"idx":74,"word":"mencatat","lang":"id","start":25.476,"end":25.835},{"idx":75,"word":"ban","lang":"id","start":25.835,"end":26.02},{"idx":76,"word":"kempes","lang":"id","start":26.02,"end":26.321},{"idx":77,"word":"memangkas","lang":"id","start":26.321,"end":26.68},{"idx":78,"word":"irit","lang":"id","start":26.68,"end":26.877},{"idx":79,"word":"bensin","lang":"id","start":26.877,"end":27.317},{"idx":80,"word":"hingga","lang":"id","start":27.317,"end":27.571},{"idx":81,"word":"enam","lang":"id","start":27.571,"end":27.733},{"idx":82,"word":"persen","lang":"id","start":27.733,"end":28.081},{"idx":83,"word":"dan","lang":"id","start":28.081,"end":28.219},{"idx":84,"word":"membuat","lang":"id","start":28.219,"end":28.497},{"idx":85,"word":"dinding","lang":"id","start":28.497,"end":28.821},{"idx":86,"word":"ban","lang":"id","start":28.821,"end":28.972},{"idx":87,"word":"cepat","lang":"id","start":28.972,"end":29.215},{"idx":88,"word":"retak","lang":"id","start":29.215,"end":29.458},{"idx":89,"word":"di","lang":"id","start":29.458,"end":29.55},{"idx":90,"word":"tol","lang":"id","start":29.55,"end":29.944},{"idx":91,"word":"Jadi","lang":"id","start":30.719,"end":31.032},{"idx":92,"word":"biasakan","lang":"id","start":31.032,"end":31.425},{"idx":93,"word":"isi","lang":"id","start":31.425,"end":31.587},{"idx":94,"word":"nitrogen","lang":"id","start":31.587,"end":32.027},{"idx":95,"word":"atau","lang":"id","start":32.027,"end":32.212},{"idx":96,"word":"angin","lang":"id","start":32.212,"end":32.375},{"idx":97,"word":"standar","lang":"id","start":32.375,"end":32.756},{"idx":98,"word":"setiap","lang":"id","start":32.757,"end":33.057},{"idx":99,"word":"dua","lang":"id","start":33.057,"end":33.219},{"idx":100,"word":"minggu","lang":"id","start":33.219,"end":33.405},{"idx":101,"word":"sekali","lang":"id","start":33.405,"end":33.763},{"idx":102,"word":"dalam","lang":"id","start":33.763,"end":33.983},{"idx":103,"word":"kondisi","lang":"id","start":33.983,"end":34.319},{"idx":104,"word":"ban","lang":"id","start":34.319,"end":34.539},{"idx":105,"word":"masih","lang":"id","start":34.539,"end":34.805},{"idx":106,"word":"dingin","lang":"id","start":34.805,"end":35.037},{"idx":107,"word":"pagi","lang":"id","start":35.037,"end":35.233},{"idx":108,"word":"hari","lang":"id","start":35.233,"end":35.65},{"idx":109,"word":"Kapan","lang":"id","start":36.425,"end":36.715},{"idx":110,"word":"terakhir","lang":"id","start":36.715,"end":36.981},{"idx":111,"word":"kali","lang":"id","start":36.981,"end":37.247},{"idx":112,"word":"kamu","lang":"id","start":37.247,"end":37.467},{"idx":113,"word":"cek","lang":"id","start":37.467,"end":37.629},{"idx":114,"word":"angka","lang":"id","start":37.629,"end":37.814},{"idx":115,"word":"tekanan","lang":"id","start":37.814,"end":38.15},{"idx":116,"word":"ban","lang":"id","start":38.15,"end":38.3},{"idx":117,"word":"kendaraanmu","lang":"id","start":38.3,"end":38.949}],"hookAHeadline":null,"hookB":null,"chatUI":null,"battle":{"leftTitle":"KEMPES (-6 PSI)","leftVal":"+6% Boros BBM","leftCol":"#dc2626","rightTitle":"STANDAR PABRIK","rightVal":"Irit & Awet ✓","rightCol":"#0284c7"},"timeline":null,"rounds":null},"eps03":{"id":"eps03","folder":"eps03-ac-16-derajat-mitos","title":"Episode 03 · Setel AC 16°C Supaya Cepat Dingin? Fakta Kompresor!","dur":37.39,"shots":[{"id":1,"start":0,"end":6.7,"title":"01 · Tekan 16°C Supaya Cepat?","tag":"MITOS REMOTE AC"},{"id":2,"start":6.7,"end":20.36,"title":"02 · Kecepatan Dingin Tetap Sama","tag":"CARA KERJA MESIN"},{"id":3,"start":20.36,"end":27.25,"title":"03 · 16°C Nonstop vs 25°C Hemat","tag":"DUEL TAGIHAN AC"},{"id":4,"start":27.25,"end":34.1,"title":"04 · Dingin Merata & Irit Listrik","tag":"TRIK 25°C + KIPAS"},{"id":5,"start":34.1,"end":37.39,"title":"05 · CTA Tim 16°C vs 25°C","tag":"VOTE SUHU AC"}],"words":[{"idx":0,"word":"Masuk","lang":"id","start":0.098,"end":0.387},{"idx":1,"word":"kamar","lang":"id","start":0.388,"end":0.596},{"idx":2,"word":"gerah","lang":"id","start":0.596,"end":0.839},{"idx":3,"word":"langsung","lang":"id","start":0.839,"end":1.128},{"idx":4,"word":"tekan","lang":"id","start":1.128,"end":1.348},{"idx":5,"word":"remote","lang":"id","start":1.348,"end":1.614},{"idx":6,"word":"AC","lang":"id","start":1.614,"end":1.799},{"idx":7,"word":"turun","lang":"id","start":1.8,"end":2.089},{"idx":8,"word":"ke","lang":"id","start":2.089,"end":2.158},{"idx":9,"word":"enam","lang":"id","start":2.158,"end":2.32},{"idx":10,"word":"belas","lang":"id","start":2.32,"end":2.54},{"idx":11,"word":"derajat","lang":"id","start":2.54,"end":2.853},{"idx":12,"word":"supaya","lang":"id","start":2.853,"end":3.119},{"idx":13,"word":"cepat","lang":"id","start":3.119,"end":3.339},{"idx":14,"word":"dingin","lang":"id","start":3.339,"end":3.756},{"idx":15,"word":"Ternyata","lang":"id","start":4.527,"end":4.909},{"idx":16,"word":"cara","lang":"id","start":4.909,"end":5.06},{"idx":17,"word":"itu","lang":"id","start":5.06,"end":5.245},{"idx":18,"word":"cuma","lang":"id","start":5.245,"end":5.442},{"idx":19,"word":"mitos","lang":"id","start":5.442,"end":5.754},{"idx":20,"word":"lho","lang":"id","start":5.754,"end":6.055},{"idx":21,"word":"Kompresor","lang":"id","start":6.84,"end":7.222},{"idx":22,"word":"pendingin","lang":"id","start":7.222,"end":7.535},{"idx":23,"word":"ruangan","lang":"id","start":7.535,"end":7.836},{"idx":24,"word":"bekerja","lang":"id","start":7.836,"end":8.194},{"idx":25,"word":"dengan","lang":"id","start":8.194,"end":8.38},{"idx":26,"word":"kecepatan","lang":"id","start":8.38,"end":8.762},{"idx":27,"word":"hembusan","lang":"id","start":8.762,"end":9.086},{"idx":28,"word":"suhu","lang":"id","start":9.086,"end":9.363},{"idx":29,"word":"tetap","lang":"id","start":9.363,"end":9.641},{"idx":30,"word":"dari","lang":"id","start":9.641,"end":9.78},{"idx":31,"word":"mesin","lang":"id","start":9.78,"end":10.012},{"idx":32,"word":"pendinginnya","lang":"id","start":10.012,"end":10.683},{"idx":33,"word":"bukan","lang":"id","start":10.938,"end":11.181},{"idx":34,"word":"semakin","lang":"id","start":11.181,"end":11.516},{"idx":35,"word":"rendah","lang":"id","start":11.516,"end":11.759},{"idx":36,"word":"angka","lang":"id","start":11.759,"end":11.956},{"idx":37,"word":"remote","lang":"id","start":11.956,"end":12.257},{"idx":38,"word":"makin","lang":"id","start":12.257,"end":12.488},{"idx":39,"word":"kencang","lang":"id","start":12.488,"end":12.824},{"idx":40,"word":"angin","lang":"id","start":12.824,"end":13.067},{"idx":41,"word":"dingin","lang":"id","start":13.067,"end":13.252},{"idx":42,"word":"keluar","lang":"id","start":13.252,"end":13.715},{"idx":43,"word":"Jadi","lang":"id","start":14.493,"end":14.805},{"idx":44,"word":"memasang","lang":"id","start":14.805,"end":15.141},{"idx":45,"word":"suhu","lang":"id","start":15.141,"end":15.372},{"idx":46,"word":"enam","lang":"id","start":15.372,"end":15.534},{"idx":47,"word":"belas","lang":"id","start":15.534,"end":15.719},{"idx":48,"word":"derajat","lang":"id","start":15.719,"end":16.113},{"idx":49,"word":"atau","lang":"id","start":16.113,"end":16.333},{"idx":50,"word":"dua","lang":"id","start":16.333,"end":16.483},{"idx":51,"word":"puluh","lang":"id","start":16.483,"end":16.634},{"idx":52,"word":"empat","lang":"id","start":16.634,"end":16.865},{"idx":53,"word":"derajat","lang":"id","start":16.865,"end":17.212},{"idx":54,"word":"sama-sama","lang":"id","start":17.212,"end":17.675},{"idx":55,"word":"butuh","lang":"id","start":17.675,"end":17.953},{"idx":56,"word":"waktu","lang":"id","start":17.953,"end":18.173},{"idx":57,"word":"pendinginan","lang":"id","start":18.173,"end":18.555},{"idx":58,"word":"awal","lang":"id","start":18.555,"end":18.879},{"idx":59,"word":"yang","lang":"id","start":18.879,"end":19.018},{"idx":60,"word":"persis","lang":"id","start":19.018,"end":19.284},{"idx":61,"word":"sama","lang":"id","start":19.284,"end":19.712},{"idx":62,"word":"Bedanya","lang":"id","start":20.498,"end":21.146},{"idx":63,"word":"di","lang":"id","start":21.424,"end":21.539},{"idx":64,"word":"angka","lang":"id","start":21.539,"end":21.736},{"idx":65,"word":"enam","lang":"id","start":21.736,"end":21.898},{"idx":66,"word":"belas","lang":"id","start":21.898,"end":22.095},{"idx":67,"word":"derajat","lang":"id","start":22.095,"end":22.396},{"idx":68,"word":"kompresor","lang":"id","start":22.396,"end":22.812},{"idx":69,"word":"terus","lang":"id","start":22.813,"end":23.044},{"idx":70,"word":"memaksa","lang":"id","start":23.044,"end":23.391},{"idx":71,"word":"bekerja","lang":"id","start":23.391,"end":23.738},{"idx":72,"word":"penuh","lang":"id","start":23.738,"end":23.97},{"idx":73,"word":"tanpa","lang":"id","start":23.97,"end":24.19},{"idx":74,"word":"pernah","lang":"id","start":24.19,"end":24.41},{"idx":75,"word":"jeda","lang":"id","start":24.41,"end":24.826},{"idx":76,"word":"menyedot","lang":"id","start":25.081,"end":25.417},{"idx":77,"word":"listrik","lang":"id","start":25.417,"end":25.718},{"idx":78,"word":"jauh","lang":"id","start":25.718,"end":25.995},{"idx":79,"word":"lebih","lang":"id","start":25.995,"end":26.169},{"idx":80,"word":"tinggi","lang":"id","start":26.169,"end":26.609},{"idx":81,"word":"Setel","lang":"id","start":27.386,"end":27.675},{"idx":82,"word":"suhu","lang":"id","start":27.675,"end":27.872},{"idx":83,"word":"nyaman","lang":"id","start":27.872,"end":28.162},{"idx":84,"word":"di","lang":"id","start":28.162,"end":28.231},{"idx":85,"word":"dua","lang":"id","start":28.231,"end":28.37},{"idx":86,"word":"puluh","lang":"id","start":28.37,"end":28.52},{"idx":87,"word":"empat","lang":"id","start":28.52,"end":28.798},{"idx":88,"word":"atau","lang":"id","start":28.798,"end":29.03},{"idx":89,"word":"dua","lang":"id","start":29.03,"end":29.18},{"idx":90,"word":"puluh","lang":"id","start":29.18,"end":29.331},{"idx":91,"word":"lima","lang":"id","start":29.331,"end":29.481},{"idx":92,"word":"derajat","lang":"id","start":29.481,"end":29.851},{"idx":93,"word":"dibantu","lang":"id","start":29.851,"end":30.152},{"idx":94,"word":"kipas","lang":"id","start":30.152,"end":30.395},{"idx":95,"word":"angin","lang":"id","start":30.395,"end":30.719},{"idx":96,"word":"agar","lang":"id","start":30.719,"end":30.962},{"idx":97,"word":"dingin","lang":"id","start":30.962,"end":31.171},{"idx":98,"word":"merata","lang":"id","start":31.171,"end":31.391},{"idx":99,"word":"lebih","lang":"id","start":31.391,"end":31.553},{"idx":100,"word":"cepat","lang":"id","start":31.553,"end":31.865},{"idx":101,"word":"dan","lang":"id","start":31.865,"end":32.016},{"idx":102,"word":"tagihan","lang":"id","start":32.016,"end":32.328},{"idx":103,"word":"listrik","lang":"id","start":32.328,"end":32.652},{"idx":104,"word":"turun","lang":"id","start":32.652,"end":32.872},{"idx":105,"word":"drastis","lang":"id","start":32.872,"end":33.462},{"idx":106,"word":"Tim","lang":"id","start":34.238,"end":34.412},{"idx":107,"word":"suhu","lang":"id","start":34.412,"end":34.643},{"idx":108,"word":"enam","lang":"id","start":34.643,"end":34.805},{"idx":109,"word":"belas","lang":"id","start":34.805,"end":35.094},{"idx":110,"word":"atau","lang":"id","start":35.094,"end":35.361},{"idx":111,"word":"tim","lang":"id","start":35.361,"end":35.546},{"idx":112,"word":"dua","lang":"id","start":35.546,"end":35.673},{"idx":113,"word":"puluh","lang":"id","start":35.673,"end":35.835},{"idx":114,"word":"lima","lang":"id","start":35.835,"end":36.009},{"idx":115,"word":"derajat","lang":"id","start":36.009,"end":36.344},{"idx":116,"word":"di","lang":"id","start":36.344,"end":36.425},{"idx":117,"word":"rumah","lang":"id","start":36.425,"end":36.877}],"hookAHeadline":null,"hookB":null,"chatUI":null,"battle":{"leftTitle":"SETEL 16°C TERUS","leftVal":"Kompresor Kerja 100%","leftCol":"#dc2626","rightTitle":"SETEL 25°C + FAN","rightVal":"Hemat Listrik 30% ✓","rightCol":"#059669"},"timeline":null,"rounds":null}},"sfxCues":{"eps01":[{"t":0.22,"type":"pop","pitch":1},{"t":5.9,"type":"pop","pitch":1.04},{"t":29.67,"type":"pop","pitch":1.1199999999999999},{"t":30.04,"type":"success","pitch":1.05},{"t":35.78,"type":"pop","pitch":0.96},{"t":36.15,"type":"success","pitch":1.05},{"t":40.8,"type":"pop","pitch":1.04}],"eps01_hookB":[{"t":0.22,"type":"pop","pitch":1},{"t":6,"type":"pop","pitch":1.04},{"t":29.79,"type":"pop","pitch":1.1199999999999999},{"t":30.16,"type":"success","pitch":1.05},{"t":35.89,"type":"pop","pitch":0.96},{"t":36.26,"type":"success","pitch":1.05},{"t":34.73,"type":"pop","pitch":1.04}],"eps02":[{"t":0.22,"type":"pop","pitch":1},{"t":5.51,"type":"pop","pitch":1.04},{"t":24.06,"type":"pop","pitch":1.1199999999999999},{"t":24.43,"type":"success","pitch":1.05},{"t":30.66,"type":"pop","pitch":0.96},{"t":31.03,"type":"success","pitch":1.05},{"t":36.36,"type":"pop","pitch":1.04}],"eps03":[{"t":0.22,"type":"pop","pitch":1},{"t":6.78,"type":"pop","pitch":1.04},{"t":20.44,"type":"pop","pitch":1.1199999999999999},{"t":20.81,"type":"success","pitch":1.05},{"t":27.33,"type":"pop","pitch":0.96},{"t":27.7,"type":"success","pitch":1.05},{"t":34.18,"type":"pop","pitch":1.04}]}};
+    const canvas = document.getElementById('stage');
+    const ctx = canvas.getContext('2d');
+    const statusBadge = document.getElementById('status-badge');
+    const timeDisplay = document.getElementById('time-display');
+    const progressFill = document.getElementById('progress-fill');
+    const shotLabel = document.getElementById('shot-label');
+
+    
+    const W = 720, H = 1280;
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const easeOut = t => { t = clamp(t, 0, 1); return 1 - Math.pow(1 - t, 3); };
+    function pop(t, t0, dur = 0.34) {
+      const p = clamp((t - t0) / dur, 0, 1);
+      if (p <= 0) return 0;
+      const c1 = 1.70158, c3 = c1 + 1;
+      return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2);
+    }
+
+    function rr(c, x, y, w, h, r) {
+      const rad = Math.min(r, w / 2, h / 2);
+      c.beginPath();
+      c.moveTo(x + rad, y); c.lineTo(x + w - rad, y); c.quadraticCurveTo(x + w, y, x + w, y + rad);
+      c.lineTo(x + w, y + h - rad); c.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
+      c.lineTo(x + rad, y + h); c.quadraticCurveTo(x, y + h, x, y + h - rad);
+      c.lineTo(x, y + rad); c.quadraticCurveTo(x, y, x + rad, y);
+      c.closePath();
+    }
+
+    function isVoiceSpeaking(t) {
+      const ws = window.__ACTIVE_WORDS;
+      if (!ws || !ws.length) return false;
+      for (let i = 0; i < ws.length; i++) {
+        const w = ws[i];
+        if (t >= w.start - 0.03 && t <= w.end + 0.05) return true;
+        if (w.start > t + 0.1) break;
+      }
+      return false;
+    }
+
+    function findRoundCountdownCues(words, shStart, shEnd) {
+      const res = { t3: null, t2: null, t1: null };
+      for (const w of (words || [])) {
+        if (w.start < shStart + 0.3 || w.start > shEnd - 0.5) continue;
+        const clean = String(w.word || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        if (clean === 'tiga' && res.t3 === null) res.t3 = w.start;
+        else if (clean === 'dua' && res.t3 !== null && res.t2 === null) res.t2 = w.start;
+        else if (clean === 'satu' && res.t2 !== null && res.t1 === null) res.t1 = w.start;
+      }
+      const roundDur = shEnd - shStart;
+      if (res.t3 !== null && res.t2 !== null && res.t1 !== null) {
+        const revAbs = Math.min(shEnd - 0.55, res.t1 + 0.48);
+        return { times: [res.t3 - shStart, res.t2 - shStart, res.t1 - shStart], revOff: Math.max(2.0, revAbs - shStart) };
+      }
+      const revOff = Math.max(3.6, roundDur - 2.4);
+      const cntStart = Math.max(1.2, revOff - 2.3);
+      return { times: [cntStart, cntStart + 0.72, cntStart + 1.44], revOff };
+    }
+
+    function drawSafeZoneOverlay(c) {
+      c.save();
+      c.strokeStyle = 'rgba(239, 68, 68, 0.85)'; c.lineWidth = 3; c.setLineDash([10, 6]);
+      c.strokeRect(18, 120, W - 124, H - 300);
+      c.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      c.fillRect(W - 106, 610, 106, 480);
+      c.fillRect(0, H - 175, W, 175);
+      c.setLineDash([]);
+      c.fillStyle = '#fecaca'; c.font = '800 13px monospace'; c.textAlign = 'left';
+      c.fillText('SAFE ZONE GUIDE (TIKTOK / REELS / SHORTS)', 26, 138);
+      c.fillText('CAPTION & NAV SAFE MARGIN', 26, H - 154);
+      c.restore();
+    }
+
+    function wrapLines(c, text, maxW) {
+      const words = String(text || '').split(' ');
+      const lines = [];
+      let cur = '';
+      for (const w of words) {
+        const test = cur ? cur + ' ' + w : w;
+        if (c.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; }
+        else cur = test;
+      }
+      if (cur) lines.push(cur);
+      return lines;
+    }
+
+    function fitText(c, txt, maxW, maxFs, weight = '900', family = '"Nunito", "Segoe UI", sans-serif') {
+      let fs = maxFs;
+      c.font = weight + ' ' + fs + 'px ' + family;
+      while (c.measureText(txt).width > maxW && fs > 11) {
+        fs -= 1;
+        c.font = weight + ' ' + fs + 'px ' + family;
+      }
+    }
+
+    function groupWords(words, maxWords = 5, maxChars = 32) {
+      const chunks = []; let cur = [], len = 0;
+      for (const w of (words || [])) {
+        if (cur.length >= maxWords || (cur.length > 0 && len + w.word.length > maxChars)) {
+          chunks.push(cur); cur = [w]; len = w.word.length;
+        } else { cur.push(w); len += w.word.length + 1; }
+      }
+      if (cur.length) chunks.push(cur);
+      return chunks;
+    }
+
+    function getActiveChunk(words, t) {
+      const chunks = groupWords(words, 5, 32);
+      if (!chunks.length) return [];
+      return chunks.find((ch, i) => {
+        const nextS = i + 1 < chunks.length ? chunks[i + 1][0].start : 9999;
+        return t >= ch[0].start - 0.12 && t < nextS - 0.05;
+      }) || (t < chunks[0][0].start ? chunks[0] : chunks[chunks.length - 1]);
+    }
+
+    function drawTopPill(c, brand, tag, emoji, accentCol, darkMode = false) {
+      c.save();
+      const brandFont = '900 15px "Segoe UI", system-ui, sans-serif';
+      const tagFont = '800 11px "Segoe UI", system-ui, sans-serif';
+      c.font = brandFont;
+      const tw = c.measureText(brand).width;
+      c.font = tagFont;
+      const bw = c.measureText(tag).width + 26;
+      const totalW = 46 + tw + 16 + bw + 14;
+      const px = (W - totalW) / 2, py = 52, ph = 46;
+
+      c.shadowColor = 'rgba(15, 23, 42, 0.16)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+      c.fillStyle = darkMode ? '#1e293b' : '#ffffff'; rr(c, px, py, totalW, ph, 23); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      if (darkMode) { c.strokeStyle = 'rgba(255,255,255,0.16)'; c.lineWidth = 1.5; c.stroke(); }
+
+      c.font = '20px "Segoe UI Emoji", "Apple Color Emoji", sans-serif'; c.textAlign = 'left'; c.textBaseline = 'middle';
+      c.fillText(emoji, px + 15, py + ph / 2 + 1);
+      c.font = brandFont; c.fillStyle = darkMode ? '#f8fafc' : '#0f172a';
+      c.fillText(brand, px + 46, py + ph / 2 + 1);
+
+      const bx = px + 46 + tw + 16, bh = 28;
+      c.fillStyle = accentCol; rr(c, bx, py + (ph - bh) / 2, bw, bh, 14); c.fill();
+      c.font = tagFont; c.fillStyle = '#ffffff'; c.textAlign = 'center';
+      c.fillText(tag, bx + bw / 2, py + ph / 2 + 1);
+      c.restore();
+    }
+
+    function drawCaptionCapsule(c, words, t, accentCol, darkMode = false) {
+      const chunk = getActiveChunk(words, t);
+      if (!chunk.length) return;
+      c.save();
+      c.font = '800 23.5px "Nunito", "Segoe UI", sans-serif';
+      const lines = [[]]; let lw = 0;
+      chunk.forEach(w => {
+        const ww = c.measureText(w.word + ' ').width;
+        if (lw + ww > 530 && lines[lines.length - 1].length > 0) { lines.push([w]); lw = ww; }
+        else { lines[lines.length - 1].push(w); lw += ww; }
+      });
+      const boxW = 604, lineH = 33, padY = 18, boxH = lines.length * lineH + padY * 2;
+      const bx = (W - boxW) / 2, by = 1094 - boxH / 2;
+
+      c.shadowColor = 'rgba(15, 23, 42, 0.20)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
+      c.fillStyle = darkMode ? 'rgba(15, 23, 42, 0.94)' : 'rgba(255, 255, 255, 0.96)';
+      rr(c, bx, by, boxW, boxH, 22); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.strokeStyle = darkMode ? 'rgba(148,163,184,0.3)' : 'rgba(203, 213, 225, 0.85)'; c.lineWidth = 2; c.stroke();
+
+      c.textBaseline = 'middle'; c.textAlign = 'left';
+      lines.forEach((lnWords, li) => {
+        const fullW = c.measureText(lnWords.map(w => w.word).join(' ')).width;
+        let curX = W / 2 - fullW / 2;
+        const curY = by + padY + lineH / 2 + li * lineH;
+        lnWords.forEach(w => {
+          const isAct = t >= w.start - 0.04 && t <= w.end + 0.08;
+          const ww = c.measureText(w.word).width;
+          if (isAct) {
+            const wProg = clamp((t - w.start) / Math.max(0.08, (w.end - w.start) * 0.45), 0, 1);
+            c.save();
+            c.translate(curX + ww / 2, curY);
+            c.transform(1, 0, -0.04, 1, 0, 0);
+            c.fillStyle = darkMode ? accentCol : (accentCol + '30');
+            rr(c, -ww / 2 - 5, -16, ww + 10, 31, 7); c.fill();
+            c.restore();
+            c.fillStyle = darkMode ? '#fde047' : accentCol;
+            rr(c, curX - 3, curY + 11, Math.max(6, (ww + 6) * wProg), 3.5, 2); c.fill();
+            c.fillStyle = darkMode ? '#ffffff' : accentCol;
+            c.fillText(w.word, curX, curY - 1.5);
+          } else {
+            c.fillStyle = darkMode ? '#e2e8f0' : '#334155';
+            c.fillText(w.word, curX, curY);
+          }
+          curX += ww + c.measureText(' ').width;
+        });
+      });
+      c.restore();
+    }
+
+    function drawHeadline(c, l1, l2, y, col, popT, t, darkMode = false) {
+      const s = pop(t, popT, 0.34);
+      if (s <= 0) return;
+      c.save(); c.translate(W / 2, y); c.scale(s, s);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      fitText(c, l1, 640, 36, '900');
+      c.fillStyle = darkMode ? '#ffffff' : '#0f172a'; c.fillText(l1, 0, 0);
+      if (l2) {
+        fitText(c, l2, 640, 36, '900');
+        c.fillStyle = col; c.fillText(l2, 0, 46);
+      }
+      c.restore();
+    }
+
+    // =========================================================================
+    // MASCOT FACTORY: KIKI (Price Tag), LABELI (Barcode Scanner), BENGKO (Wrench)
+    // =========================================================================
+    function drawFace(c, yEye, gap, blink, mood) {
+      c.fillStyle = '#fda4af';
+      c.beginPath(); c.ellipse(-gap - 9, yEye + 13, 9.5, 5, 0, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.ellipse(gap + 9, yEye + 13, 9.5, 5, 0, 0, Math.PI * 2); c.fill();
+      if (blink) {
+        c.strokeStyle = '#0f172a'; c.lineWidth = 4; c.lineCap = 'round';
+        [-gap, gap].forEach(ex => { c.beginPath(); c.arc(ex, yEye + 2, 7.5, Math.PI, 0); c.stroke(); });
+      } else {
+        [-gap, gap].forEach(ex => {
+          c.fillStyle = '#0f172a'; c.beginPath(); c.arc(ex, yEye, 8, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.beginPath(); c.arc(ex - 2.5, yEye - 3, 2.8, 0, Math.PI * 2); c.fill();
+        });
+      }
+      c.strokeStyle = '#0f172a'; c.lineWidth = 3.2; c.lineCap = 'round';
+      const curT = window.__CUR_TIME || 0;
+      const speaking = isVoiceSpeaking(curT);
+      if (mood === 'warn') {
+        if (speaking) {
+          c.fillStyle = '#e11d48';
+          c.beginPath(); c.ellipse(0, yEye + 20, 7, 3 + Math.abs(Math.sin(curT * 18)) * 3.5, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        } else {
+          c.beginPath(); c.arc(0, yEye + 23, 8.5, Math.PI + 0.3, -0.3); c.stroke();
+        }
+      } else if (speaking) {
+        const openR = 5 + Math.abs(Math.sin(curT * 21)) * 6;
+        c.fillStyle = '#e11d48';
+        c.beginPath(); c.ellipse(0, yEye + 17, 9.5, openR, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        c.fillStyle = '#fda4af';
+        c.beginPath(); c.ellipse(0, yEye + 17 + openR * 0.35, 5.5, Math.max(2, openR * 0.4), 0, 0, Math.PI); c.fill();
+      } else {
+        c.fillStyle = '#fb7185'; c.beginPath(); c.arc(0, yEye + 12, 9.5, 0, Math.PI); c.closePath(); c.fill(); c.stroke();
+      }
+    }
+
+    function drawExpMascot(c, who, x, y, scale, t, mood = 'happy', priceTag = 'RP 99') {
+      const bob = Math.sin(t * 2.9) * 6;
+      const wave = Math.sin(t * 5.0) * 0.22;
+      const blink = (t % 3.8) > 3.65;
+      c.save(); c.translate(x, y + bob); c.scale(scale, scale);
+      c.fillStyle = 'rgba(15, 23, 42, 0.14)';
+      c.beginPath(); c.ellipse(0, 108 - bob * 0.5, 54, 10, 0, 0, Math.PI * 2); c.fill();
+
+      if (who === 'kiki') {
+        // KIKI SI LABEL HARGA PINTAR (Gold string loop + clipped tag shape + glasses + % tag!)
+        c.strokeStyle = '#f59e0b'; c.lineWidth = 5;
+        c.beginPath(); c.arc(0, -82, 18, Math.PI * 0.85, Math.PI * 2.15); c.stroke();
+        c.strokeStyle = '#9a3412'; c.lineWidth = 9; c.lineCap = 'round';
+        c.save(); c.translate(-48, 20); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(48, 20); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        [-20, 20].forEach(fx => { c.fillStyle = '#7c2d12'; c.beginPath(); c.ellipse(fx, 86, 13, 8, 0, 0, Math.PI * 2); c.fill(); });
+        // Chamfered tag shape
+        c.fillStyle = '#fb923c'; c.strokeStyle = '#9a3412'; c.lineWidth = 3;
+        c.beginPath(); c.moveTo(-26, -68); c.lineTo(26, -68); c.lineTo(52, -36); c.lineTo(52, 66); rr(c, -52, -36, 104, 106, 18); c.closePath();
+        c.beginPath(); c.moveTo(-28, -66); c.lineTo(28, -66); c.lineTo(52, -32); c.lineTo(52, 64); c.quadraticCurveTo(52, 74, 42, 74); c.lineTo(-42, 74); c.quadraticCurveTo(-52, 74, -52, 64); c.lineTo(-52, -32); c.closePath();
+        c.fill(); c.stroke();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(0, -48, 9, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#fef3c7'; rr(c, -38, 32, 76, 30, 8); c.fill();
+        c.fillStyle = '#b45309'; c.font = '900 15px monospace'; c.textAlign = 'center'; c.fillText(priceTag, 0, 52);
+        drawFace(c, -8, 18, blink, mood);
+
+      } else if (who === 'labeli') {
+        // LABELI SI SCAN BARCODE CERDIK (Nutrition Fact box + Barcode stripes + Animated Laser Beam!)
+        c.strokeStyle = '#065f46'; c.lineWidth = 9; c.lineCap = 'round';
+        c.save(); c.translate(-48, 18); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(48, 18); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        [-20, 20].forEach(fx => { c.fillStyle = '#065f46'; c.beginPath(); c.ellipse(fx, 86, 13, 8, 0, 0, Math.PI * 2); c.fill(); });
+        c.fillStyle = '#ffffff'; rr(c, -52, -62, 104, 136, 20); c.fill();
+        c.strokeStyle = '#059669'; c.lineWidth = 4; c.stroke();
+        c.fillStyle = '#10b981'; rr(c, -44, -54, 88, 22, 8); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '900 11px monospace'; c.textAlign = 'center'; c.fillText('GIZI SCAN', 0, -40);
+        // Barcode bars bottom
+        [-30,-22,-12,-4,6,14,24,32].forEach((bx, bi) => {
+          c.fillStyle = '#1e293b'; c.fillRect(bx - 2, 38, bi % 2 === 0 ? 4 : 2.5, 24);
+        });
+        // Red horizontal animated laser beam
+        const ly = -22 + Math.sin(t * 4) * 28;
+        c.strokeStyle = 'rgba(239, 68, 68, 0.85)'; c.lineWidth = 3;
+        c.beginPath(); c.moveTo(-48, ly); c.lineTo(48, ly); c.stroke();
+        drawFace(c, -8, 18, blink, mood);
+
+      } else {
+        // BENGKO SI KUNCI PAS PINTAR (Steel-blue Wrench Mascot + Red Mechanic Cap + Lightning Saver Badge!)
+        c.strokeStyle = '#1e3a8a'; c.lineWidth = 9; c.lineCap = 'round';
+        c.save(); c.translate(-46, 20); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(46, 20); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        [-20, 20].forEach(fx => { c.fillStyle = '#1e3a8a'; c.beginPath(); c.ellipse(fx, 86, 13, 8, 0, 0, Math.PI * 2); c.fill(); });
+        // Wrench body
+        c.fillStyle = '#38bdf8'; rr(c, -48, -48, 96, 122, 26); c.fill();
+        c.strokeStyle = '#0369a1'; c.lineWidth = 3.5; c.stroke();
+        // Mechanic red visor cap top!
+        c.fillStyle = '#ef4444'; c.beginPath(); c.arc(0, -48, 42, Math.PI, 0); c.closePath(); c.fill();
+        c.fillStyle = '#b91c1c'; rr(c, -10, -54, 54, 12, 6); c.fill();
+        // Energy bolt chest badge
+        c.fillStyle = '#facc15'; c.beginPath(); c.arc(0, 44, 18, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#0f172a'; c.font = '18px sans-serif'; c.textAlign = 'center'; c.fillText('⚡', 0, 50);
+        drawFace(c, -8, 18, blink, mood);
+      }
+      c.restore();
+    }
+
+    function drawCardsRow(c, cards, yTop, startT, t, accentCol) {
+      const cw = 196, ch = 204, gap = 20;
+      const sx = (W - (cards.length * cw + (cards.length - 1) * gap)) / 2;
+      cards.forEach((it, i) => {
+        const s = pop(t, startT + i * 0.45, 0.34);
+        if (s <= 0) return;
+        const cx = sx + i * (cw + gap) + cw / 2, cy = yTop + ch / 2;
+        c.save(); c.translate(cx, cy); c.scale(s, s);
+        c.shadowColor = 'rgba(15, 23, 42, 0.12)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+        c.fillStyle = '#ffffff'; rr(c, -cw / 2, -ch / 2, cw, ch, 22); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.strokeStyle = 'rgba(203, 213, 225, 0.85)'; c.lineWidth = 1.5; c.stroke();
+        c.fillStyle = (it.col || accentCol) + '20'; c.beginPath(); c.arc(0, -28, 40, 0, Math.PI * 2); c.fill();
+        fitText(c, it.icon, 74, it.bigFont ? 23 : 34, '900');
+        c.fillStyle = it.col || accentCol; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(it.icon, 0, -26);
+        c.fillStyle = it.col || accentCol; rr(c, -86, 36, 172, 36, 12); c.fill();
+        fitText(c, it.label, 156, 12, '800');
+        c.fillStyle = '#ffffff'; c.fillText(it.label, 0, 55);
+        c.restore();
+      });
+    }
+
+    function drawBattleMiniProp(c, propType, side, cx, cy, col, t) {
+      c.save(); c.translate(cx, cy);
+      if (propType === 'electric') {
+        if (side === 'left') {
+          c.fillStyle = '#fef2f2'; c.beginPath(); c.arc(0, 0, 26, 0, Math.PI * 2); c.fill();
+          c.strokeStyle = col; c.lineWidth = 2.5; c.stroke();
+          c.fillStyle = col; c.font = '900 22px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+          c.fillText('⚡', 0, 1 + Math.sin(t * 8) * 2);
+        } else {
+          c.fillStyle = '#ecfdf5'; rr(c, -28, -18, 56, 36, 18); c.fill();
+          c.strokeStyle = col; c.lineWidth = 2.5; c.stroke();
+          c.fillStyle = col; c.beginPath(); c.arc(10, 0, 12, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '900 11px monospace'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('OFF', -11, 1);
+        }
+      } else if (propType === 'tire') {
+        c.fillStyle = '#334155';
+        if (side === 'left') {
+          c.beginPath(); c.ellipse(0, 4, 30, 18, 0, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#cbd5e1'; c.beginPath(); c.ellipse(0, 4, 15, 9, 0, 0, Math.PI * 2); c.fill();
+          c.fillStyle = col; c.font = '800 11px monospace'; c.textAlign = 'center'; c.fillText('26 PSI ⚠', 0, -24);
+        } else {
+          c.beginPath(); c.arc(0, 0, 25, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#cbd5e1'; c.beginPath(); c.arc(0, 0, 13, 0, Math.PI * 2); c.fill();
+          c.fillStyle = col; c.font = '800 11px monospace'; c.textAlign = 'center'; c.fillText('33 PSI ✓', 0, -32);
+        }
+      } else if (propType === 'ac') {
+        c.fillStyle = side === 'left' ? '#fef2f2' : '#ecfdf5';
+        c.beginPath(); c.arc(0, 0, 26, 0, Math.PI * 2); c.fill();
+        c.strokeStyle = col; c.lineWidth = 2.5; c.stroke();
+        c.fillStyle = col; c.font = '800 18px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(side === 'left' ? '❄️100%' : '🌿25°', 0, 1);
+      }
+      c.restore();
+    }
+
+    function drawDualBattlePanel(c, leftTitle, leftVal, leftCol, rightTitle, rightVal, rightCol, yTop, t, startT, propType = null) {
+      const s = pop(t, startT, 0.36); if (s <= 0) return;
+      const stRel = Math.max(0, t - startT);
+      const strikeProg = easeOut(clamp((stRel - 0.95) / 0.35, 0, 1));
+      const leftLoser = leftCol === '#dc2626' && rightCol !== '#dc2626';
+      const rightLoser = rightCol === '#dc2626' && leftCol !== '#dc2626';
+      const winPulse = strikeProg > 0 ? 1 + 0.025 * Math.sin((stRel - 0.95) * 4) : 1;
+      c.save(); c.translate(W / 2, yTop + 145); c.scale(s, s);
+      // Left A Card
+      c.save();
+      if (rightLoser && winPulse > 1) { c.translate(-160, 0); c.scale(winPulse, winPulse); c.translate(160, 0); }
+      c.globalAlpha = leftLoser ? (1 - strikeProg * 0.16) : 1;
+      c.shadowColor = 'rgba(15,23,42,0.12)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+      c.fillStyle = '#ffffff'; rr(c, -295, -135, 270, 270, 24); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = leftCol; c.lineWidth = 3; c.stroke();
+      c.fillStyle = leftCol; rr(c, -275, -115, 230, 44, 12); c.fill();
+      fitText(c, leftTitle, 210, 15, '900'); c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText(leftTitle, -160, -92);
+      fitText(c, leftVal, 235, 28, '900'); c.fillStyle = leftCol;
+      c.fillText(leftVal, -160, propType ? -14 : 15);
+      if (propType) drawBattleMiniProp(c, propType, 'left', -160, 68, leftCol, t);
+      if (leftLoser && strikeProg > 0) {
+        c.strokeStyle = '#dc2626'; c.lineWidth = 5; c.lineCap = 'round';
+        c.beginPath(); c.moveTo(-258, -14); c.lineTo(-258 + 196 * strikeProg, -14); c.stroke();
+      }
+      c.restore();
+      // Center VS pill
+      c.fillStyle = '#0f172a'; c.beginPath(); c.arc(0, 0, 32, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#facc15'; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('VS', 0, 2);
+      // Right B Card
+      c.save();
+      if (leftLoser && winPulse > 1) { c.translate(160, 0); c.scale(winPulse, winPulse); c.translate(-160, 0); }
+      c.globalAlpha = rightLoser ? (1 - strikeProg * 0.16) : 1;
+      c.shadowColor = 'rgba(15,23,42,0.12)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+      c.fillStyle = '#ffffff'; rr(c, 25, -135, 270, 270, 24); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = rightCol; c.lineWidth = 3; c.stroke();
+      c.fillStyle = rightCol; rr(c, 45, -115, 230, 44, 12); c.fill();
+      fitText(c, rightTitle, 210, 15, '900'); c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText(rightTitle, 160, -92);
+      fitText(c, rightVal, 235, 28, '900'); c.fillStyle = rightCol;
+      c.fillText(rightVal, 160, propType ? -14 : 15);
+      if (propType) drawBattleMiniProp(c, propType, 'right', 160, 68, rightCol, t);
+      if (rightLoser && strikeProg > 0) {
+        c.strokeStyle = '#dc2626'; c.lineWidth = 5; c.lineCap = 'round';
+        c.beginPath(); c.moveTo(62, -14); c.lineTo(62 + 196 * strikeProg, -14); c.stroke();
+      }
+      c.restore();
+      c.restore();
+    }
+
+    function drawClosingCta(c, l1, l2, ctaTxt, ac, t, startT, darkMode = false) {
+      const s = pop(t, startT, 0.36); if (s <= 0) return;
+      c.save(); c.translate(W / 2, 255); c.scale(s, s);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      fitText(c, l1, 620, 38, '900'); c.fillStyle = darkMode ? '#ffffff' : '#0f172a'; c.fillText(l1, 0, -22);
+      fitText(c, l2, 620, 38, '900'); c.fillStyle = darkMode ? '#fde047' : ac; c.fillText(l2, 0, 28);
+      c.restore();
+      const sp = pop(t, startT + 0.25, 0.35);
+      if (sp > 0) {
+        const pulse = 1 + Math.sin(t * 5) * 0.05;
+        c.save(); c.translate(W / 2, 405); c.scale(sp * pulse, sp * pulse);
+        c.fillStyle = ac + '28'; c.beginPath(); c.arc(0, 0, 60, 0, Math.PI * 2); c.fill();
+        c.fillStyle = ac; c.beginPath(); c.arc(0, 0, 46, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.moveTo(-10, -16); c.lineTo(20, 0); c.lineTo(-10, 16); c.closePath(); c.fill();
+        c.restore();
+      }
+      const sc = pop(t, startT + 0.5, 0.35);
+      if (sc > 0) {
+        c.save(); c.translate(W / 2, 510); c.scale(sc, sc);
+        c.fillStyle = '#f59e0b'; rr(c, -285, -30, 570, 60, 30); c.fill();
+        fitText(c, ctaTxt, 530, 16, '900');
+        c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(ctaTxt, 0, 2);
+        c.restore();
+      }
+    }
+
+    // =========================================================================
+    // RENDER DISPATCHER ACROSS ALL NEW ACCOUNTS (15..21)
+    // =========================================================================
+    function renderExpansionFrame(c, accDir, epKey, timeSec, meta, hookMode = 'A') {
+      const baseEp = meta.episodes[epKey];
+      const useB = (hookMode === 'B' && baseEp.hookB);
+      const ep = useB
+        ? { ...baseEp, dur: baseEp.hookB.dur, shots: baseEp.hookB.shots, words: baseEp.hookB.words }
+        : baseEp;
+      window.__CUR_TIME = timeSec;
+      window.__ACTIVE_WORDS = ep.words;
+      const shots = ep.shots;
+      const sh = shots.find(s => timeSec >= s.start && timeSec < s.end) || shots[shots.length - 1];
+      const st = clamp(timeSec - sh.start, 0, sh.end - sh.start);
+      const ac = meta.accent;
+
+      // 1. Background per Style Family
+      const isQuiz = meta.styleFamily === 'rapid_quiz_3';
+      const isChat = meta.styleFamily === 'chat_bilingual';
+      const isHist = meta.styleFamily === 'history_timeline';
+      const darkMode = isQuiz;
+
+      c.save();
+      if (isQuiz) {
+        const bg = c.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#0f172a'); bg.addColorStop(1, '#311042');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        c.fillStyle = 'rgba(244, 63, 94, 0.11)';
+        for (let g = 0; g < 6; g++) { c.beginPath(); c.arc((g * 147 + 40) % W, (g * 220 + timeSec * 18) % H, 55, 0, Math.PI * 2); c.fill(); }
+      } else if (isChat) {
+        c.fillStyle = '#eef2ff'; c.fillRect(0, 0, W, H);
+        c.strokeStyle = 'rgba(37, 99, 235, 0.08)'; c.lineWidth = 1;
+        for (let x = 0; x < W; x += 36) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+        c.fillStyle = '#1e3a8a'; c.fillRect(0, 994, W, H - 994);
+      } else if (isHist) {
+        const bg = c.createLinearGradient(0, 0, 0, 996);
+        bg.addColorStop(0, '#fef3c7'); bg.addColorStop(1, '#fffbeb');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        c.fillStyle = '#78350f'; c.fillRect(0, 996, W, H - 996);
+        c.fillStyle = '#f59e0b'; c.fillRect(0, 990, W, 8);
+      } else {
+        const bg = c.createLinearGradient(0, 0, 0, 996);
+        bg.addColorStop(0, accDir === '16-bedah-label-gizi' ? '#ecfdf5' : (accDir === '18-hemat-rumah-otomotif' ? '#eff6ff' : '#fff7ed'));
+        bg.addColorStop(1, '#ffffff');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        // Subtle floating ambient accent particles behind mascot/cards
+        for (let g = 0; g < 5; g++) {
+          const px = (g * 165 + 75) % W;
+          const py = 240 + ((g * 140 + Math.sin(timeSec * 1.4 + g) * 24) % 620);
+          c.fillStyle = ac + '12';
+          c.beginPath(); c.arc(px, py, 22 + (g % 3) * 10, 0, Math.PI * 2); c.fill();
+        }
+        c.fillStyle = ac; c.beginPath(); c.moveTo(0, 994); c.quadraticCurveTo(360, 964, W, 996); c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+      }
+      c.restore();
+
+      drawTopPill(c, meta.brand, meta.courseTag, meta.emoji, ac, darkMode);
+
+      const sid = sh.id;
+      const camScale = 1.008 + 0.012 * Math.sin(timeSec * 0.8);
+      const slideY = sid > 1 ? (1 - easeOut(clamp(st / 0.22, 0, 1))) * 16 : 0;
+      c.save();
+      c.translate(W / 2, 540 + slideY);
+      c.scale(camScale, camScale);
+      c.translate(-W / 2, -540);
+      const hookHead = (sid === 1 && useB && baseEp.hookB && baseEp.hookB.headline)
+        ? baseEp.hookB.headline
+        : (sid === 1 && baseEp.hookAHeadline ? baseEp.hookAHeadline : null);
+
+      // 2. Scene Content Dispatch
+      if (accDir === '15-psikologi-belanja' || accDir === '21-consumer-psych-en') {
+        const isEn = meta.lang === 'en';
+        const kikiTag = isEn ? '$9.99' : 'RP 99';
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, hookHead[0], hookHead[1], 185, ac, sh.start, timeSec);
+            // Hook visual prop: 3 Coffee Cups floating beside/above Kiki so 0-3s shows the choice conflict immediately!
+            const cups = [
+              { x: 165, h: 66, w: 46, p: isEn ? '$3.00' : '25rb', tag: 'S', col: '#0284c7' },
+              { x: 360, h: 84, w: 54, p: isEn ? '$5.50' : '42rb', tag: isEn ? 'DECOY' : 'UMPAN', col: '#dc2626' },
+              { x: 555, h: 98, w: 60, p: isEn ? '$6.00' : '45rb', tag: 'L', col: '#059669' }
+            ];
+            cups.forEach((cp, idx) => {
+              const sp = pop(timeSec, sh.start + 0.12 + idx * 0.16, 0.32); if (sp <= 0) return;
+              c.save(); c.translate(cp.x, 425); c.scale(sp, sp);
+              c.fillStyle = '#ffffff'; rr(c, -65, -72, 130, 140, 20); c.fill();
+              c.strokeStyle = cp.col; c.lineWidth = idx === 1 ? 3.5 : 2; c.stroke();
+              // Vector coffee cup silhouette
+              c.fillStyle = cp.col + '25';
+              c.beginPath(); c.moveTo(-cp.w / 2, -28); c.lineTo(cp.w / 2, -28); c.lineTo(cp.w * 0.36, 26); c.lineTo(-cp.w * 0.36, 26); c.closePath(); c.fill();
+              c.fillStyle = cp.col; rr(c, -cp.w / 2 - 4, -36, cp.w + 8, 10, 4); c.fill();
+              c.font = '900 16px "Nunito", sans-serif'; c.fillStyle = '#0f172a'; c.textAlign = 'center'; c.fillText(cp.p, 0, -2);
+              c.fillStyle = cp.col; rr(c, -45, 34, 90, 24, 10); c.fill();
+              c.fillStyle = '#ffffff'; c.font = '800 11px monospace'; c.fillText(cp.tag, 0, 50);
+              c.restore();
+            });
+            drawExpMascot(c, 'kiki', W / 2, 705, 1.18, timeSec, 'warn', kikiTag);
+          } else if (sid <= 4) {
+            drawHeadline(c, isEn ? 'CLASSIC DECOY:' : 'TRIK DECOY:', isEn ? 'FAKE MIDDLE ANCHOR!' : 'UKURAN MEDIUM = UMPAN!', 185, ac, sh.start, timeSec);
+            drawCardsRow(c, [
+              { icon: isEn ? '$3.00' : '25 RB', bigFont: true, label: isEn ? 'SMALL (BASE)' : 'SMALL (ASLI)', col: '#0284c7' },
+              { icon: isEn ? '$5.50' : '42 RB', bigFont: true, label: isEn ? 'MEDIUM (DECOY!)' : 'MEDIUM (UMPAN!)', col: '#dc2626' },
+              { icon: isEn ? '$6.00' : '45 RB', bigFont: true, label: isEn ? 'LARGE (TARGET)' : 'LARGE (TARGET)', col: '#059669' }
+            ], 325, sh.start + 0.15, timeSec, ac);
+            drawExpMascot(c, 'kiki', W / 2, 745, 1.25, timeSec, sid === 4 ? 'warn' : 'teach', kikiTag);
+          } else {
+            drawClosingCta(c, isEn ? 'DELETE OPTION 2' : 'HAPUS OPSI TENGAH', isEn ? 'IN YOUR HEAD!' : 'SAAT MEMESAN!', isEn ? 'WHICH CUP DO YOU BUY? COMMENT BELOW!' : 'PERNAH KENA TRIK MENU INI? TULIS KOMENTAR!', ac, timeSec, sh.start);
+            drawExpMascot(c, 'kiki', W / 2, 775, 1.25, timeSec, 'happy', kikiTag);
+          }
+        } else if (epKey === 'eps02') {
+          if (sid === 1) {
+            drawHeadline(c, isEn ? '$9.99 VS $10.00' : 'RP 99.000 VS RP 100.000', isEn ? 'ONLY 1 CENT APART?' : 'BEDA CUMA RP 1.000?', 185, ac, sh.start, timeSec);
+            drawDualBattlePanel(c, isEn ? 'TAG $9.99' : 'HARGA 99 RB', isEn ? 'SEEMS CHEAP!' : 'TERASA PULUHAN!', '#059669', isEn ? 'TAG $10.00' : 'HARGA 100 RB', isEn ? 'CROSSED 2 DIGITS!' : 'NAIK RATUSAN!', '#dc2626', 320, timeSec, sh.start);
+            drawExpMascot(c, 'kiki', W / 2, 755, 1.2, timeSec, 'warn', kikiTag);
+          } else if (sid < shots.length) {
+            drawHeadline(c, 'LEFT-DIGIT BIAS:', isEn ? 'ROUND UP FIRST ✓' : 'BULATKAN KE ATAS ✓', 185, '#059669', sh.start, timeSec);
+            drawCardsRow(c, [
+              { icon: '👁️', label: isEn ? 'SCAN LEFT->RIGHT' : 'BACA KIRI DULU', col: '#0284c7' },
+              { icon: isEn ? '+20%' : '+24%', bigFont: true, label: isEn ? 'IMPULSE LIFT' : 'BELANJA NAIK', col: '#dc2626' },
+              { icon: '✓', bigFont: true, label: isEn ? 'ROUND UP $10' : 'BACA 100 RIBU', col: '#059669' }
+            ], 325, sh.start + 0.15, timeSec, ac);
+            drawExpMascot(c, 'kiki', W / 2, 745, 1.25, timeSec, 'happy', kikiTag);
+          } else {
+            drawClosingCta(c, isEn ? 'BEAT THE BIAS' : 'LAWAN TRIK ANGKA 9', isEn ? 'ALWAYS ROUND UP!' : 'SELALU BULATKAN!', isEn ? 'WHERE DO YOU SEE .99 MOST?' : 'PALING SERING LIHAT INI DI MANA? KOMEN!', ac, timeSec, sh.start);
+            drawExpMascot(c, 'kiki', W / 2, 775, 1.25, timeSec, 'happy', kikiTag);
+          }
+        } else {
+          if (sid === 1) {
+            drawHeadline(c, isEn ? 'CHECKOUT LINE' : 'BARANG ANTREAN', isEn ? 'IMPULSE TRAP!' : 'DI DEPAN KASIR!', 185, ac, sh.start, timeSec);
+            drawExpMascot(c, 'kiki', W / 2, 565, 1.45, timeSec, 'warn', kikiTag);
+          } else if (sid < shots.length) {
+            drawHeadline(c, isEn ? 'DECISION FATIGUE' : 'KELELAHAN OTAK', isEn ? '+20% STORE PROFIT!' : '+20% LABA MINIMARKET!', 185, '#dc2626', sh.start, timeSec);
+            drawCardsRow(c, [
+              { icon: '🧠', label: isEn ? 'TIRED WILLPOWER' : 'LELAH MEMILIH', col: '#ea580c' },
+              { icon: '🍫', label: isEn ? 'ARMS REACH' : 'JARAK JANGKAU', col: '#dc2626' },
+              { icon: '🧮', label: isEn ? 'TALLY BEFORE QUEUE' : 'HITUNG DI KALKULATOR', col: '#059669' }
+            ], 325, sh.start + 0.15, timeSec, ac);
+            drawExpMascot(c, 'kiki', W / 2, 745, 1.25, timeSec, 'happy', kikiTag);
+          } else {
+            drawClosingCta(c, isEn ? 'TALLY YOUR CART' : 'CEK KALKULATOR', isEn ? 'BEFORE QUEUING!' : 'SEBELUM ANTRE KASIR!', isEn ? 'WHAT IS YOUR WEAKEST IMPULSE BUY?' : 'PERNAH KALAP AMBIL APA DI KASIR? KOMEN!', ac, timeSec, sh.start);
+            drawExpMascot(c, 'kiki', W / 2, 775, 1.25, timeSec, 'happy', kikiTag);
+          }
+        }
+      } else if (accDir === '16-bedah-label-gizi') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawHeadline(c, hookHead[0], hookHead[1], 185, '#dc2626', sh.start, timeSec);
+            drawExpMascot(c, 'labeli', 225, 585, 1.25, timeSec, 'warn');
+            // Hook prop: Sweet Bottle showing 14g label + 7 animated stacking sugar cubes!
+            c.save(); c.translate(495, 555);
+            c.fillStyle = '#ffffff'; rr(c, -135, -180, 270, 355, 24); c.fill();
+            c.strokeStyle = '#dc2626'; c.lineWidth = 3; c.stroke();
+            c.fillStyle = '#0ea5e9'; rr(c, -36, -138, 72, 22, 6); c.fill();
+            c.fillStyle = '#bae6fd'; rr(c, -56, -112, 112, 165, 20); c.fill();
+            c.fillStyle = '#ffffff'; rr(c, -48, -68, 96, 56, 8); c.fill();
+            c.fillStyle = '#0f172a'; c.font = '900 15px monospace'; c.textAlign = 'center'; c.fillText('GULA 14g?', 0, -40);
+            c.fillStyle = '#dc2626'; c.font = '800 13px monospace'; c.fillText('TOTAL ASLI:', 0, 76);
+            // 7 sugar cubes stacking up!
+            for (let q = 0; q < 7; q++) {
+              const qp = pop(timeSec, sh.start + 0.35 + q * 0.28, 0.25); if (qp <= 0) continue;
+              const qx = -84 + q * 28;
+              c.save(); c.translate(qx, 114); c.scale(qp, qp);
+              c.fillStyle = '#fef3c7'; rr(c, -10, -10, 20, 20, 4); c.fill();
+              c.strokeStyle = '#d97706'; c.lineWidth = 2; c.stroke();
+              c.restore();
+            }
+            c.fillStyle = '#dc2626'; c.font = '900 18px "Nunito", sans-serif'; c.fillText('7 SENDOK TEH!', 0, 150);
+            c.restore();
+          } else if (sid <= 4) {
+            drawHeadline(c, 'JEBAKAN LABEL:', '1 BOTOL = 2 SAJIAN!', 185, '#dc2626', sh.start, timeSec);
+            drawDualBattlePanel(c, 'TERTULIS DEPAN', 'GULA 14 GRAM', '#0284c7', '1 BOTOL PENUH (2x)', '28–35G (7 SDT!)', '#dc2626', 320, timeSec, sh.start);
+            drawExpMascot(c, 'labeli', W / 2, 755, 1.2, timeSec, 'warn');
+          } else if (sid === 5) {
+            drawHeadline(c, 'ATURAN BELANJA:', 'KALIKAN JUMLAH SAJIAN ✓', 185, ac, sh.start, timeSec);
+            drawExpMascot(c, 'labeli', W / 2, 565, 1.45, timeSec, 'happy');
+          } else {
+            drawClosingCta(c, 'CEK BOTOL', 'DI DEKATMU SEKARANG!', 'TERTULIS BERAPA SAJIAN? TULIS DI KOMENTAR!', ac, timeSec, sh.start);
+            drawExpMascot(c, 'labeli', W / 2, 775, 1.25, timeSec, 'happy');
+          }
+        } else if (epKey === 'eps02') {
+          if (sid === 1) {
+            drawHeadline(c, 'BEBAS GULA PASIR', 'TAPI TETAP MANIS?', 185, '#dc2626', sh.start, timeSec);
+            drawExpMascot(c, 'labeli', W / 2, 565, 1.45, timeSec, 'warn');
+          } else if (sid < shots.length) {
+            drawHeadline(c, 'WASPADAI 3 NAMA', 'SAMARAN GULA INI!', 185, '#dc2626', sh.start, timeSec);
+            drawCardsRow(c, [
+              { icon: '🌽', label: 'SIRUP FRUKTOSA', col: '#ea580c' },
+              { icon: '⚡', label: 'MALTODEKSTRIN', col: '#dc2626' },
+              { icon: '🍇', label: 'DEKSTROSA / INVERT', col: '#b45309' }
+            ], 325, sh.start + 0.15, timeSec, ac);
+            drawExpMascot(c, 'labeli', W / 2, 745, 1.25, timeSec, 'warn');
+          } else {
+            drawClosingCta(c, 'CEK KOMPOSISI', '3 URUTAN TERATAS!', 'PERNAH NEMU MALTODEKSTRIN DI SNACKMU?', ac, timeSec, sh.start);
+            drawExpMascot(c, 'labeli', W / 2, 775, 1.25, timeSec, 'happy');
+          }
+        } else {
+          if (sid === 1) {
+            drawHeadline(c, 'MIRIP DI RAK DINGIN,', 'BEDA JAUH GIZINYA!', 185, ac, sh.start, timeSec);
+            drawExpMascot(c, 'labeli', W / 2, 565, 1.45, timeSec, 'warn');
+          } else if (sid < shots.length) {
+            drawHeadline(c, 'CEK BAHAN #1:', 'SUSU VS AIR + GULA!', 185, ac, sh.start, timeSec);
+            drawDualBattlePanel(c, 'YOGURT ASLI', '#1: SUSU + BAKTERI ✓', '#059669', 'MINUMAN RASA', '#1: AIR + #2 GULA 3x', '#dc2626', 320, timeSec, sh.start);
+            drawExpMascot(c, 'labeli', W / 2, 755, 1.2, timeSec, 'happy');
+          } else {
+            drawClosingCta(c, 'PILIH BAHAN #1', 'SUSU FERMENTASI ✓', 'TIM YOGURT TAWAR ATAU RASA BUAH? KOMEN!', ac, timeSec, sh.start);
+            drawExpMascot(c, 'labeli', W / 2, 775, 1.25, timeSec, 'happy');
+          }
+        }
+      } else if (isChat) {
+        // 17-KOMUNIKASI-KANTOR: REAL-TIME CHAT THREAD + ENGLISH PRO BUBBLE!
+        const ch = baseEp.chatUI;
+        const hL1 = hookHead ? hookHead[0] : (epKey === 'eps01' ? 'TOLAK REVISI MALAM:' : (epKey === 'eps02' ? 'STOP BALAS EMAIL' : 'DITANYA HRD:'));
+        const hL2 = hookHead ? hookHead[1] : (epKey === 'eps01' ? 'BATASAN TEGAS & SOPAN!' : (epKey === 'eps02' ? 'CUMA "NOTED" SAJA!' : '"APA KELEMAHANMU?"'));
+        drawHeadline(c, hL1, hL2, 175, ac, sh.start, timeSec);
+
+        // Phone Chat App Container
+        c.save();
+        c.shadowColor = 'rgba(15,23,42,0.14)'; c.shadowBlur = 22; c.shadowOffsetY = 8;
+        c.fillStyle = '#ffffff'; rr(c, 58, 255, 604, 700, 28); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+        // Top App Bar inside Chat Card
+        c.fillStyle = '#1e3a8a'; rr(c, 58, 255, 604, 74, 28); c.fill();
+        c.fillRect(58, 300, 604, 29);
+        c.fillStyle = '#ffffff'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'left'; c.textBaseline = 'middle';
+        c.fillText('👤  ' + ch.sender, 86, 292);
+        c.fillStyle = '#4ade80'; c.font = '700 13px monospace'; c.textAlign = 'right';
+        c.fillText('● ONLINE', 630, 292);
+
+        // Bubble 1: Incoming Message (Left)
+        c.fillStyle = '#f1f5f9'; rr(c, 84, 355, 450, 96, 18); c.fill();
+        c.fillStyle = '#0f172a'; c.font = '700 17px "Nunito", sans-serif'; c.textAlign = 'left';
+        wrapLines(c, ch.incoming, 405).forEach((ln, li) => c.fillText(ln, 108, 386 + li * 26));
+
+        // Bubble 2: Risky Reply (Red Right, shown from sid >= 1..2 with brief typing indicator)
+        if (sid <= 2) {
+          if (st < 0.55) {
+            c.fillStyle = '#e2e8f0'; rr(c, 480, 480, 155, 52, 22); c.fill();
+            [0, 1, 2].forEach(d => {
+              const dy = Math.sin(timeSec * 12 - d * 1.1) * 4;
+              c.fillStyle = '#64748b'; c.beginPath(); c.arc(532 + d * 24, 506 + dy, 6, 0, Math.PI * 2); c.fill();
+            });
+          } else {
+            const b2s = pop(timeSec, sh.start + 0.55, 0.28);
+            c.save(); c.translate(400, 528); c.scale(b2s, b2s); c.translate(-400, -528);
+            c.fillStyle = '#fef2f2'; rr(c, 165, 480, 470, 96, 18); c.fill();
+            c.strokeStyle = '#ef4444'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#dc2626'; c.font = '800 12px monospace'; c.fillText('✗ BALASAN BERISIKO', 188, 502);
+            c.fillStyle = '#7f1d1d'; c.font = '700 16px "Nunito", sans-serif';
+            wrapLines(c, ch.badReply, 425).forEach((ln, li) => c.fillText(ln, 188, 530 + li * 24));
+            c.restore();
+
+            // Subtle risk analysis card below red bubble (eliminates empty white bottom space!)
+            c.fillStyle = '#fffbeb'; rr(c, 84, 608, 552, 114, 16); c.fill();
+            c.strokeStyle = '#f59e0b'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#b45309'; c.font = '800 12.5px monospace'; c.fillText('DAMPAK DI MATA ATASAN / REKRUTER:', 108, 634);
+            c.fillStyle = '#78350f'; c.font = '700 15px "Nunito", sans-serif';
+            wrapLines(c, '⚠ Terkesan defensif, dingin, atau tidak punya kontrol atas jadwal kerjamu.', 498).slice(0, 2).forEach((ln, li) => c.fillText(ln, 108, 662 + li * 22));
+          }
+        }
+
+        // Bubble 3: Animated red strike-out on risky reply (0..0.46s) then Pro English Reply + subtle focus zoom!
+        if (sid >= 3) {
+          if (sid === 3 && st < 0.46) {
+            const stProg = clamp(st / 0.28, 0, 1);
+            const fadeOut = 1 - clamp((st - 0.30) / 0.16, 0, 1);
+            c.save(); c.globalAlpha = fadeOut;
+            c.fillStyle = '#fef2f2'; rr(c, 165, 480, 470, 96, 18); c.fill();
+            c.strokeStyle = '#ef4444'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#dc2626'; c.font = '800 12px monospace'; c.fillText('✗ BALASAN BERISIKO', 188, 502);
+            c.fillStyle = '#7f1d1d'; c.font = '700 16px "Nunito", sans-serif';
+            wrapLines(c, ch.badReply, 425).forEach((ln, li) => c.fillText(ln, 188, 530 + li * 24));
+            c.strokeStyle = '#dc2626'; c.lineWidth = 4.5; c.lineCap = 'round';
+            c.beginPath(); c.moveTo(182, 536); c.lineTo(182 + 432 * stProg, 536); c.stroke();
+            c.restore();
+          } else {
+            const yGood = 480;
+            const scPop = sid === 3 ? pop(st, 0.42, 0.28) : 1;
+            const chatZoom = sid === 3 ? (1.0 + 0.024 * easeOut(clamp((st - 0.45) / 0.65, 0, 1))) : 1.0;
+            c.save();
+            c.translate(373, yGood + 84);
+            c.scale(scPop * chatZoom, scPop * chatZoom);
+            c.translate(-373, -(yGood + 84));
+            c.fillStyle = '#2563eb'; rr(c, 108, yGood, 530, 168, 20); c.fill();
+            c.fillStyle = '#bfdbfe'; c.font = '800 12px monospace'; c.fillText('✓ BALASAN PROFESIONAL (ENGLISH)', 134, yGood + 24);
+            c.fillStyle = '#ffffff'; c.font = '800 16.5px "Nunito", sans-serif';
+            wrapLines(c, '"' + ch.goodReply + '"', 478).slice(0, 4).forEach((ln, li) => c.fillText(ln, 134, yGood + 54 + li * 23));
+            c.fillStyle = '#dbeafe'; c.font = '800 12px monospace'; c.textAlign = 'right'; c.fillText('✓✓', 618, yGood + 152); c.textAlign = 'left';
+            c.restore();
+
+            // Translation Meaning Banner below
+            const yMean = yGood + 186;
+            c.fillStyle = '#ecfdf5'; rr(c, 84, yMean, 552, 92, 16); c.fill();
+            c.strokeStyle = '#10b981'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#059669'; c.font = '800 12.5px monospace'; c.fillText('ARTI & EFEK:', 108, yMean + 24);
+            c.fillStyle = '#065f46'; c.font = '700 15px "Nunito", sans-serif';
+            wrapLines(c, ch.meaning, 505).slice(0, 2).forEach((ln, li) => c.fillText(ln, 108, yMean + 50 + li * 22));
+
+            // Formula Summary Box at bottom of phone card (fills y=774..928 neatly!)
+            const yForm = yMean + 112;
+            c.fillStyle = '#eff6ff'; rr(c, 84, yForm, 552, 132, 16); c.fill();
+            c.strokeStyle = '#93c5fd'; c.lineWidth = 2; c.stroke();
+            c.fillStyle = '#1d4ed8'; c.font = '800 12.5px monospace'; c.fillText('FORMULA KOMUNIKASI PROFESIONAL:', 108, yForm + 24);
+            const steps = epKey === 'eps03'
+              ? [['1. AKUI JUJUR', '#dc2626'], ['2. SOLUSI SISTEM', '#2563eb'], ['3. TERUKUR ✓', '#059669']]
+              : [['1. APRESIASI', '#2563eb'], ['2. BATASAN JELAS', '#0284c7'], ['3. JAM PASTI ✓', '#059669']];
+            steps.forEach(([lbl, col], idx) => {
+              const bx = 104 + idx * 174;
+              c.fillStyle = col; rr(c, bx, yForm + 48, 162, 54, 12); c.fill();
+              c.fillStyle = '#ffffff'; c.font = '800 12.5px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+              c.fillText(lbl, bx + 81, yForm + 75);
+            });
+            c.textAlign = 'left';
+          }
+        }
+        c.restore();
+
+      } else if (meta.styleFamily === 'dual_battle') {
+        // 18-HEMAT-RUMAH-OTOMOTIF: DUAL BATTLE CALCULATOR + BENGKO MASCOT
+        const b = baseEp.battle;
+        const propType = epKey === 'eps01' ? 'electric' : (epKey === 'eps02' ? 'tire' : 'ac');
+        if (sid === 1) {
+          const h1 = hookHead ? hookHead[0] : (epKey === 'eps02' ? 'BAN KURANG ANGIN' : 'SETEL AC 16°C BIAR');
+          const h2 = hookHead ? hookHead[1] : (epKey === 'eps02' ? 'MAKAN BENSIN 6%!' : 'CEPAT DINGIN = MITOS!');
+          drawHeadline(c, h1, h2, 185, '#dc2626', sh.start, timeSec);
+          if (epKey === 'eps01') {
+            drawExpMascot(c, 'bengko', 225, 585, 1.25, timeSec, 'warn');
+            // Hook visual prop: Digital Standby Meter spinning red at night
+            c.save(); c.translate(495, 555);
+            c.fillStyle = '#ffffff'; rr(c, -135, -165, 270, 325, 24); c.fill();
+            c.strokeStyle = '#dc2626'; c.lineWidth = 3; c.stroke();
+            c.fillStyle = '#0f172a'; rr(c, -108, -135, 216, 110, 14); c.fill();
+            c.fillStyle = '#ef4444'; c.font = '900 32px monospace'; c.textAlign = 'center';
+            c.fillText((70 + Math.floor(Math.abs(Math.sin(timeSec * 3)) * 5)) + ' WATT', 0, -76);
+            c.fillStyle = '#facc15'; c.font = '800 12px monospace'; c.fillText('● STANDBY MALAM ON', 0, -42);
+            c.fillStyle = '#0f172a'; c.font = '800 15px "Nunito", sans-serif'; c.fillText('3 ALAT DIAM-DIAM', 0, 18);
+            c.fillStyle = '#dc2626'; c.font = '900 24px monospace'; c.fillText('-RP 95.000/BLN', 0, 56);
+            c.fillStyle = '#fee2e2'; rr(c, -100, 88, 200, 44, 12); c.fill();
+            c.fillStyle = '#dc2626'; c.font = '800 13px "Nunito", sans-serif'; c.fillText('CABUT / SAKLAR OFF ⚡', 0, 112);
+            c.restore();
+          } else {
+            drawExpMascot(c, 'bengko', W / 2, 565, 1.45, timeSec, 'warn');
+          }
+        } else if (sid < shots.length) {
+          drawHeadline(c, 'PERBANDINGAN BIAYA:', b.rightTitle + '!', 185, ac, sh.start, timeSec);
+          drawDualBattlePanel(c, b.leftTitle, b.leftVal, b.leftCol, b.rightTitle, b.rightVal, b.rightCol, 315, timeSec, sh.start, propType);
+          drawExpMascot(c, 'bengko', W / 2, 755, 1.2, timeSec, sid >= 4 ? 'happy' : 'teach');
+        } else {
+          drawClosingCta(c, 'PRAKTIK HEMAT', 'MULAI MALAM INI!', 'TULIS PENGALAMAN HEMATMU DI KOMENTAR!', ac, timeSec, sh.start);
+          drawExpMascot(c, 'bengko', W / 2, 775, 1.25, timeSec, 'happy');
+        }
+
+      } else if (isHist) {
+        // 19-SEJARAH-MEREK-UANG: KINETIC TIMELINE CARDS
+        const tl = baseEp.timeline || [];
+        if (sid === 1) {
+          const h1 = hookHead ? hookHead[0] : (epKey === 'eps02' ? 'TOKO MEWAH SELALU' : 'RAJA HP KANTOR:');
+          const h2 = hookHead ? hookHead[1] : (epKey === 'eps02' ? 'DI LANTAI DASAR MALL?' : 'KENAPA BLACKBERRY KALAH?');
+          drawHeadline(c, h1, h2, 185, ac, sh.start, timeSec);
+          // Heritage Vector Badge center
+          c.save(); c.translate(W / 2, 565);
+          c.fillStyle = '#ffffff'; c.beginPath(); c.arc(0, 0, 145, 0, Math.PI * 2); c.fill();
+          c.strokeStyle = ac; c.lineWidth = 6; c.stroke();
+          if (epKey === 'eps01') {
+            // Custom vector serrated golden coin (zero OS emoji fallback issues!)
+            c.rotate(Math.sin(timeSec * 1.4) * 0.12);
+            const teeth = 28;
+            c.beginPath();
+            for (let i = 0; i < teeth * 2; i++) {
+              const a = (i / (teeth * 2)) * Math.PI * 2;
+              const r = i % 2 === 0 ? 94 : 85;
+              const px = Math.cos(a) * r, py = Math.sin(a) * r;
+              if (i === 0) c.moveTo(px, py); else c.lineTo(px, py);
+            }
+            c.closePath();
+            c.fillStyle = '#f59e0b'; c.fill();
+            c.strokeStyle = '#92400e'; c.lineWidth = 4; c.stroke();
+            c.fillStyle = '#fef3c7'; c.beginPath(); c.arc(0, 0, 68, 0, Math.PI * 2); c.fill();
+            c.strokeStyle = '#d97706'; c.lineWidth = 3; c.stroke();
+            c.fillStyle = '#92400e'; c.font = '900 32px Georgia, serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+            c.fillText('1696', 0, -6);
+            c.font = '800 13px monospace'; c.fillText('REEDED EDGE', 0, 24);
+          } else {
+            c.fillStyle = '#0f172a'; c.font = '88px "Segoe UI Emoji", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+            c.fillText(epKey === 'eps02' ? '🏬' : '📱', 0, 4);
+          }
+          c.restore();
+        } else if (sid < shots.length) {
+          drawHeadline(c, 'GARIS WAKTU SEJARAH', ep.shots[sid - 1].tag, 185, ac, sh.start, timeSec);
+          c.save();
+          // Vertical timeline line & milestone cards highlighting current step!
+          c.strokeStyle = '#d97706'; c.lineWidth = 5;
+          c.beginPath(); c.moveTo(155, 340); c.lineTo(155, 760); c.stroke();
+          tl.forEach(([yr, desc], idx) => {
+            const isActive = (idx + 2) <= sid;
+            const cy = 375 + idx * 170;
+            c.fillStyle = isActive ? '#b45309' : '#cbd5e1'; c.beginPath(); c.arc(155, cy, 24, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 12px monospace'; c.textAlign = 'center'; c.textBaseline = 'middle';
+            c.fillText(String(idx + 1), 155, cy + 1);
+            c.fillStyle = '#ffffff'; rr(c, 205, cy - 58, 455, 116, 20); c.fill();
+            c.strokeStyle = isActive ? '#b45309' : '#e2e8f0'; c.lineWidth = isActive ? 3 : 1.5; c.stroke();
+            const isCurrent = (idx + 2) === sid;
+            c.textAlign = 'left'; c.fillStyle = isActive ? '#b45309' : '#64748b'; c.font = '900 17px monospace'; c.fillText(yr, 232, cy - 22);
+            if (isCurrent) {
+              const uW = Math.min(260, c.measureText(yr).width) * easeOut(clamp(st / 0.38, 0, 1));
+              c.fillStyle = '#f59e0b'; rr(c, 232, cy - 8, Math.max(4, uW), 3.5, 2); c.fill();
+            }
+            c.fillStyle = '#0f172a'; fitText(c, desc, 405, 20, '800'); c.fillText(desc, 232, cy + 16);
+          });
+          c.restore();
+        } else {
+          drawClosingCta(c, 'SEJARAH BISNIS', 'DI SEKITAR KITA', 'MAU BAHAS SEJARAH BENDA APA LAGI? KOMEN!', ac, timeSec, sh.start);
+        }
+
+      } else if (isQuiz) {
+        // 20-KUIS-KILAT-3RONDE: 3-ROUND RAPID QUIZ GAME SHOW
+        const rounds = baseEp.rounds || [];
+        if (sid === 1) {
+          const h1 = hookHead ? hookHead[0] : 'TES SKOR 30 DETIK:';
+          const h2 = hookHead ? hookHead[1] : 'BERANI COBA?';
+          drawHeadline(c, h1, h2, 210, '#facc15', sh.start, timeSec, true);
+          c.save(); c.translate(W / 2, 540);
+          c.fillStyle = '#e11d48'; c.beginPath(); c.arc(0, 0, 120, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '900 54px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+          c.fillText('3 RONDE', 0, 4);
+          c.restore();
+        } else if (sid >= 2 && sid <= 4 && rounds[sid - 2]) {
+          const rIdx = sid - 2;
+          const rnd = rounds[rIdx];
+          drawHeadline(c, 'RONDE ' + (rIdx + 1) + ' / 3', 'JAWAB CEPAT!', 185, '#38bdf8', sh.start, timeSec, true);
+          const qSync = findRoundCountdownCues(ep.words, sh.start, sh.end);
+          c.save();
+          c.fillStyle = '#ffffff'; rr(c, 70, 300, 580, 232, 24); c.fill();
+          c.fillStyle = '#0f172a'; c.font = '900 26px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+          wrapLines(c, rnd.q, 510).forEach((ln, li) => c.fillText(ln, W / 2, 378 + li * 36));
+          // Active live countdown progress bar right under question
+          const qProg = clamp(st / Math.max(0.5, qSync.revOff), 0, 1);
+          c.fillStyle = '#e2e8f0'; rr(c, 120, 488, 480, 12, 6); c.fill();
+          c.fillStyle = qProg >= 0.99 ? '#10b981' : '#e11d48'; rr(c, 120, 488, Math.max(12, 480 * qProg), 12, 6); c.fill();
+          c.restore();
+
+          // Reveal timing: word-exact synced to spoken "Tiga, dua, satu!" inside the round!
+          [3, 2, 1].forEach((n, i) => {
+            const ps = pop(st, qSync.times[i], 0.25); if (ps <= 0) return;
+            c.save(); c.translate(W / 2 + (i - 1) * 95, 620); c.scale(ps, ps);
+            c.fillStyle = n === 1 ? '#e11d48' : '#f97316'; c.beginPath(); c.arc(0, 0, 36, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 30px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(String(n), 0, 2);
+            c.restore();
+          });
+          if (st >= qSync.revOff) {
+            const as = pop(st, qSync.revOff, 0.32);
+            const ringProg = clamp((st - qSync.revOff) / 0.45, 0, 1);
+            if (ringProg < 1) {
+              c.save(); c.globalAlpha = 1 - ringProg;
+              c.strokeStyle = '#34d399'; c.lineWidth = 4;
+              rr(c, W / 2 - 265 - ringProg * 28, 745 - 46 - ringProg * 14, 530 + ringProg * 56, 92 + ringProg * 28, 26); c.stroke();
+              c.restore();
+            }
+            c.save(); c.translate(W / 2, 745); c.scale(as, as);
+            c.fillStyle = '#10b981'; rr(c, -265, -46, 530, 92, 20); c.fill();
+            fitText(c, '✓ ' + rnd.a, 490, 26, '900');
+            c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('✓ ' + rnd.a, 0, 2);
+            c.restore();
+          }
+        } else {
+          drawClosingCta(c, 'SKORMU BERAPA', 'DARI 3 RONDE?', 'TULIS SKORMU (3/3 ATAU 2/3) DI KOMENTAR!', ac, timeSec, sh.start, true);
+        }
+      }
+
+      c.restore();
+      drawCaptionCapsule(c, ep.words, timeSec, ac, darkMode);
+      if (window.__SAFE_ZONE) drawSafeZoneOverlay(c);
+    }
+  
+
+    let currentEpisode = 'eps01';
+    let currentHook = 'A';
+    let curTime = 0, isPlaying = false, isRendering = false, playRaf = null, lastTick = 0;
+    let audioCtx = null, masterOut = null, recDest = null;
+    let voGain = null, bgmGain = null, sfxGain = null;
+    let voBuffers = {}, bgmBuffer = null, activeVoNode = null, activeBgmNode = null;
+    let vols = { vo: 1.0, bgm: 0.28, sfx: 0.60 };
+
+    function setVol(kind, val) {
+      vols[kind] = Number(val) / 100;
+      if (kind === 'vo' && voGain) voGain.gain.value = vols.vo;
+      if (kind === 'bgm' && bgmGain) bgmGain.gain.value = vols.bgm;
+      if (kind === 'sfx' && sfxGain) sfxGain.gain.value = vols.sfx;
+    }
+
+    function activeVoKey() {
+      const base = STUDIO_META.episodes[currentEpisode];
+      return (currentHook === 'B' && base.hookB) ? (currentEpisode + '_hookB') : currentEpisode;
+    }
+
+    function dataUriToArrayBuffer(uri) {
+      const b64 = uri.split(',')[1];
+      const bin = atob(b64), len = bin.length, bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes.buffer;
+    }
+
+    async function ensureAudioReady() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+        masterOut = audioCtx.createGain();
+        recDest = audioCtx.createMediaStreamDestination();
+        masterOut.connect(audioCtx.destination);
+        masterOut.connect(recDest);
+        voGain = audioCtx.createGain(); voGain.gain.value = vols.vo; voGain.connect(masterOut);
+        bgmGain = audioCtx.createGain(); bgmGain.gain.value = vols.bgm; bgmGain.connect(masterOut);
+        sfxGain = audioCtx.createGain(); sfxGain.gain.value = vols.sfx; sfxGain.connect(masterOut);
+      }
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      if (!bgmBuffer && window.STUDIO_BGM) bgmBuffer = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_BGM));
+      const vk = activeVoKey();
+      if (!voBuffers[vk] && window.STUDIO_VO && window.STUDIO_VO[vk]) {
+        voBuffers[vk] = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_VO[vk]));
+      }
+    }
+
+    function playUiSfx(type, pitch = 1.0) {
+      if (!audioCtx || vols.sfx <= 0.01) return;
+      const now = audioCtx.currentTime;
+      if (type === 'pop' || type === 'tick') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = type === 'tick' ? 'triangle' : 'sine';
+        osc.frequency.setValueAtTime((type === 'tick' ? 740 : 380) * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime((type === 'tick' ? 500 : 820) * pitch, now + 0.06);
+        g.gain.setValueAtTime(0.22, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.075);
+      } else if (type === 'success') {
+        [587.33, 880].forEach((hz, idx) => {
+          const t0 = now + idx * 0.08;
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sine'; osc.frequency.setValueAtTime(hz * pitch, t0);
+          g.gain.setValueAtTime(0.18, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.28);
+          osc.connect(g); g.connect(sfxGain); osc.start(t0); osc.stop(t0 + 0.30);
+        });
+      }
+    }
+
+    function triggerSfxWindow(prevT, nextT) {
+      const cues = (STUDIO_META.sfxCues && STUDIO_META.sfxCues[activeVoKey()]) || [];
+      cues.forEach(c => { if (c.t >= prevT && c.t < nextT) playUiSfx(c.type, c.pitch || 1.0); });
+    }
+
+    function stopAudioNodes() {
+      try { if (activeVoNode) { activeVoNode.stop(); activeVoNode.disconnect(); } } catch {}
+      try { if (activeBgmNode) { activeBgmNode.stop(); activeBgmNode.disconnect(); } } catch {}
+      activeVoNode = null; activeBgmNode = null;
+    }
+
+    function startAudioNodes(offsetSec) {
+      stopAudioNodes();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      if (bgmBuffer) {
+        activeBgmNode = audioCtx.createBufferSource(); activeBgmNode.buffer = bgmBuffer; activeBgmNode.loop = true;
+        activeBgmNode.connect(bgmGain); activeBgmNode.start(now, offsetSec % bgmBuffer.duration);
+      }
+      const vk = activeVoKey();
+      if (voBuffers[vk] && offsetSec < voBuffers[vk].duration) {
+        activeVoNode = audioCtx.createBufferSource(); activeVoNode.buffer = voBuffers[vk];
+        activeVoNode.connect(voGain); activeVoNode.start(now, offsetSec);
+      }
+    }
+
+    function fmtTime(s) {
+      const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+      return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    }
+
+    function getActiveData() {
+      const base = STUDIO_META.episodes[currentEpisode];
+      return (currentHook === 'B' && base.hookB)
+        ? { ...base, dur: base.hookB.dur, shots: base.hookB.shots, words: base.hookB.words }
+        : base;
+    }
+
+    function renderFrame(timeSec) {
+      const ep = getActiveData();
+      curTime = clamp(timeSec, 0, ep.dur);
+      renderExpansionFrame(ctx, ACC_DIR, currentEpisode, curTime, STUDIO_META, currentHook);
+      timeDisplay.textContent = fmtTime(curTime) + ' / ' + fmtTime(ep.dur);
+      progressFill.style.width = ((curTime / ep.dur) * 100).toFixed(2) + '%';
+      const sh = ep.shots.find(s => curTime >= s.start && curTime < s.end) || ep.shots[ep.shots.length - 1];
+      shotLabel.textContent = sh.title;
+      ep.shots.forEach(s => { const b = document.getElementById('shot-' + s.id); if (b) b.classList.toggle('active', s.id === sh.id); });
+    }
+
+    function syncHookUi() {
+      const base = STUDIO_META.episodes[currentEpisode];
+      const box = document.getElementById('hook-box');
+      if (box) box.style.display = base.hookB ? 'flex' : 'none';
+      document.getElementById('hook-btn-A').classList.toggle('active', currentHook === 'A');
+      document.getElementById('hook-btn-B').classList.toggle('active', currentHook === 'B');
+    }
+
+    function setHookVariant(mode) {
+      if (isPlaying) togglePlay();
+      currentHook = mode === 'B' ? 'B' : 'A';
+      syncHookUi();
+      rebuildShots();
+      renderFrame(1.2);
+    }
+
+    function rebuildShots() {
+      const ep = getActiveData(), wrap = document.getElementById('shot-grid');
+      wrap.innerHTML = '';
+      ep.shots.forEach(s => {
+        const b = document.createElement('button');
+        b.id = 'shot-' + s.id; b.className = 'shot-btn'; b.textContent = s.title;
+        b.onclick = () => { renderFrame(s.start + 0.45); if (isPlaying) startAudioNodes(curTime); };
+        wrap.appendChild(b);
+      });
+    }
+
+    function switchEpisode(epKey) {
+      if (!STUDIO_META.episodes[epKey]) return;
+      if (isPlaying) togglePlay();
+      currentEpisode = epKey;
+      currentHook = 'A';
+      Object.keys(STUDIO_META.episodes).forEach(k => document.getElementById('ep-tab-' + k).classList.toggle('active', k === epKey));
+      syncHookUi();
+      const ep = getActiveData();
+      document.getElementById('panel-title').textContent = ep.title;
+      rebuildShots();
+      renderFrame(Math.min(1.4, ep.dur * 0.1));
+      if (document.getElementById('view-contact').style.display === 'flex') buildContactSheet();
+      if (document.getElementById('view-sb').style.display === 'flex') buildStoryboard16();
+    }
+
+    function switchTab(tab) {
+      ['studio', 'contact', 'sb'].forEach(k => document.getElementById('tab-btn-' + k).classList.toggle('active', k === tab));
+      document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+      document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+      document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+      if (tab === 'contact') buildContactSheet();
+      if (tab === 'sb') buildStoryboard16();
+    }
+
+    function buildContactSheet() {
+      const ep = getActiveData(), grid = document.getElementById('contact-grid');
+      grid.innerHTML = '';
+      document.getElementById('contact-title').textContent = 'Lembar Kontak · ' + ep.title;
+      for (let i = 0; i < 10; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 10, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderExpansionFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META, currentHook);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function buildStoryboard16() {
+      const ep = getActiveData(), grid = document.getElementById('sb-grid');
+      grid.innerHTML = '';
+      document.getElementById('sb-title').textContent = 'Storyboard 16 Frame · ' + ep.title;
+      for (let i = 0; i < 16; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 16, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">#' + String(i + 1).padStart(2, '0') + ' · ' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderExpansionFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META, currentHook);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function applyLiveBgmDuck(t) {
+      if (!bgmGain || !audioCtx) return;
+      const speaking = typeof isVoiceSpeaking === 'function' && isVoiceSpeaking(t);
+      const target = speaking ? vols.bgm * 0.52 : vols.bgm;
+      bgmGain.gain.setTargetAtTime(target, audioCtx.currentTime, speaking ? 0.08 : 0.22);
+    }
+
+    async function togglePlay() {
+      const btn = document.getElementById('btn-play');
+      if (isPlaying) {
+        isPlaying = false; stopAudioNodes(); if (playRaf) cancelAnimationFrame(playRaf);
+        btn.textContent = '▶ Putar Audio + Animasi'; statusBadge.textContent = 'JEDA';
+      } else {
+        await ensureAudioReady();
+        const ep = getActiveData();
+        if (curTime >= ep.dur - 0.1) curTime = 0;
+        isPlaying = true; btn.textContent = '⏸ Jeda Animasi';
+        statusBadge.textContent = '▶ MEMUTAR (' + currentEpisode.toUpperCase() + ' ' + currentHook + ')';
+        startAudioNodes(curTime); lastTick = performance.now();
+        function step(now) {
+          if (!isPlaying) return;
+          const dt = Math.min(0.1, (now - lastTick) / 1000); lastTick = now;
+          const nextT = curTime + dt; triggerSfxWindow(curTime, nextT);
+          applyLiveBgmDuck(nextT);
+          if (nextT >= ep.dur) { togglePlay(); renderFrame(0); statusBadge.textContent = 'SELESAI'; return; }
+          renderFrame(nextT); playRaf = requestAnimationFrame(step);
+        }
+        playRaf = requestAnimationFrame(step);
+      }
+    }
+
+    function seekTimeline(e) {
+      const ep = getActiveData(), rect = e.currentTarget.getBoundingClientRect();
+      renderFrame(clamp((e.clientX - rect.left) / rect.width, 0, 1) * ep.dur);
+      if (isPlaying) startAudioNodes(curTime);
+    }
+
+    async function startFastRender() {
+      if (isRendering) return;
+      if (isPlaying) togglePlay();
+      await ensureAudioReady();
+      const ep = getActiveData(); isRendering = true;
+      document.getElementById('btn-render').disabled = true;
+      statusBadge.textContent = '🔴 MERENDER ' + currentEpisode.toUpperCase() + '...';
+      const canvasStream = canvas.captureStream(30);
+      const mixedStream = new MediaStream([...canvasStream.getVideoTracks(), ...recDest.stream.getAudioTracks()]);
+      const mimeType = MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus') ? 'video/webm;codecs=vp9,opus' : 'video/webm';
+      const rec = new MediaRecorder(mixedStream, { mimeType, videoBitsPerSecond: 4000000 });
+      const chunks = [];
+      rec.ondataavailable = ev => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+      rec.onstop = () => {
+        stopAudioNodes();
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(chunks, { type: mimeType }));
+        a.download = ACC_DIR + '_' + currentEpisode + '_hook' + currentHook + '.webm'; a.click();
+        isRendering = false; document.getElementById('btn-render').disabled = false; statusBadge.textContent = '✓ SELESAI WEBM';
+      };
+      renderFrame(0); startAudioNodes(0); rec.start();
+      const tStart = performance.now(); let prevT = 0;
+      const timer = setInterval(() => {
+        const elapsed = (performance.now() - tStart) / 1000;
+        triggerSfxWindow(prevT, elapsed); applyLiveBgmDuck(elapsed); prevT = elapsed;
+        if (elapsed >= ep.dur) { renderFrame(ep.dur); clearInterval(timer); rec.stop(); return; }
+        renderFrame(elapsed);
+      }, 33);
+    }
+
+    window.switchEpisode = switchEpisode;
+    window.setHookVariant = setHookVariant;
+    window.switchTab = switchTab;
+    window.renderFrame = renderFrame;
+    window.getActiveData = getActiveData;
+    window.togglePlay = togglePlay;
+    window.toggleSafeZone = function() {
+      window.__SAFE_ZONE = !window.__SAFE_ZONE;
+      const b = document.getElementById('btn-safezone');
+      if (b) { b.style.background = window.__SAFE_ZONE ? '#ef4444' : '#1e293b'; b.style.color = '#ffffff'; }
+      renderFrame(curTime);
+    };
+    window.startFastRender = startFastRender;
+    window.STUDIO_META = STUDIO_META;
+
+    syncHookUi();
+    rebuildShots();
+    renderFrame(1.4);
+  </script>
+</body>
+</html>

@@ -1,0 +1,862 @@
+{
+  "dur": 52.16,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 7.68,
+      "title": "01 · Belanja di Rak Kasir",
+      "tag": "JEBAKAN ANTREAN"
+    },
+    {
+      "id": 2,
+      "start": 7.68,
+      "end": 23.04,
+      "title": "02 · Kontrol Diri Mulai Lelah",
+      "tag": "DECISION FATIGUE"
+    },
+    {
+      "id": 3,
+      "start": 23.04,
+      "end": 32.7,
+      "title": "03 · Harga Impulsif Terjangkau",
+      "tag": "ZONA JANGKAU"
+    },
+    {
+      "id": 4,
+      "start": 32.7,
+      "end": 41.55,
+      "title": "04 · 20% Laba Toko Dari Kasir",
+      "tag": "MARGIN RITEL"
+    },
+    {
+      "id": 5,
+      "start": 41.55,
+      "end": 48.95,
+      "title": "05 · Catat Total Sebelum Antre",
+      "tag": "REM OTOMATIS"
+    },
+    {
+      "id": 6,
+      "start": 48.95,
+      "end": 52.16,
+      "title": "06 · CTA Barang Impulsif",
+      "tag": "DISKUSI BELANJA"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Sudah",
+      "lang": "id",
+      "start": 0.1,
+      "end": 0.505
+    },
+    {
+      "idx": 1,
+      "word": "selesai",
+      "lang": "id",
+      "start": 0.505,
+      "end": 0.91
+    },
+    {
+      "idx": 2,
+      "word": "belanja",
+      "lang": "id",
+      "start": 0.91,
+      "end": 1.338
+    },
+    {
+      "idx": 3,
+      "word": "sesuai",
+      "lang": "id",
+      "start": 1.338,
+      "end": 1.732
+    },
+    {
+      "idx": 4,
+      "word": "daftar",
+      "lang": "id",
+      "start": 1.732,
+      "end": 2.345
+    },
+    {
+      "idx": 5,
+      "word": "kenapa",
+      "lang": "id",
+      "start": 2.704,
+      "end": 3.075
+    },
+    {
+      "idx": 6,
+      "word": "pas",
+      "lang": "id",
+      "start": 3.075,
+      "end": 3.306
+    },
+    {
+      "idx": 7,
+      "word": "antre",
+      "lang": "id",
+      "start": 3.306,
+      "end": 3.665
+    },
+    {
+      "idx": 8,
+      "word": "bayar",
+      "lang": "id",
+      "start": 3.665,
+      "end": 3.954
+    },
+    {
+      "idx": 9,
+      "word": "tangan",
+      "lang": "id",
+      "start": 3.954,
+      "end": 4.325
+    },
+    {
+      "idx": 10,
+      "word": "tetap",
+      "lang": "id",
+      "start": 4.325,
+      "end": 4.695
+    },
+    {
+      "idx": 11,
+      "word": "mengambil",
+      "lang": "id",
+      "start": 4.695,
+      "end": 5.088
+    },
+    {
+      "idx": 12,
+      "word": "cokelat",
+      "lang": "id",
+      "start": 5.088,
+      "end": 5.551
+    },
+    {
+      "idx": 13,
+      "word": "atau",
+      "lang": "id",
+      "start": 5.551,
+      "end": 5.887
+    },
+    {
+      "idx": 14,
+      "word": "permen",
+      "lang": "id",
+      "start": 5.887,
+      "end": 6.281
+    },
+    {
+      "idx": 15,
+      "word": "di",
+      "lang": "id",
+      "start": 6.281,
+      "end": 6.385
+    },
+    {
+      "idx": 16,
+      "word": "rak",
+      "lang": "id",
+      "start": 6.385,
+      "end": 6.535
+    },
+    {
+      "idx": 17,
+      "word": "kasir",
+      "lang": "id",
+      "start": 6.535,
+      "end": 7.044
+    },
+    {
+      "idx": 18,
+      "word": "Tata",
+      "lang": "id",
+      "start": 7.816,
+      "end": 8.152
+    },
+    {
+      "idx": 19,
+      "word": "letak",
+      "lang": "id",
+      "start": 8.152,
+      "end": 8.441
+    },
+    {
+      "idx": 20,
+      "word": "toko",
+      "lang": "id",
+      "start": 8.441,
+      "end": 8.731
+    },
+    {
+      "idx": 21,
+      "word": "modern",
+      "lang": "id",
+      "start": 8.731,
+      "end": 9.101
+    },
+    {
+      "idx": 22,
+      "word": "memanfaatkan",
+      "lang": "id",
+      "start": 9.101,
+      "end": 9.818
+    },
+    {
+      "idx": 23,
+      "word": "dua",
+      "lang": "id",
+      "start": 9.819,
+      "end": 10.073
+    },
+    {
+      "idx": 24,
+      "word": "kondisi",
+      "lang": "id",
+      "start": 10.073,
+      "end": 10.478
+    },
+    {
+      "idx": 25,
+      "word": "otak",
+      "lang": "id",
+      "start": 10.478,
+      "end": 10.906
+    },
+    {
+      "idx": 26,
+      "word": "kelelahan",
+      "lang": "id",
+      "start": 11.242,
+      "end": 11.798
+    },
+    {
+      "idx": 27,
+      "word": "memilih",
+      "lang": "id",
+      "start": 11.798,
+      "end": 12.168
+    },
+    {
+      "idx": 28,
+      "word": "keputusan",
+      "lang": "id",
+      "start": 12.168,
+      "end": 12.758
+    },
+    {
+      "idx": 29,
+      "word": "dan",
+      "lang": "id",
+      "start": 12.758,
+      "end": 12.943
+    },
+    {
+      "idx": 30,
+      "word": "zona",
+      "lang": "id",
+      "start": 12.944,
+      "end": 13.256
+    },
+    {
+      "idx": 31,
+      "word": "wajib",
+      "lang": "id",
+      "start": 13.256,
+      "end": 13.638
+    },
+    {
+      "idx": 32,
+      "word": "antre",
+      "lang": "id",
+      "start": 13.638,
+      "end": 14.263
+    },
+    {
+      "idx": 33,
+      "word": "Setelah",
+      "lang": "id",
+      "start": 15.038,
+      "end": 15.559
+    },
+    {
+      "idx": 34,
+      "word": "dua",
+      "lang": "id",
+      "start": 15.559,
+      "end": 15.756
+    },
+    {
+      "idx": 35,
+      "word": "puluh",
+      "lang": "id",
+      "start": 15.756,
+      "end": 15.964
+    },
+    {
+      "idx": 36,
+      "word": "menit",
+      "lang": "id",
+      "start": 15.964,
+      "end": 16.265
+    },
+    {
+      "idx": 37,
+      "word": "membandingkan",
+      "lang": "id",
+      "start": 16.265,
+      "end": 16.856
+    },
+    {
+      "idx": 38,
+      "word": "puluhan",
+      "lang": "id",
+      "start": 16.856,
+      "end": 17.226
+    },
+    {
+      "idx": 39,
+      "word": "merek",
+      "lang": "id",
+      "start": 17.226,
+      "end": 17.55
+    },
+    {
+      "idx": 40,
+      "word": "di",
+      "lang": "id",
+      "start": 17.55,
+      "end": 17.666
+    },
+    {
+      "idx": 41,
+      "word": "lorong",
+      "lang": "id",
+      "start": 17.666,
+      "end": 18.001
+    },
+    {
+      "idx": 42,
+      "word": "belanja",
+      "lang": "id",
+      "start": 18.001,
+      "end": 18.615
+    },
+    {
+      "idx": 43,
+      "word": "kontrol",
+      "lang": "id",
+      "start": 18.95,
+      "end": 19.356
+    },
+    {
+      "idx": 44,
+      "word": "diri",
+      "lang": "id",
+      "start": 19.356,
+      "end": 19.668
+    },
+    {
+      "idx": 45,
+      "word": "otak",
+      "lang": "id",
+      "start": 19.668,
+      "end": 19.992
+    },
+    {
+      "idx": 46,
+      "word": "alias",
+      "lang": "id",
+      "start": 19.992,
+      "end": 20.42
+    },
+    {
+      "idx": 47,
+      "word": "decision",
+      "lang": "id",
+      "start": 20.42,
+      "end": 20.883
+    },
+    {
+      "idx": 48,
+      "word": "fatigue",
+      "lang": "id",
+      "start": 20.883,
+      "end": 21.45
+    },
+    {
+      "idx": 49,
+      "word": "mulai",
+      "lang": "id",
+      "start": 21.45,
+      "end": 21.832
+    },
+    {
+      "idx": 50,
+      "word": "melemah",
+      "lang": "id",
+      "start": 21.832,
+      "end": 22.4
+    },
+    {
+      "idx": 51,
+      "word": "Saat",
+      "lang": "id",
+      "start": 23.175,
+      "end": 23.615
+    },
+    {
+      "idx": 52,
+      "word": "berdiri",
+      "lang": "id",
+      "start": 23.615,
+      "end": 23.985
+    },
+    {
+      "idx": 53,
+      "word": "diam",
+      "lang": "id",
+      "start": 23.985,
+      "end": 24.274
+    },
+    {
+      "idx": 54,
+      "word": "menunggu",
+      "lang": "id",
+      "start": 24.275,
+      "end": 24.656
+    },
+    {
+      "idx": 55,
+      "word": "antrean",
+      "lang": "id",
+      "start": 24.657,
+      "end": 25.119
+    },
+    {
+      "idx": 56,
+      "word": "kasir",
+      "lang": "id",
+      "start": 25.119,
+      "end": 25.663
+    },
+    {
+      "idx": 57,
+      "word": "matamu",
+      "lang": "id",
+      "start": 25.988,
+      "end": 26.416
+    },
+    {
+      "idx": 58,
+      "word": "berada",
+      "lang": "id",
+      "start": 26.416,
+      "end": 26.809
+    },
+    {
+      "idx": 59,
+      "word": "di",
+      "lang": "id",
+      "start": 26.809,
+      "end": 26.913
+    },
+    {
+      "idx": 60,
+      "word": "jarak",
+      "lang": "id",
+      "start": 26.913,
+      "end": 27.226
+    },
+    {
+      "idx": 61,
+      "word": "jangkau",
+      "lang": "id",
+      "start": 27.226,
+      "end": 27.619
+    },
+    {
+      "idx": 62,
+      "word": "paling",
+      "lang": "id",
+      "start": 27.619,
+      "end": 27.978
+    },
+    {
+      "idx": 63,
+      "word": "dekat",
+      "lang": "id",
+      "start": 27.978,
+      "end": 28.325
+    },
+    {
+      "idx": 64,
+      "word": "dengan",
+      "lang": "id",
+      "start": 28.325,
+      "end": 28.615
+    },
+    {
+      "idx": 65,
+      "word": "barang",
+      "lang": "id",
+      "start": 28.615,
+      "end": 28.904
+    },
+    {
+      "idx": 66,
+      "word": "kecil",
+      "lang": "id",
+      "start": 28.904,
+      "end": 29.263
+    },
+    {
+      "idx": 67,
+      "word": "berharga",
+      "lang": "id",
+      "start": 29.263,
+      "end": 29.68
+    },
+    {
+      "idx": 68,
+      "word": "sepuluh",
+      "lang": "id",
+      "start": 29.68,
+      "end": 30.328
+    },
+    {
+      "idx": 69,
+      "word": "sampai",
+      "lang": "id",
+      "start": 30.328,
+      "end": 30.744
+    },
+    {
+      "idx": 70,
+      "word": "dua",
+      "lang": "id",
+      "start": 30.744,
+      "end": 31.011
+    },
+    {
+      "idx": 71,
+      "word": "puluh",
+      "lang": "id",
+      "start": 31.011,
+      "end": 31.254
+    },
+    {
+      "idx": 72,
+      "word": "ribu",
+      "lang": "id",
+      "start": 31.254,
+      "end": 31.45
+    },
+    {
+      "idx": 73,
+      "word": "rupiah",
+      "lang": "id",
+      "start": 31.45,
+      "end": 32.064
+    },
+    {
+      "idx": 74,
+      "word": "Pembelian",
+      "lang": "id",
+      "start": 32.839,
+      "end": 33.383
+    },
+    {
+      "idx": 75,
+      "word": "tanpa",
+      "lang": "id",
+      "start": 33.383,
+      "end": 33.684
+    },
+    {
+      "idx": 76,
+      "word": "rencana",
+      "lang": "id",
+      "start": 33.684,
+      "end": 33.997
+    },
+    {
+      "idx": 77,
+      "word": "ini",
+      "lang": "id",
+      "start": 33.997,
+      "end": 34.332
+    },
+    {
+      "idx": 78,
+      "word": "menyumbang",
+      "lang": "id",
+      "start": 34.332,
+      "end": 34.761
+    },
+    {
+      "idx": 79,
+      "word": "hampir",
+      "lang": "id",
+      "start": 34.761,
+      "end": 35.224
+    },
+    {
+      "idx": 80,
+      "word": "dua",
+      "lang": "id",
+      "start": 35.224,
+      "end": 35.49
+    },
+    {
+      "idx": 81,
+      "word": "puluh",
+      "lang": "id",
+      "start": 35.49,
+      "end": 35.687
+    },
+    {
+      "idx": 82,
+      "word": "persen",
+      "lang": "id",
+      "start": 35.687,
+      "end": 35.976
+    },
+    {
+      "idx": 83,
+      "word": "laba",
+      "lang": "id",
+      "start": 35.976,
+      "end": 36.277
+    },
+    {
+      "idx": 84,
+      "word": "bersih",
+      "lang": "id",
+      "start": 36.277,
+      "end": 36.624
+    },
+    {
+      "idx": 85,
+      "word": "minimarket",
+      "lang": "id",
+      "start": 36.624,
+      "end": 37.284
+    },
+    {
+      "idx": 86,
+      "word": "karena",
+      "lang": "id",
+      "start": 37.284,
+      "end": 37.7
+    },
+    {
+      "idx": 87,
+      "word": "harganya",
+      "lang": "id",
+      "start": 37.7,
+      "end": 38.175
+    },
+    {
+      "idx": 88,
+      "word": "terasa",
+      "lang": "id",
+      "start": 38.175,
+      "end": 38.557
+    },
+    {
+      "idx": 89,
+      "word": "sepele",
+      "lang": "id",
+      "start": 38.557,
+      "end": 39.159
+    },
+    {
+      "idx": 90,
+      "word": "dibanding",
+      "lang": "id",
+      "start": 39.159,
+      "end": 39.726
+    },
+    {
+      "idx": 91,
+      "word": "total",
+      "lang": "id",
+      "start": 39.726,
+      "end": 40.143
+    },
+    {
+      "idx": 92,
+      "word": "belanjamu",
+      "lang": "id",
+      "start": 40.143,
+      "end": 40.918
+    },
+    {
+      "idx": 93,
+      "word": "Trik",
+      "lang": "id",
+      "start": 41.694,
+      "end": 41.96
+    },
+    {
+      "idx": 94,
+      "word": "hematnya",
+      "lang": "id",
+      "start": 41.96,
+      "end": 42.504
+    },
+    {
+      "idx": 95,
+      "word": "selalu",
+      "lang": "id",
+      "start": 42.504,
+      "end": 42.92
+    },
+    {
+      "idx": 96,
+      "word": "siapkan",
+      "lang": "id",
+      "start": 42.92,
+      "end": 43.372
+    },
+    {
+      "idx": 97,
+      "word": "total",
+      "lang": "id",
+      "start": 43.372,
+      "end": 43.731
+    },
+    {
+      "idx": 98,
+      "word": "anggaran",
+      "lang": "id",
+      "start": 43.731,
+      "end": 44.217
+    },
+    {
+      "idx": 99,
+      "word": "di",
+      "lang": "id",
+      "start": 44.217,
+      "end": 44.321
+    },
+    {
+      "idx": 100,
+      "word": "kalkulator",
+      "lang": "id",
+      "start": 44.321,
+      "end": 44.934
+    },
+    {
+      "idx": 101,
+      "word": "HP",
+      "lang": "id",
+      "start": 44.934,
+      "end": 45.328
+    },
+    {
+      "idx": 102,
+      "word": "sebelum",
+      "lang": "id",
+      "start": 45.328,
+      "end": 45.663
+    },
+    {
+      "idx": 103,
+      "word": "antre",
+      "lang": "id",
+      "start": 45.663,
+      "end": 46.231
+    },
+    {
+      "idx": 104,
+      "word": "dan",
+      "lang": "id",
+      "start": 46.231,
+      "end": 46.45
+    },
+    {
+      "idx": 105,
+      "word": "pakai",
+      "lang": "id",
+      "start": 46.45,
+      "end": 46.751
+    },
+    {
+      "idx": 106,
+      "word": "headphone",
+      "lang": "id",
+      "start": 46.751,
+      "end": 47.295
+    },
+    {
+      "idx": 107,
+      "word": "sambil",
+      "lang": "id",
+      "start": 47.295,
+      "end": 47.666
+    },
+    {
+      "idx": 108,
+      "word": "menunggu",
+      "lang": "id",
+      "start": 47.666,
+      "end": 48.314
+    },
+    {
+      "idx": 109,
+      "word": "Pernah",
+      "lang": "id",
+      "start": 49.087,
+      "end": 49.561
+    },
+    {
+      "idx": 110,
+      "word": "kalap",
+      "lang": "id",
+      "start": 49.561,
+      "end": 49.874
+    },
+    {
+      "idx": 111,
+      "word": "ambil",
+      "lang": "id",
+      "start": 49.874,
+      "end": 50.209
+    },
+    {
+      "idx": 112,
+      "word": "barang",
+      "lang": "id",
+      "start": 50.209,
+      "end": 50.58
+    },
+    {
+      "idx": 113,
+      "word": "di",
+      "lang": "id",
+      "start": 50.58,
+      "end": 50.695
+    },
+    {
+      "idx": 114,
+      "word": "antrean",
+      "lang": "id",
+      "start": 50.695,
+      "end": 51.135
+    },
+    {
+      "idx": 115,
+      "word": "kasir",
+      "lang": "id",
+      "start": 51.135,
+      "end": 51.644
+    }
+  ],
+  "hookB": null
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "idx": 0,
+    "word": "Jangan",
+    "lang": "id",
+    "start": 0.098,
+    "end": 0.422
+  },
+  {
+    "idx": 1,
+    "word": "pernah",
+    "lang": "id",
+    "start": 0.422,
+    "end": 0.642
+  },
+  {
+    "idx": 2,
+    "word": "menjawab",
+    "lang": "id",
+    "start": 0.642,
+    "end": 0.955
+  },
+  {
+    "idx": 3,
+    "word": "saya",
+    "lang": "id",
+    "start": 0.955,
+    "end": 1.151
+  },
+  {
+    "idx": 4,
+    "word": "perfeksionis",
+    "lang": "id",
+    "start": 1.151,
+    "end": 1.765
+  },
+  {
+    "idx": 5,
+    "word": "atau",
+    "lang": "id",
+    "start": 1.765,
+    "end": 1.95
+  },
+  {
+    "idx": 6,
+    "word": "suka",
+    "lang": "id",
+    "start": 1.95,
+    "end": 2.147
+  },
+  {
+    "idx": 7,
+    "word": "lupa",
+    "lang": "id",
+    "start": 2.147,
+    "end": 2.344
+  },
+  {
+    "idx": 8,
+    "word": "waktu",
+    "lang": "id",
+    "start": 2.344,
+    "end": 2.679
+  },
+  {
+    "idx": 9,
+    "word": "saat",
+    "lang": "id",
+    "start": 2.679,
+    "end": 2.899
+  },
+  {
+    "idx": 10,
+    "word": "HRD",
+    "lang": "id",
+    "start": 2.899,
+    "end": 3.258
+  },
+  {
+    "idx": 11,
+    "word": "menanyakan",
+    "lang": "id",
+    "start": 3.258,
+    "end": 3.721
+  },
+  {
+    "idx": 12,
+    "word": "apa",
+    "lang": "id",
+    "start": 3.721,
+    "end": 3.906
+  },
+  {
+    "idx": 13,
+    "word": "kelemahan",
+    "lang": "id",
+    "start": 3.906,
+    "end": 4.218
+  },
+  {
+    "idx": 14,
+    "word": "terbesarmu",
+    "lang": "id",
+    "start": 4.218,
+    "end": 4.867
+  },
+  {
+    "idx": 15,
+    "word": "Jawaban",
+    "lang": "id",
+    "start": 4.864,
+    "end": 5.327
+  },
+  {
+    "idx": 16,
+    "word": "klise",
+    "lang": "id",
+    "start": 5.327,
+    "end": 5.662
+  },
+  {
+    "idx": 17,
+    "word": "seperti",
+    "lang": "id",
+    "start": 5.662,
+    "end": 5.963
+  },
+  {
+    "idx": 18,
+    "word": "terlalu",
+    "lang": "id",
+    "start": 5.963,
+    "end": 6.264
+  },
+  {
+    "idx": 19,
+    "word": "perfeksionis",
+    "lang": "id",
+    "start": 6.264,
+    "end": 6.82
+  },
+  {
+    "idx": 20,
+    "word": "langsung",
+    "lang": "id",
+    "start": 6.82,
+    "end": 7.167
+  },
+  {
+    "idx": 21,
+    "word": "dianggap",
+    "lang": "id",
+    "start": 7.167,
+    "end": 7.514
+  },
+  {
+    "idx": 22,
+    "word": "tidak",
+    "lang": "id",
+    "start": 7.514,
+    "end": 7.711
+  },
+  {
+    "idx": 23,
+    "word": "jujur",
+    "lang": "id",
+    "start": 7.711,
+    "end": 8.058
+  },
+  {
+    "idx": 24,
+    "word": "oleh",
+    "lang": "id",
+    "start": 8.058,
+    "end": 8.209
+  },
+  {
+    "idx": 25,
+    "word": "perekrut",
+    "lang": "id",
+    "start": 8.209,
+    "end": 8.521
+  },
+  {
+    "idx": 26,
+    "word": "berpengalaman",
+    "lang": "id",
+    "start": 8.521,
+    "end": 9.227
+  },
+  {
+    "idx": 27,
+    "word": "Rumus",
+    "lang": "id",
+    "start": 9.999,
+    "end": 10.265
+  },
+  {
+    "idx": 28,
+    "word": "terbaiknya",
+    "lang": "id",
+    "start": 10.265,
+    "end": 10.948
+  },
+  {
+    "idx": 29,
+    "word": "akui",
+    "lang": "id",
+    "start": 11.203,
+    "end": 11.481
+  },
+  {
+    "idx": 30,
+    "word": "satu",
+    "lang": "id",
+    "start": 11.481,
+    "end": 11.7
+  },
+  {
+    "idx": 31,
+    "word": "kekurangan",
+    "lang": "id",
+    "start": 11.7,
+    "end": 12.048
+  },
+  {
+    "idx": 32,
+    "word": "nyata",
+    "lang": "id",
+    "start": 12.048,
+    "end": 12.291
+  },
+  {
+    "idx": 33,
+    "word": "yang",
+    "lang": "id",
+    "start": 12.291,
+    "end": 12.418
+  },
+  {
+    "idx": 34,
+    "word": "tidak",
+    "lang": "id",
+    "start": 12.418,
+    "end": 12.626
+  },
+  {
+    "idx": 35,
+    "word": "fatal",
+    "lang": "id",
+    "start": 12.626,
+    "end": 13.124
+  },
+  {
+    "idx": 36,
+    "word": "lalu",
+    "lang": "id",
+    "start": 13.379,
+    "end": 13.599
+  },
+  {
+    "idx": 37,
+    "word": "langsung",
+    "lang": "id",
+    "start": 13.599,
+    "end": 13.888
+  },
+  {
+    "idx": 38,
+    "word": "sebutkan",
+    "lang": "id",
+    "start": 13.888,
+    "end": 14.258
+  },
+  {
+    "idx": 39,
+    "word": "sistem",
+    "lang": "id",
+    "start": 14.258,
+    "end": 14.536
+  },
+  {
+    "idx": 40,
+    "word": "solusi",
+    "lang": "id",
+    "start": 14.536,
+    "end": 14.93
+  },
+  {
+    "idx": 41,
+    "word": "yang",
+    "lang": "id",
+    "start": 14.93,
+    "end": 15.022
+  },
+  {
+    "idx": 42,
+    "word": "sudah",
+    "lang": "id",
+    "start": 15.022,
+    "end": 15.254
+  },
+  {
+    "idx": 43,
+    "word": "kamu",
+    "lang": "id",
+    "start": 15.254,
+    "end": 15.439
+  },
+  {
+    "idx": 44,
+    "word": "bangun",
+    "lang": "id",
+    "start": 15.439,
+    "end": 15.913
+  },
+  {
+    "idx": 45,
+    "word": "Contoh",
+    "lang": "id",
+    "start": 16.689,
+    "end": 17.036
+  },
+  {
+    "idx": 46,
+    "word": "kalimat",
+    "lang": "id",
+    "start": 17.036,
+    "end": 17.337
+  },
+  {
+    "idx": 47,
+    "word": "bahasa",
+    "lang": "id",
+    "start": 17.337,
+    "end": 17.638
+  },
+  {
+    "idx": 48,
+    "word": "Inggrisnya",
+    "lang": "id",
+    "start": 17.638,
+    "end": 18.043
+  },
+  {
+    "idx": 49,
+    "word": "begini",
+    "lang": "id",
+    "start": 18.043,
+    "end": 18.599
+  },
+  {
+    "idx": 50,
+    "word": "I",
+    "lang": "en",
+    "start": 18.593,
+    "end": 18.63
+  },
+  {
+    "idx": 51,
+    "word": "used",
+    "lang": "en",
+    "start": 18.642,
+    "end": 18.838
+  },
+  {
+    "idx": 52,
+    "word": "to",
+    "lang": "en",
+    "start": 18.85,
+    "end": 18.912
+  },
+  {
+    "idx": 53,
+    "word": "spend",
+    "lang": "en",
+    "start": 18.924,
+    "end": 19.218
+  },
+  {
+    "idx": 54,
+    "word": "too",
+    "lang": "en",
+    "start": 19.23,
+    "end": 19.426
+  },
+  {
+    "idx": 55,
+    "word": "much",
+    "lang": "en",
+    "start": 19.439,
+    "end": 19.684
+  },
+  {
+    "idx": 56,
+    "word": "time",
+    "lang": "en",
+    "start": 19.696,
+    "end": 19.99
+  },
+  {
+    "idx": 57,
+    "word": "checking",
+    "lang": "en",
+    "start": 20.002,
+    "end": 20.309
+  },
+  {
+    "idx": 58,
+    "word": "minor",
+    "lang": "en",
+    "start": 20.321,
+    "end": 20.578
+  },
+  {
+    "idx": 59,
+    "word": "details",
+    "lang": "en",
+    "start": 20.591,
+    "end": 21.179
+  },
+  {
+    "idx": 60,
+    "word": "so",
+    "lang": "en",
+    "start": 21.461,
+    "end": 21.571
+  },
+  {
+    "idx": 61,
+    "word": "now",
+    "lang": "en",
+    "start": 21.583,
+    "end": 21.792
+  },
+  {
+    "idx": 62,
+    "word": "I",
+    "lang": "en",
+    "start": 21.804,
+    "end": 21.865
+  },
+  {
+    "idx": 63,
+    "word": "use",
+    "lang": "en",
+    "start": 21.877,
+    "end": 22.061
+  },
+  {
+    "idx": 64,
+    "word": "clear",
+    "lang": "en",
+    "start": 22.073,
+    "end": 22.318
+  },
+  {
+    "idx": 65,
+    "word": "time",
+    "lang": "en",
+    "start": 22.331,
+    "end": 22.6
+  },
+  {
+    "idx": 66,
+    "word": "limits",
+    "lang": "en",
+    "start": 22.613,
+    "end": 22.956
+  },
+  {
+    "idx": 67,
+    "word": "and",
+    "lang": "en",
+    "start": 22.968,
+    "end": 23.042
+  },
+  {
+    "idx": 68,
+    "word": "checklists",
+    "lang": "en",
+    "start": 23.054,
+    "end": 23.752
+  },
+  {
+    "idx": 69,
+    "word": "Formula",
+    "lang": "id",
+    "start": 23.855,
+    "end": 24.203
+  },
+  {
+    "idx": 70,
+    "word": "ini",
+    "lang": "id",
+    "start": 24.203,
+    "end": 24.411
+  },
+  {
+    "idx": 71,
+    "word": "membuktikan",
+    "lang": "id",
+    "start": 24.411,
+    "end": 24.886
+  },
+  {
+    "idx": 72,
+    "word": "kesadaran",
+    "lang": "id",
+    "start": 24.886,
+    "end": 25.291
+  },
+  {
+    "idx": 73,
+    "word": "diri",
+    "lang": "id",
+    "start": 25.291,
+    "end": 25.534
+  },
+  {
+    "idx": 74,
+    "word": "sekaligus",
+    "lang": "id",
+    "start": 25.534,
+    "end": 25.962
+  },
+  {
+    "idx": 75,
+    "word": "kemampuanmu",
+    "lang": "id",
+    "start": 25.962,
+    "end": 26.494
+  },
+  {
+    "idx": 76,
+    "word": "memperbaiki",
+    "lang": "id",
+    "start": 26.494,
+    "end": 26.992
+  },
+  {
+    "idx": 77,
+    "word": "cara",
+    "lang": "id",
+    "start": 26.992,
+    "end": 27.154
+  },
+  {
+    "idx": 78,
+    "word": "kerja",
+    "lang": "id",
+    "start": 27.154,
+    "end": 27.64
+  },
+  {
+    "idx": 79,
+    "word": "Simpan",
+    "lang": "id",
+    "start": 28.412,
+    "end": 28.771
+  },
+  {
+    "idx": 80,
+    "word": "video",
+    "lang": "id",
+    "start": 28.771,
+    "end": 29.014
+  },
+  {
+    "idx": 81,
+    "word": "ini",
+    "lang": "id",
+    "start": 29.014,
+    "end": 29.257
+  },
+  {
+    "idx": 82,
+    "word": "untuk",
+    "lang": "id",
+    "start": 29.257,
+    "end": 29.43
+  },
+  {
+    "idx": 83,
+    "word": "persiapan",
+    "lang": "id",
+    "start": 29.43,
+    "end": 29.847
+  },
+  {
+    "idx": 84,
+    "word": "wawancara",
+    "lang": "id",
+    "start": 29.847,
+    "end": 30.241
+  },
+  {
+    "idx": 85,
+    "word": "minggu",
+    "lang": "id",
+    "start": 30.241,
+    "end": 30.449
+  },
+  {
+    "idx": 86,
+    "word": "depan",
+    "lang": "id",
+    "start": 30.449,
+    "end": 30.912
+  }
+]

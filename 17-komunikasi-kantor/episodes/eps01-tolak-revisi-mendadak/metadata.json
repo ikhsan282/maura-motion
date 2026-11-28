@@ -1,0 +1,684 @@
+{
+  "dur": 32.5,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 6.77,
+      "title": "01 · Hook Chat Bos Jam 21:00",
+      "tag": "CHAT MALAM"
+    },
+    {
+      "id": 2,
+      "start": 6.77,
+      "end": 16.29,
+      "title": "02 · Hindari Balasan Emosional",
+      "tag": "TEKNIK VALIDASI"
+    },
+    {
+      "id": 3,
+      "start": 16.29,
+      "end": 19.5,
+      "title": "03 · Pengucapan Native English",
+      "tag": "FRASA ENGLISH PRO"
+    },
+    {
+      "id": 4,
+      "start": 19.5,
+      "end": 29.1,
+      "title": "04 · Sopan Tapi Batasan Tegas",
+      "tag": "KENAPA AMPUH"
+    },
+    {
+      "id": 5,
+      "start": 29.1,
+      "end": 32.5,
+      "title": "05 · Save & Praktek Besok",
+      "tag": "TEMPLAT SIAP COPY"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Jam",
+      "lang": "id",
+      "start": 0.098,
+      "end": 0.353
+    },
+    {
+      "idx": 1,
+      "word": "sembilan",
+      "lang": "id",
+      "start": 0.353,
+      "end": 0.642
+    },
+    {
+      "idx": 2,
+      "word": "malam",
+      "lang": "id",
+      "start": 0.642,
+      "end": 0.839
+    },
+    {
+      "idx": 3,
+      "word": "tiba-tiba",
+      "lang": "id",
+      "start": 0.839,
+      "end": 1.279
+    },
+    {
+      "idx": 4,
+      "word": "dapat",
+      "lang": "id",
+      "start": 1.279,
+      "end": 1.522
+    },
+    {
+      "idx": 5,
+      "word": "chat",
+      "lang": "id",
+      "start": 1.522,
+      "end": 1.707
+    },
+    {
+      "idx": 6,
+      "word": "dari",
+      "lang": "id",
+      "start": 1.707,
+      "end": 1.857
+    },
+    {
+      "idx": 7,
+      "word": "atasan",
+      "lang": "id",
+      "start": 1.857,
+      "end": 2.181
+    },
+    {
+      "idx": 8,
+      "word": "minta",
+      "lang": "id",
+      "start": 2.182,
+      "end": 2.367
+    },
+    {
+      "idx": 9,
+      "word": "revisi",
+      "lang": "id",
+      "start": 2.367,
+      "end": 2.691
+    },
+    {
+      "idx": 10,
+      "word": "selesai",
+      "lang": "id",
+      "start": 2.691,
+      "end": 3.015
+    },
+    {
+      "idx": 11,
+      "word": "sekarang",
+      "lang": "id",
+      "start": 3.015,
+      "end": 3.524
+    },
+    {
+      "idx": 12,
+      "word": "Jangan",
+      "lang": "id",
+      "start": 4.296,
+      "end": 4.643
+    },
+    {
+      "idx": 13,
+      "word": "langsung",
+      "lang": "id",
+      "start": 4.643,
+      "end": 4.932
+    },
+    {
+      "idx": 14,
+      "word": "membalas",
+      "lang": "id",
+      "start": 4.932,
+      "end": 5.314
+    },
+    {
+      "idx": 15,
+      "word": "dengan",
+      "lang": "id",
+      "start": 5.314,
+      "end": 5.499
+    },
+    {
+      "idx": 16,
+      "word": "kalimat",
+      "lang": "id",
+      "start": 5.5,
+      "end": 5.858
+    },
+    {
+      "idx": 17,
+      "word": "Tidak",
+      "lang": "id",
+      "start": 5.858,
+      "end": 6.043
+    },
+    {
+      "idx": 18,
+      "word": "bisa",
+      "lang": "id",
+      "start": 6.043,
+      "end": 6.24
+    },
+    {
+      "idx": 19,
+      "word": "jam",
+      "lang": "id",
+      "start": 6.24,
+      "end": 6.402
+    },
+    {
+      "idx": 20,
+      "word": "segini",
+      "lang": "id",
+      "start": 6.402,
+      "end": 6.923
+    },
+    {
+      "idx": 21,
+      "word": "Gunakan",
+      "lang": "id",
+      "start": 6.909,
+      "end": 7.372
+    },
+    {
+      "idx": 22,
+      "word": "teknik",
+      "lang": "id",
+      "start": 7.372,
+      "end": 7.627
+    },
+    {
+      "idx": 23,
+      "word": "Validasi",
+      "lang": "id",
+      "start": 7.627,
+      "end": 8.032
+    },
+    {
+      "idx": 24,
+      "word": "lalu",
+      "lang": "id",
+      "start": 8.032,
+      "end": 8.217
+    },
+    {
+      "idx": 25,
+      "word": "Jadwal",
+      "lang": "id",
+      "start": 8.217,
+      "end": 8.553
+    },
+    {
+      "idx": 26,
+      "word": "Pagi",
+      "lang": "id",
+      "start": 8.553,
+      "end": 8.888
+    },
+    {
+      "idx": 27,
+      "word": "agar",
+      "lang": "id",
+      "start": 8.888,
+      "end": 9.108
+    },
+    {
+      "idx": 28,
+      "word": "tetap",
+      "lang": "id",
+      "start": 9.108,
+      "end": 9.351
+    },
+    {
+      "idx": 29,
+      "word": "kooperatif",
+      "lang": "id",
+      "start": 9.351,
+      "end": 9.837
+    },
+    {
+      "idx": 30,
+      "word": "sekaligus",
+      "lang": "id",
+      "start": 9.837,
+      "end": 10.312
+    },
+    {
+      "idx": 31,
+      "word": "menjaga",
+      "lang": "id",
+      "start": 10.312,
+      "end": 10.671
+    },
+    {
+      "idx": 32,
+      "word": "batasan",
+      "lang": "id",
+      "start": 10.671,
+      "end": 11.006
+    },
+    {
+      "idx": 33,
+      "word": "istirahat",
+      "lang": "id",
+      "start": 11.006,
+      "end": 11.678
+    },
+    {
+      "idx": 34,
+      "word": "Daripada",
+      "lang": "id",
+      "start": 12.459,
+      "end": 12.887
+    },
+    {
+      "idx": 35,
+      "word": "menolak",
+      "lang": "id",
+      "start": 12.887,
+      "end": 13.177
+    },
+    {
+      "idx": 36,
+      "word": "mentah-mentah",
+      "lang": "id",
+      "start": 13.177,
+      "end": 13.906
+    },
+    {
+      "idx": 37,
+      "word": "kirimkan",
+      "lang": "id",
+      "start": 14.161,
+      "end": 14.554
+    },
+    {
+      "idx": 38,
+      "word": "frasa",
+      "lang": "id",
+      "start": 14.554,
+      "end": 14.82
+    },
+    {
+      "idx": 39,
+      "word": "profesional",
+      "lang": "id",
+      "start": 14.82,
+      "end": 15.399
+    },
+    {
+      "idx": 40,
+      "word": "bahasa",
+      "lang": "id",
+      "start": 15.399,
+      "end": 15.723
+    },
+    {
+      "idx": 41,
+      "word": "Inggris",
+      "lang": "id",
+      "start": 15.723,
+      "end": 16.024
+    },
+    {
+      "idx": 42,
+      "word": "ini",
+      "lang": "id",
+      "start": 16.024,
+      "end": 16.417
+    },
+    {
+      "idx": 43,
+      "word": "Thanks",
+      "lang": "en",
+      "start": 16.428,
+      "end": 16.575
+    },
+    {
+      "idx": 44,
+      "word": "for",
+      "lang": "en",
+      "start": 16.588,
+      "end": 16.698
+    },
+    {
+      "idx": 45,
+      "word": "flagging",
+      "lang": "en",
+      "start": 16.71,
+      "end": 17.139
+    },
+    {
+      "idx": 46,
+      "word": "this",
+      "lang": "en",
+      "start": 17.151,
+      "end": 17.494
+    },
+    {
+      "idx": 47,
+      "word": "I",
+      "lang": "en",
+      "start": 17.899,
+      "end": 17.972
+    },
+    {
+      "idx": 48,
+      "word": "will",
+      "lang": "en",
+      "start": 17.985,
+      "end": 18.107
+    },
+    {
+      "idx": 49,
+      "word": "prioritize",
+      "lang": "en",
+      "start": 18.119,
+      "end": 18.818
+    },
+    {
+      "idx": 50,
+      "word": "this",
+      "lang": "en",
+      "start": 18.83,
+      "end": 19.002
+    },
+    {
+      "idx": 51,
+      "word": "update",
+      "lang": "en",
+      "start": 19.075,
+      "end": 19.48
+    },
+    {
+      "idx": 52,
+      "word": "first",
+      "lang": "en",
+      "start": 19.492,
+      "end": 19.835
+    },
+    {
+      "idx": 53,
+      "word": "thing",
+      "lang": "en",
+      "start": 19.847,
+      "end": 20.007
+    },
+    {
+      "idx": 54,
+      "word": "tomorrow",
+      "lang": "en",
+      "start": 20.019,
+      "end": 20.546
+    },
+    {
+      "idx": 55,
+      "word": "at",
+      "lang": "en",
+      "start": 20.742,
+      "end": 20.852
+    },
+    {
+      "idx": 56,
+      "word": "9 AM",
+      "lang": "en",
+      "start": 20.864,
+      "end": 21.563
+    },
+    {
+      "idx": 57,
+      "word": "Kalimat",
+      "lang": "id",
+      "start": 21.703,
+      "end": 21.969
+    },
+    {
+      "idx": 58,
+      "word": "tersebut",
+      "lang": "id",
+      "start": 21.969,
+      "end": 22.328
+    },
+    {
+      "idx": 59,
+      "word": "mengapresiasi",
+      "lang": "id",
+      "start": 22.328,
+      "end": 22.872
+    },
+    {
+      "idx": 60,
+      "word": "laporan",
+      "lang": "id",
+      "start": 22.872,
+      "end": 23.138
+    },
+    {
+      "idx": 61,
+      "word": "atasan",
+      "lang": "id",
+      "start": 23.138,
+      "end": 23.682
+    },
+    {
+      "idx": 62,
+      "word": "tidak",
+      "lang": "id",
+      "start": 23.937,
+      "end": 24.122
+    },
+    {
+      "idx": 63,
+      "word": "mengiyakan",
+      "lang": "id",
+      "start": 24.122,
+      "end": 24.469
+    },
+    {
+      "idx": 64,
+      "word": "lembur",
+      "lang": "id",
+      "start": 24.469,
+      "end": 24.677
+    },
+    {
+      "idx": 65,
+      "word": "tengah",
+      "lang": "id",
+      "start": 24.677,
+      "end": 24.874
+    },
+    {
+      "idx": 66,
+      "word": "malam",
+      "lang": "id",
+      "start": 24.874,
+      "end": 25.337
+    },
+    {
+      "idx": 67,
+      "word": "serta",
+      "lang": "id",
+      "start": 25.569,
+      "end": 25.846
+    },
+    {
+      "idx": 68,
+      "word": "memberi",
+      "lang": "id",
+      "start": 25.846,
+      "end": 26.043
+    },
+    {
+      "idx": 69,
+      "word": "kepastian",
+      "lang": "id",
+      "start": 26.043,
+      "end": 26.483
+    },
+    {
+      "idx": 70,
+      "word": "jam",
+      "lang": "id",
+      "start": 26.483,
+      "end": 26.691
+    },
+    {
+      "idx": 71,
+      "word": "selesai",
+      "lang": "id",
+      "start": 26.691,
+      "end": 27.027
+    },
+    {
+      "idx": 72,
+      "word": "besok",
+      "lang": "id",
+      "start": 27.027,
+      "end": 27.293
+    },
+    {
+      "idx": 73,
+      "word": "pagi",
+      "lang": "id",
+      "start": 27.293,
+      "end": 27.559
+    },
+    {
+      "idx": 74,
+      "word": "jam",
+      "lang": "id",
+      "start": 27.559,
+      "end": 27.756
+    },
+    {
+      "idx": 75,
+      "word": "sembilan",
+      "lang": "id",
+      "start": 27.756,
+      "end": 28.034
+    },
+    {
+      "idx": 76,
+      "word": "tepat",
+      "lang": "id",
+      "start": 28.034,
+      "end": 28.462
+    },
+    {
+      "idx": 77,
+      "word": "Simpan",
+      "lang": "id",
+      "start": 29.236,
+      "end": 29.618
+    },
+    {
+      "idx": 78,
+      "word": "templat",
+      "lang": "id",
+      "start": 29.618,
+      "end": 29.872
+    },
+    {
+      "idx": 79,
+      "word": "chat",
+      "lang": "id",
+      "start": 29.872,
+      "end": 30.023
+    },
+    {
+      "idx": 80,
+      "word": "elegan",
+      "lang": "id",
+      "start": 30.023,
+      "end": 30.277
+    },
+    {
+      "idx": 81,
+      "word": "ini",
+      "lang": "id",
+      "start": 30.277,
+      "end": 30.544
+    },
+    {
+      "idx": 82,
+      "word": "buat",
+      "lang": "id",
+      "start": 30.544,
+      "end": 30.717
+    },
+    {
+      "idx": 83,
+      "word": "jaga-jaga",
+      "lang": "id",
+      "start": 30.717,
+      "end": 31.226
+    },
+    {
+      "idx": 84,
+      "word": "besok",
+      "lang": "id",
+      "start": 31.226,
+      "end": 31.458
+    },
+    {
+      "idx": 85,
+      "word": "kerja",
+      "lang": "id",
+      "start": 31.458,
+      "end": 31.932
+    }
+  ],
+  "hookB": {
+    "dur": 30.61,
+    "shots": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 4.86,
+        "title": "01 · Hook Chat Bos Jam 21:00",
+        "tag": "HOOK B · DATA"
+      },
+      {
+        "id": 2,
+        "start": 4.86,
+        "end": 14.4,
+        "title": "02 · Hindari Balasan Emosional",
+        "tag": "TEKNIK VALIDASI"
+      },
+      {
+        "id": 3,
+        "start": 14.4,
+        "end": 18.37,
+        "title": "03 · Pengucapan Native English",
+        "tag": "FRASA ENGLISH PRO"
+      },
+      {
+        "id": 4,
+        "start": 18.37,
+        "end": 27.2,
+        "title": "04 · Sopan Tapi Batasan Tegas",
+        "tag": "KENAPA AMPUH"
+      },
+      {
+        "id": 5,
+        "start": 27.2,
+        "end": 30.61,
+        "title": "05 · Save & Praktek Besok",
+        "tag": "TEMPLAT SIAP COPY"
+      }
+    ]
+  }
+}

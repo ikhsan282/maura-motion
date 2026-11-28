@@ -1,0 +1,569 @@
+[
+  {
+    "idx": 0,
+    "word": "Satu",
+    "lang": "id",
+    "start": 0.098,
+    "end": 0.399
+  },
+  {
+    "idx": 1,
+    "word": "kalimat",
+    "lang": "id",
+    "start": 0.399,
+    "end": 0.677
+  },
+  {
+    "idx": 2,
+    "word": "balasan",
+    "lang": "id",
+    "start": 0.677,
+    "end": 1.024
+  },
+  {
+    "idx": 3,
+    "word": "chat",
+    "lang": "id",
+    "start": 1.024,
+    "end": 1.221
+  },
+  {
+    "idx": 4,
+    "word": "yang",
+    "lang": "id",
+    "start": 1.221,
+    "end": 1.337
+  },
+  {
+    "idx": 5,
+    "word": "terburu-buru",
+    "lang": "id",
+    "start": 1.337,
+    "end": 1.823
+  },
+  {
+    "idx": 6,
+    "word": "jam",
+    "lang": "id",
+    "start": 1.823,
+    "end": 2.008
+  },
+  {
+    "idx": 7,
+    "word": "sembilan",
+    "lang": "id",
+    "start": 2.008,
+    "end": 2.286
+  },
+  {
+    "idx": 8,
+    "word": "malam",
+    "lang": "id",
+    "start": 2.286,
+    "end": 2.61
+  },
+  {
+    "idx": 9,
+    "word": "bisa",
+    "lang": "id",
+    "start": 2.61,
+    "end": 2.83
+  },
+  {
+    "idx": 10,
+    "word": "merusak",
+    "lang": "id",
+    "start": 2.83,
+    "end": 3.119
+  },
+  {
+    "idx": 11,
+    "word": "penilaian",
+    "lang": "id",
+    "start": 3.119,
+    "end": 3.513
+  },
+  {
+    "idx": 12,
+    "word": "profesionalmu",
+    "lang": "id",
+    "start": 3.513,
+    "end": 4.184
+  },
+  {
+    "idx": 13,
+    "word": "di",
+    "lang": "id",
+    "start": 4.184,
+    "end": 4.276
+  },
+  {
+    "idx": 14,
+    "word": "mata",
+    "lang": "id",
+    "start": 4.276,
+    "end": 4.45
+  },
+  {
+    "idx": 15,
+    "word": "atasan",
+    "lang": "id",
+    "start": 4.45,
+    "end": 4.994
+  },
+  {
+    "idx": 16,
+    "word": "Gunakan",
+    "lang": "id",
+    "start": 4.999,
+    "end": 5.462
+  },
+  {
+    "idx": 17,
+    "word": "teknik",
+    "lang": "id",
+    "start": 5.462,
+    "end": 5.717
+  },
+  {
+    "idx": 18,
+    "word": "Validasi",
+    "lang": "id",
+    "start": 5.717,
+    "end": 6.122
+  },
+  {
+    "idx": 19,
+    "word": "lalu",
+    "lang": "id",
+    "start": 6.122,
+    "end": 6.307
+  },
+  {
+    "idx": 20,
+    "word": "Jadwal",
+    "lang": "id",
+    "start": 6.307,
+    "end": 6.642
+  },
+  {
+    "idx": 21,
+    "word": "Pagi",
+    "lang": "id",
+    "start": 6.642,
+    "end": 6.978
+  },
+  {
+    "idx": 22,
+    "word": "agar",
+    "lang": "id",
+    "start": 6.978,
+    "end": 7.198
+  },
+  {
+    "idx": 23,
+    "word": "tetap",
+    "lang": "id",
+    "start": 7.198,
+    "end": 7.441
+  },
+  {
+    "idx": 24,
+    "word": "kooperatif",
+    "lang": "id",
+    "start": 7.441,
+    "end": 7.927
+  },
+  {
+    "idx": 25,
+    "word": "sekaligus",
+    "lang": "id",
+    "start": 7.927,
+    "end": 8.402
+  },
+  {
+    "idx": 26,
+    "word": "menjaga",
+    "lang": "id",
+    "start": 8.402,
+    "end": 8.76
+  },
+  {
+    "idx": 27,
+    "word": "batasan",
+    "lang": "id",
+    "start": 8.76,
+    "end": 9.096
+  },
+  {
+    "idx": 28,
+    "word": "istirahat",
+    "lang": "id",
+    "start": 9.096,
+    "end": 9.767
+  },
+  {
+    "idx": 29,
+    "word": "Daripada",
+    "lang": "id",
+    "start": 10.549,
+    "end": 10.977
+  },
+  {
+    "idx": 30,
+    "word": "menolak",
+    "lang": "id",
+    "start": 10.977,
+    "end": 11.266
+  },
+  {
+    "idx": 31,
+    "word": "mentah-mentah",
+    "lang": "id",
+    "start": 11.267,
+    "end": 11.996
+  },
+  {
+    "idx": 32,
+    "word": "kirimkan",
+    "lang": "id",
+    "start": 12.25,
+    "end": 12.644
+  },
+  {
+    "idx": 33,
+    "word": "frasa",
+    "lang": "id",
+    "start": 12.644,
+    "end": 12.91
+  },
+  {
+    "idx": 34,
+    "word": "profesional",
+    "lang": "id",
+    "start": 12.91,
+    "end": 13.489
+  },
+  {
+    "idx": 35,
+    "word": "bahasa",
+    "lang": "id",
+    "start": 13.489,
+    "end": 13.813
+  },
+  {
+    "idx": 36,
+    "word": "Inggris",
+    "lang": "id",
+    "start": 13.813,
+    "end": 14.114
+  },
+  {
+    "idx": 37,
+    "word": "ini",
+    "lang": "id",
+    "start": 14.114,
+    "end": 14.507
+  },
+  {
+    "idx": 38,
+    "word": "Thanks",
+    "lang": "en",
+    "start": 14.537,
+    "end": 14.684
+  },
+  {
+    "idx": 39,
+    "word": "for",
+    "lang": "en",
+    "start": 14.696,
+    "end": 14.806
+  },
+  {
+    "idx": 40,
+    "word": "flagging",
+    "lang": "en",
+    "start": 14.819,
+    "end": 15.248
+  },
+  {
+    "idx": 41,
+    "word": "this",
+    "lang": "en",
+    "start": 15.26,
+    "end": 15.603
+  },
+  {
+    "idx": 42,
+    "word": "I",
+    "lang": "en",
+    "start": 16.007,
+    "end": 16.081
+  },
+  {
+    "idx": 43,
+    "word": "will",
+    "lang": "en",
+    "start": 16.093,
+    "end": 16.216
+  },
+  {
+    "idx": 44,
+    "word": "prioritize",
+    "lang": "en",
+    "start": 16.228,
+    "end": 16.926
+  },
+  {
+    "idx": 45,
+    "word": "this",
+    "lang": "en",
+    "start": 16.939,
+    "end": 17.11
+  },
+  {
+    "idx": 46,
+    "word": "update",
+    "lang": "en",
+    "start": 17.184,
+    "end": 17.588
+  },
+  {
+    "idx": 47,
+    "word": "first",
+    "lang": "en",
+    "start": 17.601,
+    "end": 17.944
+  },
+  {
+    "idx": 48,
+    "word": "thing",
+    "lang": "en",
+    "start": 17.956,
+    "end": 18.115
+  },
+  {
+    "idx": 49,
+    "word": "tomorrow",
+    "lang": "en",
+    "start": 18.128,
+    "end": 18.654
+  },
+  {
+    "idx": 50,
+    "word": "at",
+    "lang": "en",
+    "start": 18.851,
+    "end": 18.961
+  },
+  {
+    "idx": 51,
+    "word": "9 AM",
+    "lang": "en",
+    "start": 18.973,
+    "end": 19.672
+  },
+  {
+    "idx": 52,
+    "word": "Kalimat",
+    "lang": "id",
+    "start": 19.811,
+    "end": 20.078
+  },
+  {
+    "idx": 53,
+    "word": "tersebut",
+    "lang": "id",
+    "start": 20.078,
+    "end": 20.436
+  },
+  {
+    "idx": 54,
+    "word": "mengapresiasi",
+    "lang": "id",
+    "start": 20.436,
+    "end": 20.98
+  },
+  {
+    "idx": 55,
+    "word": "laporan",
+    "lang": "id",
+    "start": 20.98,
+    "end": 21.247
+  },
+  {
+    "idx": 56,
+    "word": "atasan",
+    "lang": "id",
+    "start": 21.247,
+    "end": 21.791
+  },
+  {
+    "idx": 57,
+    "word": "tidak",
+    "lang": "id",
+    "start": 22.045,
+    "end": 22.23
+  },
+  {
+    "idx": 58,
+    "word": "mengiyakan",
+    "lang": "id",
+    "start": 22.23,
+    "end": 22.578
+  },
+  {
+    "idx": 59,
+    "word": "lembur",
+    "lang": "id",
+    "start": 22.578,
+    "end": 22.786
+  },
+  {
+    "idx": 60,
+    "word": "tengah",
+    "lang": "id",
+    "start": 22.786,
+    "end": 22.983
+  },
+  {
+    "idx": 61,
+    "word": "malam",
+    "lang": "id",
+    "start": 22.983,
+    "end": 23.446
+  },
+  {
+    "idx": 62,
+    "word": "serta",
+    "lang": "id",
+    "start": 23.677,
+    "end": 23.955
+  },
+  {
+    "idx": 63,
+    "word": "memberi",
+    "lang": "id",
+    "start": 23.955,
+    "end": 24.152
+  },
+  {
+    "idx": 64,
+    "word": "kepastian",
+    "lang": "id",
+    "start": 24.152,
+    "end": 24.591
+  },
+  {
+    "idx": 65,
+    "word": "jam",
+    "lang": "id",
+    "start": 24.591,
+    "end": 24.8
+  },
+  {
+    "idx": 66,
+    "word": "selesai",
+    "lang": "id",
+    "start": 24.8,
+    "end": 25.135
+  },
+  {
+    "idx": 67,
+    "word": "besok",
+    "lang": "id",
+    "start": 25.135,
+    "end": 25.402
+  },
+  {
+    "idx": 68,
+    "word": "pagi",
+    "lang": "id",
+    "start": 25.402,
+    "end": 25.668
+  },
+  {
+    "idx": 69,
+    "word": "jam",
+    "lang": "id",
+    "start": 25.668,
+    "end": 25.865
+  },
+  {
+    "idx": 70,
+    "word": "sembilan",
+    "lang": "id",
+    "start": 25.865,
+    "end": 26.142
+  },
+  {
+    "idx": 71,
+    "word": "tepat",
+    "lang": "id",
+    "start": 26.142,
+    "end": 26.571
+  },
+  {
+    "idx": 72,
+    "word": "Simpan",
+    "lang": "id",
+    "start": 27.344,
+    "end": 27.726
+  },
+  {
+    "idx": 73,
+    "word": "templat",
+    "lang": "id",
+    "start": 27.726,
+    "end": 27.981
+  },
+  {
+    "idx": 74,
+    "word": "chat",
+    "lang": "id",
+    "start": 27.981,
+    "end": 28.131
+  },
+  {
+    "idx": 75,
+    "word": "elegan",
+    "lang": "id",
+    "start": 28.131,
+    "end": 28.386
+  },
+  {
+    "idx": 76,
+    "word": "ini",
+    "lang": "id",
+    "start": 28.386,
+    "end": 28.652
+  },
+  {
+    "idx": 77,
+    "word": "buat",
+    "lang": "id",
+    "start": 28.652,
+    "end": 28.826
+  },
+  {
+    "idx": 78,
+    "word": "jaga-jaga",
+    "lang": "id",
+    "start": 28.826,
+    "end": 29.335
+  },
+  {
+    "idx": 79,
+    "word": "besok",
+    "lang": "id",
+    "start": 29.335,
+    "end": 29.566
+  },
+  {
+    "idx": 80,
+    "word": "kerja",
+    "lang": "id",
+    "start": 29.566,
+    "end": 30.041
+  }
+]
