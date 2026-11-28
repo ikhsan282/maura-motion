@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FISIOLOGI KERJA · Studio Konten Dewasa (MASKOT: DOKTER)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #090d16; color: #f8fafc;
+      font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px; gap: 16px;
+    }
+    header {
+      width: 100%; max-width: 1240px; background: #131b2e; border: 2px solid #26344f;
+      padding: 16px 24px; border-radius: 16px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    }
+    header h1 { font-size: 20px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
+    .badge-acc {
+      background: #0284c7; color: #090d16; font-size: 11px; font-weight: 900;
+      padding: 4px 10px; border-radius: 8px; letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .nav-tabs { display: flex; gap: 8px; background: #090d16; padding: 5px; border-radius: 12px; border: 1.5px solid #26344f; }
+    .tab-btn {
+      padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 800; cursor: pointer;
+      border: none; background: transparent; color: #94a3b8; transition: all 0.15s;
+    }
+    .tab-btn.active { background: #0284c7; color: #090d16; }
+    .status-badge {
+      padding: 6px 14px; background: rgba(255,255,255,0.06); border: 1.5px solid #0284c7;
+      border-radius: 8px; font-family: monospace; font-size: 12px; font-weight: 800; color: #e2e8f0;
+    }
+    .episode-bar { width: 100%; max-width: 1240px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 780px) { .episode-bar { grid-template-columns: 1fr; } }
+    .ep-tab {
+      background: #131b2e; border: 2px solid #26344f; border-radius: 14px; padding: 14px 18px;
+      cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 4px; transition: all 0.15s;
+    }
+    .ep-tab:hover, .ep-tab.active { border-color: #0284c7; background: #1a2640; }
+    .ep-tab-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 900; color: #0284c7; font-family: monospace; }
+    .ep-tab-title { font-size: 14px; font-weight: 800; color: #f8fafc; }
+
+    .workspace { display: grid; grid-template-columns: 390px 1fr; gap: 28px; width: 100%; max-width: 1240px; align-items: start; }
+    @media (max-width: 920px) { .workspace { grid-template-columns: 1fr; justify-items: center; } }
+    .device-frame {
+      width: 372px; height: 660px; background: #020617; border-radius: 28px; overflow: hidden;
+      border: 4px solid #26344f; box-shadow: 0 18px 42px rgba(0,0,0,0.65); position: relative;
+    }
+    #stage { width: 100%; height: 100%; display: block; }
+    .control-card { background: #131b2e; border: 2px solid #26344f; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 18px; width: 100%; }
+    .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #cbd5e1; font-weight: 800; border-bottom: 1.5px solid #26344f; padding-bottom: 8px; display: flex; justify-content: space-between; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    button.ctrl-btn { padding: 12px 20px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer; display: flex; align-items: center; gap: 8px; border: 2px solid #020617; box-shadow: 3px 3px 0 #020617; }
+    button.ctrl-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #020617; }
+    .btn-play { background: #10b981; color: #052e16; }
+    .btn-render { background: #0284c7; color: #090d16; }
+
+    .timeline-box { background: #090d16; border: 1.5px solid #26344f; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .progress-track { width: 100%; height: 12px; background: #26344f; border-radius: 6px; overflow: hidden; cursor: pointer; }
+    .progress-fill { height: 100%; background: #0284c7; width: 0%; }
+    .sliders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slider-item { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: #94a3b8; font-weight: 700; }
+    .slider-item input { accent-color: #0284c7; cursor: pointer; }
+
+    .shot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .shot-grid { grid-template-columns: repeat(2, 1fr); } }
+    .shot-btn { background: #090d16; border: 1.5px solid #26344f; color: #cbd5e1; border-radius: 10px; padding: 9px 10px; font-size: 11.5px; font-weight: 800; cursor: pointer; text-align: left; }
+    .shot-btn:hover { border-color: #0284c7; }
+    .shot-btn.active { background: #0284c7; border-color: #0284c7; color: #090d16; }
+
+    .sheet-view { display: none; width: 100%; max-width: 1240px; flex-direction: column; gap: 18px; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .sheet-card { background: #131b2e; border: 2px solid #26344f; border-radius: 14px; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; }
+    .sheet-card:hover { border-color: #0284c7; }
+    .sheet-card canvas { width: 100%; height: auto; display: block; background: #020617; }
+    .sheet-info { padding: 10px 12px; font-size: 12px; font-weight: 800; color: #e2e8f0; }
+    .sheet-sub { font-size: 11px; color: #94a3b8; margin-top: 2px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🫀 FISIOLOGI KERJA <span class="badge-acc">MASKOT: DOKTER</span></h1>
+    <div class="nav-tabs">
+      <button id="tab-btn-studio" class="tab-btn active" onclick="switchTab('studio')">🎬 Studio Video</button>
+      <button id="tab-btn-contact" class="tab-btn" onclick="switchTab('contact')">🖼️ Lembar Kontak</button>
+      <button id="tab-btn-sb" class="tab-btn" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+    </div>
+    <div id="status-badge" class="status-badge">SIAP PREVIEW</div>
+  </header>
+
+  <div class="episode-bar">
+    <button id="ep-tab-eps01" class="ep-tab active" onclick="switchEpisode('eps01')">
+      <div class="ep-tab-top"><span>EPS01 · SAINS TUBUH</span><span>43.5s</span></div>
+      <div class="ep-tab-title">Episode 01 · Kenapa Jam 2 Siang Selalu Ngantuk Berat?</div>
+    </button>
+    <button id="ep-tab-eps02" class="ep-tab" onclick="switchEpisode('eps02')">
+      <div class="ep-tab-top"><span>EPS02 · SAINS TUBUH</span><span>42.7s</span></div>
+      <div class="ep-tab-title">Episode 02 · Duduk 8 Jam: Beban 27 Kg Diam-Diam di Lehermu</div>
+    </button>
+    <button id="ep-tab-eps03" class="ep-tab" onclick="switchEpisode('eps03')">
+      <div class="ep-tab-top"><span>EPS03 · SAINS TUBUH</span><span>42.3s</span></div>
+      <div class="ep-tab-title">Episode 03 · Minum Kopi Baru Bangun? Malah Bikin Lemas Siang!</div>
+    </button>
+  </div>
+
+  <div id="view-studio" class="workspace">
+    <div class="device-frame"><canvas id="stage" width="720" height="1280"></canvas></div>
+    <div class="control-card">
+      <div class="section-title"><span id="panel-title">Episode 01</span><span id="time-display">00:00 / 00:00</span></div>
+      <div class="btn-row">
+        <button id="btn-play" class="ctrl-btn btn-play" onclick="togglePlay()">▶ Putar Audio + Animasi</button>
+        <button id="btn-render" class="ctrl-btn btn-render" onclick="startFastRender()">🔴 Render Video & Audio (.webm)</button>
+        <button id="btn-safezone" class="ctrl-btn" style="background:#1e293b;color:#cbd5e1;" onclick="toggleSafeZone()">📱 Safe Zone</button>
+      </div>
+      <div class="timeline-box">
+        <div class="progress-track" onclick="seekTimeline(event)"><div id="progress-fill" class="progress-fill"></div></div>
+        <div class="sliders">
+          <label class="slider-item">🎙️ Volume VO <input type="range" min="0" max="100" value="100" oninput="setVol('vo', this.value)"></label>
+          <label class="slider-item">🎵 Musik Modern <input type="range" min="0" max="100" value="26" oninput="setVol('bgm', this.value)"></label>
+          <label class="slider-item">🔊 UI SFX <input type="range" min="0" max="100" value="55" oninput="setVol('sfx', this.value)"></label>
+        </div>
+      </div>
+      <div class="section-title"><span>Lompat Babak</span><span id="shot-label">-</span></div>
+      <div id="shot-grid" class="shot-grid"></div>
+    </div>
+  </div>
+
+  <div id="view-contact" class="sheet-view">
+    <div class="section-title"><span id="contact-title">Lembar Kontak 10 Panel</span><span>KLIK PANEL UNTUK LOMPAT</span></div>
+    <div id="contact-grid" class="sheet-grid"></div>
+  </div>
+
+  <div id="view-sb" class="sheet-view">
+    <div class="section-title"><span id="sb-title">Storyboard 16 Frame Kunci</span><span>KLIK FRAME UNTUK PREVIEW</span></div>
+    <div id="sb-grid" class="sheet-grid"></div>
+  </div>
+
+  <script src="assets_bundle.js"></script>
+  <script>
+    const ACC_DIR = "11-sains-kesehatan";
+    const STUDIO_META = {"dir":"11-sains-kesehatan","styleFamily":"vector_mascot","brand":"FISIOLOGI KERJA","handle":"@fisiologikerja.id","courseTag":"SAINS TUBUH","emoji":"🫀","accent":"#0284c7","voice":"id-ID-ArdiNeural","episodes":{"eps01":{"id":"eps01","folder":"eps01-ngantuk-jam-2-siang","title":"Episode 01 · Kenapa Jam 2 Siang Selalu Ngantuk Berat?","dur":43.54,"shots":[{"id":1,"start":0,"end":10.15,"title":"01 · Ngantuk Berat Usai Makan","tag":"FENOMENA JAM 2 SIANG","headline":"FENOMENA JAM 2 SIANG"},{"id":2,"start":10.15,"end":16.85,"title":"02 · Spike Gula >160 mg/dL","tag":"LONJAKAN GLUKOSA","headline":"LONJAKAN GLUKOSA"},{"id":3,"start":16.85,"end":27.28,"title":"03 · Gula Anjlok Ke Merah","tag":"FASE CRASH INSULIN","headline":"FASE CRASH INSULIN"},{"id":4,"start":27.28,"end":35.07,"title":"04 · Serat -> Protein -> Nasi","tag":"ATURAN URUTAN MAKAN","headline":"ATURAN URUTAN MAKAN"},{"id":5,"start":35.07,"end":40.43,"title":"05 · Spike Turun 40%","tag":"STABILITAS ENERGI","headline":"STABILITAS ENERGI"},{"id":6,"start":40.43,"end":43.54,"title":"06 · CTA Tes di Meja Kerja","tag":"PRAKTIK SIANG INI","headline":"PRAKTIK SIANG INI"}],"words":[{"idx":0,"word":"Jam","start":0.108,"end":0.339},{"idx":1,"word":"satu","start":0.339,"end":0.548},{"idx":2,"word":"makan","start":0.548,"end":0.768},{"idx":3,"word":"siang","start":0.768,"end":0.976},{"idx":4,"word":"enak","start":0.976,"end":1.439},{"idx":5,"word":"kenapa","start":1.682,"end":1.971},{"idx":6,"word":"jam","start":1.971,"end":2.156},{"idx":7,"word":"dua","start":2.156,"end":2.284},{"idx":8,"word":"siang","start":2.284,"end":2.515},{"idx":9,"word":"langsung","start":2.515,"end":2.816},{"idx":10,"word":"ngantuk","start":2.816,"end":3.036},{"idx":11,"word":"berat","start":3.036,"end":3.21},{"idx":12,"word":"susah","start":3.21,"end":3.441},{"idx":13,"word":"fokus","start":3.441,"end":3.673},{"idx":14,"word":"kerja","start":3.673,"end":4.147},{"idx":15,"word":"Bukan","start":4.922,"end":5.292},{"idx":16,"word":"karena","start":5.292,"end":5.535},{"idx":17,"word":"kamu","start":5.535,"end":5.709},{"idx":18,"word":"pemalas","start":5.709,"end":6.299},{"idx":19,"word":"Ini","start":7.074,"end":7.363},{"idx":20,"word":"akibat","start":7.363,"end":7.699},{"idx":21,"word":"reaksi","start":7.699,"end":7.976},{"idx":22,"word":"lonjakan","start":7.976,"end":8.381},{"idx":23,"word":"gula","start":8.382,"end":8.578},{"idx":24,"word":"darah","start":8.578,"end":8.833},{"idx":25,"word":"di","start":8.833,"end":8.914},{"idx":26,"word":"tubuhmu","start":8.914,"end":9.504},{"idx":27,"word":"Saat","start":10.289,"end":10.532},{"idx":28,"word":"makan","start":10.532,"end":10.764},{"idx":29,"word":"porsi","start":10.764,"end":10.984},{"idx":30,"word":"besar","start":10.984,"end":11.215},{"idx":31,"word":"nasi","start":11.215,"end":11.412},{"idx":32,"word":"putih","start":11.412,"end":11.69},{"idx":33,"word":"ditambah","start":11.69,"end":12.037},{"idx":34,"word":"minuman","start":12.037,"end":12.315},{"idx":35,"word":"manis","start":12.315,"end":12.512},{"idx":36,"word":"sekaligus","start":12.512,"end":13.137},{"idx":37,"word":"kadar","start":13.414,"end":13.646},{"idx":38,"word":"glukosa","start":13.646,"end":14.016},{"idx":39,"word":"darah","start":14.016,"end":14.19},{"idx":40,"word":"langsung","start":14.19,"end":14.491},{"idx":41,"word":"meroket","start":14.491,"end":14.734},{"idx":42,"word":"tajam","start":14.734,"end":15.104},{"idx":43,"word":"di","start":15.104,"end":15.174},{"idx":44,"word":"atas","start":15.174,"end":15.37},{"idx":45,"word":"seratus","start":15.37,"end":15.648},{"idx":46,"word":"enam","start":15.648,"end":15.81},{"idx":47,"word":"puluh","start":15.81,"end":16.215},{"idx":48,"word":"Pankreas","start":16.993,"end":17.409},{"idx":49,"word":"pun","start":17.409,"end":17.618},{"idx":50,"word":"panik","start":17.618,"end":17.872},{"idx":51,"word":"membanjiri","start":17.872,"end":18.277},{"idx":52,"word":"darah","start":18.277,"end":18.52},{"idx":53,"word":"dengan","start":18.52,"end":18.729},{"idx":54,"word":"hormon","start":18.729,"end":18.983},{"idx":55,"word":"insulin","start":18.983,"end":19.435},{"idx":56,"word":"agar","start":19.435,"end":19.701},{"idx":57,"word":"gula","start":19.701,"end":19.898},{"idx":58,"word":"cepat","start":19.898,"end":20.199},{"idx":59,"word":"disedot","start":20.199,"end":20.546},{"idx":60,"word":"ke","start":20.546,"end":20.615},{"idx":61,"word":"sel","start":20.615,"end":21.032},{"idx":62,"word":"Akibatnya","start":21.817,"end":22.292},{"idx":63,"word":"gula","start":22.292,"end":22.512},{"idx":64,"word":"darah","start":22.512,"end":22.72},{"idx":65,"word":"mendadak","start":22.72,"end":23.021},{"idx":66,"word":"anjlok","start":23.021,"end":23.31},{"idx":67,"word":"drastis","start":23.31,"end":23.681},{"idx":68,"word":"ke","start":23.681,"end":23.75},{"idx":69,"word":"zona","start":23.75,"end":23.958},{"idx":70,"word":"merah","start":23.958,"end":24.421},{"idx":71,"word":"memicu","start":24.676,"end":24.988},{"idx":72,"word":"otak","start":24.988,"end":25.174},{"idx":73,"word":"merasa","start":25.174,"end":25.417},{"idx":74,"word":"lemas","start":25.417,"end":25.752},{"idx":75,"word":"dan","start":25.752,"end":25.903},{"idx":76,"word":"mengantuk","start":25.903,"end":26.204},{"idx":77,"word":"berat","start":26.204,"end":26.632},{"idx":78,"word":"Trik","start":27.419,"end":27.581},{"idx":79,"word":"sederhananya","start":27.581,"end":28.148},{"idx":80,"word":"tanpa","start":28.148,"end":28.426},{"idx":81,"word":"mengurangi","start":28.426,"end":28.762},{"idx":82,"word":"porsi","start":28.762,"end":29.282},{"idx":83,"word":"makanlah","start":29.549,"end":29.942},{"idx":84,"word":"dengan","start":29.942,"end":30.116},{"idx":85,"word":"urutan","start":30.116,"end":30.405},{"idx":86,"word":"sayur","start":30.405,"end":30.694},{"idx":87,"word":"berserat","start":30.694,"end":31.018},{"idx":88,"word":"dulu","start":31.018,"end":31.447},{"idx":89,"word":"lanjut","start":31.713,"end":32.049},{"idx":90,"word":"protein","start":32.049,"end":32.338},{"idx":91,"word":"lauk","start":32.338,"end":32.708},{"idx":92,"word":"baru","start":32.882,"end":33.125},{"idx":93,"word":"karbohidrat","start":33.125,"end":33.646},{"idx":94,"word":"nasi","start":33.646,"end":33.889},{"idx":95,"word":"di","start":33.889,"end":33.97},{"idx":96,"word":"akhir","start":33.97,"end":34.433},{"idx":97,"word":"Serat","start":35.21,"end":35.465},{"idx":98,"word":"melapisi","start":35.465,"end":35.789},{"idx":99,"word":"usus","start":35.789,"end":36.055},{"idx":100,"word":"sehingga","start":36.055,"end":36.333},{"idx":101,"word":"lonjakan","start":36.333,"end":36.726},{"idx":102,"word":"gula","start":36.726,"end":36.888},{"idx":103,"word":"turun","start":36.888,"end":37.236},{"idx":104,"word":"hingga","start":37.236,"end":37.502},{"idx":105,"word":"empat","start":37.502,"end":37.687},{"idx":106,"word":"puluh","start":37.687,"end":37.826},{"idx":107,"word":"persen","start":37.826,"end":38.162},{"idx":108,"word":"dan","start":38.162,"end":38.289},{"idx":109,"word":"energi","start":38.289,"end":38.59},{"idx":110,"word":"stabil","start":38.59,"end":39.03},{"idx":111,"word":"sampai","start":39.03,"end":39.331},{"idx":112,"word":"sore","start":39.331,"end":39.793},{"idx":113,"word":"Yuk","start":40.569,"end":40.812},{"idx":114,"word":"coba","start":40.812,"end":41.067},{"idx":115,"word":"trik","start":41.067,"end":41.24},{"idx":116,"word":"urutan","start":41.24,"end":41.518},{"idx":117,"word":"makan","start":41.518,"end":41.726},{"idx":118,"word":"ini","start":41.726,"end":41.935},{"idx":119,"word":"siang","start":41.935,"end":42.166},{"idx":120,"word":"nanti","start":42.166,"end":42.641}],"quizQ":"","quizA":"","quizSub":""},"eps02":{"id":"eps02","folder":"eps02-efek-duduk-8-jam","title":"Episode 02 · Duduk 8 Jam: Beban 27 Kg Diam-Diam di Lehermu","dur":42.7,"shots":[{"id":1,"start":0,"end":7.59,"title":"01 · Pegal Leher & Punggung","tag":"MASALAH PEKERJA LAPTOP","headline":"MASALAH PEKERJA LAPTOP"},{"id":2,"start":7.59,"end":12.53,"title":"02 · Beban Normal 5 Kg","tag":"BEBAN TEGAK 0 DERAJAT","headline":"BEBAN TEGAK 0 DERAJAT"},{"id":3,"start":12.53,"end":26.96,"title":"03 · Melonjak Jadi 27 Kg!","tag":"MENUNDUK 30-60 DERAJAT","headline":"MENUNDUK 30-60 DERAJAT"},{"id":4,"start":26.96,"end":31.47,"title":"04 · Tekanan Bantalan Leher","tag":"RISIKO SARAF TERJEPIT","headline":"RISIKO SARAF TERJEPIT"},{"id":5,"start":31.47,"end":38.84,"title":"05 · Layar Sejajar + Jeda 60s","tag":"ERGONOMI 30-60","headline":"ERGONOMI 30-60"},{"id":6,"start":38.84,"end":42.7,"title":"06 · CTA Cek Layarmu","tag":"AUDIT POSISI DUDUK","headline":"AUDIT POSISI DUDUK"}],"words":[{"idx":0,"word":"Merasa","start":0.098,"end":0.411},{"idx":1,"word":"pegal","start":0.411,"end":0.631},{"idx":2,"word":"parah","start":0.631,"end":0.862},{"idx":3,"word":"di","start":0.862,"end":0.943},{"idx":4,"word":"leher","start":0.943,"end":1.267},{"idx":5,"word":"dan","start":1.267,"end":1.441},{"idx":6,"word":"punggung","start":1.441,"end":1.707},{"idx":7,"word":"bawah","start":1.707,"end":2.031},{"idx":8,"word":"padahal","start":2.031,"end":2.355},{"idx":9,"word":"seharian","start":2.355,"end":2.749},{"idx":10,"word":"cuma","start":2.749,"end":2.945},{"idx":11,"word":"duduk","start":2.945,"end":3.142},{"idx":12,"word":"menatap","start":3.142,"end":3.408},{"idx":13,"word":"laptop","start":3.408,"end":3.906},{"idx":14,"word":"Coba","start":4.678,"end":4.944},{"idx":15,"word":"lihat","start":4.944,"end":5.164},{"idx":16,"word":"angka","start":5.164,"end":5.361},{"idx":17,"word":"beban","start":5.361,"end":5.581},{"idx":18,"word":"mekanis","start":5.581,"end":5.997},{"idx":19,"word":"pada","start":5.997,"end":6.182},{"idx":20,"word":"tulang","start":6.182,"end":6.414},{"idx":21,"word":"lehermu","start":6.414,"end":6.946},{"idx":22,"word":"Saat","start":7.731,"end":7.986},{"idx":23,"word":"kepala","start":7.986,"end":8.229},{"idx":24,"word":"tegak","start":8.229,"end":8.484},{"idx":25,"word":"nol","start":8.484,"end":8.623},{"idx":26,"word":"derajat","start":8.623,"end":9.19},{"idx":27,"word":"leher","start":9.456,"end":9.745},{"idx":28,"word":"hanya","start":9.745,"end":9.942},{"idx":29,"word":"menopang","start":9.942,"end":10.266},{"idx":30,"word":"berat","start":10.266,"end":10.44},{"idx":31,"word":"alami","start":10.44,"end":10.729},{"idx":32,"word":"sekitar","start":10.729,"end":11.088},{"idx":33,"word":"lima","start":11.088,"end":11.308},{"idx":34,"word":"kilogram","start":11.308,"end":11.887},{"idx":35,"word":"Tapi","start":12.674,"end":12.893},{"idx":36,"word":"begitu","start":12.893,"end":13.171},{"idx":37,"word":"kamu","start":13.171,"end":13.368},{"idx":38,"word":"menunduk","start":13.368,"end":13.681},{"idx":39,"word":"tiga","start":13.681,"end":13.877},{"idx":40,"word":"puluh","start":13.877,"end":14.028},{"idx":41,"word":"derajat","start":14.028,"end":14.387},{"idx":42,"word":"melihat","start":14.387,"end":14.653},{"idx":43,"word":"layar","start":14.653,"end":14.884},{"idx":44,"word":"rendah","start":14.884,"end":15.15},{"idx":45,"word":"atau","start":15.15,"end":15.336},{"idx":46,"word":"HP","start":15.336,"end":15.845},{"idx":47,"word":"beban","start":16.146,"end":16.412},{"idx":48,"word":"efektif","start":16.412,"end":16.84},{"idx":49,"word":"yang","start":16.84,"end":16.921},{"idx":50,"word":"ditahan","start":16.921,"end":17.199},{"idx":51,"word":"otot","start":17.199,"end":17.419},{"idx":52,"word":"leher","start":17.419,"end":17.685},{"idx":53,"word":"melonjak","start":17.685,"end":18.032},{"idx":54,"word":"drastis","start":18.032,"end":18.461},{"idx":55,"word":"menjadi","start":18.461,"end":18.75},{"idx":56,"word":"delapan","start":18.75,"end":19.039},{"idx":57,"word":"belas","start":19.039,"end":19.213},{"idx":58,"word":"kilogram","start":19.213,"end":19.78},{"idx":59,"word":"Jika","start":20.567,"end":20.81},{"idx":60,"word":"menunduk","start":20.81,"end":21.123},{"idx":61,"word":"enam","start":21.123,"end":21.285},{"idx":62,"word":"puluh","start":21.285,"end":21.424},{"idx":63,"word":"derajat","start":21.424,"end":21.991},{"idx":64,"word":"lehermu","start":22.245,"end":22.616},{"idx":65,"word":"menanggung","start":22.616,"end":22.951},{"idx":66,"word":"beban","start":22.951,"end":23.241},{"idx":67,"word":"setara","start":23.241,"end":23.542},{"idx":68,"word":"dua","start":23.542,"end":23.692},{"idx":69,"word":"puluh","start":23.692,"end":23.854},{"idx":70,"word":"tujuh","start":23.854,"end":24.074},{"idx":71,"word":"kilogram","start":24.074,"end":24.525},{"idx":72,"word":"atau","start":24.525,"end":24.757},{"idx":73,"word":"seberat","start":24.757,"end":25.046},{"idx":74,"word":"galon","start":25.046,"end":25.278},{"idx":75,"word":"air","start":25.278,"end":25.579},{"idx":76,"word":"dan","start":25.579,"end":25.752},{"idx":77,"word":"tas","start":25.752,"end":25.903},{"idx":78,"word":"penuh","start":25.903,"end":26.319},{"idx":79,"word":"Pantas","start":27.097,"end":27.467},{"idx":80,"word":"bantalan","start":27.467,"end":27.791},{"idx":81,"word":"saraf","start":27.791,"end":28.023},{"idx":82,"word":"leher","start":28.023,"end":28.243},{"idx":83,"word":"cepat","start":28.243,"end":28.543},{"idx":84,"word":"meradang","start":28.544,"end":28.891},{"idx":85,"word":"jika","start":28.891,"end":29.111},{"idx":86,"word":"dibiarkan","start":29.111,"end":29.562},{"idx":87,"word":"berjam-jam","start":29.562,"end":30.094},{"idx":88,"word":"tanpa","start":30.094,"end":30.372},{"idx":89,"word":"jeda","start":30.372,"end":30.824},{"idx":90,"word":"Solusinya","start":31.609,"end":32.083},{"idx":91,"word":"naikkan","start":32.083,"end":32.396},{"idx":92,"word":"posisi","start":32.396,"end":32.72},{"idx":93,"word":"layar","start":32.72,"end":32.963},{"idx":94,"word":"sejajar","start":32.963,"end":33.38},{"idx":95,"word":"garis","start":33.38,"end":33.611},{"idx":96,"word":"mata","start":33.611,"end":34.074},{"idx":97,"word":"dan","start":34.34,"end":34.549},{"idx":98,"word":"pasang","start":34.549,"end":34.815},{"idx":99,"word":"timer","start":34.815,"end":35.116},{"idx":100,"word":"tiap","start":35.116,"end":35.313},{"idx":101,"word":"tiga","start":35.313,"end":35.509},{"idx":102,"word":"puluh","start":35.509,"end":35.66},{"idx":103,"word":"menit","start":35.66,"end":35.891},{"idx":104,"word":"untuk","start":35.891,"end":36.088},{"idx":105,"word":"berdiri","start":36.088,"end":36.424},{"idx":106,"word":"meregangkan","start":36.424,"end":36.898},{"idx":107,"word":"bahu","start":36.898,"end":37.153},{"idx":108,"word":"enam","start":37.153,"end":37.338},{"idx":109,"word":"puluh","start":37.338,"end":37.5},{"idx":110,"word":"detik","start":37.5,"end":37.708},{"idx":111,"word":"saja","start":37.708,"end":38.206},{"idx":112,"word":"Cek","start":38.983,"end":39.157},{"idx":113,"word":"sekarang","start":39.157,"end":39.701},{"idx":114,"word":"posisi","start":39.967,"end":40.326},{"idx":115,"word":"layarmu","start":40.326,"end":40.673},{"idx":116,"word":"sudah","start":40.673,"end":40.87},{"idx":117,"word":"sejajar","start":40.87,"end":41.252},{"idx":118,"word":"mata","start":41.252,"end":41.425},{"idx":119,"word":"belum","start":41.425,"end":41.796}],"quizQ":"","quizA":"","quizSub":""},"eps03":{"id":"eps03","folder":"eps03-jebakan-kopi-pagi","title":"Episode 03 · Minum Kopi Baru Bangun? Malah Bikin Lemas Siang!","dur":42.33,"shots":[{"id":1,"start":0,"end":7.94,"title":"01 · Kebiasaan Minum Kopi Pagi","tag":"MITOS KOPI JAM 6","headline":"MITOS KOPI JAM 6"},{"id":2,"start":7.94,"end":15.54,"title":"02 · Hormon Bangun Jam 6–8","tag":"PUNCAK KORTISOL ALAMI","headline":"PUNCAK KORTISOL ALAMI"},{"id":3,"start":15.54,"end":23.45,"title":"03 · Reseptor Tumpul & Lemas","tag":"CRASH JAM 11 SIANG","headline":"CRASH JAM 11 SIANG"},{"id":4,"start":23.45,"end":31.24,"title":"04 · Air Putih -> Kopi 08:30","tag":"ATURAN TUNDA 90 MENIT","headline":"ATURAN TUNDA 90 MENIT"},{"id":5,"start":31.24,"end":36.9,"title":"05 · Tidur Malam Tetap Nyenyak","tag":"FOKUS MAKSIMAL","headline":"FOKUS MAKSIMAL"},{"id":6,"start":36.9,"end":42.33,"title":"06 · CTA Jam Kopi Kamu","tag":"DISKUSI JAM NGOPI","headline":"DISKUSI JAM NGOPI"}],"words":[{"idx":0,"word":"Kebiasaan","start":0.098,"end":0.642},{"idx":1,"word":"langsung","start":0.642,"end":0.931},{"idx":2,"word":"menyeduh","start":0.931,"end":1.209},{"idx":3,"word":"kopi","start":1.209,"end":1.418},{"idx":4,"word":"manis","start":1.418,"end":1.684},{"idx":5,"word":"lima","start":1.684,"end":1.834},{"idx":6,"word":"menit","start":1.834,"end":2.077},{"idx":7,"word":"setelah","start":2.077,"end":2.343},{"idx":8,"word":"melek","start":2.344,"end":2.517},{"idx":9,"word":"jam","start":2.517,"end":2.679},{"idx":10,"word":"enam","start":2.679,"end":2.853},{"idx":11,"word":"pagi","start":2.853,"end":3.304},{"idx":12,"word":"Secara","start":4.076,"end":4.435},{"idx":13,"word":"fisiologi","start":4.435,"end":4.875},{"idx":14,"word":"tubuh","start":4.875,"end":5.372},{"idx":15,"word":"jadwal","start":5.615,"end":5.962},{"idx":16,"word":"itu","start":5.963,"end":6.148},{"idx":17,"word":"ternyata","start":6.148,"end":6.495},{"idx":18,"word":"kurang","start":6.495,"end":6.692},{"idx":19,"word":"efektif","start":6.692,"end":7.293},{"idx":20,"word":"Saat","start":8.079,"end":8.333},{"idx":21,"word":"baru","start":8.333,"end":8.495},{"idx":22,"word":"bangun","start":8.495,"end":8.704},{"idx":23,"word":"tidur","start":8.704,"end":9.144},{"idx":24,"word":"tubuh","start":9.398,"end":9.618},{"idx":25,"word":"manusia","start":9.618,"end":9.965},{"idx":26,"word":"sedang","start":9.965,"end":10.197},{"idx":27,"word":"memproduksi","start":10.197,"end":10.613},{"idx":28,"word":"lonjakan","start":10.613,"end":11.007},{"idx":29,"word":"hormon","start":11.007,"end":11.319},{"idx":30,"word":"kortisol","start":11.319,"end":11.701},{"idx":31,"word":"alami","start":11.701,"end":12.037},{"idx":32,"word":"yang","start":12.037,"end":12.13},{"idx":33,"word":"membuatmu","start":12.13,"end":12.477},{"idx":34,"word":"terjaga","start":12.477,"end":12.94},{"idx":35,"word":"secara","start":12.94,"end":13.229},{"idx":36,"word":"alami","start":13.229,"end":13.588},{"idx":37,"word":"hingga","start":13.588,"end":13.866},{"idx":38,"word":"pukul","start":13.866,"end":14.143},{"idx":39,"word":"delapan","start":14.143,"end":14.444},{"idx":40,"word":"pagi","start":14.444,"end":14.896},{"idx":41,"word":"Akibatnya","start":15.683,"end":16.181},{"idx":42,"word":"jika","start":16.181,"end":16.377},{"idx":43,"word":"kafein","start":16.377,"end":16.736},{"idx":44,"word":"masuk","start":16.736,"end":16.956},{"idx":45,"word":"tepat","start":16.956,"end":17.211},{"idx":46,"word":"di","start":17.211,"end":17.268},{"idx":47,"word":"puncak","start":17.268,"end":17.546},{"idx":48,"word":"kortisol","start":17.546,"end":18.137},{"idx":49,"word":"reseptor","start":18.403,"end":18.796},{"idx":50,"word":"energi","start":18.796,"end":19.086},{"idx":51,"word":"tubuh","start":19.086,"end":19.387},{"idx":52,"word":"menjadi","start":19.387,"end":19.664},{"idx":53,"word":"tumpul","start":19.664,"end":19.931},{"idx":54,"word":"lalu","start":19.931,"end":20.127},{"idx":55,"word":"mendadak","start":20.127,"end":20.382},{"idx":56,"word":"anjlok","start":20.382,"end":20.729},{"idx":57,"word":"bikin","start":20.729,"end":20.937},{"idx":58,"word":"lemas","start":20.938,"end":21.204},{"idx":59,"word":"jam","start":21.204,"end":21.424},{"idx":60,"word":"sebelas","start":21.424,"end":21.713},{"idx":61,"word":"siang","start":21.713,"end":21.933},{"idx":62,"word":"sebelum","start":21.933,"end":22.199},{"idx":63,"word":"makan","start":22.199,"end":22.384},{"idx":64,"word":"siang","start":22.384,"end":22.801},{"idx":65,"word":"Trik","start":23.588,"end":23.738},{"idx":66,"word":"terbaiknya","start":23.738,"end":24.398},{"idx":67,"word":"minum","start":24.664,"end":24.919},{"idx":68,"word":"satu","start":24.919,"end":25.127},{"idx":69,"word":"gelas","start":25.127,"end":25.347},{"idx":70,"word":"air","start":25.347,"end":25.521},{"idx":71,"word":"putih","start":25.521,"end":25.729},{"idx":72,"word":"hangat","start":25.729,"end":25.972},{"idx":73,"word":"saat","start":25.972,"end":26.169},{"idx":74,"word":"bangun","start":26.169,"end":26.4},{"idx":75,"word":"tidur","start":26.4,"end":26.852},{"idx":76,"word":"lalu","start":27.118,"end":27.338},{"idx":77,"word":"tunda","start":27.338,"end":27.535},{"idx":78,"word":"kopi","start":27.535,"end":27.766},{"idx":79,"word":"pertamamu","start":27.766,"end":28.16},{"idx":80,"word":"sembilan","start":28.16,"end":28.437},{"idx":81,"word":"puluh","start":28.438,"end":28.588},{"idx":82,"word":"menit","start":28.588,"end":28.831},{"idx":83,"word":"atau","start":28.831,"end":29.016},{"idx":84,"word":"sekitar","start":29.016,"end":29.317},{"idx":85,"word":"pukul","start":29.317,"end":29.63},{"idx":86,"word":"setengah","start":29.63,"end":29.896},{"idx":87,"word":"sembilan","start":29.896,"end":30.162},{"idx":88,"word":"pagi","start":30.162,"end":30.602},{"idx":89,"word":"Ritme","start":31.379,"end":31.668},{"idx":90,"word":"tersebut","start":31.669,"end":32.074},{"idx":91,"word":"membuat","start":32.074,"end":32.317},{"idx":92,"word":"kafein","start":32.317,"end":32.675},{"idx":93,"word":"bekerja","start":32.675,"end":33},{"idx":94,"word":"maksimal","start":33,"end":33.393},{"idx":95,"word":"meningkatkan","start":33.393,"end":33.833},{"idx":96,"word":"fokus","start":33.833,"end":34.226},{"idx":97,"word":"tanpa","start":34.226,"end":34.469},{"idx":98,"word":"merusak","start":34.469,"end":34.84},{"idx":99,"word":"jam","start":34.84,"end":35.037},{"idx":100,"word":"biologis","start":35.037,"end":35.442},{"idx":101,"word":"tidur","start":35.442,"end":35.719},{"idx":102,"word":"malammu","start":35.719,"end":36.263},{"idx":103,"word":"Biasanya","start":37.039,"end":37.56},{"idx":104,"word":"kamu","start":37.56,"end":37.745},{"idx":105,"word":"minum","start":37.745,"end":37.953},{"idx":106,"word":"kopi","start":37.953,"end":38.173},{"idx":107,"word":"pertama","start":38.173,"end":38.555},{"idx":108,"word":"jam","start":38.555,"end":38.717},{"idx":109,"word":"berapa","start":38.717,"end":38.914},{"idx":110,"word":"pagi","start":38.914,"end":39.099},{"idx":111,"word":"ini","start":39.099,"end":39.493},{"idx":112,"word":"Tulis","start":40.269,"end":40.605},{"idx":113,"word":"di","start":40.605,"end":40.686},{"idx":114,"word":"komentar","start":40.686,"end":41.091},{"idx":115,"word":"ya","start":41.091,"end":41.426}],"quizQ":"","quizA":"","quizSub":""}},"sfxCues":{"eps01":[{"t":0.22,"type":"pop","pitch":1},{"t":10.23,"type":"pop","pitch":1.03},{"t":16.93,"type":"pop","pitch":1.1099999999999999},{"t":17.45,"type":"alert","pitch":1},{"t":27.36,"type":"pop","pitch":0.95},{"t":35.15,"type":"pop","pitch":1.03},{"t":35.42,"type":"success","pitch":1.05},{"t":40.51,"type":"pop","pitch":1.1099999999999999}],"eps02":[{"t":0.22,"type":"pop","pitch":1},{"t":7.67,"type":"pop","pitch":1.03},{"t":12.61,"type":"pop","pitch":1.1099999999999999},{"t":13.13,"type":"alert","pitch":1},{"t":27.04,"type":"pop","pitch":0.95},{"t":31.55,"type":"pop","pitch":1.03},{"t":31.82,"type":"success","pitch":1.05},{"t":38.92,"type":"pop","pitch":1.1099999999999999}],"eps03":[{"t":0.22,"type":"pop","pitch":1},{"t":8.02,"type":"pop","pitch":1.03},{"t":15.62,"type":"pop","pitch":1.1099999999999999},{"t":16.14,"type":"alert","pitch":1},{"t":23.53,"type":"pop","pitch":0.95},{"t":31.32,"type":"pop","pitch":1.03},{"t":31.59,"type":"success","pitch":1.05},{"t":36.98,"type":"pop","pitch":1.1099999999999999}]}};
+    const canvas = document.getElementById('stage');
+    const ctx = canvas.getContext('2d');
+    const statusBadge = document.getElementById('status-badge');
+    const timeDisplay = document.getElementById('time-display');
+    const progressFill = document.getElementById('progress-fill');
+    const shotLabel = document.getElementById('shot-label');
+
+    
+    const W = 720, H = 1280;
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOut = t => { t = clamp(t, 0, 1); return 1 - Math.pow(1 - t, 3); };
+    function pop(t, t0, dur = 0.34) {
+      const p = clamp((t - t0) / dur, 0, 1);
+      if (p <= 0) return 0;
+      const c1 = 1.70158, c3 = c1 + 1;
+      return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2);
+    }
+
+    function rr(c, x, y, w, h, r) {
+      const rad = Math.min(r, w / 2, h / 2);
+      c.beginPath();
+      c.moveTo(x + rad, y);
+      c.lineTo(x + w - rad, y);
+      c.quadraticCurveTo(x + w, y, x + w, y + rad);
+      c.lineTo(x + w, y + h - rad);
+      c.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
+      c.lineTo(x + rad, y + h);
+      c.quadraticCurveTo(x, y + h, x, y + h - rad);
+      c.lineTo(x, y + rad);
+      c.quadraticCurveTo(x, y, x + rad, y);
+      c.closePath();
+    }
+
+    function isVoiceSpeaking(t) {
+      const ws = window.__ACTIVE_WORDS;
+      if (!ws || !ws.length) return false;
+      for (let i = 0; i < ws.length; i++) {
+        const w = ws[i];
+        if (t >= w.start - 0.03 && t <= w.end + 0.05) return true;
+        if (w.start > t + 0.1) break;
+      }
+      return false;
+    }
+
+    function drawSafeZoneOverlay(c) {
+      c.save();
+      c.strokeStyle = 'rgba(239, 68, 68, 0.85)'; c.lineWidth = 3; c.setLineDash([10, 6]);
+      c.strokeRect(18, 120, W - 124, H - 300);
+      c.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      c.fillRect(W - 106, 610, 106, 480);
+      c.fillRect(0, H - 175, W, 175);
+      c.setLineDash([]);
+      c.fillStyle = '#fecaca'; c.font = '800 13px monospace'; c.textAlign = 'left';
+      c.fillText('SAFE ZONE GUIDE (TIKTOK / REELS / SHORTS)', 26, 138);
+      c.fillText('CAPTION & NAV SAFE MARGIN', 26, H - 154);
+      c.restore();
+    }
+
+    function wrapLines(c, text, maxW) {
+      const words = String(text || '').split(' ');
+      const lines = [];
+      let cur = '';
+      for (const w of words) {
+        const test = cur ? cur + ' ' + w : w;
+        if (c.measureText(test).width > maxW && cur) {
+          lines.push(cur); cur = w;
+        } else cur = test;
+      }
+      if (cur) lines.push(cur);
+      return lines;
+    }
+
+    function groupWords(words, maxWords = 5, maxChars = 32) {
+      const chunks = [];
+      let cur = [], len = 0;
+      for (const w of (words || [])) {
+        if (cur.length >= maxWords || (cur.length > 0 && len + w.word.length > maxChars)) {
+          chunks.push(cur); cur = [w]; len = w.word.length;
+        } else { cur.push(w); len += w.word.length + 1; }
+      }
+      if (cur.length) chunks.push(cur);
+      return chunks;
+    }
+
+    function getActiveChunk(words, t) {
+      const chunks = groupWords(words, 5, 32);
+      if (!chunks.length) return [];
+      return chunks.find((ch, i) => {
+        const nextS = i + 1 < chunks.length ? chunks[i + 1][0].start : 9999;
+        return t >= ch[0].start - 0.12 && t < nextS - 0.05;
+      }) || (t < chunks[0][0].start ? chunks[0] : chunks[chunks.length - 1]);
+    }
+
+    // =========================================================================
+    // FAMILY A: 2D FLAT VECTOR + UNIQUE MASCOTS (Accounts 10, 11, 12 — Style 05-09)
+    // =========================================================================
+    function drawTopPillFlat(c, brand, tag, emoji, accentCol) {
+      c.save();
+      const brandFont = '900 15.5px "Segoe UI", system-ui, sans-serif';
+      const tagFont = '800 11.5px "Segoe UI", system-ui, sans-serif';
+      c.font = brandFont;
+      const tw = c.measureText(brand).width;
+      c.font = tagFont;
+      const bw = c.measureText(tag).width + 26;
+      const totalW = 46 + tw + 14 + bw + 16;
+      const px = (W - totalW) / 2, py = 54, ph = 46;
+
+      c.shadowColor = 'rgba(15, 23, 42, 0.12)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+      c.fillStyle = '#ffffff'; rr(c, px, py, totalW, ph, 23); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+
+      c.font = '20px "Segoe UI Emoji", "Apple Color Emoji", sans-serif';
+      c.textAlign = 'left'; c.textBaseline = 'middle';
+      c.fillText(emoji, px + 15, py + ph / 2 + 1);
+
+      c.font = brandFont; c.fillStyle = '#0f172a';
+      c.fillText(brand, px + 46, py + ph / 2 + 1);
+
+      const bx = px + 46 + tw + 14, bh = 28;
+      c.fillStyle = accentCol; rr(c, bx, py + (ph - bh) / 2, bw, bh, 14); c.fill();
+      c.font = tagFont; c.fillStyle = '#ffffff'; c.textAlign = 'center';
+      c.fillText(tag, bx + bw / 2, py + ph / 2 + 1);
+      c.restore();
+    }
+
+    function drawFlatSafeCaption(c, words, t, accentCol) {
+      const chunk = getActiveChunk(words, t);
+      if (!chunk.length) return;
+      c.save();
+      c.font = '800 24px "Nunito", "Segoe UI", sans-serif';
+      const lines = [[]]; let lw = 0;
+      chunk.forEach(w => {
+        const ww = c.measureText(w.word + ' ').width;
+        if (lw + ww > 540 && lines[lines.length - 1].length > 0) { lines.push([w]); lw = ww; }
+        else { lines[lines.length - 1].push(w); lw += ww; }
+      });
+      const boxW = 604, lineH = 34, padY = 20, boxH = lines.length * lineH + padY * 2;
+      const bx = (W - boxW) / 2, by = 1098 - boxH / 2;
+
+      c.shadowColor = 'rgba(15, 23, 42, 0.14)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
+      c.fillStyle = 'rgba(255, 255, 255, 0.96)'; rr(c, bx, by, boxW, boxH, 22); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.strokeStyle = 'rgba(203, 213, 225, 0.85)'; c.lineWidth = 2; c.stroke();
+
+      c.textBaseline = 'middle'; c.textAlign = 'left';
+      lines.forEach((lnWords, li) => {
+        const fullW = c.measureText(lnWords.map(w => w.word).join(' ')).width;
+        let curX = W / 2 - fullW / 2;
+        const curY = by + padY + lineH / 2 + li * lineH;
+        lnWords.forEach(w => {
+          const isAct = t >= w.start - 0.04 && t <= w.end + 0.08;
+          const ww = c.measureText(w.word).width;
+          if (isAct) {
+            const wProg = clamp((t - w.start) / Math.max(0.08, (w.end - w.start) * 0.45), 0, 1);
+            c.fillStyle = accentCol + '28'; rr(c, curX - 5, curY - 17, ww + 10, 32, 7); c.fill();
+            c.fillStyle = accentCol;
+            rr(c, curX - 3, curY + 11, Math.max(6, (ww + 6) * wProg), 3.5, 2); c.fill();
+            c.fillText(w.word, curX, curY - 1.5);
+          } else {
+            c.fillStyle = '#334155';
+            c.fillText(w.word, curX, curY);
+          }
+          curX += ww + c.measureText(' ').width;
+        });
+      });
+      c.restore();
+    }
+
+    function drawFlatBg(c, accDir, t) {
+      c.save();
+      if (accDir === '10-finansial-gaji') {
+        // Warm cream-emerald finance ledger paper + subtle floating coins + emerald footer bar
+        const bg = c.createLinearGradient(0, 0, 0, 1020);
+        bg.addColorStop(0, '#f0fdf4'); bg.addColorStop(1, '#fefce8');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        c.strokeStyle = 'rgba(16, 185, 129, 0.09)'; c.lineWidth = 1.5;
+        for (let y = 120; y < 1030; y += 46) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+        // Subtle floating Rp & coin watermark doodles
+        [[115, 220, 'Rp'], [605, 240, '%'], [105, 815, '↑'], [615, 825, '✓']].forEach(([x, y, ch], i) => {
+          c.font = '900 44px "Nunito", sans-serif'; c.fillStyle = 'rgba(16, 185, 129, 0.14)'; c.textAlign = 'center';
+          c.fillText(ch, x, y + Math.sin(t * 1.4 + i) * 7);
+        });
+        c.fillStyle = '#34d399';
+        c.beginPath(); c.moveTo(0, 1015); c.quadraticCurveTo(360, 985, W, 1020); c.lineTo(W, H); c.lineTo(0, H); c.closePath(); c.fill();
+        c.fillStyle = '#059669'; c.fillRect(0, 1065, W, H - 1065);
+
+      } else if (accDir === '11-sains-kesehatan') {
+        // Crisp Wellness Sky Pastel + Animated ECG Heartbeat Line + Teal Lab Counter
+        const bg = c.createLinearGradient(0, 0, 0, 1020);
+        bg.addColorStop(0, '#eef7ff'); bg.addColorStop(1, '#e0f2fe');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        c.strokeStyle = 'rgba(14, 165, 233, 0.12)'; c.lineWidth = 3; c.beginPath();
+        for (let x = 0; x <= W; x += 12) {
+          const phase = ((x - t * 65) % 240 + 240) % 240;
+          let dy = 0;
+          if (phase > 95 && phase < 110) dy = -26;
+          else if (phase >= 110 && phase < 125) dy = 20;
+          else if (phase >= 125 && phase < 140) dy = -12;
+          const y = 265 + dy;
+          if (x === 0) c.moveTo(x, y); else c.lineTo(x, y);
+        }
+        c.stroke();
+        c.fillStyle = '#38bdf8'; c.fillRect(0, 1020, W, 14);
+        c.fillStyle = '#0284c7'; c.fillRect(0, 1034, W, H - 1034);
+
+      } else {
+        // 12-melek-hukum: Warm Editorial Ivory Parchment + Fine Slate Pillars + Emerald Slate Plinth
+        const bg = c.createLinearGradient(0, 0, 0, 1020);
+        bg.addColorStop(0, '#fffbeb'); bg.addColorStop(1, '#f1f5f9');
+        c.fillStyle = bg; c.fillRect(0, 0, W, H);
+        c.strokeStyle = 'rgba(100, 116, 139, 0.10)'; c.lineWidth = 1.5;
+        for (let x = 80; x < W; x += 140) { c.beginPath(); c.moveTo(x, 120); c.lineTo(x, 1020); c.stroke(); }
+        c.fillStyle = '#1e293b'; c.fillRect(0, 1025, W, H - 1025);
+        c.fillStyle = '#eab308'; c.fillRect(0, 1025, W, 10);
+      }
+      c.restore();
+    }
+
+    function drawMascotFace(c, yEye, gap, blink, mood) {
+      c.fillStyle = '#fda4af';
+      c.beginPath(); c.ellipse(-gap - 9, yEye + 13, 10, 5.5, 0, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.ellipse(gap + 9, yEye + 13, 10, 5.5, 0, 0, Math.PI * 2); c.fill();
+      if (blink) {
+        c.strokeStyle = '#0f172a'; c.lineWidth = 4; c.lineCap = 'round';
+        [-gap, gap].forEach(ex => { c.beginPath(); c.arc(ex, yEye + 2, 7.5, Math.PI, 0); c.stroke(); });
+      } else {
+        [-gap, gap].forEach(ex => {
+          c.fillStyle = '#0f172a'; c.beginPath(); c.arc(ex, yEye, 8, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.beginPath(); c.arc(ex - 2.5, yEye - 3, 2.8, 0, Math.PI * 2); c.fill();
+        });
+      }
+      c.strokeStyle = '#0f172a'; c.lineWidth = 3.2; c.lineCap = 'round';
+      const curT = window.__CUR_TIME || 0;
+      const speaking = isVoiceSpeaking(curT);
+      if (mood === 'warn') {
+        if (speaking) {
+          c.fillStyle = '#e11d48';
+          c.beginPath(); c.ellipse(0, yEye + 20, 7, 3.5 + Math.abs(Math.sin(curT * 18)) * 3.5, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        } else {
+          c.beginPath(); c.arc(0, yEye + 24, 9, Math.PI + 0.3, -0.3); c.stroke();
+        }
+      } else if (mood === 'sleepy') {
+        c.fillStyle = '#fb7185'; c.beginPath(); c.ellipse(0, yEye + 18, 7, 9, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+      } else if (speaking) {
+        const openR = 5 + Math.abs(Math.sin(curT * 21)) * 6;
+        c.fillStyle = '#e11d48';
+        c.beginPath(); c.ellipse(0, yEye + 17, 9.5, openR, 0, 0, Math.PI * 2); c.fill(); c.stroke();
+        c.fillStyle = '#fda4af';
+        c.beginPath(); c.ellipse(0, yEye + 17 + openR * 0.35, 5.5, Math.max(2, openR * 0.4), 0, 0, Math.PI); c.fill();
+      } else {
+        c.fillStyle = '#fb7185'; c.beginPath(); c.arc(0, yEye + 13, 10, 0, Math.PI); c.closePath(); c.fill(); c.stroke();
+      }
+    }
+
+    function drawAdultMascot(c, who, x, y, scale, t, mood = 'happy') {
+      const bob = Math.sin(t * 2.9) * 6;
+      const wave = Math.sin(t * 5.0) * 0.22;
+      const blink = (t % 3.9) > 3.74;
+
+      c.save(); c.translate(x, y + bob); c.scale(scale, scale);
+      c.fillStyle = 'rgba(15, 23, 42, 0.14)';
+      c.beginPath(); c.ellipse(0, 108 - bob * 0.5, 56, 11, 0, 0, Math.PI * 2); c.fill();
+
+      if (who === 'domi') {
+        // DOMI SI DOMPET CERDIK (10-finansial-gaji): Warm caramel leather wallet + banknotes & gold coin + glasses + tie!
+        // Peeking crisp emerald banknotes out of top slot
+        c.save(); c.rotate(-0.12); c.fillStyle = '#22c55e'; rr(c, -36, -86, 52, 40, 6); c.fill();
+        c.strokeStyle = '#15803d'; c.lineWidth = 2; c.stroke(); c.restore();
+        c.fillStyle = '#fbbf24'; c.beginPath(); c.arc(24, -70, 20, 0, Math.PI * 2); c.fill();
+        c.strokeStyle = '#d97706'; c.lineWidth = 3; c.stroke();
+        // Arms waving
+        c.strokeStyle = '#92400e'; c.lineWidth = 10; c.lineCap = 'round';
+        c.save(); c.translate(-52, 16); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(52, 16); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        // Feet
+        [-22, 22].forEach(fx => { c.fillStyle = '#78350f'; c.beginPath(); c.ellipse(fx, 86, 14, 9, 0, 0, Math.PI * 2); c.fill(); });
+        // Rounded Wallet Body + stitched seam + clasp tab
+        c.fillStyle = '#d97706'; rr(c, -56, -54, 112, 126, 22); c.fill();
+        c.strokeStyle = '#fef3c7'; c.lineWidth = 2.5; c.setLineDash([6, 5]);
+        rr(c, -48, -46, 96, 110, 16); c.stroke(); c.setLineDash([]);
+        // Clasping brass snap on right edge
+        c.fillStyle = '#fbbf24'; rr(c, 38, -10, 26, 24, 8); c.fill();
+        // Smart square glasses & red necktie!
+        drawMascotFace(c, -16, 20, blink, mood);
+        c.strokeStyle = '#0f172a'; c.lineWidth = 3.5;
+        rr(c, -38, -28, 32, 22, 6); c.stroke(); rr(c, 6, -28, 32, 22, 6); c.stroke();
+        c.beginPath(); c.moveTo(-6, -18); c.lineTo(6, -18); c.stroke();
+        c.fillStyle = '#ef4444'; c.beginPath(); c.moveTo(-7, 24); c.lineTo(7, 24); c.lineTo(10, 56); c.lineTo(0, 68); c.lineTo(-10, 56); c.closePath(); c.fill();
+
+      } else if (who === 'bimo') {
+        // BIMO SI DOKTER KAPSUL CERIA (11-sains-kesehatan): Sleek cute crimson & sky-blue capsule doctor + stethoscope + mirror headband!
+        // Arms + Clipboard
+        c.strokeStyle = '#0f172a'; c.lineWidth = 9; c.lineCap = 'round';
+        c.save(); c.translate(-44, 18); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(44, 18); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        // Feet
+        [-20, 20].forEach(fx => { c.fillStyle = '#0284c7'; c.beginPath(); c.ellipse(fx, 86, 14, 9, 0, 0, Math.PI * 2); c.fill(); });
+        // Capsule Body: Red top dome + crisp white coat bottom half
+        c.save(); rr(c, -46, -68, 92, 144, 46); c.clip();
+        c.fillStyle = '#f43f5e'; c.fillRect(-50, -72, 100, 76);
+        c.fillStyle = '#ffffff'; c.fillRect(-50, 4, 100, 80);
+        c.fillStyle = '#38bdf8'; c.fillRect(-50, 0, 100, 10);
+        c.restore();
+        c.strokeStyle = '#0f172a'; c.lineWidth = 3; rr(c, -46, -68, 92, 144, 46); c.stroke();
+        // Stethoscope around neck + shiny badge
+        c.strokeStyle = '#334155'; c.lineWidth = 4;
+        c.beginPath(); c.arc(0, 14, 24, 0, Math.PI); c.stroke();
+        c.fillStyle = '#0ea5e9'; c.beginPath(); c.arc(24, 34, 9, 0, Math.PI * 2); c.fill();
+        // Doctor Mirror Headband top!
+        c.fillStyle = '#e2e8f0'; c.strokeStyle = '#475569'; c.lineWidth = 3;
+        c.beginPath(); c.arc(0, -68, 18, 0, Math.PI * 2); c.fill(); c.stroke();
+        c.fillStyle = '#bae6fd'; c.beginPath(); c.arc(0, -68, 10, 0, Math.PI * 2); c.fill();
+        drawMascotFace(c, -28, 18, blink, mood);
+
+      } else {
+        // ADIL SI PALU HAKIM BIJAK (12-melek-hukum): Cute warm mahogany gavel mascot + white barrister collar + golden law balance scroll!
+        // Handle vertical wooden stand/torso + collar
+        c.fillStyle = '#78350f'; rr(c, -18, 2, 36, 76, 10); c.fill();
+        // Cute mini white lawyer jabot collar & robe shoulders
+        c.fillStyle = '#1e293b'; rr(c, -38, 12, 76, 62, 16); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.moveTo(-14, 14); c.lineTo(14, 14); c.lineTo(6, 42); c.lineTo(-6, 42); c.closePath(); c.fill();
+        // Arms
+        c.strokeStyle = '#1e293b'; c.lineWidth = 10; c.lineCap = 'round';
+        c.save(); c.translate(-38, 28); c.rotate(-0.4 + wave); c.beginPath(); c.moveTo(0,0); c.lineTo(-22, 6); c.stroke(); c.restore();
+        c.save(); c.translate(38, 28); c.rotate(0.4 - wave); c.beginPath(); c.moveTo(0,0); c.lineTo(22, 6); c.stroke(); c.restore();
+        [-18, 18].forEach(fx => { c.fillStyle = '#0f172a'; c.beginPath(); c.ellipse(fx, 84, 13, 8, 0, 0, Math.PI * 2); c.fill(); });
+        // Wide Horizontal Cylindrical Mahogany Gavel Head with Golden Trim Rings!
+        c.fillStyle = '#b45309'; rr(c, -64, -64, 128, 72, 22); c.fill();
+        c.fillStyle = '#facc15'; c.fillRect(-52, -64, 10, 72); c.fillRect(42, -64, 10, 72);
+        c.strokeStyle = '#78350f'; c.lineWidth = 3; rr(c, -64, -64, 128, 72, 22); c.stroke();
+        // Cute face + small scholar specs on gavel head
+        drawMascotFace(c, -30, 19, blink, mood);
+        c.strokeStyle = '#fef08a'; c.lineWidth = 3;
+        c.beginPath(); c.arc(-19, -30, 15, 0, Math.PI * 2); c.stroke();
+        c.beginPath(); c.arc(19, -30, 15, 0, Math.PI * 2); c.stroke();
+      }
+      c.restore();
+    }
+
+    function drawFlatHeadline(c, l1, l2, y, col, popT, t) {
+      const s = pop(t, popT, 0.34);
+      if (s <= 0) return;
+      c.save(); c.translate(W / 2, y); c.scale(s, s);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = '900 38px "Nunito", "Segoe UI", sans-serif';
+      c.fillStyle = '#0f172a'; c.fillText(l1, 0, 0);
+      if (l2) {
+        c.fillStyle = col; c.fillText(l2, 0, 48);
+        const uw = Math.min(540, c.measureText(l2).width + 16);
+        const uProg = easeOut(clamp((t - popT - 0.14) / 0.36, 0, 1));
+        if (uProg > 0) {
+          c.fillStyle = col + '55';
+          rr(c, -uw / 2, 68, uw * uProg, 5, 3); c.fill();
+        }
+      }
+      c.restore();
+    }
+
+    function drawFlatCardsRow(c, cards, yTop, startT, t, accentCol) {
+      const cw = 196, ch = 212, gap = 20;
+      const sx = (W - (cards.length * cw + (cards.length - 1) * gap)) / 2;
+      cards.forEach((it, i) => {
+        const s = pop(t, startT + i * 0.55, 0.34);
+        if (s <= 0) return;
+        const cx = sx + i * (cw + gap) + cw / 2, cy = yTop + ch / 2;
+        c.save(); c.translate(cx, cy); c.scale(s, s);
+        c.shadowColor = 'rgba(15, 23, 42, 0.12)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+        c.fillStyle = '#ffffff'; rr(c, -cw / 2, -ch / 2, cw, ch, 22); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0;
+        c.strokeStyle = 'rgba(203, 213, 225, 0.85)'; c.lineWidth = 1.5; c.stroke();
+
+        // Colored circular badge + icon text or big metric
+        c.fillStyle = (it.col || accentCol) + '20';
+        c.beginPath(); c.arc(0, -28, 42, 0, Math.PI * 2); c.fill();
+        c.font = it.bigFont ? '900 26px "Nunito", sans-serif' : '38px "Segoe UI Emoji", "Nunito", sans-serif';
+        c.fillStyle = it.col || accentCol;
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(it.icon, 0, -26);
+
+        // Bottom pill caption
+        c.fillStyle = it.col || accentCol; rr(c, -86, 38, 172, 36, 12); c.fill();
+        c.font = '800 11.5px "Nunito", sans-serif'; c.fillStyle = '#ffffff';
+        c.fillText(it.label, 0, 56);
+        c.restore();
+      });
+    }
+
+    function drawFlatWhitePanel(c, x, y, w, h, borderCol) {
+      c.save();
+      c.shadowColor = 'rgba(15, 23, 42, 0.12)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
+      c.fillStyle = '#ffffff'; rr(c, x, y, w, h, 24); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.strokeStyle = borderCol || '#cbd5e1'; c.lineWidth = 2.5; c.stroke();
+      c.restore();
+    }
+
+    function drawFlatClosingBanner(c, l1, l2, ctaTxt, accentCol, t, startT) {
+      const s = pop(t, startT, 0.36); if (s <= 0) return;
+      c.save(); c.translate(W / 2, 265); c.scale(s, s);
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = '900 40px "Nunito", sans-serif';
+      c.fillStyle = '#0f172a'; c.fillText(l1, 0, -22);
+      c.fillStyle = accentCol; c.fillText(l2, 0, 30);
+      c.restore();
+
+      const sp = pop(t, startT + 0.3, 0.35);
+      if (sp > 0) {
+        const pulse = 1 + Math.sin(t * 5) * 0.05;
+        c.save(); c.translate(W / 2, 415); c.scale(sp * pulse, sp * pulse);
+        c.fillStyle = accentCol + '24'; c.beginPath(); c.arc(0, 0, 62, 0, Math.PI * 2); c.fill();
+        c.fillStyle = accentCol; c.beginPath(); c.arc(0, 0, 48, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.moveTo(-11, -18); c.lineTo(22, 0); c.lineTo(-11, 18); c.closePath(); c.fill();
+        c.restore();
+      }
+      const sc = pop(t, startT + 0.6, 0.35);
+      if (sc > 0) {
+        c.save(); c.translate(W / 2, 520); c.scale(sc, sc);
+        c.fillStyle = '#f59e0b'; rr(c, -278, -30, 556, 60, 30); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '900 16.5px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(ctaTxt, 0, 2);
+        c.restore();
+      }
+    }
+
+    function renderFlatAdultAccountFrame(c, accDir, epKey, t, meta) {
+      const ep = meta.episodes[epKey];
+      const shots = ep.shots;
+      const sh = shots.find(s => t >= s.start && t < s.end) || shots[shots.length - 1];
+      const st = clamp(t - sh.start, 0, sh.end - sh.start);
+      const u = clamp(st / Math.max(0.1, sh.end - sh.start), 0, 1);
+
+      const accentMap = {
+        '10-finansial-gaji': '#059669',
+        '11-sains-kesehatan': '#0284c7',
+        '12-melek-hukum': '#b45309'
+      };
+      const ac = accentMap[accDir] || meta.accent;
+
+      drawFlatBg(c, accDir, t);
+      drawTopPillFlat(c, meta.brand, meta.courseTag, meta.emoji, ac);
+
+      const sid = sh.id;
+      const camScale = 1.008 + 0.012 * Math.sin(t * 0.8);
+      const slideY = sid > 1 ? (1 - easeOut(clamp(st / 0.22, 0, 1))) * 16 : 0;
+      c.save();
+      c.translate(W / 2, 540 + slideY);
+      c.scale(camScale, camScale);
+      c.translate(-W / 2, -540);
+      if (accDir === '10-finansial-gaji') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawFlatHeadline(c, 'GAJI RP 10 JUTA', 'HABIS TANGGAL 20?', 185, '#dc2626', sh.start, t);
+            drawAdultMascot(c, 'domi', 210, 560, 1.35, t, 'warn');
+            drawFlatWhitePanel(c, 385, 420, 260, 210, '#fca5a5');
+            c.save(); c.textAlign = 'center'; c.fillStyle = '#dc2626'; c.font = '900 22px "Nunito", sans-serif';
+            c.fillText('TANGGAL 20', 515, 480);
+            c.font = '900 40px monospace'; c.fillText('Rp 0', 515, 545);
+            c.font = '700 15px "Nunito", sans-serif'; c.fillStyle = '#64748b'; c.fillText('Kok bisa nol terus?', 515, 592); c.restore();
+          } else if (sid === 2 || sid === 3) {
+            drawFlatHeadline(c, '3 BOCOR HALUS', 'RP 3,8 JUTA HILANG!', 185, '#dc2626', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '☕', label: 'KOPI: -1,1 JT', col: '#d97706' },
+              { icon: '📱', label: 'APP: -1,25 JT', col: '#ea580c' },
+              { icon: '💳', label: 'PAYLATER: -1,45 JT', col: '#dc2626' }
+            ], 320, sh.start + 0.25, t, '#dc2626');
+            // Animated loss meter
+            drawFlatWhitePanel(c, 85, 580, 550, 130, '#ef4444');
+            c.save(); c.fillStyle = '#0f172a'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('TOTAL BOCOR PER BULAN', 360, 616);
+            c.fillStyle = '#fee2e2'; rr(c, 125, 642, 470, 34, 14); c.fill();
+            c.fillStyle = '#ef4444'; rr(c, 125, 642, 470 * easeOut(clamp(st / 1.5, 0, 1)), 34, 14); c.fill();
+            c.fillStyle = '#ffffff'; c.font = '900 17px "Nunito", sans-serif'; c.fillText('-Rp 3.800.000 / BULAN', 360, 665); c.restore();
+            drawAdultMascot(c, 'domi', 145, 845, 0.9, t, 'warn');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, 'SOLUSI AMAN:', 'SISTEM 2 REKENING!', 185, ac, sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '🔒', label: 'DINGIN: 20% (2 JT)', col: '#059669' },
+              { icon: '🛒', label: 'BELANJA: 80%', col: '#0284c7' }
+            ], 310, sh.start + 0.2, t, ac);
+            drawAdultMascot(c, 'domi', W / 2, 745, 1.35, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'AUDIT MUTASI', 'BULAN LALU!', 'TULIS DI KOMENTAR: BOCOR TERBESAR?', ac, t, sh.start);
+            drawAdultMascot(c, 'domi', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else if (epKey === 'eps02') {
+          // 10 eps02: KPR vs Kontrak + Invest
+          if (sid === 1) {
+            drawFlatHeadline(c, 'KPR 20 TAHUN VS', 'KONTRAK + INVEST?', 185, ac, sh.start, t);
+            drawAdultMascot(c, 'domi', W / 2, 560, 1.45, t, 'happy');
+          } else if (sid === 2 || sid === 3) {
+            drawFlatHeadline(c, sid === 2 ? 'SETORAN KPR 20 THN' : 'KONTRAK + INVEST 8%', sid === 2 ? 'TEMBUS RP 1,2 MILIAR!' : 'TUMBUH TANPA BUNGA!', 185, sid === 2 ? '#dc2626' : ac, sh.start, t);
+            drawFlatWhitePanel(c, 85, 320, 550, 390, sid === 2 ? '#fca5a5' : ac);
+            const g = easeOut(clamp(st / 1.4, 0, 1));
+            c.save();
+            // Two big animated vertical comparison columns!
+            const h1 = 230 * g, h2 = (sid === 2 ? 110 : 250) * g;
+            c.fillStyle = '#ef4444'; rr(c, 165, 620 - h1, 130, h1, 14); c.fill();
+            c.fillStyle = '#10b981'; rr(c, 425, 620 - h2, 130, h2, 14); c.fill();
+            c.textAlign = 'center'; c.font = '900 18px "Nunito", sans-serif';
+            c.fillStyle = '#dc2626'; c.fillText('Setor Bank 1,2M', 230, 655);
+            c.fillStyle = '#059669'; c.fillText(sid === 2 ? 'Harga Asli 500Jt' : 'Aset 15 Thn ✓', 490, 655);
+            c.restore();
+            drawAdultMascot(c, 'domi', 140, 845, 0.85, t, 'teach');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, 'ATURAN AMAN:', 'CICILAN MAX 30% GAJI', 185, ac, sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '🏠', label: 'TINGGAL LAMA: KPR', col: '#0284c7' },
+              { icon: '📈', label: 'PINDAH KERJA: KONTRAK', col: '#059669' }
+            ], 320, sh.start + 0.25, t, ac);
+            drawAdultMascot(c, 'domi', W / 2, 745, 1.3, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'TIM KPR ATAU', 'TIM KONTRAK?', 'TULIS PILIHAN & ALASANMU DI KOMENTAR!', ac, t, sh.start);
+            drawAdultMascot(c, 'domi', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else {
+          // 10 eps03: Dana Darurat Anti Pinjaman Online
+          if (sid === 1) {
+            drawFlatHeadline(c, 'DARURAT MENDADAK:', 'JANGAN LARI KE PINJOL!', 185, '#dc2626', sh.start, t);
+            drawAdultMascot(c, 'domi', 210, 560, 1.35, t, 'warn');
+            drawFlatWhitePanel(c, 385, 420, 260, 210, '#fca5a5');
+            c.save(); c.textAlign = 'center'; c.fillStyle = '#dc2626'; c.font = '900 20px "Nunito", sans-serif';
+            c.fillText('BIAYA MENDADAK', 515, 480);
+            c.font = '900 34px monospace'; c.fillText('-Rp 8,5 Jt', 515, 542);
+            c.font = '700 15px "Nunito", sans-serif'; c.fillStyle = '#64748b'; c.fillText('Kas tunai siap?', 515, 592); c.restore();
+          } else if (sid === 2) {
+            drawFlatHeadline(c, 'RISIKO INVESTASI', 'TANPA DANA DARURAT!', 185, '#dc2626', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '📉', label: 'JUAL ASET RUGI', col: '#ea580c' },
+              { icon: '📱', label: 'UTANG BERBUNGA', col: '#dc2626' },
+              { icon: '🛡️', label: 'WAJIB TAMENG KAS', col: '#059669' }
+            ], 320, sh.start + 0.2, t, '#dc2626');
+            drawAdultMascot(c, 'domi', W / 2, 745, 1.25, t, 'warn');
+          } else if (sid === 3) {
+            drawFlatHeadline(c, 'TARGET IDEAL:', '6 – 12x PENGELUARAN!', 185, ac, sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '🧑', label: 'LAJANG: 6 BULAN', col: '#0284c7' },
+              { icon: '🏡', label: 'KELUARGA: 9–12 BLN', col: '#059669' }
+            ], 320, sh.start + 0.2, t, ac);
+            drawAdultMascot(c, 'domi', W / 2, 745, 1.3, t, 'teach');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, sid === 4 ? 'SIMPAN DI INSTRUMEN' : 'KONSISTEN SISIHKAN', sid === 4 ? 'CAIR CEPAT & AMAN ✓' : '10% TIAP HARI GAJIAN!', 185, ac, sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '🏦', label: 'REKENING KHUSUS', col: '#0284c7' },
+              { icon: '💧', label: 'RD PASAR UANG', col: '#059669' },
+              { icon: '📆', label: 'SISIHKAN 10%/BLN', col: '#d97706' }
+            ], 320, sh.start + 0.2, t, ac);
+            drawAdultMascot(c, 'domi', W / 2, 745, 1.3, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'CEK SALDO', 'DANA DARURATMU!', 'SUDAH AMAN BERAPA BULAN? TULIS KOMENTAR!', ac, t, sh.start);
+            drawAdultMascot(c, 'domi', W / 2, 775, 1.25, t, 'cheer');
+          }
+        }
+      } else if (accDir === '11-sains-kesehatan') {
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawFlatHeadline(c, 'KENAPA JAM 2 SIANG', 'SELALU NGANTUK BERAT?', 185, '#dc2626', sh.start, t);
+            drawAdultMascot(c, 'bimo', 210, 560, 1.35, t, 'sleepy');
+            drawFlatWhitePanel(c, 395, 425, 240, 210, '#38bdf8');
+            c.save(); c.textAlign = 'center'; c.fillStyle = '#0284c7'; c.font = '900 44px monospace'; c.fillText('14:00', 515, 515);
+            c.fillStyle = '#dc2626'; c.font = '800 18px "Nunito", sans-serif'; c.fillText('😴 ENERGY CRASH!', 515, 575); c.restore();
+          } else if (sid === 2 || sid === 3) {
+            drawFlatHeadline(c, sid === 2 ? 'LONJAKAN GLUKOSA' : 'HORMON INSULIN PANIK', sid === 2 ? 'TEMBUS >160 MG/DL!' : 'GULA ANJLOK KE ZONA MERAH', 185, '#dc2626', sh.start, t);
+            drawFlatWhitePanel(c, 80, 310, 560, 355, '#ef4444');
+            c.save(); c.strokeStyle = '#ef4444'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath();
+            for (let gx = 120; gx <= 600; gx += 12) {
+              const p = (gx - 120) / 480;
+              const gy = 520 - Math.exp(-Math.pow((p - 0.35) / 0.12, 2)) * 155 + Math.exp(-Math.pow((p - 0.68) / 0.14, 2)) * 80;
+              if (gx === 120) c.moveTo(gx, gy); else c.lineTo(gx, gy);
+            }
+            c.stroke();
+            c.fillStyle = '#dc2626'; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText('NASI + TEH MANIS = SUGAR CRASH!', 360, 635); c.restore();
+            drawAdultMascot(c, 'bimo', 140, 815, 0.9, t, 'sleepy');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, 'TRIK URUTAN MAKAN:', 'SPIKE TURUN 40%! ✓', 185, '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '🥦', label: '1. SAYUR SERAT', col: '#16a34a' },
+              { icon: '🍗', label: '2. PROTEIN LAUK', col: '#ea580c' },
+              { icon: '🍚', label: '3. NASI TERAKHIR', col: '#0284c7' }
+            ], 315, sh.start + 0.2, t, '#059669');
+            drawAdultMascot(c, 'bimo', W / 2, 745, 1.3, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'ENERGI STABIL', 'SAMPAI SORE! ⚡', 'COBA URUTAN SERAT DULU SIANG NANTI!', '#059669', t, sh.start);
+            drawAdultMascot(c, 'bimo', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else if (epKey === 'eps02') {
+          // 11 eps02: Beban Duduk 8 Jam 27 Kg
+          if (sid === 1) {
+            drawFlatHeadline(c, 'DUDUK 8 JAM:', 'LEHER & PUNGGUNG PEGAL?', 185, ac, sh.start, t);
+            drawAdultMascot(c, 'bimo', W / 2, 560, 1.45, t, 'warn');
+          } else if (sid <= 4) {
+            drawFlatHeadline(c, 'BEBAN TULANG LEHER', 'MELONJAK KE 27 KG!', 185, '#dc2626', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '0°', bigFont: true, label: 'TEGAK = 5 KG', col: '#10b981' },
+              { icon: '30°', bigFont: true, label: 'NUNDUK = 18 KG', col: '#f59e0b' },
+              { icon: '60°', bigFont: true, label: 'PARAH = 27 KG!', col: '#dc2626' }
+            ], 325, sh.start + 0.15, t, '#dc2626');
+            drawAdultMascot(c, 'bimo', W / 2, 745, 1.25, t, sid >= 3 ? 'warn' : 'teach');
+          } else if (sid === 5) {
+            drawFlatHeadline(c, 'ATURAN ERGONOMI', '30 MENIT / 60 DETIK ✓', 185, '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '💻', label: 'SEJAJAR MATA', col: '#0284c7' },
+              { icon: '⏱️', label: 'TIAP 30 MENIT', col: '#f59e0b' },
+              { icon: '🧍', label: 'BERDIRI 60 DETIK', col: '#10b981' }
+            ], 325, sh.start + 0.15, t, '#059669');
+            drawAdultMascot(c, 'bimo', W / 2, 745, 1.25, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'AUDIT POSISI', 'LAYARMU SEKARANG!', 'SEJAJARKAN LAYAR DENGAN GARIS MATA!', ac, t, sh.start);
+            drawAdultMascot(c, 'bimo', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else {
+          // 11 eps03: Jebakan Kopi Baru Bangun Tidur
+          if (sid === 1) {
+            drawFlatHeadline(c, 'KOPI JAM 6 PAGI', 'KURANG EFEKTIF?', 185, '#dc2626', sh.start, t);
+            drawAdultMascot(c, 'bimo', 210, 560, 1.35, t, 'warn');
+            drawFlatWhitePanel(c, 395, 425, 240, 210, '#38bdf8');
+            c.save(); c.textAlign = 'center'; c.fillStyle = '#0284c7'; c.font = '900 42px monospace'; c.fillText('06:05', 515, 515);
+            c.fillStyle = '#dc2626'; c.font = '800 18px "Nunito", sans-serif'; c.fillText('☕ TERLALU DINI!', 515, 575); c.restore();
+          } else if (sid === 2 || sid === 3) {
+            drawFlatHeadline(c, sid === 2 ? 'PUNCAK KORTISOL' : 'EFEK REBOUND:', sid === 2 ? 'ALAMI JAM 06–08 PAGI' : 'LEMAS JAM 11 SIANG!', 185, sid === 2 ? ac : '#dc2626', sh.start, t);
+            drawFlatWhitePanel(c, 80, 310, 560, 355, sid === 2 ? '#0284c7' : '#ef4444');
+            c.save(); c.strokeStyle = sid === 2 ? '#0284c7' : '#ef4444'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath();
+            for (let gx = 120; gx <= 600; gx += 12) {
+              const p = (gx - 120) / 480;
+              const gy = 540 - Math.exp(-Math.pow((p - 0.25) / 0.16, 2)) * 165 + Math.exp(-Math.pow((p - 0.72) / 0.14, 2)) * 75;
+              if (gx === 120) c.moveTo(gx, gy); else c.lineTo(gx, gy);
+            }
+            c.stroke();
+            c.fillStyle = sid === 2 ? '#0284c7' : '#dc2626'; c.font = '900 19px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText(sid === 2 ? 'KORTISOL ALAMI SUDAH TINGGI JAM 06–08!' : 'RESEPTOR TUMPUL -> CRASH JAM 11:00!', 360, 635); c.restore();
+            drawAdultMascot(c, 'bimo', 140, 815, 0.9, t, sid === 2 ? 'teach' : 'sleepy');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, sid === 4 ? 'ATURAN BARU:' : 'ENERGI STABIL &', sid === 4 ? 'TUNDA KOPI 90 MENIT ✓' : 'TIDUR MALAM NYENYAK ✓', 185, '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '💧', label: '1. AIR PUTIH 06:00', col: '#0284c7' },
+              { icon: '⏱️', label: '2. TUNDA 90 MENIT', col: '#f59e0b' },
+              { icon: '☕', label: '3. NGOPI 08:30 PAS!', col: '#059669' }
+            ], 315, sh.start + 0.2, t, '#059669');
+            drawAdultMascot(c, 'bimo', W / 2, 745, 1.3, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'GESER JAM KOPI', 'PERTAMAMU BESOK!', 'KAMU NGOPI JAM BERAPA? TULIS DI KOMENTAR!', ac, t, sh.start);
+            drawAdultMascot(c, 'bimo', W / 2, 775, 1.25, t, 'cheer');
+          }
+        }
+      } else {
+        // 12-melek-hukum (Adil si Palu Hakim)
+        if (epKey === 'eps01') {
+          if (sid === 1) {
+            drawFlatHeadline(c, 'TAHAN 5 MENIT', 'SEBELUM TTD KONTRAK!', 185, ac, sh.start, t);
+            drawAdultMascot(c, 'adil', W / 2, 560, 1.45, t, 'warn');
+          } else if (sid <= 4) {
+            const items = [
+              { icon: '⚠️', label: '1. DENDA RESIGN', sub: 'Ganti rugi hanya sebatas sisa gaji wajar!' },
+              { icon: '⏰', label: '2. UPAH ALL-IN', sub: 'Waspada kerja 60 jam tanpa uang lembur!' },
+              { icon: '🚫', label: '3. NON-KOMPETISI', sub: 'Pastikan batas wajar & ada kompensasi!' }
+            ];
+            const activeI = sid - 2;
+            drawFlatHeadline(c, 'CEK 3 PASAL', 'JEBAKAN KONTRAK PKWT!', 185, '#dc2626', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '📜', label: items[0].label, col: activeI === 0 ? '#dc2626' : '#64748b' },
+              { icon: '⏰', label: items[1].label, col: activeI === 1 ? '#dc2626' : '#64748b' },
+              { icon: '🔒', label: items[2].label, col: activeI === 2 ? '#dc2626' : '#64748b' }
+            ], 315, sh.start, t, '#dc2626');
+            drawFlatWhitePanel(c, 85, 570, 550, 110, '#ef4444');
+            c.save(); c.fillStyle = '#0f172a'; c.font = '800 20px "Nunito", sans-serif'; c.textAlign = 'center';
+            c.fillText(items[activeI].sub, 360, 632); c.restore();
+            drawAdultMascot(c, 'adil', 145, 825, 0.9, t, 'warn');
+          } else if (sid === 5) {
+            drawFlatHeadline(c, 'KONTRAK ADIL', 'LINDUNGI KEDUA PIHAK ✓', 185, '#059669', sh.start, t);
+            drawAdultMascot(c, 'adil', W / 2, 560, 1.45, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'PERNAH TEMUI', 'PASAL ANEH?', 'TULIS PENGALAMAN KONTRAKMU DI KOMENTAR!', ac, t, sh.start);
+            drawAdultMascot(c, 'adil', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else if (epKey === 'eps02') {
+          // 12 eps02: Resign vs PHK Hak Uang
+          if (sid === 1) {
+            drawFlatHeadline(c, 'RESIGN VS DI-PHK:', 'BEDA JAUH HAK UANGNYA!', 185, ac, sh.start, t);
+            drawAdultMascot(c, 'adil', W / 2, 560, 1.45, t, 'happy');
+          } else if (sid === 2 || sid === 3) {
+            drawFlatHeadline(c, sid === 2 ? 'JIKA RESIGN SENDIRI' : 'JIKA TERKENA PHK', sid === 2 ? 'SISA CUTI + UANG PISAH' : '3 LAPIS KOMPENSASI WAJIB ✓', 185, sid === 2 ? '#64748b' : '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: sid === 2 ? 'Rp 0' : '✓', bigFont: true, label: 'UANG PESANGON', col: sid === 2 ? '#ef4444' : '#059669' },
+              { icon: sid === 2 ? 'Rp 0' : '✓', bigFont: true, label: 'UPMK MASA KERJA', col: sid === 2 ? '#ef4444' : '#0284c7' },
+              { icon: '✓', bigFont: true, label: 'PENGGANTIAN CUTI', col: '#16a34a' }
+            ], 325, sh.start + 0.15, t, '#059669');
+            drawAdultMascot(c, 'adil', W / 2, 745, 1.25, t, sid === 3 ? 'cheer' : 'teach');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, 'HAK TAMBAHAN:', 'JKP BPJS & PAKLARING ✓', 185, '#0284c7', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '💵', label: 'JKP TUNAI BPJS', col: '#059669' },
+              { icon: '📄', label: 'PAKLARING ASLI', col: '#b45309' }
+            ], 325, sh.start + 0.15, t, '#0284c7');
+            drawAdultMascot(c, 'adil', W / 2, 745, 1.25, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'SIMPAN BEKAL', 'HAK PEKERJA INI!', 'WAJIB MINTA PAKLARING SAAT RESIGN/PHK!', ac, t, sh.start);
+            drawAdultMascot(c, 'adil', W / 2, 775, 1.25, t, 'cheer');
+          }
+        } else {
+          // 12 eps03: Aturan Resmi Lembur & Cuti Tahunan
+          if (sid === 1) {
+            drawFlatHeadline(c, 'LEMBUR TAK DIBAYAR?', 'PAHAMI ATURAN RESMI!', 185, ac, sh.start, t);
+            drawAdultMascot(c, 'adil', W / 2, 560, 1.45, t, 'warn');
+          } else if (sid === 2) {
+            drawFlatHeadline(c, 'BATAS JAM NORMAL:', '40 JAM / MINGGU!', 185, '#0284c7', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '8 JAM', bigFont: true, label: 'KERJA HARIAN', col: '#0284c7' },
+              { icon: '+4 JAM', bigFont: true, label: 'MAX LEMBUR/HARI', col: '#ea580c' },
+              { icon: '✍️', label: 'WAJIB PERINTAH SAH', col: '#059669' }
+            ], 325, sh.start + 0.15, t, '#0284c7');
+            drawAdultMascot(c, 'adil', W / 2, 745, 1.25, t, 'teach');
+          } else if (sid === 3) {
+            drawFlatHeadline(c, 'TARIF UPAH LEMBUR:', '1,5x HINGGA 2x SEJAM ✓', 185, '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '1.5x', bigFont: true, label: 'LEMBUR JAM KE-1', col: '#d97706' },
+              { icon: '2.0x', bigFont: true, label: 'JAM KE-2+', col: '#059669' }
+            ], 325, sh.start + 0.15, t, '#059669');
+            drawAdultMascot(c, 'adil', W / 2, 745, 1.25, t, 'teach');
+          } else if (sid === 4 || sid === 5) {
+            drawFlatHeadline(c, sid === 4 ? 'HAK CUTI TAHUNAN:' : 'SIMPAN BUKTI SAH:', sid === 4 ? 'MIN 12 HARI BERBAYAR ✓' : 'CHAT TUGAS & ABSENSI!', 185, '#059669', sh.start, t);
+            drawFlatCardsRow(c, [
+              { icon: '📅', label: '12 HARI CUTI / THN', col: '#059669' },
+              { icon: '💰', label: 'GAJI UTUH 100%', col: '#0284c7' },
+              { icon: '📸', label: 'ARSIP CHAT PERINTAH', col: '#b45309' }
+            ], 325, sh.start + 0.15, t, '#059669');
+            drawAdultMascot(c, 'adil', W / 2, 745, 1.25, t, 'cheer');
+          } else {
+            drawFlatClosingBanner(c, 'SIMPAN BEKAL', 'ATURAN KERJA INI!', 'PERNAH LEMBUR TAK DIBAYAR? CERITA YUK!', ac, t, sh.start);
+            drawAdultMascot(c, 'adil', W / 2, 775, 1.25, t, 'cheer');
+          }
+        }
+      }
+      c.restore();
+
+      drawFlatSafeCaption(c, ep.words, t, ac);
+    }
+
+    // =========================================================================
+    // FAMILY B: UI STEPPER / SAAS MICRO-COURSE 1/6..6/6 ENGINE (Accounts 13, 14)
+    // =========================================================================
+    function drawStepperBackground(c, isDark) {
+      c.fillStyle = isDark ? '#0b1d3a' : '#f2f6fb';
+      c.fillRect(0, 0, W, H);
+      c.strokeStyle = isDark ? 'rgba(255, 255, 255, 0.045)' : 'rgba(148, 163, 184, 0.16)';
+      c.lineWidth = 1;
+      for (let x = 0; x < W; x += 32) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+      for (let y = 0; y < H; y += 32) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+    }
+
+    function drawStepperHeader(c, meta, sh, isDark) {
+      c.save();
+      c.fillStyle = meta.accent;
+      c.beginPath(); c.arc(72, 54, 18, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#ffffff'; c.font = '18px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText(meta.emoji, 72, 55);
+
+      c.textAlign = 'left'; c.font = '800 15px "Nunito", sans-serif';
+      c.fillStyle = isDark ? '#e2e8f0' : '#1e293b';
+      c.fillText(meta.brand, 102, 55);
+
+      c.textAlign = 'right'; c.font = '700 13px monospace';
+      c.fillStyle = isDark ? '#94a3b8' : '#64748b';
+      c.fillText(meta.courseTag, W - 48, 55);
+
+      c.textAlign = 'center';
+      c.font = '800 14px "Nunito", sans-serif';
+      c.fillStyle = isDark ? '#fb923c' : '#ea580c';
+      c.fillText(sh.tag, W / 2, 128);
+
+      c.font = '900 36px "Nunito", "Segoe UI", sans-serif';
+      c.fillStyle = isDark ? '#ffffff' : '#0f172a';
+      c.fillText(sh.headline, W / 2, 180);
+      c.restore();
+    }
+
+    function drawStepperBottomBar(c, stepIdx, isDark) {
+      const labels = ['1 MULAI', '2 JELAS', '3 3 POIN', '4 CONTOH', '5 KUIS', '6 AKHIR'];
+      c.save();
+      c.fillStyle = isDark ? '#07142b' : '#ffffff';
+      c.fillRect(0, 1148, W, H - 1148);
+      c.strokeStyle = isDark ? 'rgba(255,255,255,0.12)' : '#e2e8f0'; c.lineWidth = 2;
+      c.beginPath(); c.moveTo(0, 1148); c.lineTo(W, 1148); c.stroke();
+
+      c.font = '700 12px monospace'; c.fillStyle = isDark ? '#94a3b8' : '#64748b';
+      c.textAlign = 'left'; c.fillText('BAGIAN', 36, 1168);
+
+      c.fillStyle = '#ea580c'; rr(c, W - 82, 1157, 46, 22, 11); c.fill();
+      c.fillStyle = '#ffffff'; c.font = '800 12px monospace'; c.textAlign = 'center';
+      c.fillText((stepIdx + 1) + '/6', W - 59, 1172);
+
+      const gap = 8, margin = 32;
+      const bw = (W - margin * 2 - gap * 5) / 6;
+      labels.forEach((lb, i) => {
+        const bx = margin + i * (bw + gap);
+        const by = 1188, bh = 42;
+        const isDone = i < stepIdx;
+        const isCur = i === stepIdx;
+        c.fillStyle = isCur ? '#ea580c' : (isDone ? '#1e40af' : (isDark ? '#1e293b' : '#f1f5f9'));
+        rr(c, bx, by, bw, bh, 9); c.fill();
+        if (!isCur && !isDone) {
+          c.strokeStyle = isDark ? '#334155' : '#cbd5e1'; c.lineWidth = 1.5; c.stroke();
+        }
+        c.fillStyle = (isCur || isDone) ? '#ffffff' : (isDark ? '#94a3b8' : '#64748b');
+        c.font = '800 11.5px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        const txt = isDone ? ('✓ ' + lb.slice(2)) : lb;
+        c.fillText(txt, bx + bw / 2, by + bh / 2 + 1);
+      });
+      c.restore();
+    }
+
+    function drawStepperSubtitleCapsule(c, words, t, isDark) {
+      const chunk = getActiveChunk(words, t);
+      if (!chunk.length) return;
+      c.save();
+      c.font = '800 24px "Nunito", "Segoe UI", sans-serif';
+      const lines = [[]];
+      let lw = 0;
+      chunk.forEach(w => {
+        const ww = c.measureText(w.word + ' ').width;
+        if (lw + ww > 490 && lines[lines.length - 1].length > 0) { lines.push([w]); lw = ww; }
+        else { lines[lines.length - 1].push(w); lw += ww; }
+      });
+      const boxW = 540, lineH = 34, boxH = lines.length * lineH + 34;
+      const bx = (W - boxW) / 2, by = 995 - boxH / 2;
+
+      c.shadowColor = isDark ? 'rgba(0,0,0,0.4)' : 'rgba(15,23,42,0.12)';
+      c.shadowBlur = 16; c.shadowOffsetY = 5;
+      c.fillStyle = isDark ? '#172b4d' : '#ffffff';
+      rr(c, bx, by, boxW, boxH, 18); c.fill();
+      c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.strokeStyle = isDark ? 'rgba(148,163,184,0.35)' : '#e2e8f0'; c.lineWidth = 1.5; c.stroke();
+
+      c.textBaseline = 'middle'; c.textAlign = 'left';
+      lines.forEach((lnWords, li) => {
+        const fullW = c.measureText(lnWords.map(w => w.word).join(' ')).width;
+        let curX = W / 2 - fullW / 2;
+        const curY = by + 17 + lineH / 2 + li * lineH;
+        lnWords.forEach(w => {
+          const isAct = t >= w.start - 0.04 && t <= w.end + 0.08;
+          const ww = c.measureText(w.word).width;
+          if (isAct) {
+            const wProg = clamp((t - w.start) / Math.max(0.08, (w.end - w.start) * 0.45), 0, 1);
+            c.fillStyle = isDark ? '#ea580c' : 'rgba(234, 88, 12, 0.16)';
+            rr(c, curX - 5, curY - 16, ww + 10, 31, 7); c.fill();
+            c.fillStyle = isDark ? '#fde047' : '#ea580c';
+            rr(c, curX - 3, curY + 11, Math.max(6, (ww + 6) * wProg), 3.5, 2); c.fill();
+            c.fillStyle = isDark ? '#ffffff' : '#ea580c';
+            c.fillText(w.word, curX, curY - 1.5);
+          } else {
+            c.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+            c.fillText(w.word, curX, curY);
+          }
+          curX += ww + c.measureText(' ').width;
+        });
+      });
+      c.restore();
+    }
+
+    const STEPPER_SCENES = {
+      '13-ai-skill-kantor': {
+        eps01: {
+          s1Title: 'REKAP 500 BARIS EXCEL', s1Metric: '02:15 LEMBUR',
+          s1B1: '• Salah ketik: 14 sel', s1B2: '• Rumus manual lambat', s1Alert: '⚠ Perlu cara lebih cerdas!',
+          s1R: [['500+', 'Baris laporan'], ['45 dtk', 'Dengan AI + Formula']],
+          s2Expl: 'Struktur kolom rapi + rumus Excel modern + AI menyusun logika akurat dalam hitungan detik!',
+          s2L: 'Data Rapi', s2R: 'Laporan Jadi ✓',
+          s3Pts: [
+            ['Format Kolom Seragam', 'Jangan gabung sel (merge), samakan format tanggal & angka.', '#ea580c'],
+            ['Gunakan XLOOKUP / SUMIFS', 'Gantikan rekap manual dengan pencarian & agregasi dinamis.', '#2563eb'],
+            ['Gunakan AI Untuk Rumus', 'Minta AI merancang struktur rumus lalu verifikasi hasilnya.', '#10b981']
+          ],
+          s4Prompt: '=SUMIFS(Omzet, Kategori, "Mei")',
+          s4Steps: ['Blok tabel data tanpa merge cell', 'Terapkan XLOOKUP / SUMIFS', 'Laporan terhitung instan!'],
+          s6Recap: ['Mulai dari 1 template kerja bersih', 'Gunakan rumus & kata kunci tepat', 'Audit ulang hasil sebelum dikirim']
+        },
+        eps02: {
+          s1Title: 'STATUS LAMARAN CV ATS', s1Metric: '28% TERBACA',
+          s1B1: '• Format: 2 kolom + ikon', s1B2: '• Ditolak bot otomatis', s1Alert: '⚠ Perlu cara lebih cerdas!',
+          s1R: [['50x', 'Lamaran terkirim'], ['0x', 'Panggilan HR']],
+          s2Expl: 'Mesin ATS membaca teks polos secara vertikal dari atas ke bawah mencari kata kunci yang cocok.',
+          s2L: '1 Kolom Teks', s2R: 'Skor ATS 90% ✓',
+          s3Pts: [
+            ['Tata Letak 1 Kolom', 'Hindari grafik kompleks atau tabel bertumpuk agar terbaca utuh.', '#ea580c'],
+            ['Sesuaikan Kata Kunci', 'Gunakan istilah teknis yang sama persis dengan iklan kerja.', '#2563eb'],
+            ['Tulis Angka Pencapaian', 'Tunjukkan dampak terukur seperti persen naik atau target tercapai.', '#10b981']
+          ],
+          s4Prompt: 'Menaikkan reach +140% dlm 3 bln',
+          s4Steps: ['Ganti ke layout 1 kolom rapi', 'Masukkan kata kunci lowongan', 'Cantumkan metrik persen/rupiah'],
+          s6Recap: ['Mulai dari 1 template kerja bersih', 'Gunakan rumus & kata kunci tepat', 'Audit ulang hasil sebelum dikirim']
+        },
+        eps03: {
+          s1Title: 'CATATAN RAPAT 1 JAM', s1Metric: 'BERANTAKAN!',
+          s1B1: '• Lupa pembagian tugas', s1B2: '• Tulis ulang manual lama', s1Alert: '⚠ Pakai alur AI 30 detik!',
+          s1R: [['60 mnt', 'Durasi rapat'], ['30 dtk', 'Notulen AI siap']],
+          s2Expl: 'Transkrip rapat + prompt terstruktur menghasilkan ringkasan keputusan & daftar tugas bertenggat!',
+          s2L: 'Transkrip Rapat', s2R: 'Tabel Aksi Tim ✓',
+          s3Pts: [
+            ['Beri Peran Spesifik', 'Set AI sebagai Manajer Proyek agar hasil langsung fokus eksekusi.', '#ea580c'],
+            ['Pisahkan 3 Komponen Inti', 'Keputusan final, isu terbuka, serta daftar tindakan nyata tim.', '#2563eb'],
+            ['Paksa Format Tabel Siap Pakai', 'Langsung siap tempel ke Slack, email tim, atau tracker proyek.', '#10b981']
+          ],
+          s4Prompt: 'Buat tabel: Tugas | PIC | Deadline Jum',
+          s4Steps: ['Tempel transkrip rapat kerja', 'Jalankan prompt struktur 3 kolom', 'Bagikan tabel tugas ke tim!'],
+          s6Recap: ['Rekam & ambil transkrip rapat', 'Gunakan prompt tabel PIC + deadline', 'Kirim action plan selesai rapat']
+        }
+      },
+      '14-margin-bisnis-umkm': {
+        eps01: {
+          s1Title: 'OMZET BULAN INI', s1Metric: 'Rp 50.000.000',
+          s1B1: '• Biaya admin lupa dihitung', s1B2: '• Kemasan + ongkir bocor', s1Alert: '⚠ Ramai order tapi kas tipis!',
+          s1R: [['1.250', 'Order masuk'], ['Rp 1 Jt', 'Sisa untung bersih!']],
+          s2Expl: 'HPP lengkap wajib menjumlah modal bahan, kemas, ongkir, hingga potongan platform 11%+!',
+          s2L: 'Modal + Admin', s2R: 'Harga Aman ✓',
+          s3Pts: [
+            ['Catat Semua Modal', 'Bahan baku, kemasan, stiker, lakban, hingga listrik produksi.', '#ea580c'],
+            ['Hitung Potongan Platform', 'Masukkan biaya admin marketplace & promo gratis ongkir 11-15%.', '#2563eb'],
+            ['Pasang Margin Minimal 25%', 'Menjamin arus kas aman untuk stok ulang dan iklan produk.', '#10b981']
+          ],
+          s4Prompt: '45.000 ÷ (1 - 0.15 - 0.25) = 75rb',
+          s4Steps: ['Total modal bersih + kemas = 45rb', 'Sisihkan admin platform 15%', 'Tetapkan harga aman Rp 75.000 ✓'],
+          s6Recap: ['Catat seluruh komponen modal + admin', 'Pastikan margin bersih tetap aman', 'Evaluasi hasil profit tiap minggu']
+        },
+        eps02: {
+          s1Title: 'PROMO FLASH SALE', s1Metric: 'DISKON -30%',
+          s1B1: '• Margin awal hanya 20%', s1B2: '• Setiap order nombok', s1Alert: '⚠ Ramai order tapi kas tipis!',
+          s1R: [['30%', 'Diskon promo'], ['-Rp 4rb', 'Rugi per transaksi!']],
+          s2Expl: 'Diskon brutal memotong profit. Bundling menaikkan nilai transaksi (AOV) tanpa merusak laba bersih.',
+          s2L: '1 Produk Tipis', s2R: 'Paket Laba +42% ✓',
+          s3Pts: [
+            ['Pakai Minimal Belanja', 'Ganti diskon polos menjadi potongan khusus pembelian minimal 2 item.', '#ea580c'],
+            ['Bundling Margin Tinggi', 'Gabungkan produk terlaris dengan produk bermargin tebal.', '#2563eb'],
+            ['Pasang Batas Kuota Harian', 'Ciptakan urgensi trafik tanpa membakar margin seluruh stok.', '#10b981']
+          ],
+          s4Prompt: 'Paket 2 Botol Rp 95rb (+Pouch 3rb)',
+          s4Steps: ['Hindari diskon eceran polos', 'Gabung paket bundling 2 botol', 'Laba bersih naik +42%!'],
+          s6Recap: ['Catat seluruh komponen modal + admin', 'Pastikan margin bersih tetap aman', 'Evaluasi hasil profit tiap minggu']
+        },
+        eps03: {
+          s1Title: 'LAPORAN IKLAN BULAN INI', s1Metric: 'ROAS 4.0x',
+          s1B1: '• Margin produk hanya 20%', s1B2: '• Batas impas sebenarnya 5x!', s1Alert: '⚠ ROAS tampak besar tapi rugi!',
+          s1R: [['4.0x', 'ROAS tercatat'], ['5.0x', 'Batas minimal impas!']],
+          s2Expl: 'Break-even ROAS adalah 1 dibagi persentase margin. Margin 20% butuh ROAS minimal 5x agar impas!',
+          s2L: 'ROAS 4x (<5x)', s2R: 'Margin 30% -> Aman ✓',
+          s3Pts: [
+            ['Hitung Margin Bersih Produk', 'Kurangi harga jual dengan HPP, kemasan, dan biaya admin toko.', '#ea580c'],
+            ['Cari Batas Impas (1 ÷ Margin)', 'Tahu angka minimal iklan sebelum mulai keluar uang promosi.', '#2563eb'],
+            ['Targetkan 1,5x Batas Impas', 'Skalakan biaya hanya pada iklan yang memberi profit sehat.', '#10b981']
+          ],
+          s4Prompt: '1 ÷ 0,30 = 3,3x -> Target >5,0x',
+          s4Steps: ['Tentukan margin bersih produk 30%', 'Hitung batas impas = 3,3x ROAS', 'Pasang target scale iklan 5,0x ✓'],
+          s6Recap: ['Hitung margin bersih tiap produk', 'Tentukan batas break-even ROAS dulu', 'Naikkan iklan hanya yang profit']
+        }
+      }
+    };
+
+    function renderStepperAccountFrame(c, accDir, epKey, t, meta) {
+      const ep = meta.episodes[epKey];
+      const shots = ep.shots;
+      const sh = shots.find(s => t >= s.start && t < s.end) || shots[shots.length - 1];
+      const stepIdx = sh.id - 1;
+      const isDark = (sh.id % 2 === 0);
+      const st = clamp(t - sh.start, 0, sh.end - sh.start);
+
+      drawStepperBackground(c, isDark);
+      drawStepperHeader(c, meta, sh, isDark);
+
+      const isAi = accDir === '13-ai-skill-kantor';
+      const sc = STEPPER_SCENES[accDir][epKey] || STEPPER_SCENES[accDir].eps01;
+      const camZoom = sh.id === 4 ? (1.01 + 0.025 * easeOut(clamp(st / 1.0, 0, 1))) : (1.008 + 0.011 * Math.sin(t * 0.75));
+      const slideY = sh.id > 1 ? (1 - easeOut(clamp(st / 0.22, 0, 1))) * 16 : 0;
+      c.save();
+      c.translate(W / 2, 520 + slideY);
+      c.scale(camZoom, camZoom);
+      c.translate(-W / 2, -520);
+
+      if (sh.id === 1) {
+        c.save();
+        c.shadowColor = 'rgba(15,23,42,0.10)'; c.shadowBlur = 20; c.shadowOffsetY = 6;
+        c.fillStyle = '#ffffff'; rr(c, 58, 260, 360, 420, 22); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+
+        c.fillStyle = isAi ? '#2563eb' : '#ea580c'; rr(c, 78, 282, 320, 120, 14); c.fill();
+        c.fillStyle = '#ffffff'; c.font = '800 18px "Nunito", sans-serif'; c.textAlign = 'center';
+        c.fillText(sc.s1Title, 238, 330);
+        c.font = '900 32px monospace';
+        c.fillText(sc.s1Metric, 238, 372);
+
+        c.textAlign = 'left'; c.font = '700 16px "Nunito", sans-serif'; c.fillStyle = '#334155';
+        c.fillText(sc.s1B1, 86, 455);
+        c.fillText(sc.s1B2, 86, 495);
+        c.fillStyle = '#fef2f2'; rr(c, 78, 540, 320, 56, 12); c.fill();
+        c.fillStyle = '#dc2626'; c.font = '800 16px "Nunito", sans-serif';
+        c.fillText(sc.s1Alert, 98, 574);
+
+        const rCards = [
+          { t0: 0.4, num: sc.s1R[0][0], sub: sc.s1R[0][1] },
+          { t0: 1.4, num: sc.s1R[1][0], sub: sc.s1R[1][1] }
+        ];
+        rCards.forEach((rc, i) => {
+          const ps = pop(st, rc.t0, 0.32); if (ps <= 0) return;
+          c.save(); c.translate(555, 345 + i * 165); c.scale(ps, ps);
+          c.fillStyle = '#ffffff'; rr(c, -110, -65, 220, 130, 18); c.fill();
+          c.strokeStyle = '#cbd5e1'; c.lineWidth = 1.5; c.stroke();
+          c.fillStyle = i === 1 ? '#dc2626' : '#0f172a'; c.font = '900 32px "Nunito", sans-serif'; c.textAlign = 'center';
+          c.fillText(rc.num, 0, -10);
+          c.fillStyle = '#64748b'; c.font = '700 14px "Nunito", sans-serif'; c.fillText(rc.sub, 0, 28);
+          c.restore();
+        });
+        c.restore();
+
+      } else if (sh.id === 2) {
+        c.save();
+        c.fillStyle = '#12294d'; rr(c, 58, 260, 604, 210, 22); c.fill();
+        c.strokeStyle = 'rgba(148,163,184,0.35)'; c.lineWidth = 2; c.stroke();
+        c.fillStyle = '#e2e8f0'; c.font = '700 22px "Nunito", sans-serif'; c.textAlign = 'center';
+        wrapLines(c, sc.s2Expl, 520).forEach((ln, li) => c.fillText(ln, W / 2, 330 + li * 34));
+
+        const pFlow = pop(st, 0.8, 0.36);
+        if (pFlow > 0) {
+          c.translate(W / 2, 575); c.scale(pFlow, pFlow);
+          c.fillStyle = '#1e3a8a'; rr(c, -280, -45, 210, 90, 16); c.fill();
+          c.fillStyle = '#ea580c'; rr(c, 70, -45, 210, 90, 16); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '800 18px "Nunito", sans-serif';
+          c.fillText(sc.s2L, -175, 4);
+          c.fillText(sc.s2R, 175, 4);
+          c.strokeStyle = '#38bdf8'; c.lineWidth = 5; c.beginPath(); c.moveTo(-55, 0); c.lineTo(52, 0); c.stroke();
+        }
+        c.restore();
+
+      } else if (sh.id === 3) {
+        sc.s3Pts.forEach((pt, idx) => {
+          const ps = pop(st, 0.3 + idx * 1.15, 0.34);
+          if (ps <= 0) return;
+          c.save(); c.translate(W / 2, 345 + idx * 165); c.scale(ps, ps);
+          c.shadowColor = 'rgba(15,23,42,0.10)'; c.shadowBlur = 16; c.shadowOffsetY = 5;
+          c.fillStyle = '#ffffff'; rr(c, -295, -62, 590, 124, 20); c.fill();
+          c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = '#cbd5e1'; c.lineWidth = 1.5; c.stroke();
+          c.fillStyle = pt[2]; c.beginPath(); c.arc(-235, 0, 24, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '900 20px "Nunito", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+          c.fillText(String(idx + 1), -235, 2);
+          c.textAlign = 'left'; c.fillStyle = '#0f172a'; c.font = '900 20px "Nunito", sans-serif'; c.fillText(pt[0], -190, -16);
+          c.fillStyle = '#475569'; c.font = '600 15.5px "Nunito", sans-serif';
+          wrapLines(c, pt[1], 440).forEach((ln, li) => c.fillText(ln, -190, 14 + li * 20));
+          c.restore();
+        });
+
+      } else if (sh.id === 4) {
+        const fullPrompt = sc.s4Prompt;
+        const typedChars = Math.floor(clamp(st / 2.2, 0, 1) * fullPrompt.length);
+        const shownTxt = '"' + fullPrompt.slice(0, typedChars) + (Math.floor(t * 2.5) % 2 === 0 ? '|' : '') + '"';
+
+        c.save();
+        c.fillStyle = '#12294d'; rr(c, 58, 255, 604, 155, 20); c.fill();
+        c.strokeStyle = 'rgba(148,163,184,0.35)'; c.lineWidth = 2; c.stroke();
+        c.fillStyle = '#94a3b8'; c.font = '800 13px monospace'; c.textAlign = 'left';
+        c.fillText('CONTOH IMPLEMENTASI ⚡', 92, 294);
+        c.fillStyle = '#f8fafc'; c.font = '800 21px monospace';
+        c.fillText(shownTxt, 92, 355);
+
+        const cs = pop(st, 1.4, 0.34);
+        if (cs > 0) {
+          c.translate(W / 2, 575); c.scale(cs, cs);
+          c.fillStyle = '#12294d'; rr(c, -302, -125, 604, 250, 20); c.fill();
+          c.strokeStyle = 'rgba(56,189,248,0.45)'; c.lineWidth = 2; c.stroke();
+          c.fillStyle = '#10b981'; rr(c, 165, -104, 110, 32, 16); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '800 13px "Nunito", sans-serif'; c.textAlign = 'center';
+          c.fillText('AKTIF ✓', 220, -87);
+          c.textAlign = 'left'; c.font = '700 19px "Nunito", sans-serif';
+          sc.s4Steps.forEach((line, idx) => {
+            const ok = st > 1.8 + idx * 0.7;
+            c.fillStyle = ok ? '#34d399' : '#94a3b8';
+            c.fillText((ok ? '✓  ' : '•  ') + line, -268, -32 + idx * 54);
+          });
+        }
+        c.restore();
+
+      } else if (sh.id === 5) {
+        c.save();
+        c.shadowColor = 'rgba(15,23,42,0.12)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
+        c.fillStyle = '#ffffff'; rr(c, 58, 265, 604, 210, 22); c.fill();
+        c.shadowBlur = 0; c.shadowOffsetY = 0; c.strokeStyle = '#cbd5e1'; c.lineWidth = 2; c.stroke();
+        c.fillStyle = '#0f172a'; c.font = '800 25px "Nunito", sans-serif'; c.textAlign = 'center';
+        wrapLines(c, ep.quizQ, 520).forEach((ln, li) => c.fillText(ln, W / 2, 345 + li * 36));
+        const ansRevealOffset = Math.max(4.5, (sh.end - sh.start) - 3.6);
+        const qProg = clamp(st / Math.max(0.5, ansRevealOffset), 0, 1);
+        c.fillStyle = '#e2e8f0'; rr(c, 110, 445, 500, 10, 5); c.fill();
+        c.fillStyle = qProg >= 0.99 ? '#10b981' : '#ea580c'; rr(c, 110, 445, Math.max(10, 500 * qProg), 10, 5); c.fill();
+        const countStart = Math.max(1.2, ansRevealOffset - 2.6);
+        [3, 2, 1].forEach((n, idx) => {
+          const ps = pop(st, countStart + idx * 0.75, 0.28); if (ps <= 0) return;
+          c.save(); c.translate(W / 2 + (idx - 1) * 92, 565); c.scale(ps, ps);
+          c.fillStyle = n === 1 ? '#ea580c' : '#f97316'; c.beginPath(); c.arc(0, 0, 34, 0, Math.PI * 2); c.fill();
+          c.fillStyle = '#ffffff'; c.font = '900 28px "Nunito", sans-serif'; c.textBaseline = 'middle'; c.fillText(String(n), 0, 2);
+          c.restore();
+        });
+
+        const as = pop(st, ansRevealOffset, 0.36);
+        if (as > 0) {
+          c.save(); c.translate(W / 2, 715); c.scale(as, as);
+          c.fillStyle = '#10b981'; rr(c, -275, -56, 550, 112, 22); c.fill();
+          const ansHeadline = 'Jawabannya: ' + ep.quizA + ' ✓';
+          let ansFs = 24;
+          c.font = '900 ' + ansFs + 'px "Nunito", sans-serif';
+          while (c.measureText(ansHeadline).width > 495 && ansFs > 16) {
+            ansFs -= 1.5;
+            c.font = '900 ' + ansFs + 'px "Nunito", sans-serif';
+          }
+          c.fillStyle = '#ffffff'; c.fillText(ansHeadline, 0, -22);
+          c.font = '600 14.5px "Nunito", sans-serif'; c.fillStyle = '#ecfdf5';
+          wrapLines(c, ep.quizSub, 490).slice(0, 2).forEach((ln, li) => c.fillText(ln, 0, 12 + li * 20));
+          c.restore();
+        }
+        c.restore();
+
+      } else {
+        c.save();
+        c.fillStyle = '#12294d'; rr(c, 58, 255, 604, 290, 22); c.fill();
+        c.strokeStyle = 'rgba(148,163,184,0.35)'; c.lineWidth = 2; c.stroke();
+        c.textAlign = 'left'; c.font = '700 20px "Nunito", sans-serif';
+        sc.s6Recap.forEach((it, idx) => {
+          c.fillStyle = '#34d399'; c.fillText('✓', 98, 325 + idx * 72);
+          c.fillStyle = '#f8fafc'; c.fillText(it, 138, 325 + idx * 72);
+        });
+
+        const cs = pop(st, 0.8, 0.36);
+        if (cs > 0) {
+          c.translate(W / 2, 695); c.scale(cs, cs);
+          const cg = c.createLinearGradient(-290, -70, 290, 70);
+          cg.addColorStop(0, '#ea580c'); cg.addColorStop(1, '#e11d48');
+          c.fillStyle = cg; rr(c, -295, -78, 590, 156, 22); c.fill();
+          c.textAlign = 'left'; c.fillStyle = '#fef3c7'; c.font = '800 13px monospace'; c.fillText('SILAKAN DICOBA →', -255, -42);
+          const ctaTitle = ep.title.split('·')[1].trim().split('?')[0].trim();
+          let tFs = 22;
+          c.font = '900 ' + tFs + 'px "Nunito", sans-serif';
+          while (c.measureText(ctaTitle).width > 510 && tFs > 16) {
+            tFs -= 1.5;
+            c.font = '900 ' + tFs + 'px "Nunito", sans-serif';
+          }
+          c.fillStyle = '#ffffff';
+          c.fillText(ctaTitle, -255, 2);
+          c.font = '600 16px "Nunito", sans-serif'; c.fillStyle = '#ffedd5'; c.fillText('Simpan & praktikkan langkahnya besok kerja.', -255, 44);
+        }
+        c.restore();
+      }
+      c.restore();
+
+      drawStepperSubtitleCapsule(c, ep.words, t, isDark);
+      drawStepperBottomBar(c, stepIdx, isDark);
+    }
+
+    function renderAdultEpisodeFrame(c, accDir, epKey, timeSec, meta) {
+      window.__CUR_TIME = timeSec;
+      window.__ACTIVE_WORDS = (meta.episodes[epKey] && meta.episodes[epKey].words) || [];
+      if (meta.styleFamily === 'stepper') {
+        renderStepperAccountFrame(c, accDir, epKey, timeSec, meta);
+      } else {
+        renderFlatAdultAccountFrame(c, accDir, epKey, timeSec, meta);
+      }
+      if (window.__SAFE_ZONE) drawSafeZoneOverlay(c);
+    }
+  
+
+    let currentEpisode = 'eps01';
+    let curTime = 0, isPlaying = false, isRendering = false, playRaf = null, lastTick = 0;
+
+    let audioCtx = null, masterOut = null, recDest = null;
+    let voGain = null, bgmGain = null, sfxGain = null;
+    let voBuffers = {}, bgmBuffer = null, activeVoNode = null, activeBgmNode = null;
+    let vols = { vo: 1.0, bgm: 0.26, sfx: 0.55 };
+
+    function setVol(kind, val) {
+      vols[kind] = Number(val) / 100;
+      if (kind === 'vo' && voGain) voGain.gain.value = vols.vo;
+      if (kind === 'bgm' && bgmGain) bgmGain.gain.value = vols.bgm;
+      if (kind === 'sfx' && sfxGain) sfxGain.gain.value = vols.sfx;
+    }
+
+    function dataUriToArrayBuffer(uri) {
+      const b64 = uri.split(',')[1];
+      const bin = atob(b64), len = bin.length, bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes.buffer;
+    }
+
+    async function ensureAudioReady() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+        masterOut = audioCtx.createGain();
+        recDest = audioCtx.createMediaStreamDestination();
+        masterOut.connect(audioCtx.destination);
+        masterOut.connect(recDest);
+        voGain = audioCtx.createGain(); voGain.gain.value = vols.vo; voGain.connect(masterOut);
+        bgmGain = audioCtx.createGain(); bgmGain.gain.value = vols.bgm; bgmGain.connect(masterOut);
+        sfxGain = audioCtx.createGain(); sfxGain.gain.value = vols.sfx; sfxGain.connect(masterOut);
+      }
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      if (!bgmBuffer && window.STUDIO_BGM) bgmBuffer = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_BGM));
+      if (!voBuffers[currentEpisode] && window.STUDIO_VO && window.STUDIO_VO[currentEpisode]) {
+        voBuffers[currentEpisode] = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_VO[currentEpisode]));
+      }
+    }
+
+    function playUiSfx(type, pitch = 1.0) {
+      if (!audioCtx || vols.sfx <= 0.01) return;
+      const now = audioCtx.currentTime;
+      if (type === 'pop' || type === 'tick') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = type === 'tick' ? 'triangle' : 'sine';
+        osc.frequency.setValueAtTime((type === 'tick' ? 720 : 380) * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime((type === 'tick' ? 480 : 820) * pitch, now + 0.06);
+        g.gain.setValueAtTime(0.22, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.075);
+      } else if (type === 'type') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'square'; osc.frequency.setValueAtTime(980 * pitch, now);
+        g.gain.setValueAtTime(0.07, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.025);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.03);
+      } else if (type === 'alert') {
+        [320, 240].forEach((hz, idx) => {
+          const t0 = now + idx * 0.14;
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sawtooth'; osc.frequency.setValueAtTime(hz, t0);
+          g.gain.setValueAtTime(0.11, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.16);
+          osc.connect(g); g.connect(sfxGain); osc.start(t0); osc.stop(t0 + 0.17);
+        });
+      } else if (type === 'success') {
+        [587.33, 880].forEach((hz, idx) => {
+          const t0 = now + idx * 0.08;
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sine'; osc.frequency.setValueAtTime(hz * pitch, t0);
+          g.gain.setValueAtTime(0.18, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.28);
+          osc.connect(g); g.connect(sfxGain); osc.start(t0); osc.stop(t0 + 0.30);
+        });
+      }
+    }
+
+    function triggerSfxWindow(prevT, nextT) {
+      const cues = (STUDIO_META.sfxCues && STUDIO_META.sfxCues[currentEpisode]) || [];
+      cues.forEach(c => { if (c.t >= prevT && c.t < nextT) playUiSfx(c.type, c.pitch || 1.0); });
+    }
+
+    function stopAudioNodes() {
+      try { if (activeVoNode) { activeVoNode.stop(); activeVoNode.disconnect(); } } catch {}
+      try { if (activeBgmNode) { activeBgmNode.stop(); activeBgmNode.disconnect(); } } catch {}
+      activeVoNode = null; activeBgmNode = null;
+    }
+
+    function startAudioNodes(offsetSec) {
+      stopAudioNodes();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      if (bgmBuffer) {
+        activeBgmNode = audioCtx.createBufferSource(); activeBgmNode.buffer = bgmBuffer; activeBgmNode.loop = true;
+        activeBgmNode.connect(bgmGain); activeBgmNode.start(now, offsetSec % bgmBuffer.duration);
+      }
+      if (voBuffers[currentEpisode] && offsetSec < voBuffers[currentEpisode].duration) {
+        activeVoNode = audioCtx.createBufferSource(); activeVoNode.buffer = voBuffers[currentEpisode];
+        activeVoNode.connect(voGain); activeVoNode.start(now, offsetSec);
+      }
+    }
+
+    function fmtTime(s) {
+      const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+      return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    }
+
+    function getActiveData() { return STUDIO_META.episodes[currentEpisode]; }
+
+    function renderFrame(timeSec) {
+      const ep = getActiveData();
+      curTime = clamp(timeSec, 0, ep.dur);
+      renderAdultEpisodeFrame(ctx, ACC_DIR, currentEpisode, curTime, STUDIO_META);
+      timeDisplay.textContent = fmtTime(curTime) + ' / ' + fmtTime(ep.dur);
+      progressFill.style.width = ((curTime / ep.dur) * 100).toFixed(2) + '%';
+      const sh = ep.shots.find(s => curTime >= s.start && curTime < s.end) || ep.shots[ep.shots.length - 1];
+      shotLabel.textContent = sh.title;
+      ep.shots.forEach(s => { const b = document.getElementById('shot-' + s.id); if (b) b.classList.toggle('active', s.id === sh.id); });
+    }
+
+    function rebuildShots() {
+      const ep = getActiveData(), wrap = document.getElementById('shot-grid');
+      wrap.innerHTML = '';
+      ep.shots.forEach(s => {
+        const b = document.createElement('button');
+        b.id = 'shot-' + s.id; b.className = 'shot-btn'; b.textContent = s.title;
+        b.onclick = () => { renderFrame(s.start + 0.5); if (isPlaying) startAudioNodes(curTime); };
+        wrap.appendChild(b);
+      });
+    }
+
+    function switchEpisode(epKey) {
+      if (!STUDIO_META.episodes[epKey]) return;
+      if (isPlaying) togglePlay();
+      currentEpisode = epKey;
+      Object.keys(STUDIO_META.episodes).forEach(k => document.getElementById('ep-tab-' + k).classList.toggle('active', k === epKey));
+      const ep = getActiveData();
+      document.getElementById('panel-title').textContent = ep.title;
+      rebuildShots();
+      renderFrame(Math.min(1.5, ep.dur * 0.1));
+      if (document.getElementById('view-contact').style.display === 'flex') buildContactSheet();
+      if (document.getElementById('view-sb').style.display === 'flex') buildStoryboard16();
+    }
+
+    function switchTab(tab) {
+      ['studio', 'contact', 'sb'].forEach(k => document.getElementById('tab-btn-' + k).classList.toggle('active', k === tab));
+      document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+      document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+      document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+      if (tab === 'contact') buildContactSheet();
+      if (tab === 'sb') buildStoryboard16();
+    }
+
+    function buildContactSheet() {
+      const ep = getActiveData(), grid = document.getElementById('contact-grid');
+      grid.innerHTML = '';
+      document.getElementById('contact-title').textContent = 'Lembar Kontak · ' + ep.title;
+      for (let i = 0; i < 10; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 10, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderAdultEpisodeFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function buildStoryboard16() {
+      const ep = getActiveData(), grid = document.getElementById('sb-grid');
+      grid.innerHTML = '';
+      document.getElementById('sb-title').textContent = 'Storyboard 16 Frame · ' + ep.title;
+      for (let i = 0; i < 16; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 16, 0.2, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[0];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">#' + String(i + 1).padStart(2, '0') + ' · ' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderAdultEpisodeFrame(off.getContext('2d'), ACC_DIR, currentEpisode, t, STUDIO_META);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function applyLiveBgmDuck(t) {
+      if (!bgmGain || !audioCtx) return;
+      const speaking = typeof isVoiceSpeaking === 'function' && isVoiceSpeaking(t);
+      const target = speaking ? vols.bgm * 0.52 : vols.bgm;
+      bgmGain.gain.setTargetAtTime(target, audioCtx.currentTime, speaking ? 0.08 : 0.22);
+    }
+
+    async function togglePlay() {
+      const btn = document.getElementById('btn-play');
+      if (isPlaying) {
+        isPlaying = false; stopAudioNodes(); if (playRaf) cancelAnimationFrame(playRaf);
+        btn.textContent = '▶ Putar Audio + Animasi'; statusBadge.textContent = 'JEDA';
+      } else {
+        await ensureAudioReady();
+        const ep = getActiveData();
+        if (curTime >= ep.dur - 0.1) curTime = 0;
+        isPlaying = true; btn.textContent = '⏸ Jeda Animasi';
+        statusBadge.textContent = '▶ MEMUTAR (' + currentEpisode.toUpperCase() + ')';
+        startAudioNodes(curTime); lastTick = performance.now();
+        function step(now) {
+          if (!isPlaying) return;
+          const dt = Math.min(0.1, (now - lastTick) / 1000); lastTick = now;
+          const nextT = curTime + dt; triggerSfxWindow(curTime, nextT);
+          applyLiveBgmDuck(nextT);
+          if (nextT >= ep.dur) { togglePlay(); renderFrame(0); statusBadge.textContent = 'SELESAI'; return; }
+          renderFrame(nextT); playRaf = requestAnimationFrame(step);
+        }
+        playRaf = requestAnimationFrame(step);
+      }
+    }
+
+    function seekTimeline(e) {
+      const ep = getActiveData(), rect = e.currentTarget.getBoundingClientRect();
+      renderFrame(clamp((e.clientX - rect.left) / rect.width, 0, 1) * ep.dur);
+      if (isPlaying) startAudioNodes(curTime);
+    }
+
+    async function startFastRender() {
+      if (isRendering) return;
+      if (isPlaying) togglePlay();
+      await ensureAudioReady();
+      const ep = getActiveData(); isRendering = true;
+      document.getElementById('btn-render').disabled = true;
+      statusBadge.textContent = '🔴 MERENDER ' + currentEpisode.toUpperCase() + '...';
+
+      const canvasStream = canvas.captureStream(30);
+      const mixedStream = new MediaStream([...canvasStream.getVideoTracks(), ...recDest.stream.getAudioTracks()]);
+      const mimeType = MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus') ? 'video/webm;codecs=vp9,opus' : 'video/webm';
+      const rec = new MediaRecorder(mixedStream, { mimeType, videoBitsPerSecond: 4000000 });
+      const chunks = [];
+      rec.ondataavailable = ev => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+      rec.onstop = () => {
+        stopAudioNodes();
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(chunks, { type: mimeType }));
+        a.download = ACC_DIR + '_' + currentEpisode + '.webm'; a.click();
+        isRendering = false; document.getElementById('btn-render').disabled = false; statusBadge.textContent = '✓ SELESAI WEBM';
+      };
+
+      renderFrame(0); startAudioNodes(0); rec.start();
+      const tStart = performance.now(); let prevT = 0;
+      const timer = setInterval(() => {
+        const elapsed = (performance.now() - tStart) / 1000;
+        triggerSfxWindow(prevT, elapsed); applyLiveBgmDuck(elapsed); prevT = elapsed;
+        if (elapsed >= ep.dur) { renderFrame(ep.dur); clearInterval(timer); rec.stop(); return; }
+        renderFrame(elapsed);
+      }, 33);
+    }
+
+    window.switchEpisode = switchEpisode;
+    window.switchTab = switchTab;
+    window.renderFrame = renderFrame;
+    window.getActiveData = getActiveData;
+    window.togglePlay = togglePlay;
+    window.toggleSafeZone = function() {
+      window.__SAFE_ZONE = !window.__SAFE_ZONE;
+      const b = document.getElementById('btn-safezone');
+      if (b) { b.style.background = window.__SAFE_ZONE ? '#ef4444' : '#1e293b'; b.style.color = '#ffffff'; }
+      renderFrame(curTime);
+    };
+    window.startFastRender = startFastRender;
+    window.STUDIO_META = STUDIO_META;
+
+    rebuildShots();
+    renderFrame(1.4);
+  </script>
+</body>
+</html>

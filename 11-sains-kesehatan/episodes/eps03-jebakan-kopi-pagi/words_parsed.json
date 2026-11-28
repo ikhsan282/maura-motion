@@ -1,0 +1,698 @@
+[
+  {
+    "idx": 0,
+    "word": "Kebiasaan",
+    "start": 0.098,
+    "end": 0.642
+  },
+  {
+    "idx": 1,
+    "word": "langsung",
+    "start": 0.642,
+    "end": 0.931
+  },
+  {
+    "idx": 2,
+    "word": "menyeduh",
+    "start": 0.931,
+    "end": 1.209
+  },
+  {
+    "idx": 3,
+    "word": "kopi",
+    "start": 1.209,
+    "end": 1.418
+  },
+  {
+    "idx": 4,
+    "word": "manis",
+    "start": 1.418,
+    "end": 1.684
+  },
+  {
+    "idx": 5,
+    "word": "lima",
+    "start": 1.684,
+    "end": 1.834
+  },
+  {
+    "idx": 6,
+    "word": "menit",
+    "start": 1.834,
+    "end": 2.077
+  },
+  {
+    "idx": 7,
+    "word": "setelah",
+    "start": 2.077,
+    "end": 2.343
+  },
+  {
+    "idx": 8,
+    "word": "melek",
+    "start": 2.344,
+    "end": 2.517
+  },
+  {
+    "idx": 9,
+    "word": "jam",
+    "start": 2.517,
+    "end": 2.679
+  },
+  {
+    "idx": 10,
+    "word": "enam",
+    "start": 2.679,
+    "end": 2.853
+  },
+  {
+    "idx": 11,
+    "word": "pagi",
+    "start": 2.853,
+    "end": 3.304
+  },
+  {
+    "idx": 12,
+    "word": "Secara",
+    "start": 4.076,
+    "end": 4.435
+  },
+  {
+    "idx": 13,
+    "word": "fisiologi",
+    "start": 4.435,
+    "end": 4.875
+  },
+  {
+    "idx": 14,
+    "word": "tubuh",
+    "start": 4.875,
+    "end": 5.372
+  },
+  {
+    "idx": 15,
+    "word": "jadwal",
+    "start": 5.615,
+    "end": 5.962
+  },
+  {
+    "idx": 16,
+    "word": "itu",
+    "start": 5.963,
+    "end": 6.148
+  },
+  {
+    "idx": 17,
+    "word": "ternyata",
+    "start": 6.148,
+    "end": 6.495
+  },
+  {
+    "idx": 18,
+    "word": "kurang",
+    "start": 6.495,
+    "end": 6.692
+  },
+  {
+    "idx": 19,
+    "word": "efektif",
+    "start": 6.692,
+    "end": 7.293
+  },
+  {
+    "idx": 20,
+    "word": "Saat",
+    "start": 8.079,
+    "end": 8.333
+  },
+  {
+    "idx": 21,
+    "word": "baru",
+    "start": 8.333,
+    "end": 8.495
+  },
+  {
+    "idx": 22,
+    "word": "bangun",
+    "start": 8.495,
+    "end": 8.704
+  },
+  {
+    "idx": 23,
+    "word": "tidur",
+    "start": 8.704,
+    "end": 9.144
+  },
+  {
+    "idx": 24,
+    "word": "tubuh",
+    "start": 9.398,
+    "end": 9.618
+  },
+  {
+    "idx": 25,
+    "word": "manusia",
+    "start": 9.618,
+    "end": 9.965
+  },
+  {
+    "idx": 26,
+    "word": "sedang",
+    "start": 9.965,
+    "end": 10.197
+  },
+  {
+    "idx": 27,
+    "word": "memproduksi",
+    "start": 10.197,
+    "end": 10.613
+  },
+  {
+    "idx": 28,
+    "word": "lonjakan",
+    "start": 10.613,
+    "end": 11.007
+  },
+  {
+    "idx": 29,
+    "word": "hormon",
+    "start": 11.007,
+    "end": 11.319
+  },
+  {
+    "idx": 30,
+    "word": "kortisol",
+    "start": 11.319,
+    "end": 11.701
+  },
+  {
+    "idx": 31,
+    "word": "alami",
+    "start": 11.701,
+    "end": 12.037
+  },
+  {
+    "idx": 32,
+    "word": "yang",
+    "start": 12.037,
+    "end": 12.13
+  },
+  {
+    "idx": 33,
+    "word": "membuatmu",
+    "start": 12.13,
+    "end": 12.477
+  },
+  {
+    "idx": 34,
+    "word": "terjaga",
+    "start": 12.477,
+    "end": 12.94
+  },
+  {
+    "idx": 35,
+    "word": "secara",
+    "start": 12.94,
+    "end": 13.229
+  },
+  {
+    "idx": 36,
+    "word": "alami",
+    "start": 13.229,
+    "end": 13.588
+  },
+  {
+    "idx": 37,
+    "word": "hingga",
+    "start": 13.588,
+    "end": 13.866
+  },
+  {
+    "idx": 38,
+    "word": "pukul",
+    "start": 13.866,
+    "end": 14.143
+  },
+  {
+    "idx": 39,
+    "word": "delapan",
+    "start": 14.143,
+    "end": 14.444
+  },
+  {
+    "idx": 40,
+    "word": "pagi",
+    "start": 14.444,
+    "end": 14.896
+  },
+  {
+    "idx": 41,
+    "word": "Akibatnya",
+    "start": 15.683,
+    "end": 16.181
+  },
+  {
+    "idx": 42,
+    "word": "jika",
+    "start": 16.181,
+    "end": 16.377
+  },
+  {
+    "idx": 43,
+    "word": "kafein",
+    "start": 16.377,
+    "end": 16.736
+  },
+  {
+    "idx": 44,
+    "word": "masuk",
+    "start": 16.736,
+    "end": 16.956
+  },
+  {
+    "idx": 45,
+    "word": "tepat",
+    "start": 16.956,
+    "end": 17.211
+  },
+  {
+    "idx": 46,
+    "word": "di",
+    "start": 17.211,
+    "end": 17.268
+  },
+  {
+    "idx": 47,
+    "word": "puncak",
+    "start": 17.268,
+    "end": 17.546
+  },
+  {
+    "idx": 48,
+    "word": "kortisol",
+    "start": 17.546,
+    "end": 18.137
+  },
+  {
+    "idx": 49,
+    "word": "reseptor",
+    "start": 18.403,
+    "end": 18.796
+  },
+  {
+    "idx": 50,
+    "word": "energi",
+    "start": 18.796,
+    "end": 19.086
+  },
+  {
+    "idx": 51,
+    "word": "tubuh",
+    "start": 19.086,
+    "end": 19.387
+  },
+  {
+    "idx": 52,
+    "word": "menjadi",
+    "start": 19.387,
+    "end": 19.664
+  },
+  {
+    "idx": 53,
+    "word": "tumpul",
+    "start": 19.664,
+    "end": 19.931
+  },
+  {
+    "idx": 54,
+    "word": "lalu",
+    "start": 19.931,
+    "end": 20.127
+  },
+  {
+    "idx": 55,
+    "word": "mendadak",
+    "start": 20.127,
+    "end": 20.382
+  },
+  {
+    "idx": 56,
+    "word": "anjlok",
+    "start": 20.382,
+    "end": 20.729
+  },
+  {
+    "idx": 57,
+    "word": "bikin",
+    "start": 20.729,
+    "end": 20.937
+  },
+  {
+    "idx": 58,
+    "word": "lemas",
+    "start": 20.938,
+    "end": 21.204
+  },
+  {
+    "idx": 59,
+    "word": "jam",
+    "start": 21.204,
+    "end": 21.424
+  },
+  {
+    "idx": 60,
+    "word": "sebelas",
+    "start": 21.424,
+    "end": 21.713
+  },
+  {
+    "idx": 61,
+    "word": "siang",
+    "start": 21.713,
+    "end": 21.933
+  },
+  {
+    "idx": 62,
+    "word": "sebelum",
+    "start": 21.933,
+    "end": 22.199
+  },
+  {
+    "idx": 63,
+    "word": "makan",
+    "start": 22.199,
+    "end": 22.384
+  },
+  {
+    "idx": 64,
+    "word": "siang",
+    "start": 22.384,
+    "end": 22.801
+  },
+  {
+    "idx": 65,
+    "word": "Trik",
+    "start": 23.588,
+    "end": 23.738
+  },
+  {
+    "idx": 66,
+    "word": "terbaiknya",
+    "start": 23.738,
+    "end": 24.398
+  },
+  {
+    "idx": 67,
+    "word": "minum",
+    "start": 24.664,
+    "end": 24.919
+  },
+  {
+    "idx": 68,
+    "word": "satu",
+    "start": 24.919,
+    "end": 25.127
+  },
+  {
+    "idx": 69,
+    "word": "gelas",
+    "start": 25.127,
+    "end": 25.347
+  },
+  {
+    "idx": 70,
+    "word": "air",
+    "start": 25.347,
+    "end": 25.521
+  },
+  {
+    "idx": 71,
+    "word": "putih",
+    "start": 25.521,
+    "end": 25.729
+  },
+  {
+    "idx": 72,
+    "word": "hangat",
+    "start": 25.729,
+    "end": 25.972
+  },
+  {
+    "idx": 73,
+    "word": "saat",
+    "start": 25.972,
+    "end": 26.169
+  },
+  {
+    "idx": 74,
+    "word": "bangun",
+    "start": 26.169,
+    "end": 26.4
+  },
+  {
+    "idx": 75,
+    "word": "tidur",
+    "start": 26.4,
+    "end": 26.852
+  },
+  {
+    "idx": 76,
+    "word": "lalu",
+    "start": 27.118,
+    "end": 27.338
+  },
+  {
+    "idx": 77,
+    "word": "tunda",
+    "start": 27.338,
+    "end": 27.535
+  },
+  {
+    "idx": 78,
+    "word": "kopi",
+    "start": 27.535,
+    "end": 27.766
+  },
+  {
+    "idx": 79,
+    "word": "pertamamu",
+    "start": 27.766,
+    "end": 28.16
+  },
+  {
+    "idx": 80,
+    "word": "sembilan",
+    "start": 28.16,
+    "end": 28.437
+  },
+  {
+    "idx": 81,
+    "word": "puluh",
+    "start": 28.438,
+    "end": 28.588
+  },
+  {
+    "idx": 82,
+    "word": "menit",
+    "start": 28.588,
+    "end": 28.831
+  },
+  {
+    "idx": 83,
+    "word": "atau",
+    "start": 28.831,
+    "end": 29.016
+  },
+  {
+    "idx": 84,
+    "word": "sekitar",
+    "start": 29.016,
+    "end": 29.317
+  },
+  {
+    "idx": 85,
+    "word": "pukul",
+    "start": 29.317,
+    "end": 29.63
+  },
+  {
+    "idx": 86,
+    "word": "setengah",
+    "start": 29.63,
+    "end": 29.896
+  },
+  {
+    "idx": 87,
+    "word": "sembilan",
+    "start": 29.896,
+    "end": 30.162
+  },
+  {
+    "idx": 88,
+    "word": "pagi",
+    "start": 30.162,
+    "end": 30.602
+  },
+  {
+    "idx": 89,
+    "word": "Ritme",
+    "start": 31.379,
+    "end": 31.668
+  },
+  {
+    "idx": 90,
+    "word": "tersebut",
+    "start": 31.669,
+    "end": 32.074
+  },
+  {
+    "idx": 91,
+    "word": "membuat",
+    "start": 32.074,
+    "end": 32.317
+  },
+  {
+    "idx": 92,
+    "word": "kafein",
+    "start": 32.317,
+    "end": 32.675
+  },
+  {
+    "idx": 93,
+    "word": "bekerja",
+    "start": 32.675,
+    "end": 33
+  },
+  {
+    "idx": 94,
+    "word": "maksimal",
+    "start": 33,
+    "end": 33.393
+  },
+  {
+    "idx": 95,
+    "word": "meningkatkan",
+    "start": 33.393,
+    "end": 33.833
+  },
+  {
+    "idx": 96,
+    "word": "fokus",
+    "start": 33.833,
+    "end": 34.226
+  },
+  {
+    "idx": 97,
+    "word": "tanpa",
+    "start": 34.226,
+    "end": 34.469
+  },
+  {
+    "idx": 98,
+    "word": "merusak",
+    "start": 34.469,
+    "end": 34.84
+  },
+  {
+    "idx": 99,
+    "word": "jam",
+    "start": 34.84,
+    "end": 35.037
+  },
+  {
+    "idx": 100,
+    "word": "biologis",
+    "start": 35.037,
+    "end": 35.442
+  },
+  {
+    "idx": 101,
+    "word": "tidur",
+    "start": 35.442,
+    "end": 35.719
+  },
+  {
+    "idx": 102,
+    "word": "malammu",
+    "start": 35.719,
+    "end": 36.263
+  },
+  {
+    "idx": 103,
+    "word": "Biasanya",
+    "start": 37.039,
+    "end": 37.56
+  },
+  {
+    "idx": 104,
+    "word": "kamu",
+    "start": 37.56,
+    "end": 37.745
+  },
+  {
+    "idx": 105,
+    "word": "minum",
+    "start": 37.745,
+    "end": 37.953
+  },
+  {
+    "idx": 106,
+    "word": "kopi",
+    "start": 37.953,
+    "end": 38.173
+  },
+  {
+    "idx": 107,
+    "word": "pertama",
+    "start": 38.173,
+    "end": 38.555
+  },
+  {
+    "idx": 108,
+    "word": "jam",
+    "start": 38.555,
+    "end": 38.717
+  },
+  {
+    "idx": 109,
+    "word": "berapa",
+    "start": 38.717,
+    "end": 38.914
+  },
+  {
+    "idx": 110,
+    "word": "pagi",
+    "start": 38.914,
+    "end": 39.099
+  },
+  {
+    "idx": 111,
+    "word": "ini",
+    "start": 39.099,
+    "end": 39.493
+  },
+  {
+    "idx": 112,
+    "word": "Tulis",
+    "start": 40.269,
+    "end": 40.605
+  },
+  {
+    "idx": 113,
+    "word": "di",
+    "start": 40.605,
+    "end": 40.686
+  },
+  {
+    "idx": 114,
+    "word": "komentar",
+    "start": 40.686,
+    "end": 41.091
+  },
+  {
+    "idx": 115,
+    "word": "ya",
+    "start": 41.091,
+    "end": 41.426
+  }
+]

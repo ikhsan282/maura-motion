@@ -1,0 +1,884 @@
+[
+  {
+    "idx": 0,
+    "word": "Sudah",
+    "start": 0.098,
+    "end": 0.399
+  },
+  {
+    "idx": 1,
+    "word": "kirim",
+    "start": 0.399,
+    "end": 0.596
+  },
+  {
+    "idx": 2,
+    "word": "puluhan",
+    "start": 0.596,
+    "end": 0.92
+  },
+  {
+    "idx": 3,
+    "word": "lamaran",
+    "start": 0.92,
+    "end": 1.209
+  },
+  {
+    "idx": 4,
+    "word": "kerja",
+    "start": 1.209,
+    "end": 1.545
+  },
+  {
+    "idx": 5,
+    "word": "tapi",
+    "start": 1.545,
+    "end": 1.776
+  },
+  {
+    "idx": 6,
+    "word": "jarang",
+    "start": 1.776,
+    "end": 2.089
+  },
+  {
+    "idx": 7,
+    "word": "sekali",
+    "start": 2.089,
+    "end": 2.401
+  },
+  {
+    "idx": 8,
+    "word": "dapat",
+    "start": 2.401,
+    "end": 2.644
+  },
+  {
+    "idx": 9,
+    "word": "panggilan",
+    "start": 2.644,
+    "end": 3.003
+  },
+  {
+    "idx": 10,
+    "word": "wawancara",
+    "start": 3.003,
+    "end": 3.374
+  },
+  {
+    "idx": 11,
+    "word": "HR",
+    "start": 3.374,
+    "end": 3.813
+  },
+  {
+    "idx": 12,
+    "word": "Bisa",
+    "start": 4.585,
+    "end": 4.886
+  },
+  {
+    "idx": 13,
+    "word": "jadi",
+    "start": 4.886,
+    "end": 5.094
+  },
+  {
+    "idx": 14,
+    "word": "CV",
+    "start": 5.094,
+    "end": 5.395
+  },
+  {
+    "idx": 15,
+    "word": "desain",
+    "start": 5.395,
+    "end": 5.673
+  },
+  {
+    "idx": 16,
+    "word": "grafikmu",
+    "start": 5.673,
+    "end": 6.148
+  },
+  {
+    "idx": 17,
+    "word": "gagal",
+    "start": 6.148,
+    "end": 6.449
+  },
+  {
+    "idx": 18,
+    "word": "dibaca",
+    "start": 6.449,
+    "end": 6.738
+  },
+  {
+    "idx": 19,
+    "word": "sistem",
+    "start": 6.738,
+    "end": 7.062
+  },
+  {
+    "idx": 20,
+    "word": "penyaring",
+    "start": 7.062,
+    "end": 7.328
+  },
+  {
+    "idx": 21,
+    "word": "otomatis",
+    "start": 7.328,
+    "end": 7.838
+  },
+  {
+    "idx": 22,
+    "word": "bernama",
+    "start": 7.838,
+    "end": 8.196
+  },
+  {
+    "idx": 23,
+    "word": "ATS",
+    "start": 8.196,
+    "end": 8.821
+  },
+  {
+    "idx": 24,
+    "word": "Sistem",
+    "start": 9.607,
+    "end": 9.907
+  },
+  {
+    "idx": 25,
+    "word": "ini",
+    "start": 9.907,
+    "end": 10.139
+  },
+  {
+    "idx": 26,
+    "word": "memindai",
+    "start": 10.139,
+    "end": 10.475
+  },
+  {
+    "idx": 27,
+    "word": "teks",
+    "start": 10.475,
+    "end": 10.718
+  },
+  {
+    "idx": 28,
+    "word": "biasa",
+    "start": 10.718,
+    "end": 11.03
+  },
+  {
+    "idx": 29,
+    "word": "secara",
+    "start": 11.03,
+    "end": 11.296
+  },
+  {
+    "idx": 30,
+    "word": "vertikal",
+    "start": 11.296,
+    "end": 11.748
+  },
+  {
+    "idx": 31,
+    "word": "dari",
+    "start": 11.748,
+    "end": 11.91
+  },
+  {
+    "idx": 32,
+    "word": "atas",
+    "start": 11.91,
+    "end": 12.118
+  },
+  {
+    "idx": 33,
+    "word": "ke",
+    "start": 12.118,
+    "end": 12.187
+  },
+  {
+    "idx": 34,
+    "word": "bawah",
+    "start": 12.188,
+    "end": 12.674
+  },
+  {
+    "idx": 35,
+    "word": "lalu",
+    "start": 12.951,
+    "end": 13.16
+  },
+  {
+    "idx": 36,
+    "word": "mencocokkan",
+    "start": 13.16,
+    "end": 13.657
+  },
+  {
+    "idx": 37,
+    "word": "kata",
+    "start": 13.657,
+    "end": 13.831
+  },
+  {
+    "idx": 38,
+    "word": "kunci",
+    "start": 13.831,
+    "end": 14.097
+  },
+  {
+    "idx": 39,
+    "word": "pengalamanmu",
+    "start": 14.097,
+    "end": 14.641
+  },
+  {
+    "idx": 40,
+    "word": "dengan",
+    "start": 14.641,
+    "end": 14.873
+  },
+  {
+    "idx": 41,
+    "word": "kebutuhan",
+    "start": 14.873,
+    "end": 15.312
+  },
+  {
+    "idx": 42,
+    "word": "lowongan",
+    "start": 15.313,
+    "end": 15.625
+  },
+  {
+    "idx": 43,
+    "word": "kerja",
+    "start": 15.625,
+    "end": 16.123
+  },
+  {
+    "idx": 44,
+    "word": "Kalau",
+    "start": 16.91,
+    "end": 17.106
+  },
+  {
+    "idx": 45,
+    "word": "penuh",
+    "start": 17.107,
+    "end": 17.292
+  },
+  {
+    "idx": 46,
+    "word": "kotak",
+    "start": 17.292,
+    "end": 17.5
+  },
+  {
+    "idx": 47,
+    "word": "teks",
+    "start": 17.5,
+    "end": 17.697
+  },
+  {
+    "idx": 48,
+    "word": "acak",
+    "start": 17.697,
+    "end": 17.963
+  },
+  {
+    "idx": 49,
+    "word": "atau",
+    "start": 17.963,
+    "end": 18.137
+  },
+  {
+    "idx": 50,
+    "word": "ikon",
+    "start": 18.137,
+    "end": 18.368
+  },
+  {
+    "idx": 51,
+    "word": "gambar",
+    "start": 18.368,
+    "end": 18.831
+  },
+  {
+    "idx": 52,
+    "word": "teks",
+    "start": 19.109,
+    "end": 19.306
+  },
+  {
+    "idx": 53,
+    "word": "pengalamanmu",
+    "start": 19.306,
+    "end": 19.815
+  },
+  {
+    "idx": 54,
+    "word": "malah",
+    "start": 19.815,
+    "end": 20
+  },
+  {
+    "idx": 55,
+    "word": "terbaca",
+    "start": 20,
+    "end": 20.301
+  },
+  {
+    "idx": 56,
+    "word": "kosong",
+    "start": 20.301,
+    "end": 20.787
+  },
+  {
+    "idx": 57,
+    "word": "Terapkan",
+    "start": 21.564,
+    "end": 22.016
+  },
+  {
+    "idx": 58,
+    "word": "tiga",
+    "start": 22.016,
+    "end": 22.259
+  },
+  {
+    "idx": 59,
+    "word": "aturan",
+    "start": 22.259,
+    "end": 22.548
+  },
+  {
+    "idx": 60,
+    "word": "utama",
+    "start": 22.548,
+    "end": 23.092
+  },
+  {
+    "idx": 61,
+    "word": "Pertama",
+    "start": 23.877,
+    "end": 24.479
+  },
+  {
+    "idx": 62,
+    "word": "pakai",
+    "start": 24.768,
+    "end": 25.012
+  },
+  {
+    "idx": 63,
+    "word": "tata",
+    "start": 25.012,
+    "end": 25.22
+  },
+  {
+    "idx": 64,
+    "word": "letak",
+    "start": 25.22,
+    "end": 25.417
+  },
+  {
+    "idx": 65,
+    "word": "satu",
+    "start": 25.417,
+    "end": 25.637
+  },
+  {
+    "idx": 66,
+    "word": "kolom",
+    "start": 25.637,
+    "end": 25.833
+  },
+  {
+    "idx": 67,
+    "word": "bersih",
+    "start": 25.833,
+    "end": 26.169
+  },
+  {
+    "idx": 68,
+    "word": "dengan",
+    "start": 26.169,
+    "end": 26.4
+  },
+  {
+    "idx": 69,
+    "word": "font",
+    "start": 26.4,
+    "end": 26.609
+  },
+  {
+    "idx": 70,
+    "word": "standar",
+    "start": 26.609,
+    "end": 27.176
+  },
+  {
+    "idx": 71,
+    "word": "Kedua",
+    "start": 27.963,
+    "end": 28.484
+  },
+  {
+    "idx": 72,
+    "word": "masukkan",
+    "start": 28.762,
+    "end": 29.132
+  },
+  {
+    "idx": 73,
+    "word": "persis",
+    "start": 29.132,
+    "end": 29.444
+  },
+  {
+    "idx": 74,
+    "word": "kata",
+    "start": 29.444,
+    "end": 29.63
+  },
+  {
+    "idx": 75,
+    "word": "kunci",
+    "start": 29.63,
+    "end": 29.85
+  },
+  {
+    "idx": 76,
+    "word": "keahlian",
+    "start": 29.85,
+    "end": 30.243
+  },
+  {
+    "idx": 77,
+    "word": "yang",
+    "start": 30.243,
+    "end": 30.37
+  },
+  {
+    "idx": 78,
+    "word": "tertulis",
+    "start": 30.37,
+    "end": 30.787
+  },
+  {
+    "idx": 79,
+    "word": "di",
+    "start": 30.787,
+    "end": 30.856
+  },
+  {
+    "idx": 80,
+    "word": "iklan",
+    "start": 30.857,
+    "end": 31.123
+  },
+  {
+    "idx": 81,
+    "word": "lowongan",
+    "start": 31.123,
+    "end": 31.701
+  },
+  {
+    "idx": 82,
+    "word": "Ketiga",
+    "start": 32.479,
+    "end": 33.104
+  },
+  {
+    "idx": 83,
+    "word": "ubah",
+    "start": 33.358,
+    "end": 33.601
+  },
+  {
+    "idx": 84,
+    "word": "deskripsi",
+    "start": 33.601,
+    "end": 34.006
+  },
+  {
+    "idx": 85,
+    "word": "tugas",
+    "start": 34.007,
+    "end": 34.342
+  },
+  {
+    "idx": 86,
+    "word": "menjadi",
+    "start": 34.342,
+    "end": 34.608
+  },
+  {
+    "idx": 87,
+    "word": "angka",
+    "start": 34.608,
+    "end": 34.828
+  },
+  {
+    "idx": 88,
+    "word": "capaian",
+    "start": 34.828,
+    "end": 35.164
+  },
+  {
+    "idx": 89,
+    "word": "nyata",
+    "start": 35.164,
+    "end": 35.615
+  },
+  {
+    "idx": 90,
+    "word": "Contoh",
+    "start": 36.4,
+    "end": 36.69
+  },
+  {
+    "idx": 91,
+    "word": "ubahnya",
+    "start": 36.69,
+    "end": 36.979
+  },
+  {
+    "idx": 92,
+    "word": "begini",
+    "start": 36.979,
+    "end": 37.488
+  },
+  {
+    "idx": 93,
+    "word": "daripada",
+    "start": 37.743,
+    "end": 38.148
+  },
+  {
+    "idx": 94,
+    "word": "menulis",
+    "start": 38.148,
+    "end": 38.472
+  },
+  {
+    "idx": 95,
+    "word": "mengurus",
+    "start": 38.472,
+    "end": 38.727
+  },
+  {
+    "idx": 96,
+    "word": "sosial",
+    "start": 38.727,
+    "end": 39.039
+  },
+  {
+    "idx": 97,
+    "word": "media",
+    "start": 39.039,
+    "end": 39.271
+  },
+  {
+    "idx": 98,
+    "word": "toko",
+    "start": 39.271,
+    "end": 39.757
+  },
+  {
+    "idx": 99,
+    "word": "ganti",
+    "start": 40.035,
+    "end": 40.359
+  },
+  {
+    "idx": 100,
+    "word": "menjadi",
+    "start": 40.359,
+    "end": 40.625
+  },
+  {
+    "idx": 101,
+    "word": "menaikkan",
+    "start": 40.625,
+    "end": 40.984
+  },
+  {
+    "idx": 102,
+    "word": "jangkauan",
+    "start": 40.984,
+    "end": 41.447
+  },
+  {
+    "idx": 103,
+    "word": "seratus",
+    "start": 41.447,
+    "end": 41.759
+  },
+  {
+    "idx": 104,
+    "word": "empat",
+    "start": 41.759,
+    "end": 41.944
+  },
+  {
+    "idx": 105,
+    "word": "puluh",
+    "start": 41.944,
+    "end": 42.083
+  },
+  {
+    "idx": 106,
+    "word": "persen",
+    "start": 42.083,
+    "end": 42.419
+  },
+  {
+    "idx": 107,
+    "word": "dan",
+    "start": 42.419,
+    "end": 42.569
+  },
+  {
+    "idx": 108,
+    "word": "konversi",
+    "start": 42.569,
+    "end": 42.998
+  },
+  {
+    "idx": 109,
+    "word": "dua",
+    "start": 42.998,
+    "end": 43.137
+  },
+  {
+    "idx": 110,
+    "word": "puluh",
+    "start": 43.137,
+    "end": 43.299
+  },
+  {
+    "idx": 111,
+    "word": "persen",
+    "start": 43.299,
+    "end": 43.785
+  },
+  {
+    "idx": 112,
+    "word": "Sekarang",
+    "start": 44.563,
+    "end": 45.003
+  },
+  {
+    "idx": 113,
+    "word": "kuis",
+    "start": 45.003,
+    "end": 45.234
+  },
+  {
+    "idx": 114,
+    "word": "cepat",
+    "start": 45.234,
+    "end": 45.732
+  },
+  {
+    "idx": 115,
+    "word": "Tata",
+    "start": 46.507,
+    "end": 46.75
+  },
+  {
+    "idx": 116,
+    "word": "letak",
+    "start": 46.75,
+    "end": 46.946
+  },
+  {
+    "idx": 117,
+    "word": "kolom",
+    "start": 46.946,
+    "end": 47.12
+  },
+  {
+    "idx": 118,
+    "word": "berapa",
+    "start": 47.12,
+    "end": 47.375
+  },
+  {
+    "idx": 119,
+    "word": "yang",
+    "start": 47.375,
+    "end": 47.513
+  },
+  {
+    "idx": 120,
+    "word": "paling",
+    "start": 47.513,
+    "end": 47.699
+  },
+  {
+    "idx": 121,
+    "word": "aman",
+    "start": 47.699,
+    "end": 47.895
+  },
+  {
+    "idx": 122,
+    "word": "terbaca",
+    "start": 47.895,
+    "end": 48.254
+  },
+  {
+    "idx": 123,
+    "word": "mesin",
+    "start": 48.254,
+    "end": 48.497
+  },
+  {
+    "idx": 124,
+    "word": "ATS",
+    "start": 48.497,
+    "end": 49.076
+  },
+  {
+    "idx": 125,
+    "word": "Tiga",
+    "start": 49.851,
+    "end": 50.419
+  },
+  {
+    "idx": 126,
+    "word": "dua",
+    "start": 50.638,
+    "end": 51.148
+  },
+  {
+    "idx": 127,
+    "word": "satu",
+    "start": 51.333,
+    "end": 51.912
+  },
+  {
+    "idx": 128,
+    "word": "Jawabannya",
+    "start": 52.688,
+    "end": 53.29
+  },
+  {
+    "idx": 129,
+    "word": "satu",
+    "start": 53.29,
+    "end": 53.521
+  },
+  {
+    "idx": 130,
+    "word": "kolom",
+    "start": 53.521,
+    "end": 53.996
+  },
+  {
+    "idx": 131,
+    "word": "Terakhir",
+    "start": 54.78,
+    "end": 55.324
+  },
+  {
+    "idx": 132,
+    "word": "pisahkan",
+    "start": 55.567,
+    "end": 55.984
+  },
+  {
+    "idx": 133,
+    "word": "versi",
+    "start": 55.984,
+    "end": 56.262
+  },
+  {
+    "idx": 134,
+    "word": "CV",
+    "start": 56.262,
+    "end": 56.493
+  },
+  {
+    "idx": 135,
+    "word": "kreatif",
+    "start": 56.493,
+    "end": 56.91
+  },
+  {
+    "idx": 136,
+    "word": "dan",
+    "start": 56.91,
+    "end": 57.072
+  },
+  {
+    "idx": 137,
+    "word": "CV",
+    "start": 57.072,
+    "end": 57.292
+  },
+  {
+    "idx": 138,
+    "word": "teks",
+    "start": 57.292,
+    "end": 57.488
+  },
+  {
+    "idx": 139,
+    "word": "polosmu",
+    "start": 57.488,
+    "end": 58.079
+  },
+  {
+    "idx": 140,
+    "word": "lalu",
+    "start": 58.333,
+    "end": 58.553
+  },
+  {
+    "idx": 141,
+    "word": "uji",
+    "start": 58.553,
+    "end": 58.75
+  },
+  {
+    "idx": 142,
+    "word": "baca",
+    "start": 58.75,
+    "end": 59.016
+  },
+  {
+    "idx": 143,
+    "word": "sebelum",
+    "start": 59.016,
+    "end": 59.306
+  },
+  {
+    "idx": 144,
+    "word": "dikirim",
+    "start": 59.306,
+    "end": 59.826
+  },
+  {
+    "idx": 145,
+    "word": "Semoga",
+    "start": 60.605,
+    "end": 60.987
+  },
+  {
+    "idx": 146,
+    "word": "sukses",
+    "start": 60.987,
+    "end": 61.588
+  }
+]

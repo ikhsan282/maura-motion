@@ -1,0 +1,746 @@
+[
+  {
+    "idx": 0,
+    "word": "Banyak",
+    "start": 0.1,
+    "end": 0.497
+  },
+  {
+    "idx": 1,
+    "word": "pekerja",
+    "start": 0.497,
+    "end": 0.953
+  },
+  {
+    "idx": 2,
+    "word": "belum",
+    "start": 0.953,
+    "end": 1.221
+  },
+  {
+    "idx": 3,
+    "word": "tahu",
+    "start": 1.222,
+    "end": 1.759
+  },
+  {
+    "idx": 4,
+    "word": "mengundurkan",
+    "start": 2.109,
+    "end": 2.728
+  },
+  {
+    "idx": 5,
+    "word": "diri",
+    "start": 2.728,
+    "end": 2.986
+  },
+  {
+    "idx": 6,
+    "word": "baik-baik",
+    "start": 2.986,
+    "end": 3.558
+  },
+  {
+    "idx": 7,
+    "word": "berbeda",
+    "start": 3.558,
+    "end": 3.967
+  },
+  {
+    "idx": 8,
+    "word": "sangat",
+    "start": 3.967,
+    "end": 4.329
+  },
+  {
+    "idx": 9,
+    "word": "jauh",
+    "start": 4.329,
+    "end": 4.644
+  },
+  {
+    "idx": 10,
+    "word": "hak",
+    "start": 4.644,
+    "end": 4.843
+  },
+  {
+    "idx": 11,
+    "word": "keuangannya",
+    "start": 4.843,
+    "end": 5.521
+  },
+  {
+    "idx": 12,
+    "word": "dibanding",
+    "start": 5.521,
+    "end": 6.163
+  },
+  {
+    "idx": 13,
+    "word": "terkena",
+    "start": 6.163,
+    "end": 6.537
+  },
+  {
+    "idx": 14,
+    "word": "PHK",
+    "start": 6.537,
+    "end": 7.121
+  },
+  {
+    "idx": 15,
+    "word": "dari",
+    "start": 7.121,
+    "end": 7.378
+  },
+  {
+    "idx": 16,
+    "word": "perusahaan",
+    "start": 7.378,
+    "end": 8.219
+  },
+  {
+    "idx": 17,
+    "word": "Saat",
+    "start": 8.999,
+    "end": 9.442
+  },
+  {
+    "idx": 18,
+    "word": "kamu",
+    "start": 9.443,
+    "end": 9.688
+  },
+  {
+    "idx": 19,
+    "word": "resign",
+    "start": 9.688,
+    "end": 10.062
+  },
+  {
+    "idx": 20,
+    "word": "atas",
+    "start": 10.062,
+    "end": 10.365
+  },
+  {
+    "idx": 21,
+    "word": "kemauan",
+    "start": 10.365,
+    "end": 10.786
+  },
+  {
+    "idx": 22,
+    "word": "sendiri",
+    "start": 10.786,
+    "end": 11.382
+  },
+  {
+    "idx": 23,
+    "word": "kamu",
+    "start": 11.697,
+    "end": 12.024
+  },
+  {
+    "idx": 24,
+    "word": "tidak",
+    "start": 12.024,
+    "end": 12.258
+  },
+  {
+    "idx": 25,
+    "word": "berhak",
+    "start": 12.258,
+    "end": 12.562
+  },
+  {
+    "idx": 26,
+    "word": "atas",
+    "start": 12.562,
+    "end": 12.924
+  },
+  {
+    "idx": 27,
+    "word": "uang",
+    "start": 12.924,
+    "end": 13.216
+  },
+  {
+    "idx": 28,
+    "word": "pesangon",
+    "start": 13.216,
+    "end": 13.683
+  },
+  {
+    "idx": 29,
+    "word": "maupun",
+    "start": 13.683,
+    "end": 14.045
+  },
+  {
+    "idx": 30,
+    "word": "uang",
+    "start": 14.045,
+    "end": 14.349
+  },
+  {
+    "idx": 31,
+    "word": "penghargaan",
+    "start": 14.349,
+    "end": 14.886
+  },
+  {
+    "idx": 32,
+    "word": "masa",
+    "start": 14.886,
+    "end": 15.167
+  },
+  {
+    "idx": 33,
+    "word": "kerja",
+    "start": 15.167,
+    "end": 15.728
+  },
+  {
+    "idx": 34,
+    "word": "melainkan",
+    "start": 16.055,
+    "end": 16.58
+  },
+  {
+    "idx": 35,
+    "word": "hanya",
+    "start": 16.58,
+    "end": 16.849
+  },
+  {
+    "idx": 36,
+    "word": "uang",
+    "start": 16.849,
+    "end": 17.188
+  },
+  {
+    "idx": 37,
+    "word": "penggantian",
+    "start": 17.188,
+    "end": 17.714
+  },
+  {
+    "idx": 38,
+    "word": "hak",
+    "start": 17.714,
+    "end": 17.971
+  },
+  {
+    "idx": 39,
+    "word": "seperti",
+    "start": 17.971,
+    "end": 18.356
+  },
+  {
+    "idx": 40,
+    "word": "sisa",
+    "start": 18.356,
+    "end": 18.683
+  },
+  {
+    "idx": 41,
+    "word": "cuti",
+    "start": 18.683,
+    "end": 18.987
+  },
+  {
+    "idx": 42,
+    "word": "tahunan",
+    "start": 18.987,
+    "end": 19.466
+  },
+  {
+    "idx": 43,
+    "word": "yang",
+    "start": 19.466,
+    "end": 19.606
+  },
+  {
+    "idx": 44,
+    "word": "belum",
+    "start": 19.606,
+    "end": 19.828
+  },
+  {
+    "idx": 45,
+    "word": "hangus",
+    "start": 19.828,
+    "end": 20.319
+  },
+  {
+    "idx": 46,
+    "word": "ditambah",
+    "start": 20.319,
+    "end": 20.763
+  },
+  {
+    "idx": 47,
+    "word": "uang",
+    "start": 20.763,
+    "end": 21.055
+  },
+  {
+    "idx": 48,
+    "word": "pisah",
+    "start": 21.055,
+    "end": 21.534
+  },
+  {
+    "idx": 49,
+    "word": "jika",
+    "start": 21.534,
+    "end": 21.837
+  },
+  {
+    "idx": 50,
+    "word": "diatur",
+    "start": 21.837,
+    "end": 22.41
+  },
+  {
+    "idx": 51,
+    "word": "di",
+    "start": 22.41,
+    "end": 22.527
+  },
+  {
+    "idx": 52,
+    "word": "peraturan",
+    "start": 22.527,
+    "end": 23.076
+  },
+  {
+    "idx": 53,
+    "word": "perusahaan",
+    "start": 23.076,
+    "end": 23.928
+  },
+  {
+    "idx": 54,
+    "word": "Sebaliknya",
+    "start": 24.711,
+    "end": 25.377
+  },
+  {
+    "idx": 55,
+    "word": "jika",
+    "start": 25.377,
+    "end": 25.669
+  },
+  {
+    "idx": 56,
+    "word": "terkena",
+    "start": 25.669,
+    "end": 26.055
+  },
+  {
+    "idx": 57,
+    "word": "PHK",
+    "start": 26.055,
+    "end": 26.475
+  },
+  {
+    "idx": 58,
+    "word": "efisiensi",
+    "start": 26.475,
+    "end": 27.223
+  },
+  {
+    "idx": 59,
+    "word": "atau",
+    "start": 27.223,
+    "end": 27.573
+  },
+  {
+    "idx": 60,
+    "word": "pengurangan",
+    "start": 27.573,
+    "end": 28.087
+  },
+  {
+    "idx": 61,
+    "word": "pegawai",
+    "start": 28.087,
+    "end": 28.753
+  },
+  {
+    "idx": 62,
+    "word": "perusahaan",
+    "start": 29.069,
+    "end": 29.688
+  },
+  {
+    "idx": 63,
+    "word": "wajib",
+    "start": 29.688,
+    "end": 30.108
+  },
+  {
+    "idx": 64,
+    "word": "menghitung",
+    "start": 30.108,
+    "end": 30.576
+  },
+  {
+    "idx": 65,
+    "word": "tiga",
+    "start": 30.576,
+    "end": 30.879
+  },
+  {
+    "idx": 66,
+    "word": "lapis",
+    "start": 30.879,
+    "end": 31.207
+  },
+  {
+    "idx": 67,
+    "word": "komponen",
+    "start": 31.207,
+    "end": 31.872
+  },
+  {
+    "idx": 68,
+    "word": "uang",
+    "start": 32.223,
+    "end": 32.468
+  },
+  {
+    "idx": 69,
+    "word": "pesangon",
+    "start": 32.468,
+    "end": 32.947
+  },
+  {
+    "idx": 70,
+    "word": "sesuai",
+    "start": 32.947,
+    "end": 33.309
+  },
+  {
+    "idx": 71,
+    "word": "masa",
+    "start": 33.309,
+    "end": 33.625
+  },
+  {
+    "idx": 72,
+    "word": "kerja",
+    "start": 33.625,
+    "end": 34.197
+  },
+  {
+    "idx": 73,
+    "word": "uang",
+    "start": 34.489,
+    "end": 34.735
+  },
+  {
+    "idx": 74,
+    "word": "penghargaan",
+    "start": 34.735,
+    "end": 35.284
+  },
+  {
+    "idx": 75,
+    "word": "masa",
+    "start": 35.284,
+    "end": 35.576
+  },
+  {
+    "idx": 76,
+    "word": "kerja",
+    "start": 35.576,
+    "end": 36.113
+  },
+  {
+    "idx": 77,
+    "word": "plus",
+    "start": 36.323,
+    "end": 36.557
+  },
+  {
+    "idx": 78,
+    "word": "uang",
+    "start": 36.557,
+    "end": 36.896
+  },
+  {
+    "idx": 79,
+    "word": "penggantian",
+    "start": 36.896,
+    "end": 37.48
+  },
+  {
+    "idx": 80,
+    "word": "hak",
+    "start": 37.48,
+    "end": 37.772
+  },
+  {
+    "idx": 81,
+    "word": "Selain",
+    "start": 38.555,
+    "end": 38.999
+  },
+  {
+    "idx": 82,
+    "word": "itu",
+    "start": 38.999,
+    "end": 39.302
+  },
+  {
+    "idx": 83,
+    "word": "peserta",
+    "start": 39.302,
+    "end": 39.711
+  },
+  {
+    "idx": 84,
+    "word": "BPJS",
+    "start": 39.711,
+    "end": 40.447
+  },
+  {
+    "idx": 85,
+    "word": "Ketenagakerjaan",
+    "start": 40.447,
+    "end": 41.382
+  },
+  {
+    "idx": 86,
+    "word": "yang",
+    "start": 41.382,
+    "end": 41.499
+  },
+  {
+    "idx": 87,
+    "word": "terkena",
+    "start": 41.499,
+    "end": 41.826
+  },
+  {
+    "idx": 88,
+    "word": "PHK",
+    "start": 41.826,
+    "end": 42.433
+  },
+  {
+    "idx": 89,
+    "word": "berhak",
+    "start": 42.433,
+    "end": 42.842
+  },
+  {
+    "idx": 90,
+    "word": "mengklaim",
+    "start": 42.842,
+    "end": 43.251
+  },
+  {
+    "idx": 91,
+    "word": "Jaminan",
+    "start": 43.251,
+    "end": 43.73
+  },
+  {
+    "idx": 92,
+    "word": "Kehilangan",
+    "start": 43.73,
+    "end": 44.209
+  },
+  {
+    "idx": 93,
+    "word": "Pekerjaan",
+    "start": 44.209,
+    "end": 44.851
+  },
+  {
+    "idx": 94,
+    "word": "atau",
+    "start": 44.851,
+    "end": 45.132
+  },
+  {
+    "idx": 95,
+    "word": "JKP",
+    "start": 45.132,
+    "end": 45.657
+  },
+  {
+    "idx": 96,
+    "word": "berupa",
+    "start": 45.657,
+    "end": 46.02
+  },
+  {
+    "idx": 97,
+    "word": "uang",
+    "start": 46.02,
+    "end": 46.358
+  },
+  {
+    "idx": 98,
+    "word": "tunai",
+    "start": 46.358,
+    "end": 46.65
+  },
+  {
+    "idx": 99,
+    "word": "bulanan",
+    "start": 46.65,
+    "end": 47.27
+  },
+  {
+    "idx": 100,
+    "word": "saat",
+    "start": 47.27,
+    "end": 47.632
+  },
+  {
+    "idx": 101,
+    "word": "mencari",
+    "start": 47.632,
+    "end": 47.994
+  },
+  {
+    "idx": 102,
+    "word": "kerja",
+    "start": 47.994,
+    "end": 48.333
+  },
+  {
+    "idx": 103,
+    "word": "baru",
+    "start": 48.333,
+    "end": 48.8
+  },
+  {
+    "idx": 104,
+    "word": "Pastikan",
+    "start": 49.579,
+    "end": 50.257
+  },
+  {
+    "idx": 105,
+    "word": "selalu",
+    "start": 50.257,
+    "end": 50.596
+  },
+  {
+    "idx": 106,
+    "word": "minta",
+    "start": 50.596,
+    "end": 50.911
+  },
+  {
+    "idx": 107,
+    "word": "surat",
+    "start": 50.911,
+    "end": 51.238
+  },
+  {
+    "idx": 108,
+    "word": "keterangan",
+    "start": 51.238,
+    "end": 51.706
+  },
+  {
+    "idx": 109,
+    "word": "kerja",
+    "start": 51.706,
+    "end": 52.103
+  },
+  {
+    "idx": 110,
+    "word": "atau",
+    "start": 52.103,
+    "end": 52.465
+  },
+  {
+    "idx": 111,
+    "word": "paklaring",
+    "start": 52.465,
+    "end": 52.909
+  },
+  {
+    "idx": 112,
+    "word": "asli",
+    "start": 52.909,
+    "end": 53.47
+  },
+  {
+    "idx": 113,
+    "word": "saat",
+    "start": 53.47,
+    "end": 53.808
+  },
+  {
+    "idx": 114,
+    "word": "berpisah",
+    "start": 53.808,
+    "end": 54.381
+  },
+  {
+    "idx": 115,
+    "word": "baik-baik",
+    "start": 54.381,
+    "end": 55.117
+  },
+  {
+    "idx": 116,
+    "word": "Simpan",
+    "start": 55.903,
+    "end": 56.487
+  },
+  {
+    "idx": 117,
+    "word": "video",
+    "start": 56.487,
+    "end": 56.791
+  },
+  {
+    "idx": 118,
+    "word": "ini",
+    "start": 56.791,
+    "end": 57.153
+  },
+  {
+    "idx": 119,
+    "word": "buat",
+    "start": 57.153,
+    "end": 57.433
+  },
+  {
+    "idx": 120,
+    "word": "bekal",
+    "start": 57.433,
+    "end": 57.725
+  },
+  {
+    "idx": 121,
+    "word": "informasi",
+    "start": 57.725,
+    "end": 58.438
+  },
+  {
+    "idx": 122,
+    "word": "hak",
+    "start": 58.438,
+    "end": 58.648
+  },
+  {
+    "idx": 123,
+    "word": "kerjamu",
+    "start": 58.648,
+    "end": 59.372
+  }
+]

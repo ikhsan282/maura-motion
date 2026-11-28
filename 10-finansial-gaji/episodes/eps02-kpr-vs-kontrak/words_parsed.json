@@ -1,0 +1,770 @@
+[
+  {
+    "idx": 0,
+    "word": "Mending",
+    "start": 0.1,
+    "end": 0.575
+  },
+  {
+    "idx": 1,
+    "word": "ambil",
+    "start": 0.575,
+    "end": 0.91
+  },
+  {
+    "idx": 2,
+    "word": "KPR",
+    "start": 0.91,
+    "end": 1.419
+  },
+  {
+    "idx": 3,
+    "word": "rumah",
+    "start": 1.419,
+    "end": 1.755
+  },
+  {
+    "idx": 4,
+    "word": "dua",
+    "start": 1.755,
+    "end": 1.975
+  },
+  {
+    "idx": 5,
+    "word": "puluh",
+    "start": 1.975,
+    "end": 2.195
+  },
+  {
+    "idx": 6,
+    "word": "tahun",
+    "start": 2.195,
+    "end": 2.484
+  },
+  {
+    "idx": 7,
+    "word": "sekarang",
+    "start": 2.484,
+    "end": 3.086
+  },
+  {
+    "idx": 8,
+    "word": "atau",
+    "start": 3.433,
+    "end": 3.665
+  },
+  {
+    "idx": 9,
+    "word": "kontrak",
+    "start": 3.665,
+    "end": 4.093
+  },
+  {
+    "idx": 10,
+    "word": "dulu",
+    "start": 4.093,
+    "end": 4.44
+  },
+  {
+    "idx": 11,
+    "word": "sambil",
+    "start": 4.44,
+    "end": 4.764
+  },
+  {
+    "idx": 12,
+    "word": "invest",
+    "start": 4.764,
+    "end": 5.32
+  },
+  {
+    "idx": 13,
+    "word": "sisa",
+    "start": 5.32,
+    "end": 5.575
+  },
+  {
+    "idx": 14,
+    "word": "uangnya",
+    "start": 5.575,
+    "end": 6.176
+  },
+  {
+    "idx": 15,
+    "word": "Jangan",
+    "start": 6.948,
+    "end": 7.4
+  },
+  {
+    "idx": 16,
+    "word": "cuma",
+    "start": 7.4,
+    "end": 7.677
+  },
+  {
+    "idx": 17,
+    "word": "ikut",
+    "start": 7.677,
+    "end": 8.048
+  },
+  {
+    "idx": 18,
+    "word": "kata",
+    "start": 8.048,
+    "end": 8.314
+  },
+  {
+    "idx": 19,
+    "word": "orang",
+    "start": 8.314,
+    "end": 8.869
+  },
+  {
+    "idx": 20,
+    "word": "Lihat",
+    "start": 9.645,
+    "end": 10.038
+  },
+  {
+    "idx": 21,
+    "word": "simulasi",
+    "start": 10.038,
+    "end": 10.698
+  },
+  {
+    "idx": 22,
+    "word": "angkanya",
+    "start": 10.698,
+    "end": 11.508
+  },
+  {
+    "idx": 23,
+    "word": "Misal",
+    "start": 12.284,
+    "end": 12.724
+  },
+  {
+    "idx": 24,
+    "word": "cicilan",
+    "start": 12.724,
+    "end": 13.163
+  },
+  {
+    "idx": 25,
+    "word": "KPR",
+    "start": 13.163,
+    "end": 13.603
+  },
+  {
+    "idx": 26,
+    "word": "lima",
+    "start": 13.603,
+    "end": 13.904
+  },
+  {
+    "idx": 27,
+    "word": "juta",
+    "start": 13.904,
+    "end": 14.251
+  },
+  {
+    "idx": 28,
+    "word": "per",
+    "start": 14.251,
+    "end": 14.413
+  },
+  {
+    "idx": 29,
+    "word": "bulan",
+    "start": 14.413,
+    "end": 14.772
+  },
+  {
+    "idx": 30,
+    "word": "selama",
+    "start": 14.772,
+    "end": 15.096
+  },
+  {
+    "idx": 31,
+    "word": "dua",
+    "start": 15.096,
+    "end": 15.362
+  },
+  {
+    "idx": 32,
+    "word": "puluh",
+    "start": 15.363,
+    "end": 15.594
+  },
+  {
+    "idx": 33,
+    "word": "tahun",
+    "start": 15.594,
+    "end": 16.092
+  },
+  {
+    "idx": 34,
+    "word": "total",
+    "start": 16.393,
+    "end": 16.693
+  },
+  {
+    "idx": 35,
+    "word": "uang",
+    "start": 16.694,
+    "end": 17.018
+  },
+  {
+    "idx": 36,
+    "word": "yang",
+    "start": 17.018,
+    "end": 17.133
+  },
+  {
+    "idx": 37,
+    "word": "kamu",
+    "start": 17.133,
+    "end": 17.376
+  },
+  {
+    "idx": 38,
+    "word": "setor",
+    "start": 17.376,
+    "end": 17.7
+  },
+  {
+    "idx": 39,
+    "word": "ke",
+    "start": 17.7,
+    "end": 17.816
+  },
+  {
+    "idx": 40,
+    "word": "bank",
+    "start": 17.816,
+    "end": 18.071
+  },
+  {
+    "idx": 41,
+    "word": "bisa",
+    "start": 18.071,
+    "end": 18.337
+  },
+  {
+    "idx": 42,
+    "word": "tembus",
+    "start": 18.337,
+    "end": 18.638
+  },
+  {
+    "idx": 43,
+    "word": "satu",
+    "start": 18.638,
+    "end": 18.962
+  },
+  {
+    "idx": 44,
+    "word": "koma",
+    "start": 18.962,
+    "end": 19.251
+  },
+  {
+    "idx": 45,
+    "word": "dua",
+    "start": 19.251,
+    "end": 19.529
+  },
+  {
+    "idx": 46,
+    "word": "miliar",
+    "start": 19.529,
+    "end": 19.807
+  },
+  {
+    "idx": 47,
+    "word": "rupiah",
+    "start": 19.807,
+    "end": 20.293
+  },
+  {
+    "idx": 48,
+    "word": "untuk",
+    "start": 20.293,
+    "end": 20.71
+  },
+  {
+    "idx": 49,
+    "word": "rumah",
+    "start": 20.71,
+    "end": 20.964
+  },
+  {
+    "idx": 50,
+    "word": "seharga",
+    "start": 20.964,
+    "end": 21.393
+  },
+  {
+    "idx": 51,
+    "word": "lima",
+    "start": 21.393,
+    "end": 21.705
+  },
+  {
+    "idx": 52,
+    "word": "ratus",
+    "start": 21.705,
+    "end": 22.006
+  },
+  {
+    "idx": 53,
+    "word": "juta",
+    "start": 22.006,
+    "end": 22.492
+  },
+  {
+    "idx": 54,
+    "word": "Bandingkan",
+    "start": 23.268,
+    "end": 23.927
+  },
+  {
+    "idx": 55,
+    "word": "kalau",
+    "start": 23.927,
+    "end": 24.182
+  },
+  {
+    "idx": 56,
+    "word": "kamu",
+    "start": 24.182,
+    "end": 24.46
+  },
+  {
+    "idx": 57,
+    "word": "kontrak",
+    "start": 24.46,
+    "end": 24.876
+  },
+  {
+    "idx": 58,
+    "word": "rumah",
+    "start": 24.876,
+    "end": 25.189
+  },
+  {
+    "idx": 59,
+    "word": "seharga",
+    "start": 25.189,
+    "end": 25.617
+  },
+  {
+    "idx": 60,
+    "word": "dua",
+    "start": 25.617,
+    "end": 25.895
+  },
+  {
+    "idx": 61,
+    "word": "juta",
+    "start": 25.895,
+    "end": 26.196
+  },
+  {
+    "idx": 62,
+    "word": "per",
+    "start": 26.196,
+    "end": 26.323
+  },
+  {
+    "idx": 63,
+    "word": "bulan",
+    "start": 26.323,
+    "end": 26.821
+  },
+  {
+    "idx": 64,
+    "word": "lalu",
+    "start": 27.168,
+    "end": 27.469
+  },
+  {
+    "idx": 65,
+    "word": "selisih",
+    "start": 27.469,
+    "end": 27.874
+  },
+  {
+    "idx": 66,
+    "word": "tiga",
+    "start": 27.874,
+    "end": 28.198
+  },
+  {
+    "idx": 67,
+    "word": "jutanya",
+    "start": 28.198,
+    "end": 28.638
+  },
+  {
+    "idx": 68,
+    "word": "rutin",
+    "start": 28.638,
+    "end": 29.02
+  },
+  {
+    "idx": 69,
+    "word": "diinvestasikan",
+    "start": 29.02,
+    "end": 29.981
+  },
+  {
+    "idx": 70,
+    "word": "dengan",
+    "start": 29.981,
+    "end": 30.27
+  },
+  {
+    "idx": 71,
+    "word": "imbal",
+    "start": 30.27,
+    "end": 30.629
+  },
+  {
+    "idx": 72,
+    "word": "hasil",
+    "start": 30.629,
+    "end": 31.115
+  },
+  {
+    "idx": 73,
+    "word": "delapan",
+    "start": 31.115,
+    "end": 31.52
+  },
+  {
+    "idx": 74,
+    "word": "persen",
+    "start": 31.52,
+    "end": 31.902
+  },
+  {
+    "idx": 75,
+    "word": "per",
+    "start": 31.902,
+    "end": 32.018
+  },
+  {
+    "idx": 76,
+    "word": "tahun",
+    "start": 32.018,
+    "end": 32.585
+  },
+  {
+    "idx": 77,
+    "word": "Dalam",
+    "start": 33.36,
+    "end": 33.742
+  },
+  {
+    "idx": 78,
+    "word": "lima",
+    "start": 33.742,
+    "end": 34.02
+  },
+  {
+    "idx": 79,
+    "word": "belas",
+    "start": 34.02,
+    "end": 34.251
+  },
+  {
+    "idx": 80,
+    "word": "tahun",
+    "start": 34.251,
+    "end": 34.587
+  },
+  {
+    "idx": 81,
+    "word": "portofolio",
+    "start": 34.587,
+    "end": 35.235
+  },
+  {
+    "idx": 82,
+    "word": "investasimu",
+    "start": 35.235,
+    "end": 36.219
+  },
+  {
+    "idx": 83,
+    "word": "sudah",
+    "start": 36.219,
+    "end": 36.52
+  },
+  {
+    "idx": 84,
+    "word": "tumbuh",
+    "start": 36.52,
+    "end": 36.902
+  },
+  {
+    "idx": 85,
+    "word": "melampaui",
+    "start": 36.902,
+    "end": 37.481
+  },
+  {
+    "idx": 86,
+    "word": "harga",
+    "start": 37.481,
+    "end": 37.839
+  },
+  {
+    "idx": 87,
+    "word": "rumah",
+    "start": 37.839,
+    "end": 38.106
+  },
+  {
+    "idx": 88,
+    "word": "tunai",
+    "start": 38.106,
+    "end": 38.441
+  },
+  {
+    "idx": 89,
+    "word": "tanpa",
+    "start": 38.441,
+    "end": 38.823
+  },
+  {
+    "idx": 90,
+    "word": "terbebani",
+    "start": 38.823,
+    "end": 39.367
+  },
+  {
+    "idx": 91,
+    "word": "bunga",
+    "start": 39.367,
+    "end": 39.714
+  },
+  {
+    "idx": 92,
+    "word": "floating",
+    "start": 39.714,
+    "end": 40.177
+  },
+  {
+    "idx": 93,
+    "word": "tinggi",
+    "start": 40.177,
+    "end": 40.721
+  },
+  {
+    "idx": 94,
+    "word": "Intinya",
+    "start": 41.497,
+    "end": 42.041
+  },
+  {
+    "idx": 95,
+    "word": "KPR",
+    "start": 42.041,
+    "end": 42.538
+  },
+  {
+    "idx": 96,
+    "word": "menang",
+    "start": 42.538,
+    "end": 42.932
+  },
+  {
+    "idx": 97,
+    "word": "kalau",
+    "start": 42.932,
+    "end": 43.198
+  },
+  {
+    "idx": 98,
+    "word": "buat",
+    "start": 43.198,
+    "end": 43.441
+  },
+  {
+    "idx": 99,
+    "word": "rumah",
+    "start": 43.441,
+    "end": 43.754
+  },
+  {
+    "idx": 100,
+    "word": "tinggal",
+    "start": 43.754,
+    "end": 44.066
+  },
+  {
+    "idx": 101,
+    "word": "jangka",
+    "start": 44.066,
+    "end": 44.413
+  },
+  {
+    "idx": 102,
+    "word": "panjang",
+    "start": 44.413,
+    "end": 44.981
+  },
+  {
+    "idx": 103,
+    "word": "dan",
+    "start": 44.981,
+    "end": 45.2
+  },
+  {
+    "idx": 104,
+    "word": "cicilan",
+    "start": 45.2,
+    "end": 45.617
+  },
+  {
+    "idx": 105,
+    "word": "maksimal",
+    "start": 45.617,
+    "end": 46.173
+  },
+  {
+    "idx": 106,
+    "word": "tiga",
+    "start": 46.173,
+    "end": 46.52
+  },
+  {
+    "idx": 107,
+    "word": "puluh",
+    "start": 46.52,
+    "end": 46.786
+  },
+  {
+    "idx": 108,
+    "word": "persen",
+    "start": 46.786,
+    "end": 47.18
+  },
+  {
+    "idx": 109,
+    "word": "gaji",
+    "start": 47.18,
+    "end": 47.724
+  },
+  {
+    "idx": 110,
+    "word": "Kalau",
+    "start": 48.499,
+    "end": 48.835
+  },
+  {
+    "idx": 111,
+    "word": "masih",
+    "start": 48.835,
+    "end": 49.182
+  },
+  {
+    "idx": 112,
+    "word": "sering",
+    "start": 49.182,
+    "end": 49.448
+  },
+  {
+    "idx": 113,
+    "word": "pindah",
+    "start": 49.448,
+    "end": 49.761
+  },
+  {
+    "idx": 114,
+    "word": "kerja",
+    "start": 49.761,
+    "end": 50.305
+  },
+  {
+    "idx": 115,
+    "word": "kontrak",
+    "start": 50.617,
+    "end": 51.022
+  },
+  {
+    "idx": 116,
+    "word": "plus",
+    "start": 51.022,
+    "end": 51.254
+  },
+  {
+    "idx": 117,
+    "word": "invest",
+    "start": 51.254,
+    "end": 51.798
+  },
+  {
+    "idx": 118,
+    "word": "jauh",
+    "start": 51.798,
+    "end": 52.261
+  },
+  {
+    "idx": 119,
+    "word": "lebih",
+    "start": 52.261,
+    "end": 52.538
+  },
+  {
+    "idx": 120,
+    "word": "fleksibel",
+    "start": 52.538,
+    "end": 53.291
+  },
+  {
+    "idx": 121,
+    "word": "Kamu",
+    "start": 54.066,
+    "end": 54.46
+  },
+  {
+    "idx": 122,
+    "word": "tim",
+    "start": 54.46,
+    "end": 54.703
+  },
+  {
+    "idx": 123,
+    "word": "KPR",
+    "start": 54.703,
+    "end": 55.212
+  },
+  {
+    "idx": 124,
+    "word": "atau",
+    "start": 55.212,
+    "end": 55.582
+  },
+  {
+    "idx": 125,
+    "word": "tim",
+    "start": 55.582,
+    "end": 55.895
+  },
+  {
+    "idx": 126,
+    "word": "kontrak",
+    "start": 55.895,
+    "end": 56.288
+  },
+  {
+    "idx": 127,
+    "word": "dulu",
+    "start": 56.288,
+    "end": 56.728
+  }
+]
