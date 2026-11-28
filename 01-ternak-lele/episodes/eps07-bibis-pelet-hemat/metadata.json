@@ -1,0 +1,2152 @@
+{
+  "Metadata": [
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 981660,
+        "Duration": 3009160,
+        "text": {
+          "Text": "Tahu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 3990830,
+        "Duration": 1272910,
+        "text": {
+          "Text": "nggak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 5263750,
+        "Duration": 2315000,
+        "text": {
+          "Text": "kenapa",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 7578750,
+        "Duration": 2893330,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 10472080,
+        "Duration": 1157500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 11629580,
+        "Duration": 2662080,
+        "text": {
+          "Text": "langsung",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 14291660,
+        "Duration": 1620410,
+        "text": {
+          "Text": "kamu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 15912080,
+        "Duration": 2430410,
+        "text": {
+          "Text": "lempar",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 18342500,
+        "Duration": 694580,
+        "text": {
+          "Text": "ke",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 19037080,
+        "Duration": 3125000,
+        "text": {
+          "Text": "kolam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 22162080,
+        "Duration": 1851660,
+        "text": {
+          "Text": "sering",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 24013750,
+        "Duration": 1967500,
+        "text": {
+          "Text": "bikin",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 25981660,
+        "Duration": 1851660,
+        "text": {
+          "Text": "perut",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 27833330,
+        "Duration": 1736250,
+        "text": {
+          "Text": "lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 29569580,
+        "Duration": 3703750,
+        "text": {
+          "Text": "buncit",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 33273330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "tapi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 35125000,
+        "Duration": 3240830,
+        "text": {
+          "Text": "bobot",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 38365830,
+        "Duration": 3819160,
+        "text": {
+          "Text": "dagingnya",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 42185000,
+        "Duration": 1851660,
+        "text": {
+          "Text": "malah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 56694442,
+        "text": {
+          "Text": "Tahu nggak kenapa pelet yang langsung kamu lempar ke kolam sering bikin perut lele buncit tapi bobot dagingnya malah nggak nambah?",
+          "Length": 130,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 44037080,
+        "Duration": 1041660,
+        "text": {
+          "Text": "nggak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 45078750,
+        "Duration": 4629580,
+        "text": {
+          "Text": "nambah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 57523330,
+        "Duration": 2314580,
+        "text": {
+          "Text": "Karena",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 59837910,
+        "Duration": 2199160,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 62037080,
+        "Duration": 1504580,
+        "text": {
+          "Text": "kering",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 63541660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "itu",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 65625000,
+        "Duration": 3703750,
+        "text": {
+          "Text": "mengembang",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 69328750,
+        "Duration": 694580,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 70023330,
+        "Duration": 2661660,
+        "text": {
+          "Text": "lambung",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 72685000,
+        "Duration": 4398330,
+        "text": {
+          "Text": "lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 79398330,
+        "Duration": 2661660,
+        "text": {
+          "Text": "bikin",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 82060000,
+        "Duration": 4629580,
+        "text": {
+          "Text": "begah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 89120410,
+        "Duration": 1736250,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 90856660,
+        "Duration": 4282080,
+        "text": {
+          "Text": "separuhnya",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 95138750,
+        "Duration": 3240830,
+        "text": {
+          "Text": "terbuang",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 98379580,
+        "Duration": 3935000,
+        "text": {
+          "Text": "sia-sia",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 102315000,
+        "Duration": 1851660,
+        "text": {
+          "Text": "jadi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 57194442,
+        "Duration": 62481478,
+        "text": {
+          "Text": "Karena pelet kering itu mengembang di lambung lele, bikin begah, dan separuhnya terbuang sia-sia jadi kotoran amonia!",
+          "Length": 117,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 104166660,
+        "Duration": 2662080,
+        "text": {
+          "Text": "kotoran",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 106828750,
+        "Duration": 5555410,
+        "text": {
+          "Text": "amonia",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 120157500,
+        "Duration": 3356250,
+        "text": {
+          "Text": "Lambung",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 123513750,
+        "Duration": 2083330,
+        "text": {
+          "Text": "ikan",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 125597080,
+        "Duration": 1504580,
+        "text": {
+          "Text": "lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 127101660,
+        "Duration": 2315000,
+        "text": {
+          "Text": "itu",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 129416660,
+        "Duration": 4398330,
+        "text": {
+          "Text": "elastis",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 133815000,
+        "Duration": 2430410,
+        "text": {
+          "Text": "tapi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 119675921,
+        "Duration": 32541665,
+        "text": {
+          "Text": "Lambung ikan lele itu elastis tapi berukuran pendek.",
+          "Length": 52,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 136245410,
+        "Duration": 3935000,
+        "text": {
+          "Text": "berukuran",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 140180410,
+        "Duration": 4513750,
+        "text": {
+          "Text": "pendek",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 152546250,
+        "Duration": 1967500,
+        "text": {
+          "Text": "Pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 154513750,
+        "Duration": 3703750,
+        "text": {
+          "Text": "pabrikan",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 158217500,
+        "Duration": 1157500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 159375000,
+        "Duration": 2083330,
+        "text": {
+          "Text": "kering",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 161458330,
+        "Duration": 2199160,
+        "text": {
+          "Text": "bakal",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 163657500,
+        "Duration": 2662080,
+        "text": {
+          "Text": "menyerap",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 166319580,
+        "Duration": 1735830,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 168055410,
+        "Duration": 2893330,
+        "text": {
+          "Text": "kolam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 170949160,
+        "Duration": 694160,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 171643330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "dalam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 173495410,
+        "Duration": 1736250,
+        "text": {
+          "Text": "perut",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 175231660,
+        "Duration": 3009160,
+        "text": {
+          "Text": "lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 178240830,
+        "Duration": 2662080,
+        "text": {
+          "Text": "hingga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 180902910,
+        "Duration": 2314580,
+        "text": {
+          "Text": "mekar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 183217500,
+        "Duration": 1504580,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 184722080,
+        "Duration": 1504580,
+        "text": {
+          "Text": "kali",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 186226660,
+        "Duration": 4513750,
+        "text": {
+          "Text": "lipat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 193171250,
+        "Duration": 2662080,
+        "text": {
+          "Text": "menekan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 195833330,
+        "Duration": 3472080,
+        "text": {
+          "Text": "usus",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 199305410,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 200694580,
+        "Duration": 2083330,
+        "text": {
+          "Text": "bikin",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 202777910,
+        "Duration": 4513750,
+        "text": {
+          "Text": "pencernaan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 152217586,
+        "Duration": 70120367,
+        "text": {
+          "Text": "Pelet pabrikan yang kering bakal menyerap air kolam di dalam perut lele hingga mekar dua kali lipat, menekan usus dan bikin pencernaan ikan terganggu!",
+          "Length": 150,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 207291660,
+        "Duration": 1967500,
+        "text": {
+          "Text": "ikan",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 209259160,
+        "Duration": 5787080,
+        "text": {
+          "Text": "terganggu",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 222819580,
+        "Duration": 2083330,
+        "text": {
+          "Text": "Trik",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 224902910,
+        "Duration": 7638750,
+        "text": {
+          "Text": "rahasianya",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 235087910,
+        "Duration": 3472080,
+        "text": {
+          "Text": "terapkan",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 238560000,
+        "Duration": 2662080,
+        "text": {
+          "Text": "teknik",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 241222080,
+        "Duration": 2662080,
+        "text": {
+          "Text": "bibis",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 243884160,
+        "Duration": 2893330,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 222337954,
+        "Duration": 40064813,
+        "text": {
+          "Text": "Trik rahasianya: terapkan teknik bibis pelet sebelum ditebar!",
+          "Length": 61,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 246777910,
+        "Duration": 2662080,
+        "text": {
+          "Text": "sebelum",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 249440000,
+        "Duration": 5440000,
+        "text": {
+          "Text": "ditebar",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 262731660,
+        "Duration": 2777500,
+        "text": {
+          "Text": "Ambil",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 265509160,
+        "Duration": 2662080,
+        "text": {
+          "Text": "jatah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 268171250,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 270254580,
+        "Duration": 5208330,
+        "text": {
+          "Text": "harian",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 278356660,
+        "Duration": 3935000,
+        "text": {
+          "Text": "basahi",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 282291660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "dengan",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 284375000,
+        "Duration": 2083330,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 286458330,
+        "Duration": 3587910,
+        "text": {
+          "Text": "campuran",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 290046250,
+        "Duration": 4050830,
+        "text": {
+          "Text": "probiotik",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 294097080,
+        "Duration": 1273330,
+        "text": {
+          "Text": "EM",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 295370410,
+        "Duration": 2893330,
+        "text": {
+          "Text": "empat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 298263750,
+        "Duration": 1736250,
+        "text": {
+          "Text": "atau",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 300000000,
+        "Duration": 3819580,
+        "text": {
+          "Text": "vitamin",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 303819580,
+        "Duration": 1504580,
+        "text": {
+          "Text": "C",
+          "Length": 1,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 305324160,
+        "Duration": 3125000,
+        "text": {
+          "Text": "dosis",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 308449160,
+        "Duration": 1620410,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 310069580,
+        "Duration": 4282080,
+        "text": {
+          "Text": "mililiter",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 314351660,
+        "Duration": 1273330,
+        "text": {
+          "Text": "per",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 262402767,
+        "Duration": 68152775,
+        "text": {
+          "Text": "Ambil jatah pelet harian, basahi dengan air campuran probiotik EM empat atau vitamin C dosis lima mililiter per kilogram pelet.",
+          "Length": 127,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 315625000,
+        "Duration": 3819580,
+        "text": {
+          "Text": "kilogram",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 319444580,
+        "Duration": 3819580,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 331037080,
+        "Duration": 4282500,
+        "text": {
+          "Text": "Diamkan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 335319580,
+        "Duration": 2546250,
+        "text": {
+          "Text": "selama",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 337865830,
+        "Duration": 1504580,
+        "text": {
+          "Text": "lima",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 339370410,
+        "Duration": 2546250,
+        "text": {
+          "Text": "belas",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 341916660,
+        "Duration": 2662080,
+        "text": {
+          "Text": "sampai",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 344578750,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 345967500,
+        "Duration": 1504580,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 347472080,
+        "Duration": 2430410,
+        "text": {
+          "Text": "menit",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 349902910,
+        "Duration": 2777500,
+        "text": {
+          "Text": "sampai",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 352680410,
+        "Duration": 3240830,
+        "text": {
+          "Text": "butiran",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 355921250,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 358004580,
+        "Duration": 2199160,
+        "text": {
+          "Text": "kenyal",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 360203750,
+        "Duration": 3356250,
+        "text": {
+          "Text": "lembut",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 363560000,
+        "Duration": 1620410,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 365180410,
+        "Duration": 3125000,
+        "text": {
+          "Text": "mengembang",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 368305410,
+        "Duration": 4166660,
+        "text": {
+          "Text": "maksimal",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 372472080,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 330555542,
+        "Duration": 56499997,
+        "text": {
+          "Text": "Diamkan selama lima belas sampai dua puluh menit sampai butiran pelet kenyal lembut dan mengembang maksimal di luar kolam!",
+          "Length": 122,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 373282500,
+        "Duration": 1735830,
+        "text": {
+          "Text": "luar",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 375018330,
+        "Duration": 4513750,
+        "text": {
+          "Text": "kolam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 387287080,
+        "Duration": 4513750,
+        "text": {
+          "Text": "Hasilnya",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 391800830,
+        "Duration": 5671250,
+        "text": {
+          "Text": "dahsyat",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 399902910,
+        "Duration": 3703750,
+        "text": {
+          "Text": "nutrisi",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 403606660,
+        "Duration": 2661660,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 406268330,
+        "Duration": 2777910,
+        "text": {
+          "Text": "diserap",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 409046250,
+        "Duration": 3009160,
+        "text": {
+          "Text": "usus",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 412055410,
+        "Duration": 2199160,
+        "text": {
+          "Text": "ikan",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 414254580,
+        "Duration": 2546250,
+        "text": {
+          "Text": "hingga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 416800830,
+        "Duration": 3009160,
+        "text": {
+          "Text": "sembilan",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 387055540,
+        "Duration": 46296294,
+        "text": {
+          "Text": "Hasilnya dahsyat: nutrisi pelet diserap usus ikan hingga sembilan puluh persen!",
+          "Length": 79,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 419810000,
+        "Duration": 1273330,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 421083330,
+        "Duration": 4745410,
+        "text": {
+          "Text": "persen",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 433680410,
+        "Duration": 2315000,
+        "text": {
+          "Text": "Lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 435995410,
+        "Duration": 1272910,
+        "text": {
+          "Text": "nggak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 437268330,
+        "Duration": 4629580,
+        "text": {
+          "Text": "begah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 444097080,
+        "Duration": 3240830,
+        "text": {
+          "Text": "kotoran",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 447337910,
+        "Duration": 2315000,
+        "text": {
+          "Text": "lele",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 449652910,
+        "Duration": 3125000,
+        "text": {
+          "Text": "berkurang",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 452777910,
+        "Duration": 5440000,
+        "text": {
+          "Text": "drastis",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 460300830,
+        "Duration": 4513750,
+        "text": {
+          "Text": "pertumbuhan",
+          "Length": 11,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 464815000,
+        "Duration": 2661660,
+        "text": {
+          "Text": "daging",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 467476660,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 468865830,
+        "Duration": 1620410,
+        "text": {
+          "Text": "kali",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 470486250,
+        "Duration": 1735830,
+        "text": {
+          "Text": "lebih",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 472222080,
+        "Duration": 3935000,
+        "text": {
+          "Text": "cepat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 478587910,
+        "Duration": 1967500,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 480555410,
+        "Duration": 2083330,
+        "text": {
+          "Text": "kamu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 482638750,
+        "Duration": 1967500,
+        "text": {
+          "Text": "bisa",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 484606660,
+        "Duration": 3356250,
+        "text": {
+          "Text": "menghemat",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 487962910,
+        "Duration": 3587910,
+        "text": {
+          "Text": "pengeluaran",
+          "Length": 11,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 491550830,
+        "Duration": 2893330,
+        "text": {
+          "Text": "pelet",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 494444580,
+        "Duration": 2430410,
+        "text": {
+          "Text": "hingga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 496875000,
+        "Duration": 2199160,
+        "text": {
+          "Text": "tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 433351834,
+        "Duration": 79263885,
+        "text": {
+          "Text": "Lele nggak begah, kotoran lele berkurang drastis, pertumbuhan daging dua kali lebih cepat, dan kamu bisa menghemat pengeluaran pelet hingga tiga puluh persen!",
+          "Length": 158,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 499074160,
+        "Duration": 1504580,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 500578750,
+        "Duration": 4745410,
+        "text": {
+          "Text": "persen",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 513194580,
+        "Duration": 2083330,
+        "text": {
+          "Text": "Follow",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 515277910,
+        "Duration": 5440000,
+        "text": {
+          "Text": "sekarang",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 523495410,
+        "Duration": 3240830,
+        "text": {
+          "Text": "besok",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 526736250,
+        "Duration": 694160,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 527430410,
+        "Duration": 4050830,
+        "text": {
+          "Text": "Episode",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 531481660,
+        "Duration": 3240410,
+        "text": {
+          "Text": "Delapan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 534722080,
+        "Duration": 1736250,
+        "text": {
+          "Text": "kita",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 536458330,
+        "Duration": 2662080,
+        "text": {
+          "Text": "bongkar",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 539120410,
+        "Duration": 3587910,
+        "text": {
+          "Text": "rahasia",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 542708330,
+        "Duration": 1620410,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 544328750,
+        "Duration": 3356250,
+        "text": {
+          "Text": "kolam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 547685000,
+        "Duration": 2662080,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 550347080,
+        "Duration": 2430410,
+        "text": {
+          "Text": "kuras",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 552777910,
+        "Duration": 5902500,
+        "text": {
+          "Text": "berbulan-bulan",
+          "Length": 14,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 558680410,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pakai",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 560763750,
+        "Duration": 3009160,
+        "text": {
+          "Text": "teknik",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 512615720,
+        "Duration": 66898145,
+        "text": {
+          "Text": "Follow sekarang, besok di Episode Delapan kita bongkar rahasia air kolam tanpa kuras berbulan-bulan pakai teknik bioflok rumahan!",
+          "Length": 129,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 563773330,
+        "Duration": 3356250,
+        "text": {
+          "Text": "bioflok",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 567129580,
+        "Duration": 5092500,
+        "text": {
+          "Text": "rumahan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    }
+  ]
+}

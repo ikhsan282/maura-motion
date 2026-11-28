@@ -1,0 +1,1064 @@
+[
+  {
+    "idx": 0,
+    "word": "Capek",
+    "start": 0.098,
+    "end": 0.399
+  },
+  {
+    "idx": 1,
+    "word": "tiap",
+    "start": 0.399,
+    "end": 0.573
+  },
+  {
+    "idx": 2,
+    "word": "minggu",
+    "start": 0.573,
+    "end": 0.793
+  },
+  {
+    "idx": 3,
+    "word": "harus",
+    "start": 0.793,
+    "end": 0.978
+  },
+  {
+    "idx": 4,
+    "word": "kuras",
+    "start": 0.978,
+    "end": 1.29
+  },
+  {
+    "idx": 5,
+    "word": "dan",
+    "start": 1.29,
+    "end": 1.429
+  },
+  {
+    "idx": 6,
+    "word": "ganti",
+    "start": 1.429,
+    "end": 1.661
+  },
+  {
+    "idx": 7,
+    "word": "air",
+    "start": 1.661,
+    "end": 1.846
+  },
+  {
+    "idx": 8,
+    "word": "kolam",
+    "start": 1.846,
+    "end": 2.066
+  },
+  {
+    "idx": 9,
+    "word": "terpal",
+    "start": 2.066,
+    "end": 2.32
+  },
+  {
+    "idx": 10,
+    "word": "gara-gara",
+    "start": 2.32,
+    "end": 2.737
+  },
+  {
+    "idx": 11,
+    "word": "bau",
+    "start": 2.737,
+    "end": 2.922
+  },
+  {
+    "idx": 12,
+    "word": "amonia",
+    "start": 2.922,
+    "end": 3.269
+  },
+  {
+    "idx": 13,
+    "word": "menyengat",
+    "start": 3.269,
+    "end": 3.605
+  },
+  {
+    "idx": 14,
+    "word": "yang",
+    "start": 3.605,
+    "end": 3.721
+  },
+  {
+    "idx": 15,
+    "word": "bikin",
+    "start": 3.721,
+    "end": 3.929
+  },
+  {
+    "idx": 16,
+    "word": "tetangga",
+    "start": 3.929,
+    "end": 4.207
+  },
+  {
+    "idx": 17,
+    "word": "komplain",
+    "start": 4.207,
+    "end": 4.705
+  },
+  {
+    "idx": 18,
+    "word": "Di",
+    "start": 5.486,
+    "end": 5.59
+  },
+  {
+    "idx": 19,
+    "word": "sistem",
+    "start": 5.59,
+    "end": 5.903
+  },
+  {
+    "idx": 20,
+    "word": "bioflok",
+    "start": 5.903,
+    "end": 6.215
+  },
+  {
+    "idx": 21,
+    "word": "modern",
+    "start": 6.215,
+    "end": 6.678
+  },
+  {
+    "idx": 22,
+    "word": "air",
+    "start": 6.933,
+    "end": 7.153
+  },
+  {
+    "idx": 23,
+    "word": "kolam",
+    "start": 7.153,
+    "end": 7.373
+  },
+  {
+    "idx": 24,
+    "word": "justru",
+    "start": 7.373,
+    "end": 7.662
+  },
+  {
+    "idx": 25,
+    "word": "pantang",
+    "start": 7.662,
+    "end": 7.928
+  },
+  {
+    "idx": 26,
+    "word": "dikuras",
+    "start": 7.928,
+    "end": 8.275
+  },
+  {
+    "idx": 27,
+    "word": "dari",
+    "start": 8.275,
+    "end": 8.414
+  },
+  {
+    "idx": 28,
+    "word": "awal",
+    "start": 8.414,
+    "end": 8.611
+  },
+  {
+    "idx": 29,
+    "word": "tebar",
+    "start": 8.611,
+    "end": 8.831
+  },
+  {
+    "idx": 30,
+    "word": "bibit",
+    "start": 8.831,
+    "end": 9.143
+  },
+  {
+    "idx": 31,
+    "word": "sampai",
+    "start": 9.143,
+    "end": 9.41
+  },
+  {
+    "idx": 32,
+    "word": "panen",
+    "start": 9.41,
+    "end": 9.641
+  },
+  {
+    "idx": 33,
+    "word": "raya",
+    "start": 9.641,
+    "end": 9.815
+  },
+  {
+    "idx": 34,
+    "word": "tiba",
+    "start": 9.815,
+    "end": 10.255
+  },
+  {
+    "idx": 35,
+    "word": "Kok",
+    "start": 11.032,
+    "end": 11.217
+  },
+  {
+    "idx": 36,
+    "word": "bisa",
+    "start": 11.217,
+    "end": 11.414
+  },
+  {
+    "idx": 37,
+    "word": "tetap",
+    "start": 11.414,
+    "end": 11.622
+  },
+  {
+    "idx": 38,
+    "word": "sehat",
+    "start": 11.622,
+    "end": 11.935
+  },
+  {
+    "idx": 39,
+    "word": "dan",
+    "start": 11.935,
+    "end": 12.074
+  },
+  {
+    "idx": 40,
+    "word": "bebas",
+    "start": 12.074,
+    "end": 12.351
+  },
+  {
+    "idx": 41,
+    "word": "bau",
+    "start": 12.351,
+    "end": 12.525
+  },
+  {
+    "idx": 42,
+    "word": "busuk",
+    "start": 12.525,
+    "end": 13.023
+  },
+  {
+    "idx": 43,
+    "word": "Kuncinya",
+    "start": 13.798,
+    "end": 14.25
+  },
+  {
+    "idx": 44,
+    "word": "ada",
+    "start": 14.25,
+    "end": 14.423
+  },
+  {
+    "idx": 45,
+    "word": "pada",
+    "start": 14.423,
+    "end": 14.585
+  },
+  {
+    "idx": 46,
+    "word": "pasukan",
+    "start": 14.585,
+    "end": 14.944
+  },
+  {
+    "idx": 47,
+    "word": "jutaan",
+    "start": 14.944,
+    "end": 15.257
+  },
+  {
+    "idx": 48,
+    "word": "bakteri",
+    "start": 15.257,
+    "end": 15.65
+  },
+  {
+    "idx": 49,
+    "word": "pengurai",
+    "start": 15.65,
+    "end": 15.974
+  },
+  {
+    "idx": 50,
+    "word": "heterotrof",
+    "start": 15.974,
+    "end": 16.703
+  },
+  {
+    "idx": 51,
+    "word": "Bakteri",
+    "start": 17.488,
+    "end": 17.87
+  },
+  {
+    "idx": 52,
+    "word": "baik",
+    "start": 17.87,
+    "end": 18.056
+  },
+  {
+    "idx": 53,
+    "word": "ini",
+    "start": 18.056,
+    "end": 18.275
+  },
+  {
+    "idx": 54,
+    "word": "memakan",
+    "start": 18.275,
+    "end": 18.6
+  },
+  {
+    "idx": 55,
+    "word": "feses",
+    "start": 18.6,
+    "end": 18.924
+  },
+  {
+    "idx": 56,
+    "word": "lele",
+    "start": 18.924,
+    "end": 19.19
+  },
+  {
+    "idx": 57,
+    "word": "dan",
+    "start": 19.19,
+    "end": 19.352
+  },
+  {
+    "idx": 58,
+    "word": "sisa",
+    "start": 19.352,
+    "end": 19.583
+  },
+  {
+    "idx": 59,
+    "word": "pakan",
+    "start": 19.583,
+    "end": 19.85
+  },
+  {
+    "idx": 60,
+    "word": "di",
+    "start": 19.85,
+    "end": 19.919
+  },
+  {
+    "idx": 61,
+    "word": "dasar",
+    "start": 19.919,
+    "end": 20.185
+  },
+  {
+    "idx": 62,
+    "word": "kolam",
+    "start": 20.185,
+    "end": 20.648
+  },
+  {
+    "idx": 63,
+    "word": "lalu",
+    "start": 20.961,
+    "end": 21.169
+  },
+  {
+    "idx": 64,
+    "word": "menyulap",
+    "start": 21.169,
+    "end": 21.47
+  },
+  {
+    "idx": 65,
+    "word": "racun",
+    "start": 21.47,
+    "end": 21.69
+  },
+  {
+    "idx": 66,
+    "word": "amonia",
+    "start": 21.69,
+    "end": 22.049
+  },
+  {
+    "idx": 67,
+    "word": "beracun",
+    "start": 22.049,
+    "end": 22.419
+  },
+  {
+    "idx": 68,
+    "word": "menjadi",
+    "start": 22.419,
+    "end": 22.685
+  },
+  {
+    "idx": 69,
+    "word": "gumpalan",
+    "start": 22.685,
+    "end": 23.032
+  },
+  {
+    "idx": 70,
+    "word": "protein",
+    "start": 23.032,
+    "end": 23.31
+  },
+  {
+    "idx": 71,
+    "word": "hewani",
+    "start": 23.31,
+    "end": 23.681
+  },
+  {
+    "idx": 72,
+    "word": "yang",
+    "start": 23.681,
+    "end": 23.785
+  },
+  {
+    "idx": 73,
+    "word": "disebut",
+    "start": 23.785,
+    "end": 24.074
+  },
+  {
+    "idx": 74,
+    "word": "flok",
+    "start": 24.074,
+    "end": 24.433
+  },
+  {
+    "idx": 75,
+    "word": "Hebatnya",
+    "start": 25.22,
+    "end": 25.868
+  },
+  {
+    "idx": 76,
+    "word": "butiran",
+    "start": 26.146,
+    "end": 26.505
+  },
+  {
+    "idx": 77,
+    "word": "flok",
+    "start": 26.505,
+    "end": 26.69
+  },
+  {
+    "idx": 78,
+    "word": "cokelat",
+    "start": 26.69,
+    "end": 26.991
+  },
+  {
+    "idx": 79,
+    "word": "keemasan",
+    "start": 26.991,
+    "end": 27.384
+  },
+  {
+    "idx": 80,
+    "word": "yang",
+    "start": 27.384,
+    "end": 27.488
+  },
+  {
+    "idx": 81,
+    "word": "melayang",
+    "start": 27.488,
+    "end": 27.778
+  },
+  {
+    "idx": 82,
+    "word": "di",
+    "start": 27.778,
+    "end": 27.847
+  },
+  {
+    "idx": 83,
+    "word": "air",
+    "start": 27.847,
+    "end": 28.021
+  },
+  {
+    "idx": 84,
+    "word": "ini",
+    "start": 28.021,
+    "end": 28.275
+  },
+  {
+    "idx": 85,
+    "word": "dimakan",
+    "start": 28.275,
+    "end": 28.6
+  },
+  {
+    "idx": 86,
+    "word": "kembali",
+    "start": 28.6,
+    "end": 28.912
+  },
+  {
+    "idx": 87,
+    "word": "oleh",
+    "start": 28.912,
+    "end": 29.062
+  },
+  {
+    "idx": 88,
+    "word": "ikan",
+    "start": 29.063,
+    "end": 29.282
+  },
+  {
+    "idx": 89,
+    "word": "lele",
+    "start": 29.282,
+    "end": 29.56
+  },
+  {
+    "idx": 90,
+    "word": "sebagai",
+    "start": 29.56,
+    "end": 29.873
+  },
+  {
+    "idx": 91,
+    "word": "camilan",
+    "start": 29.873,
+    "end": 30.197
+  },
+  {
+    "idx": 92,
+    "word": "alami",
+    "start": 30.197,
+    "end": 30.486
+  },
+  {
+    "idx": 93,
+    "word": "bergizi",
+    "start": 30.486,
+    "end": 30.891
+  },
+  {
+    "idx": 94,
+    "word": "tinggi",
+    "start": 30.891,
+    "end": 31.169
+  },
+  {
+    "idx": 95,
+    "word": "sepanjang",
+    "start": 31.169,
+    "end": 31.563
+  },
+  {
+    "idx": 96,
+    "word": "hari",
+    "start": 31.563,
+    "end": 31.968
+  },
+  {
+    "idx": 97,
+    "word": "Syarat",
+    "start": 32.755,
+    "end": 33.044
+  },
+  {
+    "idx": 98,
+    "word": "wajibnya",
+    "start": 33.044,
+    "end": 33.461
+  },
+  {
+    "idx": 99,
+    "word": "cuma",
+    "start": 33.461,
+    "end": 33.669
+  },
+  {
+    "idx": 100,
+    "word": "dua",
+    "start": 33.669,
+    "end": 34.051
+  },
+  {
+    "idx": 101,
+    "word": "pertama",
+    "start": 34.294,
+    "end": 34.896
+  },
+  {
+    "idx": 102,
+    "word": "aerasi",
+    "start": 35.15,
+    "end": 35.509
+  },
+  {
+    "idx": 103,
+    "word": "aktif",
+    "start": 35.509,
+    "end": 35.799
+  },
+  {
+    "idx": 104,
+    "word": "dua",
+    "start": 35.799,
+    "end": 35.938
+  },
+  {
+    "idx": 105,
+    "word": "puluh",
+    "start": 35.938,
+    "end": 36.088
+  },
+  {
+    "idx": 106,
+    "word": "empat",
+    "start": 36.088,
+    "end": 36.296
+  },
+  {
+    "idx": 107,
+    "word": "jam",
+    "start": 36.296,
+    "end": 36.528
+  },
+  {
+    "idx": 108,
+    "word": "dengan",
+    "start": 36.528,
+    "end": 36.725
+  },
+  {
+    "idx": 109,
+    "word": "batu",
+    "start": 36.725,
+    "end": 36.944
+  },
+  {
+    "idx": 110,
+    "word": "aerator",
+    "start": 36.944,
+    "end": 37.28
+  },
+  {
+    "idx": 111,
+    "word": "bertekanan",
+    "start": 37.28,
+    "end": 37.674
+  },
+  {
+    "idx": 112,
+    "word": "stabil",
+    "start": 37.674,
+    "end": 38.102
+  },
+  {
+    "idx": 113,
+    "word": "untuk",
+    "start": 38.102,
+    "end": 38.322
+  },
+  {
+    "idx": 114,
+    "word": "menjaga",
+    "start": 38.322,
+    "end": 38.634
+  },
+  {
+    "idx": 115,
+    "word": "oksigen",
+    "start": 38.634,
+    "end": 38.993
+  },
+  {
+    "idx": 116,
+    "word": "terlarut",
+    "start": 38.993,
+    "end": 39.363
+  },
+  {
+    "idx": 117,
+    "word": "di",
+    "start": 39.363,
+    "end": 39.456
+  },
+  {
+    "idx": 118,
+    "word": "atas",
+    "start": 39.456,
+    "end": 39.711
+  },
+  {
+    "idx": 119,
+    "word": "empat",
+    "start": 39.711,
+    "end": 39.988
+  },
+  {
+    "idx": 120,
+    "word": "ppm",
+    "start": 39.988,
+    "end": 40.579
+  },
+  {
+    "idx": 121,
+    "word": "Kedua",
+    "start": 41.366,
+    "end": 41.887
+  },
+  {
+    "idx": 122,
+    "word": "tambahkan",
+    "start": 42.176,
+    "end": 42.569
+  },
+  {
+    "idx": 123,
+    "word": "sedikit",
+    "start": 42.569,
+    "end": 42.87
+  },
+  {
+    "idx": 124,
+    "word": "molase",
+    "start": 42.87,
+    "end": 43.206
+  },
+  {
+    "idx": 125,
+    "word": "secara",
+    "start": 43.206,
+    "end": 43.461
+  },
+  {
+    "idx": 126,
+    "word": "berkala",
+    "start": 43.461,
+    "end": 43.843
+  },
+  {
+    "idx": 127,
+    "word": "untuk",
+    "start": 43.843,
+    "end": 44.051
+  },
+  {
+    "idx": 128,
+    "word": "menjaga",
+    "start": 44.051,
+    "end": 44.387
+  },
+  {
+    "idx": 129,
+    "word": "suplai",
+    "start": 44.387,
+    "end": 44.664
+  },
+  {
+    "idx": 130,
+    "word": "karbon",
+    "start": 44.664,
+    "end": 45.046
+  },
+  {
+    "idx": 131,
+    "word": "bagi",
+    "start": 45.046,
+    "end": 45.243
+  },
+  {
+    "idx": 132,
+    "word": "bakteri",
+    "start": 45.243,
+    "end": 45.579
+  },
+  {
+    "idx": 133,
+    "word": "pengurai",
+    "start": 45.579,
+    "end": 46.111
+  },
+  {
+    "idx": 134,
+    "word": "Hasilnya",
+    "start": 46.898,
+    "end": 47.315
+  },
+  {
+    "idx": 135,
+    "word": "luar",
+    "start": 47.315,
+    "end": 47.5
+  },
+  {
+    "idx": 136,
+    "word": "biasa",
+    "start": 47.5,
+    "end": 48.056
+  },
+  {
+    "idx": 137,
+    "word": "hemat",
+    "start": 48.287,
+    "end": 48.553
+  },
+  {
+    "idx": 138,
+    "word": "air",
+    "start": 48.553,
+    "end": 48.773
+  },
+  {
+    "idx": 139,
+    "word": "sembilan",
+    "start": 48.773,
+    "end": 49.051
+  },
+  {
+    "idx": 140,
+    "word": "puluh",
+    "start": 49.051,
+    "end": 49.201
+  },
+  {
+    "idx": 141,
+    "word": "persen",
+    "start": 49.201,
+    "end": 49.653
+  },
+  {
+    "idx": 142,
+    "word": "kolam",
+    "start": 49.896,
+    "end": 50.139
+  },
+  {
+    "idx": 143,
+    "word": "wangi",
+    "start": 50.139,
+    "end": 50.313
+  },
+  {
+    "idx": 144,
+    "word": "segar",
+    "start": 50.313,
+    "end": 50.59
+  },
+  {
+    "idx": 145,
+    "word": "tanpa",
+    "start": 50.59,
+    "end": 50.833
+  },
+  {
+    "idx": 146,
+    "word": "bau",
+    "start": 50.833,
+    "end": 51.007
+  },
+  {
+    "idx": 147,
+    "word": "bangkai",
+    "start": 51.007,
+    "end": 51.562
+  },
+  {
+    "idx": 148,
+    "word": "dan",
+    "start": 51.817,
+    "end": 52.014
+  },
+  {
+    "idx": 149,
+    "word": "lele",
+    "start": 52.014,
+    "end": 52.188
+  },
+  {
+    "idx": 150,
+    "word": "tumbuh",
+    "start": 52.188,
+    "end": 52.523
+  },
+  {
+    "idx": 151,
+    "word": "padat",
+    "start": 52.523,
+    "end": 52.72
+  },
+  {
+    "idx": 152,
+    "word": "tanpa",
+    "start": 52.72,
+    "end": 52.951
+  },
+  {
+    "idx": 153,
+    "word": "stres",
+    "start": 52.951,
+    "end": 53.241
+  },
+  {
+    "idx": 154,
+    "word": "ganti",
+    "start": 53.241,
+    "end": 53.472
+  },
+  {
+    "idx": 155,
+    "word": "air",
+    "start": 53.472,
+    "end": 53.912
+  },
+  {
+    "idx": 156,
+    "word": "Follow",
+    "start": 54.699,
+    "end": 54.907
+  },
+  {
+    "idx": 157,
+    "word": "sekarang",
+    "start": 54.907,
+    "end": 55.44
+  },
+  {
+    "idx": 158,
+    "word": "di",
+    "start": 55.706,
+    "end": 55.833
+  },
+  {
+    "idx": 159,
+    "word": "Episode",
+    "start": 55.833,
+    "end": 56.204
+  },
+  {
+    "idx": 160,
+    "word": "Sembilan",
+    "start": 56.204,
+    "end": 56.493
+  },
+  {
+    "idx": 161,
+    "word": "besok",
+    "start": 56.493,
+    "end": 56.782
+  },
+  {
+    "idx": 162,
+    "word": "kita",
+    "start": 56.782,
+    "end": 56.956
+  },
+  {
+    "idx": 163,
+    "word": "pelajari",
+    "start": 56.956,
+    "end": 57.315
+  },
+  {
+    "idx": 164,
+    "word": "trik",
+    "start": 57.315,
+    "end": 57.512
+  },
+  {
+    "idx": 165,
+    "word": "panen",
+    "start": 57.512,
+    "end": 57.731
+  },
+  {
+    "idx": 166,
+    "word": "lele",
+    "start": 57.731,
+    "end": 58.044
+  },
+  {
+    "idx": 167,
+    "word": "tanpa",
+    "start": 58.044,
+    "end": 58.322
+  },
+  {
+    "idx": 168,
+    "word": "bikin",
+    "start": 58.322,
+    "end": 58.519
+  },
+  {
+    "idx": 169,
+    "word": "lecet",
+    "start": 58.519,
+    "end": 58.843
+  },
+  {
+    "idx": 170,
+    "word": "dan",
+    "start": 58.843,
+    "end": 58.993
+  },
+  {
+    "idx": 171,
+    "word": "susut",
+    "start": 58.993,
+    "end": 59.259
+  },
+  {
+    "idx": 172,
+    "word": "timbangan",
+    "start": 59.259,
+    "end": 59.583
+  },
+  {
+    "idx": 173,
+    "word": "pas",
+    "start": 59.583,
+    "end": 59.803
+  },
+  {
+    "idx": 174,
+    "word": "dijual",
+    "start": 59.803,
+    "end": 60.116
+  },
+  {
+    "idx": 175,
+    "word": "ke",
+    "start": 60.116,
+    "end": 60.174
+  },
+  {
+    "idx": 176,
+    "word": "tengkulak",
+    "start": 60.174,
+    "end": 60.683
+  }
+]

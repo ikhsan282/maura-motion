@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Character Viewer - Si Kumis & Si Pelet (01-ternak-lele)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 12px 20px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #1e293b;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 10;
+    }
+    header h1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #38bdf8;
+    }
+    header .subtitle {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    #canvas-container {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+    #ui-panel {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid #334155;
+      padding: 12px 20px;
+      border-radius: 12px;
+      display: flex;
+      gap: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      z-index: 10;
+    }
+    .panel-section {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .panel-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #cbd5e1;
+      font-weight: 700;
+    }
+    .btn-group {
+      display: flex;
+      gap: 6px;
+    }
+    button {
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #f1f5f9;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    button:hover {
+      background: #38bdf8;
+      color: #0f172a;
+      border-color: #38bdf8;
+      font-weight: 600;
+    }
+    .color-legend {
+      position: absolute;
+      top: 70px;
+      right: 20px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid #334155;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 11px;
+      line-height: 1.6;
+      z-index: 10;
+    }
+    .color-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    #hint {
+      position: absolute;
+      top: 70px;
+      left: 20px;
+      font-size: 11px;
+      color: #64748b;
+      background: rgba(15, 23, 42, 0.6);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+  </style>
+  <!-- Three.js & OrbitControls dari CDN terpercaya -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="lele_pelet.js"></script>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Turntable Viewer 3D - Karakter Si Kumis & Si Pelet</h1>
+      <div class="subtitle">01-ternak-lele · Bab 05 Panduan Studio Animasi AI</div>
+    </div>
+    <div style="font-size: 12px; color: #38bdf8;">Three.js Low-Poly</div>
+  </header>
+
+  <div id="canvas-container">
+    <div id="hint">🖱️ Klik & Seret untuk Putar · Scroll untuk Zoom</div>
+    <div class="color-legend">
+      <div style="font-weight: bold; margin-bottom: 4px; color: #94a3b8;">Palet Warna Resmi:</div>
+      <div class="color-item"><span class="swatch" style="background: #334155;"></span> #334155 (Punggung Lele)</div>
+      <div class="color-item"><span class="swatch" style="background: #F8FAFC;"></span> #F8FAFC (Perut Krem)</div>
+      <div class="color-item"><span class="swatch" style="background: #F59E0B;"></span> #F59E0B (Kumis/Sirip)</div>
+      <div class="color-item"><span class="swatch" style="background: #B45309;"></span> #B45309 (Badan Pelet)</div>
+    </div>
+
+    <div id="ui-panel">
+      <div class="panel-section">
+        <span class="panel-title">Ekspresi Si Kumis (Lele)</span>
+        <div class="btn-group">
+          <button onclick="setKumisExpr('senang')">Senang</button>
+          <button onclick="setKumisExpr('lapar')">Lapar</button>
+          <button onclick="setKumisExpr('panik')">Panik</button>
+          <button onclick="setKumisExpr('kenyang')">Kenyang</button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <span class="panel-title">Gerak Si Kumis</span>
+        <div class="btn-group">
+          <button onclick="setKumisPose('idle')">Idle Melayang</button>
+          <button onclick="setKumisPose('renang_cepat')">Renang Cepat</button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <span class="panel-title">Ekspresi Si Pelet</span>
+        <div class="btn-group">
+          <button onclick="setPeletExpr('santai')">Santai</button>
+          <button onclick="setPeletExpr('ketakutan')">Ketakutan</button>
+          <button onclick="setPeletExpr('teriak')">Teriak</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('canvas-container');
+    const width = container.clientWidth;
+    const height = container.clientHeight;
+
+    // 1. Scene & Camera Setup
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0a192f); // Deep aquatic atmosphere
+    scene.fog = new THREE.FogExp2(0x0a192f, 0.05);
+
+    const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 100);
+    camera.position.set(0, 1.2, 5.5);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(width, height);
+    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    container.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.maxPolarAngle = Math.PI / 2 + 0.1;
+
+    // 2. Lighting Setup (Soft Studio + Under-water tint)
+    const ambientLight = new THREE.AmbientLight(0xccfbf1, 0.9);
+    scene.add(ambientLight);
+
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.2);
+    keyLight.position.set(4, 8, 5);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.width = 1024;
+    keyLight.shadow.mapSize.height = 1024;
+    scene.add(keyLight);
+
+    const rimLight = new THREE.DirectionalLight(0x38bdf8, 1.0);
+    rimLight.position.set(-4, -2, -5);
+    scene.add(rimLight);
+
+    // Floor Grid (Kolam visualizer)
+    const gridHelper = new THREE.GridHelper(10, 20, 0x14b8a6, 0x1e293b);
+    gridHelper.position.y = -1.2;
+    scene.add(gridHelper);
+
+    // 3. Tambahkan Karakter Si Kumis & Si Pelet
+    const kumis = LelePelet.createSiKumis();
+    kumis.position.set(-0.6, 0, 0);
+    scene.add(kumis);
+
+    const pelet = LelePelet.createSiPelet();
+    pelet.position.set(1.4, 0.2, 0);
+    scene.add(pelet);
+
+    // Event Handler Button UI
+    window.setKumisExpr = function(name) { kumis.setExpression(name); };
+    window.setKumisPose = function(name) { kumis.setPose(name); };
+    window.setPeletExpr = function(name) { pelet.setExpression(name); };
+
+    // 4. Animation Loop
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const delta = clock.getDelta();
+      
+      kumis.update(delta);
+      pelet.update(delta);
+      controls.update();
+      
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      const w = container.clientWidth;
+      const h = container.clientHeight;
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      renderer.setSize(w, h);
+    });
+  </script>
+</body>
+</html>
+
