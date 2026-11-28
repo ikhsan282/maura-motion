@@ -1,0 +1,664 @@
+{
+  "Metadata": [
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1043330,
+        "Duration": 2717500,
+        "text": {
+          "Text": "قَالَ",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 3896660,
+        "Duration": 4619580,
+        "text": {
+          "Text": "النَّبِيُّ",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 8652080,
+        "Duration": 2989160,
+        "text": {
+          "Text": "صَلَّى",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 11777080,
+        "Duration": 4483750,
+        "text": {
+          "Text": "اللَّهُ",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 16396660,
+        "Duration": 4483750,
+        "text": {
+          "Text": "عَلَيْهِ",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 21016250,
+        "Duration": 7201250,
+        "text": {
+          "Text": "وَسَلَّمَ",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1043330,
+        "Duration": 4347910,
+        "text": {
+          "Text": "إِنَّكَ",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 5527080,
+        "Duration": 1630410,
+        "text": {
+          "Text": "لَنْ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 7293330,
+        "Duration": 3940410,
+        "text": {
+          "Text": "تَدَعَ",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 11369580,
+        "Duration": 3940410,
+        "text": {
+          "Text": "شَيْئاً",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 15445830,
+        "Duration": 6521660,
+        "text": {
+          "Text": "لِلَّهِ",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1010410,
+        "Duration": 3255410,
+        "text": {
+          "Text": "Saat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 4265830,
+        "Duration": 3645830,
+        "text": {
+          "Text": "hatimu",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 7911660,
+        "Duration": 2473750,
+        "text": {
+          "Text": "berat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 10385410,
+        "Duration": 4687500,
+        "text": {
+          "Text": "melepaskan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 15072910,
+        "Duration": 4427080,
+        "text": {
+          "Text": "sesuatu",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 19500000,
+        "Duration": 1432500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 20932500,
+        "Duration": 1302080,
+        "text": {
+          "Text": "tak",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 22234580,
+        "Duration": 8203330,
+        "text": {
+          "Text": "diridai-Nya",
+          "Length": 11,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 33041660,
+        "Duration": 4687500,
+        "text": {
+          "Text": "ingatlah",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 37729160,
+        "Duration": 3255410,
+        "text": {
+          "Text": "janji",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 40984580,
+        "Duration": 4427080,
+        "text": {
+          "Text": "ini",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1043330,
+        "Duration": 3668330,
+        "text": {
+          "Text": "إِلَّا",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 4847910,
+        "Duration": 5570830,
+        "text": {
+          "Text": "بَدَّلَكَ",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 10554160,
+        "Duration": 4483750,
+        "text": {
+          "Text": "اللَّهُ",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 15173750,
+        "Duration": 3125000,
+        "text": {
+          "Text": "بِهِ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 18434580,
+        "Duration": 1630410,
+        "text": {
+          "Text": "مَا",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 20201250,
+        "Duration": 2581660,
+        "text": {
+          "Text": "هُوَ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 22918330,
+        "Duration": 4483750,
+        "text": {
+          "Text": "خَيْرٌ",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 27537910,
+        "Duration": 2581660,
+        "text": {
+          "Text": "لَكَ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 30255410,
+        "Duration": 4076250,
+        "text": {
+          "Text": "مِنْهُ",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1043330,
+        "Duration": 2581660,
+        "text": {
+          "Text": "مَنْ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 3760830,
+        "Duration": 815410,
+        "text": {
+          "Text": "ذَا",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 4712080,
+        "Duration": 3396660,
+        "text": {
+          "Text": "الَّذِي",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 8244580,
+        "Duration": 5027080,
+        "text": {
+          "Text": "يُقْرِضُ",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 13407500,
+        "Duration": 4212080,
+        "text": {
+          "Text": "اللَّهَ",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 17755410,
+        "Duration": 4483750,
+        "text": {
+          "Text": "قَرْضاً",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 22375000,
+        "Duration": 4891250,
+        "text": {
+          "Text": "حَسَناً",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 27402080,
+        "Duration": 9782500,
+        "text": {
+          "Text": "فَيُضَاعِفَهُ",
+          "Length": 13,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 37320830,
+        "Duration": 3125000,
+        "text": {
+          "Text": "لَهُ",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 40581660,
+        "Duration": 6250000,
+        "text": {
+          "Text": "أَضْعَافاً",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 46967500,
+        "Duration": 6929160,
+        "text": {
+          "Text": "كَثِيرَةً",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1151250,
+        "Duration": 1952910,
+        "text": {
+          "Text": "Yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 3104160,
+        "Duration": 2083330,
+        "text": {
+          "Text": "kau",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 5187500,
+        "Duration": 3125000,
+        "text": {
+          "Text": "lepas",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 8312500,
+        "Duration": 2474160,
+        "text": {
+          "Text": "karena",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 10786660,
+        "Duration": 5338750,
+        "text": {
+          "Text": "Allah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 18599160,
+        "Duration": 2473750,
+        "text": {
+          "Text": "akan",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 21072910,
+        "Duration": 3255410,
+        "text": {
+          "Text": "kembali",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 24328330,
+        "Duration": 4166660,
+        "text": {
+          "Text": "berlipat",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 28495000,
+        "Duration": 5859580,
+        "text": {
+          "Text": "ganda",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 36828330,
+        "Duration": 2473750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 39302080,
+        "Duration": 3515830,
+        "text": {
+          "Text": "jauh",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 42817910,
+        "Duration": 2083330,
+        "text": {
+          "Text": "lebih",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 44901250,
+        "Duration": 5338750,
+        "text": {
+          "Text": "indah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    }
+  ]
+}

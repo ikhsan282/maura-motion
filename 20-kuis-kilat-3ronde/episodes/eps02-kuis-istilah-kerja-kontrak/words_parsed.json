@@ -1,0 +1,590 @@
+[
+  {
+    "idx": 0,
+    "word": "Sudah",
+    "lang": "id",
+    "start": 0.098,
+    "end": 0.382
+  },
+  {
+    "idx": 1,
+    "word": "kerja",
+    "lang": "id",
+    "start": 0.382,
+    "end": 0.643
+  },
+  {
+    "idx": 2,
+    "word": "bertahun-tahun",
+    "lang": "id",
+    "start": 0.643,
+    "end": 1.189
+  },
+  {
+    "idx": 3,
+    "word": "tapi",
+    "lang": "id",
+    "start": 1.189,
+    "end": 1.461
+  },
+  {
+    "idx": 4,
+    "word": "yakin",
+    "lang": "id",
+    "start": 1.461,
+    "end": 1.677
+  },
+  {
+    "idx": 5,
+    "word": "paham",
+    "lang": "id",
+    "start": 1.677,
+    "end": 1.882
+  },
+  {
+    "idx": 6,
+    "word": "istilah",
+    "lang": "id",
+    "start": 1.882,
+    "end": 2.177
+  },
+  {
+    "idx": 7,
+    "word": "penting",
+    "lang": "id",
+    "start": 2.177,
+    "end": 2.393
+  },
+  {
+    "idx": 8,
+    "word": "ini",
+    "lang": "id",
+    "start": 2.393,
+    "end": 2.768
+  },
+  {
+    "idx": 9,
+    "word": "Tes",
+    "lang": "id",
+    "start": 3.525,
+    "end": 3.718
+  },
+  {
+    "idx": 10,
+    "word": "cepat",
+    "lang": "id",
+    "start": 3.718,
+    "end": 3.934
+  },
+  {
+    "idx": 11,
+    "word": "tiga",
+    "lang": "id",
+    "start": 3.934,
+    "end": 4.207
+  },
+  {
+    "idx": 12,
+    "word": "soal",
+    "lang": "id",
+    "start": 4.207,
+    "end": 4.411
+  },
+  {
+    "idx": 13,
+    "word": "dunia",
+    "lang": "id",
+    "start": 4.411,
+    "end": 4.639
+  },
+  {
+    "idx": 14,
+    "word": "kerja",
+    "lang": "id",
+    "start": 4.639,
+    "end": 4.9
+  },
+  {
+    "idx": 15,
+    "word": "sekarang",
+    "lang": "id",
+    "start": 4.9,
+    "end": 5.434
+  },
+  {
+    "idx": 16,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 6.198,
+    "end": 6.527
+  },
+  {
+    "idx": 17,
+    "word": "satu",
+    "lang": "id",
+    "start": 6.527,
+    "end": 7.039
+  },
+  {
+    "idx": 18,
+    "word": "Surat",
+    "lang": "id",
+    "start": 7.798,
+    "end": 8.082
+  },
+  {
+    "idx": 19,
+    "word": "keterangan",
+    "lang": "id",
+    "start": 8.082,
+    "end": 8.434
+  },
+  {
+    "idx": 20,
+    "word": "pengalaman",
+    "lang": "id",
+    "start": 8.434,
+    "end": 8.798
+  },
+  {
+    "idx": 21,
+    "word": "kerja",
+    "lang": "id",
+    "start": 8.798,
+    "end": 9.048
+  },
+  {
+    "idx": 22,
+    "word": "resmi",
+    "lang": "id",
+    "start": 9.048,
+    "end": 9.366
+  },
+  {
+    "idx": 23,
+    "word": "saat",
+    "lang": "id",
+    "start": 9.366,
+    "end": 9.57
+  },
+  {
+    "idx": 24,
+    "word": "keluar",
+    "lang": "id",
+    "start": 9.57,
+    "end": 9.855
+  },
+  {
+    "idx": 25,
+    "word": "dari",
+    "lang": "id",
+    "start": 9.855,
+    "end": 10.014
+  },
+  {
+    "idx": 26,
+    "word": "kantor",
+    "lang": "id",
+    "start": 10.014,
+    "end": 10.252
+  },
+  {
+    "idx": 27,
+    "word": "disebut",
+    "lang": "id",
+    "start": 10.252,
+    "end": 10.548
+  },
+  {
+    "idx": 28,
+    "word": "apa",
+    "lang": "id",
+    "start": 10.548,
+    "end": 10.968
+  },
+  {
+    "idx": 29,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 11.73,
+    "end": 12.286
+  },
+  {
+    "idx": 30,
+    "word": "dua",
+    "lang": "id",
+    "start": 12.491,
+    "end": 12.991
+  },
+  {
+    "idx": 31,
+    "word": "satu",
+    "lang": "id",
+    "start": 13.173,
+    "end": 13.73
+  },
+  {
+    "idx": 32,
+    "word": "Jawabannya",
+    "lang": "id",
+    "start": 14.492,
+    "end": 15.094
+  },
+  {
+    "idx": 33,
+    "word": "Paklaring",
+    "lang": "id",
+    "start": 15.094,
+    "end": 15.731
+  },
+  {
+    "idx": 34,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 16.493,
+    "end": 16.868
+  },
+  {
+    "idx": 35,
+    "word": "dua",
+    "lang": "id",
+    "start": 16.868,
+    "end": 17.311
+  },
+  {
+    "idx": 36,
+    "word": "Persentase",
+    "lang": "id",
+    "start": 18.07,
+    "end": 18.559
+  },
+  {
+    "idx": 37,
+    "word": "aman",
+    "lang": "id",
+    "start": 18.559,
+    "end": 18.764
+  },
+  {
+    "idx": 38,
+    "word": "cicilan",
+    "lang": "id",
+    "start": 18.764,
+    "end": 19.059
+  },
+  {
+    "idx": 39,
+    "word": "bulanan",
+    "lang": "id",
+    "start": 19.059,
+    "end": 19.434
+  },
+  {
+    "idx": 40,
+    "word": "dari",
+    "lang": "id",
+    "start": 19.434,
+    "end": 19.559
+  },
+  {
+    "idx": 41,
+    "word": "total",
+    "lang": "id",
+    "start": 19.559,
+    "end": 19.809
+  },
+  {
+    "idx": 42,
+    "word": "gaji",
+    "lang": "id",
+    "start": 19.809,
+    "end": 20.07
+  },
+  {
+    "idx": 43,
+    "word": "maksimal",
+    "lang": "id",
+    "start": 20.07,
+    "end": 20.468
+  },
+  {
+    "idx": 44,
+    "word": "berapa",
+    "lang": "id",
+    "start": 20.468,
+    "end": 20.684
+  },
+  {
+    "idx": 45,
+    "word": "persen",
+    "lang": "id",
+    "start": 20.684,
+    "end": 21.127
+  },
+  {
+    "idx": 46,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 21.889,
+    "end": 22.445
+  },
+  {
+    "idx": 47,
+    "word": "dua",
+    "lang": "id",
+    "start": 22.661,
+    "end": 23.161
+  },
+  {
+    "idx": 48,
+    "word": "satu",
+    "lang": "id",
+    "start": 23.343,
+    "end": 23.911
+  },
+  {
+    "idx": 49,
+    "word": "Maksimal",
+    "lang": "id",
+    "start": 24.675,
+    "end": 25.186
+  },
+  {
+    "idx": 50,
+    "word": "tiga",
+    "lang": "id",
+    "start": 25.186,
+    "end": 25.391
+  },
+  {
+    "idx": 51,
+    "word": "puluh",
+    "lang": "id",
+    "start": 25.391,
+    "end": 25.561
+  },
+  {
+    "idx": 52,
+    "word": "persen",
+    "lang": "id",
+    "start": 25.561,
+    "end": 26.05
+  },
+  {
+    "idx": 53,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 26.811,
+    "end": 27.164
+  },
+  {
+    "idx": 54,
+    "word": "tiga",
+    "lang": "id",
+    "start": 27.164,
+    "end": 27.436
+  },
+  {
+    "idx": 55,
+    "word": "paling",
+    "lang": "id",
+    "start": 27.436,
+    "end": 27.652
+  },
+  {
+    "idx": 56,
+    "word": "menentukan",
+    "lang": "id",
+    "start": 27.652,
+    "end": 28.289
+  },
+  {
+    "idx": 57,
+    "word": "Rumus",
+    "lang": "id",
+    "start": 29.048,
+    "end": 29.389
+  },
+  {
+    "idx": 58,
+    "word": "di",
+    "lang": "id",
+    "start": 29.389,
+    "end": 29.468
+  },
+  {
+    "idx": 59,
+    "word": "Excel",
+    "lang": "id",
+    "start": 29.468,
+    "end": 29.73
+  },
+  {
+    "idx": 60,
+    "word": "modern",
+    "lang": "id",
+    "start": 29.73,
+    "end": 30.048
+  },
+  {
+    "idx": 61,
+    "word": "pengganti",
+    "lang": "id",
+    "start": 30.048,
+    "end": 30.389
+  },
+  {
+    "idx": 62,
+    "word": "VLOOKUP",
+    "lang": "id",
+    "start": 30.389,
+    "end": 30.786
+  },
+  {
+    "idx": 63,
+    "word": "agar",
+    "lang": "id",
+    "start": 30.786,
+    "end": 30.98
+  },
+  {
+    "idx": 64,
+    "word": "bisa",
+    "lang": "id",
+    "start": 30.98,
+    "end": 31.184
+  },
+  {
+    "idx": 65,
+    "word": "mencari",
+    "lang": "id",
+    "start": 31.184,
+    "end": 31.468
+  },
+  {
+    "idx": 66,
+    "word": "dua",
+    "lang": "id",
+    "start": 31.468,
+    "end": 31.627
+  },
+  {
+    "idx": 67,
+    "word": "arah",
+    "lang": "id",
+    "start": 31.627,
+    "end": 31.764
+  },
+  {
+    "idx": 68,
+    "word": "disebut",
+    "lang": "id",
+    "start": 31.764,
+    "end": 32.059
+  },
+  {
+    "idx": 69,
+    "word": "apa",
+    "lang": "id",
+    "start": 32.059,
+    "end": 32.468
+  },
+  {
+    "idx": 70,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 33.23,
+    "end": 33.786
+  },
+  {
+    "idx": 71,
+    "word": "dua",
+    "lang": "id",
+    "start": 34.002,
+    "end": 34.502
+  },
+  {
+    "idx": 72,
+    "word": "satu",
+    "lang": "id",
+    "start": 34.684,
+    "end": 35.252
+  },
+  {
+    "idx": 73,
+    "word": "Jawabannya",
+    "lang": "id",
+    "start": 36.015,
+    "end": 36.594
+  },
+  {
+    "idx": 74,
+    "word": "XLOOKUP",
+    "lang": "id",
+    "start": 36.594,
+    "end": 37.231
+  },
+  {
+    "idx": 75,
+    "word": "Berapa",
+    "lang": "id",
+    "start": 37.991,
+    "end": 38.298
+  },
+  {
+    "idx": 76,
+    "word": "skormu",
+    "lang": "id",
+    "start": 38.298,
+    "end": 38.639
+  },
+  {
+    "idx": 77,
+    "word": "dari",
+    "lang": "id",
+    "start": 38.639,
+    "end": 38.809
+  },
+  {
+    "idx": 78,
+    "word": "tiga",
+    "lang": "id",
+    "start": 38.809,
+    "end": 39.07
+  },
+  {
+    "idx": 79,
+    "word": "soal",
+    "lang": "id",
+    "start": 39.07,
+    "end": 39.264
+  },
+  {
+    "idx": 80,
+    "word": "tadi",
+    "lang": "id",
+    "start": 39.264,
+    "end": 39.718
+  },
+  {
+    "idx": 81,
+    "word": "Tulis",
+    "lang": "id",
+    "start": 40.481,
+    "end": 40.833
+  },
+  {
+    "idx": 82,
+    "word": "di",
+    "lang": "id",
+    "start": 40.833,
+    "end": 40.912
+  },
+  {
+    "idx": 83,
+    "word": "komentar",
+    "lang": "id",
+    "start": 40.913,
+    "end": 41.526
+  }
+]

@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAHAYA KALBU · Studio Animasi Spiritual 9:16 (@cahayakalbu.id)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #07080c;
+      color: #f8fafc;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      gap: 16px;
+    }
+    header {
+      width: 100%;
+      max-width: 1240px;
+      background: #11141d;
+      border: 2px solid #2a2f3d;
+      padding: 16px 24px;
+      border-radius: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    header h1 {
+      font-size: 20px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff7e6;
+    }
+    .badge-acc {
+      background: linear-gradient(135deg, #f5b82e, #d97706);
+      color: #090b10;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      background: #07080c;
+      padding: 5px;
+      border-radius: 12px;
+      border: 1.5px solid #2a2f3d;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      transition: all 0.15s;
+    }
+    .tab-btn.active {
+      background: #f5b82e;
+      color: #07080c;
+    }
+    .status-badge {
+      padding: 6px 14px;
+      background: rgba(245, 184, 46, 0.1);
+      border: 1.5px solid #f5b82e;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fde68a;
+    }
+    .episode-bar {
+      width: 100%;
+      max-width: 1240px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 820px) { .episode-bar { grid-template-columns: 1fr; } }
+    .ep-tab {
+      background: #11141d;
+      border: 2px solid #2a2f3d;
+      border-radius: 14px;
+      padding: 14px 18px;
+      cursor: pointer;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: all 0.15s;
+    }
+    .ep-tab:hover, .ep-tab.active {
+      border-color: #f5b82e;
+      background: #181d2a;
+      box-shadow: 0 6px 20px rgba(245, 184, 46, 0.12);
+    }
+    .ep-tab-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 900;
+      color: #f5b82e;
+      font-family: monospace;
+    }
+    .ep-tab-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #f8fafc;
+      line-height: 1.35;
+    }
+    .workspace {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 28px;
+      width: 100%;
+      max-width: 1240px;
+      align-items: start;
+    }
+    @media (max-width: 920px) {
+      .workspace { grid-template-columns: 1fr; justify-items: center; }
+    }
+    .device-frame {
+      width: 372px;
+      height: 660px;
+      background: #050507;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 4px solid #2a2f3d;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.75);
+      position: relative;
+    }
+    #stage { width: 100%; height: 100%; display: block; }
+    .control-card {
+      background: #11141d;
+      border: 2px solid #2a2f3d;
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+    }
+    .section-title {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #fcd34d;
+      font-weight: 800;
+      border-bottom: 1.5px solid #2a2f3d;
+      padding-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    button.ctrl-btn {
+      padding: 11px 18px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid #050608;
+      box-shadow: 3px 3px 0 #050608;
+      transition: transform 0.1s;
+    }
+    button.ctrl-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #050608;
+    }
+    .btn-play { background: #10b981; color: #052e16; }
+    .btn-render { background: #f5b82e; color: #090b10; }
+    .btn-aux { background: #1e2433; color: #e2e8f0; }
+
+    .timeline-box {
+      background: #07080c;
+      border: 1.5px solid #2a2f3d;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: #1e2433;
+      border-radius: 6px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #ef4444, #3b82f6, #f5b82e);
+      width: 0%;
+    }
+    .sliders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .slider-item { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: #94a3b8; font-weight: 700; }
+    .slider-item input { accent-color: #f5b82e; cursor: pointer; }
+
+    .shot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .shot-grid { grid-template-columns: repeat(2, 1fr); } }
+    .shot-btn {
+      background: #07080c;
+      border: 1.5px solid #2a2f3d;
+      color: #cbd5e1;
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: left;
+    }
+    .shot-btn:hover { border-color: #f5b82e; }
+    .shot-btn.active { background: #f5b82e; border-color: #f5b82e; color: #07080c; }
+
+    .signature-box {
+      background: #07080c;
+      border: 1.5px solid #2a2f3d;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.65;
+    }
+    .signature-box strong { color: #fde68a; }
+    .signature-box ul { margin-left: 18px; margin-top: 6px; }
+
+    .sheet-view { display: none; width: 100%; max-width: 1240px; flex-direction: column; gap: 18px; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .sheet-card {
+      background: #11141d;
+      border: 2px solid #2a2f3d;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+    .sheet-card:hover { border-color: #f5b82e; }
+    .sheet-card canvas { width: 100%; height: auto; display: block; background: #050507; }
+    .sheet-info { padding: 10px 12px; font-size: 12px; font-weight: 800; color: #f1f5f9; }
+    .sheet-sub { font-size: 11px; color: #94a3b8; margin-top: 2px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>✨ CAHAYA KALBU <span class="badge-acc">LUMINOUS SPIRITUAL · AR+ID</span></h1>
+      <p style="font-size: 12px; color: #94a3b8; margin-top: 3px;">Stickman Neon-Bloom + God Rays + VHS Rewind Glitch + Bilingual Edge TTS (<code>ar-SA-HamedNeural</code> &amp; <code>id-ID-ArdiNeural</code>)</p>
+    </div>
+    <div class="nav-tabs">
+      <button id="tab-btn-studio" class="tab-btn active" onclick="switchTab('studio')">🎬 Studio Video</button>
+      <button id="tab-btn-contact" class="tab-btn" onclick="switchTab('contact')">🖼️ Lembar Kontak</button>
+      <button id="tab-btn-sb" class="tab-btn" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+    </div>
+    <div id="status-badge" class="status-badge">SIAP PREVIEW</div>
+  </header>
+
+  <div class="episode-bar">
+    <button id="ep-tab-eps01" class="ep-tab active" onclick="switchEpisode('eps01')">
+      <div class="ep-tab-top"><span>EPS01 · HR. AHMAD &amp; QS. 2:245</span><span id="ep-dur-eps01">30.6s</span></div>
+      <div class="ep-tab-title">Episode 01 · Tinggalkan Karena Allah, Dia Ganti yang Lebih Baik</div>
+    </button>
+    <button id="ep-tab-eps02" class="ep-tab" onclick="switchEpisode('eps02')">
+      <div class="ep-tab-top"><span>EPS02 · QS. AL-INSYIRAH 5–6</span><span id="ep-dur-eps02">27.8s</span></div>
+      <div class="ep-tab-title">Episode 02 · Bersama Kesulitan Ada Kemudahan</div>
+    </button>
+    <button id="ep-tab-eps03" class="ep-tab" onclick="switchEpisode('eps03')">
+      <div class="ep-tab-top"><span>EPS03 · QS. GHAFIR 60 &amp; DOA</span><span id="ep-dur-eps03">33.1s</span></div>
+      <div class="ep-tab-title">Episode 03 · Merasa Doamu Belum Dijawab? Tidak Ada yang Sia-Sia</div>
+    </button>
+  </div>
+
+  <div id="view-studio" class="workspace">
+    <div class="device-frame"><canvas id="stage" width="720" height="1280"></canvas></div>
+    <div class="control-card">
+      <div class="section-title"><span id="panel-title">Episode 01</span><span id="time-display">00:00 / 00:00</span></div>
+      <div class="btn-row">
+        <button id="btn-play" class="ctrl-btn btn-play" onclick="togglePlay()">▶ Putar Audio + Animasi</button>
+        <button id="btn-render" class="ctrl-btn btn-render" onclick="startFastRender()">🔴 Render Video &amp; Audio (.webm)</button>
+        <button id="btn-fps" class="ctrl-btn btn-aux" onclick="toggleRenderFps()">⚡ 60 FPS: OFF (30)</button>
+        <button id="btn-safezone" class="ctrl-btn btn-aux" onclick="toggleSafeZone()">📱 Safe Zone</button>
+      </div>
+      <div class="timeline-box">
+        <div class="progress-track" onclick="seekTimeline(event)"><div id="progress-fill" class="progress-fill"></div></div>
+        <div class="sliders">
+          <label class="slider-item">🎙️ Volume VO <input type="range" min="0" max="100" value="100" oninput="setVol('vo', this.value)"></label>
+          <label class="slider-item">🎵 Musik 44.1k <input type="range" min="0" max="100" value="32" oninput="setVol('bgm', this.value)"></label>
+          <label class="slider-item">🔊 SFX Sinematik <input type="range" min="0" max="100" value="75" oninput="setVol('sfx', this.value)"></label>
+        </div>
+      </div>
+      <div class="section-title"><span>Lompat Babak</span><span id="shot-label">-</span></div>
+      <div id="shot-grid" class="shot-grid"></div>
+      <div class="signature-box">
+        <strong>✨ Identitas Visual "@cahayakalbu.id" (Gaya Refleksi Atmosferik 9:16):</strong>
+        <ul>
+          <li><strong>Stickman Neon-Bloom + Mirror Floor:</strong> Siluet putih berpendar lembut tanpa garis tepi keras di atas lantai refleksi kaca.</li>
+          <li><strong>Pergeseran Palet Emosional:</strong> Obsidian hangat → Merah tegang + retak lantai → Biru malam sunyi → Sinar <em>God Rays</em> emas &amp; <em>Shockwave</em>.</li>
+          <li><strong>Transisi VHS ◄◄ REWIND → ► PLAY:</strong> Efek <em>RGB chromatic split</em> mundur ke titik balik lalu meledak menjadi hujan cahaya bintang emas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="view-contact" class="sheet-view">
+    <div class="section-title"><span id="contact-title">Lembar Kontak 9 Panel</span><span>KLIK PANEL UNTUK LOMPAT</span></div>
+    <div id="contact-grid" class="sheet-grid"></div>
+  </div>
+
+  <div id="view-sb" class="sheet-view">
+    <div class="section-title"><span id="sb-title">Storyboard 16 Frame Kunci</span><span>KLIK FRAME UNTUK PREVIEW</span></div>
+    <div id="sb-grid" class="sheet-grid"></div>
+  </div>
+
+  <script src="assets_bundle.js"></script>
+  <script>
+    const ACC_DIR = "22-cahaya-kalbu";
+    const STUDIO_META = {"dir":"22-cahaya-kalbu","lang":"id","styleFamily":"luminous_spiritual","brand":"CAHAYA KALBU","handle":"@cahayakalbu.id","courseTag":"REFLEKSI ISLAMI · BILINGUAL AR+ID","accent":"#f5b82e","voices":["ar-SA-HamedNeural","id-ID-ArdiNeural"],"episodes":{"eps01":{"id":"eps01","folder":"eps01-tinggalkan-karena-allah","title":"Episode 01 · Tinggalkan Karena Allah, Dia Ganti yang Lebih Baik","tag":"REFLEKSI · HADIS","dur":30.58,"rewindStart":19.663,"rewindEnd":21.013,"closingStart":26.284,"hookLines":["TINGGALKAN KARENA ALLAH","DIA GANTI YANG"],"hookAccent":"LEBIH BAIK","closingAr":["إِنَّكَ لَنْ تَدَعَ شَيْئاً لِلَّهِ عَزَّ وَجَلَّ","إِلَّا بَدَّلَكَ اللَّهُ بِهِ مَا هُوَ خَيْرٌ لَكَ مِنْهُ"],"closingId":["Tidaklah engkau meninggalkan sesuatu karena Allah,","kecuali Allah akan menggantinya dengan yang lebih baik bagimu."],"closingSource":"NABI MUHAMMAD SAW · HR. AHMAD NO. 23074 (SHAHIH)","shots":[{"id":1,"title":"01 · Terikat Dunia","tag":"HOOK & KETERIKATAN","start":0,"end":3.338},{"id":2,"title":"02 · Melepas Karena Allah","tag":"TEGANG & RETAK","start":3.338,"end":5.754},{"id":3,"title":"03 · Bersimpuh Sunyi","tag":"TITIK HENING","start":5.754,"end":10.636},{"id":4,"title":"04 · Sinar Pengganti","tag":"GOD RAYS & BALASAN","start":10.636,"end":19.663},{"id":5,"title":"05 · Rewind & Pelukan Cahaya","tag":"REWIND → PLAY","start":19.663,"end":26.284},{"id":6,"title":"06 · Kalam Hikmah","tag":"HADIS PENUTUP","start":26.284,"end":30.58}],"segments":[{"idx":0,"start":0.35,"end":3.058,"pauseAfter":0.28,"lang":"ar","ar":"قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ","id":"Rasulullah SAW bersabda:","ref":"","act":"attach","words":[{"word":"Rasulullah","lang":"id","start":0.35,"end":1.64},{"word":"SAW","lang":"id","start":1.64,"end":1.897},{"word":"bersabda:","lang":"id","start":1.897,"end":3.058}],"arWords":[{"word":"قَالَ","lang":"ar","start":0.38,"end":0.652},{"word":"النَّبِيُّ","lang":"ar","start":0.665,"end":1.127},{"word":"صَلَّى","lang":"ar","start":1.141,"end":1.44},{"word":"اللَّهُ","lang":"ar","start":1.453,"end":1.901},{"word":"عَلَيْهِ","lang":"ar","start":1.915,"end":2.363},{"word":"وَسَلَّمَ","lang":"ar","start":2.377,"end":3.058}]},{"idx":1,"start":3.338,"end":5.394,"pauseAfter":0.36,"lang":"ar","ar":"إِنَّكَ لَنْ تَدَعَ شَيْئاً لِلَّهِ","id":"Tidaklah engkau meninggalkan sesuatu karena Allah...","ref":"","act":"letgo","words":[{"word":"Tidaklah","lang":"id","start":3.338,"end":3.688},{"word":"engkau","lang":"id","start":3.688,"end":3.95},{"word":"meninggalkan","lang":"id","start":3.95,"end":4.475},{"word":"sesuatu","lang":"id","start":4.475,"end":4.782},{"word":"karena","lang":"id","start":4.782,"end":5.044},{"word":"Allah...","lang":"id","start":5.044,"end":5.394}],"arWords":[{"word":"إِنَّكَ","lang":"ar","start":3.368,"end":3.803},{"word":"لَنْ","lang":"ar","start":3.817,"end":3.98},{"word":"تَدَعَ","lang":"ar","start":3.994,"end":4.388},{"word":"شَيْئاً","lang":"ar","start":4.401,"end":4.795},{"word":"لِلَّهِ","lang":"ar","start":4.809,"end":5.394}]},{"idx":2,"start":5.754,"end":10.196,"pauseAfter":0.44,"lang":"id","ar":"وَمَا عِندَ اللَّهِ خَيْرٌ وَأَبْقَىٰ","id":"Saat hatimu berat melepaskan sesuatu yang tak diridai-Nya, ingatlah janji ini...","ref":"","act":"kneel","words":[{"word":"Saat","lang":"id","start":5.784,"end":6.11},{"word":"hatimu","lang":"id","start":6.109,"end":6.474},{"word":"berat","lang":"id","start":6.474,"end":6.721},{"word":"melepaskan","lang":"id","start":6.721,"end":7.19},{"word":"sesuatu","lang":"id","start":7.19,"end":7.633},{"word":"yang","lang":"id","start":7.633,"end":7.776},{"word":"tak","lang":"id","start":7.776,"end":7.906},{"word":"diridai-Nya","lang":"id","start":7.906,"end":8.726},{"word":"ingatlah","lang":"id","start":8.987,"end":9.456},{"word":"janji","lang":"id","start":9.456,"end":9.782},{"word":"ini","lang":"id","start":9.781,"end":10.196}],"arWords":[]},{"idx":3,"start":10.636,"end":13.939,"pauseAfter":0.34,"lang":"ar","ar":"إِلَّا بَدَّلَكَ اللَّهُ بِهِ مَا هُوَ خَيْرٌ لَكَ مِنْهُ","id":"Melainkan Allah akan menggantinya dengan yang lebih baik bagimu.","ref":"HR. AHMAD NO. 23074","act":"godrays","words":[{"word":"Melainkan","lang":"id","start":10.636,"end":11.167},{"word":"Allah","lang":"id","start":11.167,"end":11.462},{"word":"akan","lang":"id","start":11.462,"end":11.698},{"word":"menggantinya","lang":"id","start":11.698,"end":12.405},{"word":"dengan","lang":"id","start":12.405,"end":12.759},{"word":"yang","lang":"id","start":12.759,"end":12.995},{"word":"lebih","lang":"id","start":12.995,"end":13.29},{"word":"baik","lang":"id","start":13.29,"end":13.526},{"word":"bagimu.","lang":"id","start":13.526,"end":13.939}],"arWords":[{"word":"إِلَّا","lang":"ar","start":10.666,"end":11.033},{"word":"بَدَّلَكَ","lang":"ar","start":11.047,"end":11.604},{"word":"اللَّهُ","lang":"ar","start":11.617,"end":12.065},{"word":"بِهِ","lang":"ar","start":12.079,"end":12.392},{"word":"مَا","lang":"ar","start":12.406,"end":12.569},{"word":"هُوَ","lang":"ar","start":12.582,"end":12.84},{"word":"خَيْرٌ","lang":"ar","start":12.854,"end":13.302},{"word":"لَكَ","lang":"ar","start":13.316,"end":13.574},{"word":"مِنْهُ","lang":"ar","start":13.588,"end":13.939}]},{"idx":4,"start":14.279,"end":19.563,"pauseAfter":1.5,"lang":"ar","ar":"مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضاً حَسَناً فَيُضَاعِفَهُ لَهُ أَضْعَافاً كَثِيرَةً","id":"Siapa memberi pinjaman baik kepada Allah, Dia lipatgandakan berkali-kali lipat.","ref":"QS. AL-BAQARAH : 245","act":"multiply","words":[{"word":"Siapa","lang":"id","start":14.279,"end":14.656},{"word":"memberi","lang":"id","start":14.656,"end":15.185},{"word":"pinjaman","lang":"id","start":15.185,"end":15.789},{"word":"baik","lang":"id","start":15.789,"end":16.091},{"word":"kepada","lang":"id","start":16.091,"end":16.544},{"word":"Allah,","lang":"id","start":16.544,"end":16.996},{"word":"Dia","lang":"id","start":16.996,"end":17.223},{"word":"lipatgandakan","lang":"id","start":17.223,"end":18.204},{"word":"berkali-kali","lang":"id","start":18.204,"end":19.11},{"word":"lipat.","lang":"id","start":19.11,"end":19.563}],"arWords":[{"word":"مَنْ","lang":"ar","start":14.309,"end":14.567},{"word":"ذَا","lang":"ar","start":14.581,"end":14.663},{"word":"الَّذِي","lang":"ar","start":14.676,"end":15.016},{"word":"يُقْرِضُ","lang":"ar","start":15.029,"end":15.532},{"word":"اللَّهَ","lang":"ar","start":15.546,"end":15.967},{"word":"قَرْضاً","lang":"ar","start":15.98,"end":16.428},{"word":"حَسَناً","lang":"ar","start":16.442,"end":16.931},{"word":"فَيُضَاعِفَهُ","lang":"ar","start":16.945,"end":17.923},{"word":"لَهُ","lang":"ar","start":17.937,"end":18.25},{"word":"أَضْعَافاً","lang":"ar","start":18.263,"end":18.888},{"word":"كَثِيرَةً","lang":"ar","start":18.902,"end":19.563}]},{"idx":5,"start":21.063,"end":25.984,"pauseAfter":4.6,"lang":"id","ar":"إِنَّ اللَّهَ مَعَ الصَّابِرِينَ","id":"Yang kau lepas karena Allah, akan kembali berlipat ganda... dan jauh lebih indah.","ref":"","act":"embrace","words":[{"word":"Yang","lang":"id","start":21.093,"end":21.288},{"word":"kau","lang":"id","start":21.288,"end":21.496},{"word":"lepas","lang":"id","start":21.497,"end":21.809},{"word":"karena","lang":"id","start":21.809,"end":22.056},{"word":"Allah","lang":"id","start":22.057,"end":22.591},{"word":"akan","lang":"id","start":22.838,"end":23.085},{"word":"kembali","lang":"id","start":23.085,"end":23.411},{"word":"berlipat","lang":"id","start":23.411,"end":23.828},{"word":"ganda","lang":"id","start":23.827,"end":24.413},{"word":"dan","lang":"id","start":24.661,"end":24.908},{"word":"jauh","lang":"id","start":24.908,"end":25.26},{"word":"lebih","lang":"id","start":25.26,"end":25.468},{"word":"indah","lang":"id","start":25.468,"end":25.984}],"arWords":[]}],"words":[{"idx":0,"word":"Rasulullah","lang":"id","start":0.35,"end":1.64},{"idx":1,"word":"SAW","lang":"id","start":1.64,"end":1.897},{"idx":2,"word":"bersabda:","lang":"id","start":1.897,"end":3.058},{"idx":3,"word":"Tidaklah","lang":"id","start":3.338,"end":3.688},{"idx":4,"word":"engkau","lang":"id","start":3.688,"end":3.95},{"idx":5,"word":"meninggalkan","lang":"id","start":3.95,"end":4.475},{"idx":6,"word":"sesuatu","lang":"id","start":4.475,"end":4.782},{"idx":7,"word":"karena","lang":"id","start":4.782,"end":5.044},{"idx":8,"word":"Allah...","lang":"id","start":5.044,"end":5.394},{"idx":9,"word":"Saat","lang":"id","start":5.784,"end":6.11},{"idx":10,"word":"hatimu","lang":"id","start":6.109,"end":6.474},{"idx":11,"word":"berat","lang":"id","start":6.474,"end":6.721},{"idx":12,"word":"melepaskan","lang":"id","start":6.721,"end":7.19},{"idx":13,"word":"sesuatu","lang":"id","start":7.19,"end":7.633},{"idx":14,"word":"yang","lang":"id","start":7.633,"end":7.776},{"idx":15,"word":"tak","lang":"id","start":7.776,"end":7.906},{"idx":16,"word":"diridai-Nya","lang":"id","start":7.906,"end":8.726},{"idx":17,"word":"ingatlah","lang":"id","start":8.987,"end":9.456},{"idx":18,"word":"janji","lang":"id","start":9.456,"end":9.782},{"idx":19,"word":"ini","lang":"id","start":9.781,"end":10.196},{"idx":20,"word":"Melainkan","lang":"id","start":10.636,"end":11.167},{"idx":21,"word":"Allah","lang":"id","start":11.167,"end":11.462},{"idx":22,"word":"akan","lang":"id","start":11.462,"end":11.698},{"idx":23,"word":"menggantinya","lang":"id","start":11.698,"end":12.405},{"idx":24,"word":"dengan","lang":"id","start":12.405,"end":12.759},{"idx":25,"word":"yang","lang":"id","start":12.759,"end":12.995},{"idx":26,"word":"lebih","lang":"id","start":12.995,"end":13.29},{"idx":27,"word":"baik","lang":"id","start":13.29,"end":13.526},{"idx":28,"word":"bagimu.","lang":"id","start":13.526,"end":13.939},{"idx":29,"word":"Siapa","lang":"id","start":14.279,"end":14.656},{"idx":30,"word":"memberi","lang":"id","start":14.656,"end":15.185},{"idx":31,"word":"pinjaman","lang":"id","start":15.185,"end":15.789},{"idx":32,"word":"baik","lang":"id","start":15.789,"end":16.091},{"idx":33,"word":"kepada","lang":"id","start":16.091,"end":16.544},{"idx":34,"word":"Allah,","lang":"id","start":16.544,"end":16.996},{"idx":35,"word":"Dia","lang":"id","start":16.996,"end":17.223},{"idx":36,"word":"lipatgandakan","lang":"id","start":17.223,"end":18.204},{"idx":37,"word":"berkali-kali","lang":"id","start":18.204,"end":19.11},{"idx":38,"word":"lipat.","lang":"id","start":19.11,"end":19.563},{"idx":39,"word":"Yang","lang":"id","start":21.093,"end":21.288},{"idx":40,"word":"kau","lang":"id","start":21.288,"end":21.496},{"idx":41,"word":"lepas","lang":"id","start":21.497,"end":21.809},{"idx":42,"word":"karena","lang":"id","start":21.809,"end":22.056},{"idx":43,"word":"Allah","lang":"id","start":22.057,"end":22.591},{"idx":44,"word":"akan","lang":"id","start":22.838,"end":23.085},{"idx":45,"word":"kembali","lang":"id","start":23.085,"end":23.411},{"idx":46,"word":"berlipat","lang":"id","start":23.411,"end":23.828},{"idx":47,"word":"ganda","lang":"id","start":23.827,"end":24.413},{"idx":48,"word":"dan","lang":"id","start":24.661,"end":24.908},{"idx":49,"word":"jauh","lang":"id","start":24.908,"end":25.26},{"idx":50,"word":"lebih","lang":"id","start":25.26,"end":25.468},{"idx":51,"word":"indah","lang":"id","start":25.468,"end":25.984}]},"eps02":{"id":"eps02","folder":"eps02-bersama-kesulitan-ada-kemudahan","title":"Episode 02 · Bersama Kesulitan Ada Kemudahan","tag":"REFLEKSI · AL-QURAN","dur":27.79,"rewindStart":16.66,"rewindEnd":18.01,"closingStart":23.487,"hookLines":["SAAT JALAN TERASA BUNTU","CAHAYA ITU"],"hookAccent":"SUDAH DEKAT","closingAr":["فَإِنَّ مَعَ الْعُسْرِ يُسْراً","إِنَّ مَعَ الْعُسْرِ يُسْراً"],"closingId":["Karena sesungguhnya bersama kesulitan ada kemudahan.","Sesungguhnya bersama kesulitan ada kemudahan."],"closingSource":"AL-QUR'AN · QS. AL-INSYIRAH : 5–6","shots":[{"id":1,"title":"01 · Beban di Pundak","tag":"HOOK & BEBAN","start":0,"end":3.867},{"id":2,"title":"02 · Tembok Retak Gelap","tag":"JALAN BUNTU","start":3.867,"end":8.521},{"id":3,"title":"03 · Bersimpuh Dalam Sunyi","tag":"TITIK HENING","start":8.521,"end":12.725},{"id":4,"title":"04 · Fajar Menembus Retakan","tag":"QS. AL-INSYIRAH","start":12.725,"end":16.66},{"id":5,"title":"05 · Rewind & Dua Kemudahan","tag":"REWIND → PLAY","start":16.66,"end":23.487},{"id":6,"title":"06 · Firman Penenang","tag":"AYAT PENUTUP","start":23.487,"end":27.79}],"segments":[{"idx":0,"start":0.35,"end":3.587,"pauseAfter":0.28,"lang":"id","ar":"لَا يُكَلِّفُ اللَّهُ نَفْساً إِلَّا وُسْعَهَا","id":"Ada hari-hari ketika pundakmu terasa terlalu berat untuk melangkah.","ref":"","act":"burden","words":[{"word":"Ada","lang":"id","start":0.38,"end":0.627},{"word":"hari-hari","lang":"id","start":0.627,"end":1.044},{"word":"ketika","lang":"id","start":1.044,"end":1.33},{"word":"pundakmu","lang":"id","start":1.331,"end":1.826},{"word":"terasa","lang":"id","start":1.825,"end":2.164},{"word":"terlalu","lang":"id","start":2.164,"end":2.503},{"word":"berat","lang":"id","start":2.502,"end":2.788},{"word":"untuk","lang":"id","start":2.789,"end":3.01},{"word":"melangkah","lang":"id","start":3.01,"end":3.587}],"arWords":[]},{"idx":1,"start":3.867,"end":8.161,"pauseAfter":0.36,"lang":"id","ar":"وَتَوَكَّلْ عَلَى اللَّهِ","id":"Jalan di depan terasa gelap, retak, dan seakan semua pintu tertutup.","ref":"","act":"wall_crack","words":[{"word":"Jalan","lang":"id","start":3.897,"end":4.236},{"word":"di","lang":"id","start":4.235,"end":4.3},{"word":"depan","lang":"id","start":4.3,"end":4.573},{"word":"terasa","lang":"id","start":4.574,"end":4.873},{"word":"gelap","lang":"id","start":4.873,"end":5.342},{"word":"retak","lang":"id","start":5.589,"end":6.149},{"word":"dan","lang":"id","start":6.409,"end":6.63},{"word":"seakan","lang":"id","start":6.631,"end":6.996},{"word":"semua","lang":"id","start":6.995,"end":7.294},{"word":"pintu","lang":"id","start":7.295,"end":7.568},{"word":"tertutup","lang":"id","start":7.568,"end":8.161}],"arWords":[]},{"idx":2,"start":8.521,"end":12.285,"pauseAfter":0.44,"lang":"id","ar":"أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ","id":"Saat kau hampir menyerah dalam sunyi, dengarkan firman Rabb-mu...","ref":"","act":"kneel","words":[{"word":"Saat","lang":"id","start":8.551,"end":8.89},{"word":"kau","lang":"id","start":8.89,"end":9.098},{"word":"hampir","lang":"id","start":9.098,"end":9.411},{"word":"menyerah","lang":"id","start":9.41,"end":9.749},{"word":"dalam","lang":"id","start":9.749,"end":9.97},{"word":"sunyi","lang":"id","start":9.97,"end":10.491},{"word":"dengarkan","lang":"id","start":10.765,"end":11.26},{"word":"firman","lang":"id","start":11.259,"end":11.611},{"word":"Rabb-mu","lang":"id","start":11.611,"end":12.285}],"arWords":[]},{"idx":3,"start":12.725,"end":14.568,"pauseAfter":0.32,"lang":"ar","ar":"فَإِنَّ مَعَ الْعُسْرِ يُسْراً","id":"Karena sesungguhnya bersama kesulitan itu ada kemudahan.","ref":"QS. AL-INSYIRAH : 5","act":"dawn_pierce","words":[{"word":"Karena","lang":"id","start":12.725,"end":12.946},{"word":"sesungguhnya","lang":"id","start":12.946,"end":13.388},{"word":"bersama","lang":"id","start":13.388,"end":13.646},{"word":"kesulitan","lang":"id","start":13.646,"end":13.978},{"word":"itu","lang":"id","start":13.978,"end":14.089},{"word":"ada","lang":"id","start":14.089,"end":14.199},{"word":"kemudahan.","lang":"id","start":14.199,"end":14.568}],"arWords":[{"word":"فَإِنَّ","lang":"ar","start":12.755,"end":13.203},{"word":"مَعَ","lang":"ar","start":13.217,"end":13.407},{"word":"الْعُسْرِ","lang":"ar","start":13.42,"end":13.868},{"word":"يُسْراً","lang":"ar","start":13.882,"end":14.568}]},{"idx":4,"start":14.888,"end":16.56,"pauseAfter":1.5,"lang":"ar","ar":"إِنَّ مَعَ الْعُسْرِ يُسْراً","id":"Sesungguhnya bersama kesulitan itu ada kemudahan.","ref":"QS. AL-INSYIRAH : 6","act":"double_ease","words":[{"word":"Sesungguhnya","lang":"id","start":14.888,"end":15.344},{"word":"bersama","lang":"id","start":15.344,"end":15.61},{"word":"kesulitan","lang":"id","start":15.61,"end":15.952},{"word":"itu","lang":"id","start":15.952,"end":16.066},{"word":"ada","lang":"id","start":16.066,"end":16.18},{"word":"kemudahan.","lang":"id","start":16.18,"end":16.56}],"arWords":[{"word":"إِنَّ","lang":"ar","start":14.918,"end":15.176},{"word":"مَعَ","lang":"ar","start":15.19,"end":15.38},{"word":"الْعُسْرِ","lang":"ar","start":15.394,"end":15.842},{"word":"يُسْراً","lang":"ar","start":15.856,"end":16.56}]},{"idx":5,"start":18.06,"end":23.187,"pauseAfter":4.6,"lang":"id","ar":"فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ","id":"Allah ulang dua kali. Satu kesulitan tak akan pernah mengalahkan dua kemudahan.","ref":"","act":"embrace","words":[{"word":"Allah","lang":"id","start":18.09,"end":18.481},{"word":"ulang","lang":"id","start":18.48,"end":18.753},{"word":"dua","lang":"id","start":18.754,"end":18.923},{"word":"kali","lang":"id","start":18.923,"end":19.431},{"word":"Satu","lang":"id","start":20.306,"end":20.658},{"word":"kesulitan","lang":"id","start":20.658,"end":21.192},{"word":"tak","lang":"id","start":21.192,"end":21.296},{"word":"akan","lang":"id","start":21.296,"end":21.517},{"word":"pernah","lang":"id","start":21.517,"end":21.816},{"word":"mengalahkan","lang":"id","start":21.817,"end":22.351},{"word":"dua","lang":"id","start":22.351,"end":22.533},{"word":"kemudahan","lang":"id","start":22.533,"end":23.187}],"arWords":[]}],"words":[{"idx":0,"word":"Ada","lang":"id","start":0.38,"end":0.627},{"idx":1,"word":"hari-hari","lang":"id","start":0.627,"end":1.044},{"idx":2,"word":"ketika","lang":"id","start":1.044,"end":1.33},{"idx":3,"word":"pundakmu","lang":"id","start":1.331,"end":1.826},{"idx":4,"word":"terasa","lang":"id","start":1.825,"end":2.164},{"idx":5,"word":"terlalu","lang":"id","start":2.164,"end":2.503},{"idx":6,"word":"berat","lang":"id","start":2.502,"end":2.788},{"idx":7,"word":"untuk","lang":"id","start":2.789,"end":3.01},{"idx":8,"word":"melangkah","lang":"id","start":3.01,"end":3.587},{"idx":9,"word":"Jalan","lang":"id","start":3.897,"end":4.236},{"idx":10,"word":"di","lang":"id","start":4.235,"end":4.3},{"idx":11,"word":"depan","lang":"id","start":4.3,"end":4.573},{"idx":12,"word":"terasa","lang":"id","start":4.574,"end":4.873},{"idx":13,"word":"gelap","lang":"id","start":4.873,"end":5.342},{"idx":14,"word":"retak","lang":"id","start":5.589,"end":6.149},{"idx":15,"word":"dan","lang":"id","start":6.409,"end":6.63},{"idx":16,"word":"seakan","lang":"id","start":6.631,"end":6.996},{"idx":17,"word":"semua","lang":"id","start":6.995,"end":7.294},{"idx":18,"word":"pintu","lang":"id","start":7.295,"end":7.568},{"idx":19,"word":"tertutup","lang":"id","start":7.568,"end":8.161},{"idx":20,"word":"Saat","lang":"id","start":8.551,"end":8.89},{"idx":21,"word":"kau","lang":"id","start":8.89,"end":9.098},{"idx":22,"word":"hampir","lang":"id","start":9.098,"end":9.411},{"idx":23,"word":"menyerah","lang":"id","start":9.41,"end":9.749},{"idx":24,"word":"dalam","lang":"id","start":9.749,"end":9.97},{"idx":25,"word":"sunyi","lang":"id","start":9.97,"end":10.491},{"idx":26,"word":"dengarkan","lang":"id","start":10.765,"end":11.26},{"idx":27,"word":"firman","lang":"id","start":11.259,"end":11.611},{"idx":28,"word":"Rabb-mu","lang":"id","start":11.611,"end":12.285},{"idx":29,"word":"Karena","lang":"id","start":12.725,"end":12.946},{"idx":30,"word":"sesungguhnya","lang":"id","start":12.946,"end":13.388},{"idx":31,"word":"bersama","lang":"id","start":13.388,"end":13.646},{"idx":32,"word":"kesulitan","lang":"id","start":13.646,"end":13.978},{"idx":33,"word":"itu","lang":"id","start":13.978,"end":14.089},{"idx":34,"word":"ada","lang":"id","start":14.089,"end":14.199},{"idx":35,"word":"kemudahan.","lang":"id","start":14.199,"end":14.568},{"idx":36,"word":"Sesungguhnya","lang":"id","start":14.888,"end":15.344},{"idx":37,"word":"bersama","lang":"id","start":15.344,"end":15.61},{"idx":38,"word":"kesulitan","lang":"id","start":15.61,"end":15.952},{"idx":39,"word":"itu","lang":"id","start":15.952,"end":16.066},{"idx":40,"word":"ada","lang":"id","start":16.066,"end":16.18},{"idx":41,"word":"kemudahan.","lang":"id","start":16.18,"end":16.56},{"idx":42,"word":"Allah","lang":"id","start":18.09,"end":18.481},{"idx":43,"word":"ulang","lang":"id","start":18.48,"end":18.753},{"idx":44,"word":"dua","lang":"id","start":18.754,"end":18.923},{"idx":45,"word":"kali","lang":"id","start":18.923,"end":19.431},{"idx":46,"word":"Satu","lang":"id","start":20.306,"end":20.658},{"idx":47,"word":"kesulitan","lang":"id","start":20.658,"end":21.192},{"idx":48,"word":"tak","lang":"id","start":21.192,"end":21.296},{"idx":49,"word":"akan","lang":"id","start":21.296,"end":21.517},{"idx":50,"word":"pernah","lang":"id","start":21.517,"end":21.816},{"idx":51,"word":"mengalahkan","lang":"id","start":21.817,"end":22.351},{"idx":52,"word":"dua","lang":"id","start":22.351,"end":22.533},{"idx":53,"word":"kemudahan","lang":"id","start":22.533,"end":23.187}]},"eps03":{"id":"eps03","folder":"eps03-doa-yang-terkabul","title":"Episode 03 · Merasa Doamu Belum Dijawab? Tidak Ada yang Sia-Sia","tag":"REFLEKSI · DOA","dur":33.06,"rewindStart":22.746,"rewindEnd":24.096,"closingStart":28.759,"hookLines":["MERASA DOAMU BELUM DIJAWAB?","TIDAK ADA YANG"],"hookAccent":"SIA-SIA","closingAr":["وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ"],"closingId":["Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu.","Setiap doa dikabulkan, menolak musibah, atau disimpan di akhirat."],"closingSource":"QS. GHAFIR : 60 · HR. AHMAD NO. 11133","shots":[{"id":1,"title":"01 · Bisikan Doa Malam","tag":"HOOK & MUNAJAT","start":0,"end":4.593},{"id":2,"title":"02 · Badai Menguji Sabar","tag":"UJIAN WAKTU","start":4.593,"end":10.024},{"id":3,"title":"03 · Sujud Pengharapan","tag":"TITIK HENING","start":10.024,"end":14.301},{"id":4,"title":"04 · Perisai & 3 Jawaban","tag":"QS. GHAFIR : 60","start":14.301,"end":22.746},{"id":5,"title":"05 · Rewind & Hujan Cahaya","tag":"REWIND → PLAY","start":22.746,"end":28.759},{"id":6,"title":"06 · Janji Pengabulan","tag":"AYAT & HADIS","start":28.759,"end":33.06}],"segments":[{"idx":0,"start":0.35,"end":4.313,"pauseAfter":0.28,"lang":"id","ar":"رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ","id":"Setiap malam kau angkat tanganmu, berbisik lirih menembus langit yang gelap.","ref":"","act":"dua_spark","words":[{"word":"Setiap","lang":"id","start":0.38,"end":0.797},{"word":"malam","lang":"id","start":0.797,"end":1.057},{"word":"kau","lang":"id","start":1.057,"end":1.278},{"word":"angkat","lang":"id","start":1.278,"end":1.525},{"word":"tanganmu","lang":"id","start":1.526,"end":2.151},{"word":"berbisik","lang":"id","start":2.437,"end":2.906},{"word":"lirih","lang":"id","start":2.906,"end":3.153},{"word":"menembus","lang":"id","start":3.153,"end":3.544},{"word":"langit","lang":"id","start":3.544,"end":3.843},{"word":"yang","lang":"id","start":3.844,"end":3.987},{"word":"gelap","lang":"id","start":3.987,"end":4.313}],"arWords":[]},{"idx":1,"start":4.593,"end":9.664,"pauseAfter":0.36,"lang":"id","ar":"وَاللَّهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ","id":"Lalu waktu berlalu, badai datang menguji, dan kau bertanya mengapa belum terjawab.","ref":"","act":"danger_test","words":[{"word":"Lalu","lang":"id","start":4.623,"end":4.87},{"word":"waktu","lang":"id","start":4.87,"end":5.104},{"word":"berlalu","lang":"id","start":5.104,"end":5.768},{"word":"badai","lang":"id","start":6.042,"end":6.407},{"word":"datang","lang":"id","start":6.406,"end":6.679},{"word":"menguji","lang":"id","start":6.68,"end":7.318},{"word":"dan","lang":"id","start":7.591,"end":7.838},{"word":"kau","lang":"id","start":7.839,"end":8.047},{"word":"bertanya","lang":"id","start":8.047,"end":8.464},{"word":"mengapa","lang":"id","start":8.464,"end":8.816},{"word":"belum","lang":"id","start":8.815,"end":9.023},{"word":"terjawab","lang":"id","start":9.024,"end":9.664}],"arWords":[]},{"idx":2,"start":10.024,"end":13.861,"pauseAfter":0.44,"lang":"id","ar":"فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ","id":"Padahal langit tidak pernah tuli. Allah berfirman...","ref":"","act":"kneel","words":[{"word":"Padahal","lang":"id","start":10.054,"end":10.471},{"word":"langit","lang":"id","start":10.471,"end":10.797},{"word":"tidak","lang":"id","start":10.796,"end":11.069},{"word":"pernah","lang":"id","start":11.07,"end":11.343},{"word":"tuli","lang":"id","start":11.343,"end":11.812},{"word":"Allah","lang":"id","start":12.685,"end":13.115},{"word":"berfirman","lang":"id","start":13.115,"end":13.861}],"arWords":[]},{"idx":3,"start":14.301,"end":15.976,"pauseAfter":0.34,"lang":"ar","ar":"ادْعُونِي أَسْتَجِبْ لَكُمْ","id":"Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu.","ref":"QS. GHAFIR : 60","act":"dome_shield","words":[{"word":"Berdoalah","lang":"id","start":14.301,"end":14.597},{"word":"kepada-Ku,","lang":"id","start":14.597,"end":14.925},{"word":"niscaya","lang":"id","start":14.925,"end":15.155},{"word":"akan","lang":"id","start":15.155,"end":15.286},{"word":"Aku","lang":"id","start":15.286,"end":15.385},{"word":"perkenankan","lang":"id","start":15.385,"end":15.746},{"word":"bagimu.","lang":"id","start":15.746,"end":15.976}],"arWords":[{"word":"ادْعُونِي","lang":"ar","start":14.331,"end":14.942},{"word":"أَسْتَجِبْ","lang":"ar","start":14.956,"end":15.459},{"word":"لَكُمْ","lang":"ar","start":15.472,"end":15.976}]},{"idx":4,"start":16.316,"end":22.646,"pauseAfter":1.5,"lang":"id","ar":"إِمَّا أَنْ يُعَجَّلَ لَهُ وَإِمَّا أَنْ يُدَّخَرَ لَهُ","id":"Dikabulkan langsung, jadi perisai musibah, atau disimpan jadi cahaya di akhirat.","ref":"HR. AHMAD NO. 11133","act":"three_stars","words":[{"word":"Entah","lang":"id","start":16.346,"end":16.593},{"word":"dikabulkan","lang":"id","start":16.593,"end":17.088},{"word":"langsung","lang":"id","start":17.088,"end":17.674},{"word":"menjadi","lang":"id","start":17.96,"end":18.325},{"word":"perisai","lang":"id","start":18.325,"end":18.703},{"word":"dari","lang":"id","start":18.702,"end":18.858},{"word":"musibah","lang":"id","start":18.859,"end":19.289},{"word":"yang","lang":"id","start":19.288,"end":19.431},{"word":"tak","lang":"id","start":19.432,"end":19.575},{"word":"kau","lang":"id","start":19.575,"end":19.77},{"word":"lihat","lang":"id","start":19.77,"end":20.278},{"word":"atau","lang":"id","start":20.538,"end":20.798},{"word":"disimpan","lang":"id","start":20.799,"end":21.255},{"word":"sebagai","lang":"id","start":21.254,"end":21.593},{"word":"cahaya","lang":"id","start":21.593,"end":22.023},{"word":"di","lang":"id","start":22.023,"end":22.127},{"word":"akhirat","lang":"id","start":22.127,"end":22.646}],"arWords":[]},{"idx":5,"start":24.146,"end":28.459,"pauseAfter":4.6,"lang":"id","ar":"وَاسْجُدْ وَاقْتَرِبْ","id":"Teruslah berdoa. Tidak satu pun pintamu yang jatuh sia-sia.","ref":"","act":"embrace","words":[{"word":"Teruslah","lang":"id","start":24.176,"end":24.684},{"word":"berdoa","lang":"id","start":24.683,"end":25.373},{"word":"Tidak","lang":"id","start":26.249,"end":26.522},{"word":"satu","lang":"id","start":26.523,"end":26.77},{"word":"pun","lang":"id","start":26.77,"end":27.004},{"word":"pintamu","lang":"id","start":27.004,"end":27.408},{"word":"yang","lang":"id","start":27.408,"end":27.564},{"word":"jatuh","lang":"id","start":27.564,"end":27.863},{"word":"sia-sia","lang":"id","start":27.864,"end":28.459}],"arWords":[]}],"words":[{"idx":0,"word":"Setiap","lang":"id","start":0.38,"end":0.797},{"idx":1,"word":"malam","lang":"id","start":0.797,"end":1.057},{"idx":2,"word":"kau","lang":"id","start":1.057,"end":1.278},{"idx":3,"word":"angkat","lang":"id","start":1.278,"end":1.525},{"idx":4,"word":"tanganmu","lang":"id","start":1.526,"end":2.151},{"idx":5,"word":"berbisik","lang":"id","start":2.437,"end":2.906},{"idx":6,"word":"lirih","lang":"id","start":2.906,"end":3.153},{"idx":7,"word":"menembus","lang":"id","start":3.153,"end":3.544},{"idx":8,"word":"langit","lang":"id","start":3.544,"end":3.843},{"idx":9,"word":"yang","lang":"id","start":3.844,"end":3.987},{"idx":10,"word":"gelap","lang":"id","start":3.987,"end":4.313},{"idx":11,"word":"Lalu","lang":"id","start":4.623,"end":4.87},{"idx":12,"word":"waktu","lang":"id","start":4.87,"end":5.104},{"idx":13,"word":"berlalu","lang":"id","start":5.104,"end":5.768},{"idx":14,"word":"badai","lang":"id","start":6.042,"end":6.407},{"idx":15,"word":"datang","lang":"id","start":6.406,"end":6.679},{"idx":16,"word":"menguji","lang":"id","start":6.68,"end":7.318},{"idx":17,"word":"dan","lang":"id","start":7.591,"end":7.838},{"idx":18,"word":"kau","lang":"id","start":7.839,"end":8.047},{"idx":19,"word":"bertanya","lang":"id","start":8.047,"end":8.464},{"idx":20,"word":"mengapa","lang":"id","start":8.464,"end":8.816},{"idx":21,"word":"belum","lang":"id","start":8.815,"end":9.023},{"idx":22,"word":"terjawab","lang":"id","start":9.024,"end":9.664},{"idx":23,"word":"Padahal","lang":"id","start":10.054,"end":10.471},{"idx":24,"word":"langit","lang":"id","start":10.471,"end":10.797},{"idx":25,"word":"tidak","lang":"id","start":10.796,"end":11.069},{"idx":26,"word":"pernah","lang":"id","start":11.07,"end":11.343},{"idx":27,"word":"tuli","lang":"id","start":11.343,"end":11.812},{"idx":28,"word":"Allah","lang":"id","start":12.685,"end":13.115},{"idx":29,"word":"berfirman","lang":"id","start":13.115,"end":13.861},{"idx":30,"word":"Berdoalah","lang":"id","start":14.301,"end":14.597},{"idx":31,"word":"kepada-Ku,","lang":"id","start":14.597,"end":14.925},{"idx":32,"word":"niscaya","lang":"id","start":14.925,"end":15.155},{"idx":33,"word":"akan","lang":"id","start":15.155,"end":15.286},{"idx":34,"word":"Aku","lang":"id","start":15.286,"end":15.385},{"idx":35,"word":"perkenankan","lang":"id","start":15.385,"end":15.746},{"idx":36,"word":"bagimu.","lang":"id","start":15.746,"end":15.976},{"idx":37,"word":"Entah","lang":"id","start":16.346,"end":16.593},{"idx":38,"word":"dikabulkan","lang":"id","start":16.593,"end":17.088},{"idx":39,"word":"langsung","lang":"id","start":17.088,"end":17.674},{"idx":40,"word":"menjadi","lang":"id","start":17.96,"end":18.325},{"idx":41,"word":"perisai","lang":"id","start":18.325,"end":18.703},{"idx":42,"word":"dari","lang":"id","start":18.702,"end":18.858},{"idx":43,"word":"musibah","lang":"id","start":18.859,"end":19.289},{"idx":44,"word":"yang","lang":"id","start":19.288,"end":19.431},{"idx":45,"word":"tak","lang":"id","start":19.432,"end":19.575},{"idx":46,"word":"kau","lang":"id","start":19.575,"end":19.77},{"idx":47,"word":"lihat","lang":"id","start":19.77,"end":20.278},{"idx":48,"word":"atau","lang":"id","start":20.538,"end":20.798},{"idx":49,"word":"disimpan","lang":"id","start":20.799,"end":21.255},{"idx":50,"word":"sebagai","lang":"id","start":21.254,"end":21.593},{"idx":51,"word":"cahaya","lang":"id","start":21.593,"end":22.023},{"idx":52,"word":"di","lang":"id","start":22.023,"end":22.127},{"idx":53,"word":"akhirat","lang":"id","start":22.127,"end":22.646},{"idx":54,"word":"Teruslah","lang":"id","start":24.176,"end":24.684},{"idx":55,"word":"berdoa","lang":"id","start":24.683,"end":25.373},{"idx":56,"word":"Tidak","lang":"id","start":26.249,"end":26.522},{"idx":57,"word":"satu","lang":"id","start":26.523,"end":26.77},{"idx":58,"word":"pun","lang":"id","start":26.77,"end":27.004},{"idx":59,"word":"pintamu","lang":"id","start":27.004,"end":27.408},{"idx":60,"word":"yang","lang":"id","start":27.408,"end":27.564},{"idx":61,"word":"jatuh","lang":"id","start":27.564,"end":27.863},{"idx":62,"word":"sia-sia","lang":"id","start":27.864,"end":28.459}]}},"sfxCues":{"eps01":[{"t":3.59,"type":"crack","pitch":1},{"t":10.76,"type":"ripple","pitch":1},{"t":14.5,"type":"ripple","pitch":1.12},{"t":19.66,"type":"rewind","pitch":1},{"t":21.06,"type":"swell","pitch":1},{"t":26.48,"type":"wind","pitch":1}],"eps02":[{"t":4.12,"type":"crack","pitch":1},{"t":12.84,"type":"ripple","pitch":1},{"t":15.11,"type":"ripple","pitch":1.12},{"t":16.66,"type":"rewind","pitch":1},{"t":18.06,"type":"swell","pitch":1},{"t":23.69,"type":"wind","pitch":1}],"eps03":[{"t":4.84,"type":"crack","pitch":1},{"t":14.42,"type":"ripple","pitch":1},{"t":16.54,"type":"ripple","pitch":1.12},{"t":22.75,"type":"rewind","pitch":1},{"t":24.15,"type":"swell","pitch":1},{"t":28.96,"type":"wind","pitch":1}]}};
+    const canvas = document.getElementById('stage');
+    const ctx = canvas.getContext('2d');
+    const statusBadge = document.getElementById('status-badge');
+    const timeDisplay = document.getElementById('time-display');
+    const progressFill = document.getElementById('progress-fill');
+    const shotLabel = document.getElementById('shot-label');
+
+    const W = 720, H = 1280, FLOOR_Y = 805;
+    const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOut = t => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+    const easeInOut = t => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+    const rgbStr = (arr, a = 1) => `rgba(${Math.round(arr[0])},${Math.round(arr[1])},${Math.round(arr[2])},${a})`;
+
+    // Deterministic seeded PRNG for consistent particles & starlight across every frame
+    function makeRng(seed) {
+      let s = seed >>> 0;
+      return () => {
+        s = (s * 1664525 + 1013904223) >>> 0;
+        return s / 4294967296;
+      };
+    }
+
+    const STAR_FIELD = (() => {
+      const r = makeRng(22042026);
+      const arr = [];
+      for (let i = 0; i < 120; i++) {
+        arr.push({
+          x: r() * W,
+          y: r() * FLOOR_Y,
+          size: 1.2 + r() * 4.2,
+          speed: 35 + r() * 95,
+          drift: (r() - 0.5) * 28,
+          phase: r() * Math.PI * 2,
+          bokeh: r() > 0.72
+        });
+      }
+      return arr;
+    })();
+
+    const DUST_MOTES = (() => {
+      const r = makeRng(991177);
+      const arr = [];
+      for (let i = 0; i < 48; i++) {
+        arr.push({
+          x: r() * W,
+          y: 120 + r() * (FLOOR_Y - 140),
+          r: 1.0 + r() * 2.4,
+          vx: (r() - 0.5) * 14,
+          vy: -8 - r() * 18,
+          phase: r() * Math.PI * 2
+        });
+      }
+      return arr;
+    })();
+
+    const MOODS = {
+      obsidian: { top: [6, 5, 4], mid: [16, 12, 8], hor: [38, 25, 13], glow: [255, 204, 118], floor: [6, 5, 4] },
+      crimson:  { top: [26, 4, 2], mid: [62, 10, 5], hor: [118, 24, 11], glow: [255, 92, 46], floor: [16, 3, 2] },
+      midnight: { top: [3, 7, 19], mid: [8, 19, 42], hor: [18, 42, 84], glow: [134, 196, 255], floor: [3, 6, 14] },
+      golden:   { top: [19, 12, 4], mid: [48, 31, 10], hor: [104, 68, 22], glow: [255, 218, 114], floor: [11, 7, 3] }
+    };
+
+    function mixMood(mA, mB, t) {
+      const k = easeInOut(clamp(t));
+      const mixArr = (a, b) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
+      return {
+        top: mixArr(mA.top, mB.top),
+        mid: mixArr(mA.mid, mB.mid),
+        hor: mixArr(mA.hor, mB.hor),
+        glow: mixArr(mA.glow, mB.glow),
+        floor: mixArr(mA.floor, mB.floor)
+      };
+    }
+
+    function getMoodAtTime(t, ep) {
+      const s = ep.segments;
+      const t1 = s[1].start, t2 = s[2].start, t3 = s[3].start, t5 = s[5].start;
+      if (t < t1 - 0.4) return MOODS.obsidian;
+      if (t < t1 + 0.5) return mixMood(MOODS.obsidian, MOODS.crimson, (t - (t1 - 0.4)) / 0.9);
+      if (t < t2 - 0.3) return MOODS.crimson;
+      if (t < t2 + 0.6) return mixMood(MOODS.crimson, MOODS.midnight, (t - (t2 - 0.3)) / 0.9);
+      if (t < t3 - 0.3) return MOODS.midnight;
+      if (t < t3 + 0.7) return mixMood(MOODS.midnight, MOODS.golden, (t - (t3 - 0.3)) / 1.0);
+      if (t < ep.rewindStart) return MOODS.golden;
+      if (t < ep.rewindEnd) return mixMood(MOODS.golden, MOODS.crimson, 0.32);
+      if (t < t5 + 0.6) return mixMood(MOODS.crimson, MOODS.golden, (t - ep.rewindEnd) / 0.65);
+      return MOODS.golden;
+    }
+
+    // =========================================================================
+    // ATMOSPHERIC EFFECTS: GOD RAYS, ORBS, TETHER, CRACKS, SHOCKWAVES, STARS
+    // =========================================================================
+    function drawSkyBackdrop(c, mood) {
+      const g = c.createLinearGradient(0, 0, 0, FLOOR_Y);
+      g.addColorStop(0, rgbStr(mood.top, 1));
+      g.addColorStop(0.58, rgbStr(mood.mid, 1));
+      g.addColorStop(1, rgbStr(mood.hor, 1));
+      c.fillStyle = g;
+      c.fillRect(0, 0, W, FLOOR_Y);
+
+      // Subtle atmospheric horizon bloom
+      const hg = c.createRadialGradient(W / 2, FLOOR_Y - 10, 20, W / 2, FLOOR_Y - 10, 420);
+      hg.addColorStop(0, rgbStr(mood.glow, 0.24));
+      hg.addColorStop(0.55, rgbStr(mood.glow, 0.08));
+      hg.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = hg;
+      c.fillRect(0, 0, W, FLOOR_Y);
+    }
+
+    function drawGodRays(c, t, intensity, colorArr = [255, 224, 140], originX = W / 2) {
+      if (intensity <= 0.01) return;
+      c.save();
+      c.beginPath();
+      c.rect(0, 0, W, FLOOR_Y);
+      c.clip();
+      c.globalCompositeOperation = 'lighter';
+
+      const rayCount = 8;
+      for (let i = 0; i < rayCount; i++) {
+        const frac = (i / (rayCount - 1)) - 0.5;
+        const sway = Math.sin(t * 0.65 + i * 1.3) * 28;
+        const topX = originX + frac * 110 + sway * 0.2;
+        const botX = originX + frac * 760 + sway;
+        const halfW = 46 + (i % 3) * 26;
+        const alpha = (0.085 + 0.045 * Math.sin(t * 1.1 + i * 0.9)) * intensity;
+
+        const rg = c.createLinearGradient(topX, -40, botX, FLOOR_Y);
+        rg.addColorStop(0, rgbStr(colorArr, alpha * 1.45));
+        rg.addColorStop(0.6, rgbStr(colorArr, alpha * 0.65));
+        rg.addColorStop(1, rgbStr(colorArr, 0));
+
+        c.fillStyle = rg;
+        c.beginPath();
+        c.moveTo(topX - halfW * 0.22, -40);
+        c.lineTo(topX + halfW * 0.22, -40);
+        c.lineTo(botX + halfW * 1.75, FLOOR_Y);
+        c.lineTo(botX - halfW * 1.75, FLOOR_Y);
+        c.closePath();
+        c.fill();
+      }
+
+      // Soft overhead sanctuary glow
+      const topBloom = c.createRadialGradient(originX, -40, 10, originX, 120, 420);
+      topBloom.addColorStop(0, rgbStr(colorArr, 0.34 * intensity));
+      topBloom.addColorStop(0.5, rgbStr(colorArr, 0.12 * intensity));
+      topBloom.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = topBloom;
+      c.fillRect(0, 0, W, FLOOR_Y);
+      c.restore();
+    }
+
+    function drawDustMotes(c, t, mood, alpha = 0.65) {
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < DUST_MOTES.length; i++) {
+        const d = DUST_MOTES[i];
+        const x = ((d.x + d.vx * t) % W + W) % W;
+        const y = ((d.y + d.vy * t) % (FLOOR_Y - 60) + (FLOOR_Y - 60)) % (FLOOR_Y - 60) + 40;
+        const tw = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * 2.4 + d.phase));
+        c.fillStyle = rgbStr(mood.glow, tw * alpha * 0.55);
+        c.beginPath();
+        c.arc(x, y, d.r, 0, Math.PI * 2);
+        c.fill();
+      }
+      c.restore();
+    }
+
+    function drawStarShower(c, t, startT, intensity = 1) {
+      if (t < startT || intensity <= 0.01) return;
+      const dt = t - startT;
+      const fadeIn = easeOut(clamp(dt / 0.7));
+      c.save();
+      c.beginPath();
+      c.rect(0, 0, W, FLOOR_Y);
+      c.clip();
+      c.globalCompositeOperation = 'lighter';
+
+      for (let i = 0; i < STAR_FIELD.length; i++) {
+        const st = STAR_FIELD[i];
+        const x = ((st.x + st.drift * dt) % W + W) % W;
+        const y = ((st.y + st.speed * dt) % (FLOOR_Y + 40)) - 20;
+        const tw = 0.45 + 0.55 * Math.sin(t * 4.2 + st.phase);
+        const a = fadeIn * intensity * tw;
+
+        if (st.bokeh) {
+          const g = c.createRadialGradient(x, y, 0.5, x, y, st.size * 4.5);
+          g.addColorStop(0, `rgba(255, 246, 200, ${0.85 * a})`);
+          g.addColorStop(0.4, `rgba(255, 198, 72, ${0.32 * a})`);
+          g.addColorStop(1, 'rgba(255, 198, 72, 0)');
+          c.fillStyle = g;
+          c.beginPath();
+          c.arc(x, y, st.size * 4.5, 0, Math.PI * 2);
+          c.fill();
+        } else {
+          // Crisp 4-point sparkle
+          const r = st.size * (0.8 + 0.5 * tw);
+          c.fillStyle = `rgba(255, 244, 205, ${0.9 * a})`;
+          c.beginPath();
+          c.moveTo(x, y - r * 2.2);
+          c.lineTo(x + r * 0.45, y - r * 0.45);
+          c.lineTo(x + r * 2.2, y);
+          c.lineTo(x + r * 0.45, y + r * 0.45);
+          c.lineTo(x, y + r * 2.2);
+          c.lineTo(x - r * 0.45, y + r * 0.45);
+          c.lineTo(x - r * 2.2, y);
+          c.lineTo(x - r * 0.45, y - r * 0.45);
+          c.closePath();
+          c.fill();
+        }
+      }
+      c.restore();
+    }
+
+    function drawShockwaveRing(c, cx, cy, t, triggerT, duration = 1.4, maxR = 460, color = [255, 224, 130]) {
+      if (t < triggerT || t > triggerT + duration) return;
+      const p = (t - triggerT) / duration;
+      const r = easeOut(p) * maxR;
+      const alpha = (1 - p) * (1 - p);
+
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      c.strokeStyle = rgbStr(color, alpha * 0.30);
+      c.lineWidth = Math.max(4, (1 - p) * 16);
+      c.beginPath();
+      c.arc(cx, cy, r, 0, Math.PI * 2);
+      c.stroke();
+
+      c.strokeStyle = rgbStr(color, alpha * 0.88);
+      c.lineWidth = Math.max(1.5, (1 - p) * 6);
+      c.beginPath();
+      c.arc(cx, cy, r, 0, Math.PI * 2);
+      c.stroke();
+
+      // Inner crisp echo ring
+      if (r > 32) {
+        c.strokeStyle = `rgba(255, 255, 255, ${alpha * 0.45})`;
+        c.lineWidth = 2;
+        c.beginPath();
+        c.arc(cx, cy, r * 0.78, 0, Math.PI * 2);
+        c.stroke();
+      }
+
+      // Subtle radial burst spokes
+      const spokeCount = 16;
+      for (let i = 0; i < spokeCount; i++) {
+        const ang = (i / spokeCount) * Math.PI * 2 + 0.15;
+        const r0 = r * 0.84;
+        const r1 = r * 1.06;
+        c.strokeStyle = rgbStr(color, alpha * 0.35);
+        c.lineWidth = 1.5;
+        c.beginPath();
+        c.moveTo(cx + Math.cos(ang) * r0, cy + Math.sin(ang) * r0);
+        c.lineTo(cx + Math.cos(ang) * r1, cy + Math.sin(ang) * r1);
+        c.stroke();
+      }
+      c.restore();
+    }
+
+    function drawGlowingOrb(c, x, y, radius, colorArr, t, intensity = 1.0) {
+      if (radius <= 0.5 || intensity <= 0.01) return;
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      const pulse = 1 + 0.07 * Math.sin(t * 4.5);
+      const r = radius * pulse;
+
+      // Outer halo
+      const og = c.createRadialGradient(x, y, r * 0.1, x, y, r * 4.2);
+      og.addColorStop(0, `rgba(255, 255, 255, ${0.95 * intensity})`);
+      og.addColorStop(0.22, rgbStr(colorArr, 0.78 * intensity));
+      og.addColorStop(0.55, rgbStr(colorArr, 0.24 * intensity));
+      og.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = og;
+      c.beginPath();
+      c.arc(x, y, r * 4.2, 0, Math.PI * 2);
+      c.fill();
+
+      // Core sphere
+      c.fillStyle = `rgba(255, 252, 240, ${0.96 * intensity})`;
+      c.beginPath();
+      c.arc(x, y, r, 0, Math.PI * 2);
+      c.fill();
+
+      // Orbiting micro sparks
+      for (let i = 0; i < 6; i++) {
+        const ang = t * (1.8 + i * 0.22) + i * 1.05;
+        const ox = x + Math.cos(ang) * r * (1.55 + (i % 2) * 0.45);
+        const oy = y + Math.sin(ang * 1.2) * r * 1.15;
+        c.fillStyle = `rgba(255, 245, 210, ${0.75 * intensity})`;
+        c.beginPath();
+        c.arc(ox, oy, 1.8 + (i % 2), 0, Math.PI * 2);
+        c.fill();
+      }
+      c.restore();
+    }
+
+    function drawTether(c, x1, y1, x2, y2, tension, colorArr, alpha = 1) {
+      if (alpha <= 0.01) return;
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      const sag = (1 - tension) * 42;
+      const mx = (x1 + x2) / 2;
+      const my = (y1 + y2) / 2 + sag;
+
+      c.strokeStyle = rgbStr(colorArr, 0.28 * alpha);
+      c.lineWidth = 12;
+      c.beginPath();
+      c.moveTo(x1, y1);
+      c.quadraticCurveTo(mx, my, x2, y2);
+      c.stroke();
+
+      c.strokeStyle = rgbStr(colorArr, 0.62 * alpha);
+      c.lineWidth = 5;
+      c.beginPath();
+      c.moveTo(x1, y1);
+      c.quadraticCurveTo(mx, my, x2, y2);
+      c.stroke();
+
+      c.strokeStyle = `rgba(255,255,255,${0.88 * alpha})`;
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(x1, y1);
+      c.quadraticCurveTo(mx, my, x2, y2);
+      c.stroke();
+      c.restore();
+    }
+
+    function drawFloorCracks(c, intensity, colorArr = [255, 130, 45]) {
+      if (intensity <= 0.02) return;
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      const cracks = [
+        [[115, FLOOR_Y + 4], [190, FLOOR_Y + 24], [248, FLOOR_Y + 18], [312, FLOOR_Y + 44]],
+        [[190, FLOOR_Y + 24], [168, FLOOR_Y + 52], [208, FLOOR_Y + 66]],
+        [[595, FLOOR_Y + 4], [516, FLOOR_Y + 26], [458, FLOOR_Y + 20], [398, FLOOR_Y + 48]],
+        [[516, FLOOR_Y + 26], [546, FLOOR_Y + 54], [496, FLOOR_Y + 68]],
+        [[342, FLOOR_Y + 6], [362, FLOOR_Y + 34], [336, FLOOR_Y + 58]]
+      ];
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+      for (const pts of cracks) {
+        c.strokeStyle = rgbStr(colorArr, 0.32 * intensity);
+        c.lineWidth = 11;
+        c.beginPath();
+        c.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+        c.stroke();
+
+        c.strokeStyle = rgbStr(colorArr, 0.85 * intensity);
+        c.lineWidth = 4;
+        c.beginPath();
+        c.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+        c.stroke();
+
+        c.strokeStyle = `rgba(255, 240, 195, ${0.92 * intensity})`;
+        c.lineWidth = 1.6;
+        c.beginPath();
+        c.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+        c.stroke();
+      }
+      c.restore();
+    }
+
+    function drawSparkBurst(c, cx, cy, t, triggerT, colorArr = [255, 140, 60]) {
+      const dt = t - triggerT;
+      if (dt < 0 || dt > 1.2) return;
+      const p = dt / 1.2;
+      const r = makeRng(4411);
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < 24; i++) {
+        const ang = r() * Math.PI * 2;
+        const spd = 70 + r() * 210;
+        const px = cx + Math.cos(ang) * spd * dt;
+        const py = cy + Math.sin(ang) * spd * dt + 140 * dt * dt;
+        const alpha = (1 - p);
+        c.fillStyle = rgbStr(colorArr, alpha * 0.9);
+        c.beginPath();
+        c.arc(px, py, 2.2 * (1 - p * 0.5), 0, Math.PI * 2);
+        c.fill();
+      }
+      c.restore();
+    }
+
+    // =========================================================================
+    // LUMINOUS NEON-BLOOM STICKMAN RIG & POSE INTERPOLATION
+    // =========================================================================
+    function makePose(type, x, floorY, t, facing = 1, opt = {}) {
+      const s = opt.scale || 1.0;
+      const dir = facing;
+      if (type === 'walk') {
+        const ph = t * (opt.speed || 4.8);
+        const bob = Math.abs(Math.sin(ph)) * 5 * s;
+        const stride = Math.sin(ph) * 24 * s;
+        const knee = Math.max(0, Math.cos(ph)) * 11 * s;
+        const hip = [x, floorY - 76 * s - bob];
+        const shoulder = [x + dir * 7 * s, hip[1] - 62 * s];
+        const head = [shoulder[0] + dir * 3 * s, shoulder[1] - 34 * s];
+        const armSw = stride * 0.65;
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - stride * 0.45 + dir * 4 * s, floorY - 38 * s - knee], [x - stride, floorY]],
+          rLeg: [hip, [x + stride * 0.45 + dir * 4 * s, floorY - 38 * s], [x + stride, floorY]],
+          lArm: [shoulder, [shoulder[0] + armSw * 0.45, shoulder[1] + 28 * s], [shoulder[0] + armSw + dir * 6 * s, shoulder[1] + 54 * s]],
+          rArm: [shoulder, [shoulder[0] - armSw * 0.45, shoulder[1] + 28 * s], [shoulder[0] - armSw + dir * 8 * s, shoulder[1] + 56 * s]]
+        };
+      }
+      if (type === 'carry_burden') {
+        const ph = t * 3.4;
+        const bob = Math.abs(Math.sin(ph)) * 4 * s;
+        const stride = Math.sin(ph) * 18 * s;
+        const hip = [x, floorY - 70 * s - bob];
+        const shoulder = [x + dir * 22 * s, hip[1] - 54 * s];
+        const head = [shoulder[0] + dir * 10 * s, shoulder[1] - 30 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - stride * 0.4 + dir * 6 * s, floorY - 34 * s], [x - stride, floorY]],
+          rLeg: [hip, [x + stride * 0.4 + dir * 6 * s, floorY - 34 * s], [x + stride, floorY]],
+          lArm: [shoulder, [shoulder[0] - dir * 18 * s, shoulder[1] - 12 * s], [shoulder[0] - dir * 28 * s, shoulder[1] - 28 * s]],
+          rArm: [shoulder, [shoulder[0] - dir * 12 * s, shoulder[1] - 10 * s], [shoulder[0] - dir * 24 * s, shoulder[1] - 24 * s]]
+        };
+      }
+      if (type === 'reach') {
+        const hip = [x, floorY - 76 * s];
+        const shoulder = [x + dir * 10 * s, hip[1] - 62 * s];
+        const head = [shoulder[0] + dir * 5 * s, shoulder[1] - 33 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - dir * 10 * s, floorY - 38 * s], [x - dir * 16 * s, floorY]],
+          rLeg: [hip, [x + dir * 12 * s, floorY - 38 * s], [x + dir * 16 * s, floorY]],
+          lArm: [shoulder, [shoulder[0] + dir * 28 * s, shoulder[1] + 6 * s], [shoulder[0] + dir * 56 * s, shoulder[1] - 4 * s]],
+          rArm: [shoulder, [shoulder[0] + dir * 34 * s, shoulder[1] - 4 * s], [shoulder[0] + dir * 62 * s, shoulder[1] - 14 * s]]
+        };
+      }
+      if (type === 'kneel') {
+        const breath = Math.sin(t * 2.2) * 2 * s;
+        const hip = [x - dir * 16 * s, floorY - 30 * s + breath];
+        const shoulder = [x + dir * 6 * s, hip[1] - 48 * s];
+        const head = [shoulder[0] + dir * 14 * s, shoulder[1] - 26 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x + dir * 14 * s, floorY - 6 * s], [x - dir * 22 * s, floorY]],
+          rLeg: [hip, [x + dir * 18 * s, floorY - 4 * s], [x - dir * 16 * s, floorY]],
+          lArm: [shoulder, [shoulder[0] + dir * 12 * s, shoulder[1] + 24 * s], [x + dir * 16 * s, floorY - 12 * s]],
+          rArm: [shoulder, [shoulder[0] + dir * 18 * s, shoulder[1] + 26 * s], [x + dir * 20 * s, floorY - 10 * s]]
+        };
+      }
+      if (type === 'lift_sky') {
+        const breath = Math.sin(t * 2.5) * 2 * s;
+        const hip = [x, floorY - 78 * s];
+        const shoulder = [x, hip[1] - 64 * s + breath];
+        const head = [shoulder[0], shoulder[1] - 34 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - 10 * s, floorY - 38 * s], [x - 14 * s, floorY]],
+          rLeg: [hip, [x + 10 * s, floorY - 38 * s], [x + 14 * s, floorY]],
+          lArm: [shoulder, [shoulder[0] - 24 * s, shoulder[1] - 32 * s], [shoulder[0] - 12 * s, shoulder[1] - 72 * s]],
+          rArm: [shoulder, [shoulder[0] + 24 * s, shoulder[1] - 32 * s], [shoulder[0] + 12 * s, shoulder[1] - 72 * s]]
+        };
+      }
+      if (type === 'dua_hands') {
+        const breath = Math.sin(t * 2.2) * 2 * s;
+        const hip = [x, floorY - 77 * s];
+        const shoulder = [x + dir * 4 * s, hip[1] - 63 * s + breath];
+        const head = [shoulder[0] + dir * 2 * s, shoulder[1] - 34 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - 10 * s, floorY - 38 * s], [x - 14 * s, floorY]],
+          rLeg: [hip, [x + 10 * s, floorY - 38 * s], [x + 14 * s, floorY]],
+          lArm: [shoulder, [shoulder[0] + dir * 18 * s, shoulder[1] + 14 * s], [shoulder[0] + dir * 32 * s, shoulder[1] - 18 * s]],
+          rArm: [shoulder, [shoulder[0] + dir * 22 * s, shoulder[1] + 10 * s], [shoulder[0] + dir * 36 * s, shoulder[1] - 20 * s]]
+        };
+      }
+      if (type === 'embrace_orb') {
+        const breath = Math.sin(t * 2.1) * 2.5 * s;
+        const hip = [x, floorY - 78 * s];
+        const shoulder = [x, hip[1] - 64 * s + breath];
+        const head = [shoulder[0], shoulder[1] - 34 * s];
+        return {
+          hip, shoulder, head, headR: 22 * s, scale: s,
+          lLeg: [hip, [x - 10 * s, floorY - 38 * s], [x - 14 * s, floorY]],
+          rLeg: [hip, [x + 10 * s, floorY - 38 * s], [x + 14 * s, floorY]],
+          lArm: [shoulder, [shoulder[0] - 28 * s, shoulder[1] + 14 * s], [shoulder[0] - 8 * s, shoulder[1] + 28 * s]],
+          rArm: [shoulder, [shoulder[0] + 28 * s, shoulder[1] + 14 * s], [shoulder[0] + 8 * s, shoulder[1] + 28 * s]]
+        };
+      }
+      // stand_calm
+      const breath = Math.sin(t * 2.0) * 2 * s;
+      const hip = [x, floorY - 78 * s];
+      const shoulder = [x, hip[1] - 64 * s + breath];
+      const head = [shoulder[0], shoulder[1] - 34 * s];
+      return {
+        hip, shoulder, head, headR: 22 * s, scale: s,
+        lLeg: [hip, [x - 10 * s, floorY - 38 * s], [x - 13 * s, floorY]],
+        rLeg: [hip, [x + 10 * s, floorY - 38 * s], [x + 13 * s, floorY]],
+        lArm: [shoulder, [shoulder[0] - 14 * s, shoulder[1] + 28 * s], [shoulder[0] - 18 * s, shoulder[1] + 54 * s]],
+        rArm: [shoulder, [shoulder[0] + 14 * s, shoulder[1] + 28 * s], [shoulder[0] + 18 * s, shoulder[1] + 54 * s]]
+      };
+    }
+
+    function lerpPose(a, b, t) {
+      const k = easeInOut(clamp(t));
+      const lp = (p1, p2) => [lerp(p1[0], p2[0], k), lerp(p1[1], p2[1], k)];
+      const la = (arr1, arr2) => arr1.map((p, idx) => lp(p, arr2[idx]));
+      return {
+        hip: lp(a.hip, b.hip),
+        shoulder: lp(a.shoulder, b.shoulder),
+        head: lp(a.head, b.head),
+        headR: lerp(a.headR, b.headR, k),
+        scale: lerp(a.scale, b.scale, k),
+        lLeg: la(a.lLeg, b.lLeg),
+        rLeg: la(a.rLeg, b.rLeg),
+        lArm: la(a.lArm, b.lArm),
+        rArm: la(a.rArm, b.rArm)
+      };
+    }
+
+    function strokeChain(c, pts, w, col) {
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+      c.strokeStyle = col;
+      c.lineWidth = w;
+      c.beginPath();
+      c.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+      c.stroke();
+    }
+
+    function drawLuminousFigure(c, pose, glowArr = [255, 210, 130], isReflection = false) {
+      const s = pose.scale || 1.0;
+      const limbW = 14.5 * s;
+      const torsoW = 20 * s;
+
+      c.save();
+      // Pass 1: GPU/CPU-fast layered radial + multi-width bloom (no expensive shadowBlur Gaussian pass)
+      if (!isReflection) {
+        c.save();
+        c.globalCompositeOperation = 'lighter';
+        const cx = (pose.hip[0] + pose.head[0]) * 0.5;
+        const cy = (pose.hip[1] + pose.head[1]) * 0.5;
+        const aura = c.createRadialGradient(cx, cy, 10, cx, cy, 155 * s);
+        aura.addColorStop(0, rgbStr(glowArr, 0.34));
+        aura.addColorStop(0.5, rgbStr(glowArr, 0.12));
+        aura.addColorStop(1, 'rgba(0,0,0,0)');
+        c.fillStyle = aura;
+        c.beginPath();
+        c.arc(cx, cy, 155 * s, 0, Math.PI * 2);
+        c.fill();
+
+        const bloomCol = rgbStr(glowArr, 0.16);
+        strokeChain(c, pose.lLeg, limbW * 2.1, bloomCol);
+        strokeChain(c, pose.rLeg, limbW * 2.1, bloomCol);
+        strokeChain(c, pose.lArm, limbW * 1.9, bloomCol);
+        strokeChain(c, pose.rArm, limbW * 1.9, bloomCol);
+        strokeChain(c, [pose.hip, pose.shoulder], torsoW * 2.1, bloomCol);
+        c.beginPath();
+        c.arc(pose.head[0], pose.head[1], pose.headR * 1.55, 0, Math.PI * 2);
+        c.fillStyle = rgbStr(glowArr, 0.22);
+        c.fill();
+        c.restore();
+      }
+
+      // Pass 2: crisp luminous silhouette
+      const backCol = '#cfd7e3';
+      const frontCol = '#ffffff';
+      strokeChain(c, pose.lLeg, limbW, backCol);
+      strokeChain(c, pose.lArm, limbW * 0.88, backCol);
+      strokeChain(c, [pose.hip, pose.shoulder], torsoW, frontCol);
+
+      const [hx, hy] = pose.head;
+      const hr = pose.headR;
+      const hg = c.createRadialGradient(hx - hr * 0.25, hy - hr * 0.25, hr * 0.1, hx, hy, hr);
+      hg.addColorStop(0, '#ffffff');
+      hg.addColorStop(1, '#e6ecf5');
+      c.fillStyle = hg;
+      c.beginPath();
+      c.arc(hx, hy, hr, 0, Math.PI * 2);
+      c.fill();
+
+      strokeChain(c, pose.rLeg, limbW, frontCol);
+      strokeChain(c, pose.rArm, limbW * 0.88, frontCol);
+      c.restore();
+    }
+
+    // =========================================================================
+    // EPISODE CHOREOGRAPHIES (1, 2, 3)
+    // =========================================================================
+    function renderEpisodeWorld(c, t, ep, isReflection) {
+      const mood = getMoodAtTime(t, ep);
+      const s = ep.segments;
+      const t1 = s[1].start, t2 = s[2].start, t3 = s[3].start, t4 = s[4].start, t5 = s[5].start;
+
+      if (!isReflection) {
+        drawSkyBackdrop(c, mood);
+        drawDustMotes(c, t, mood, t >= t3 ? 0.85 : 0.48);
+      }
+
+      // God Rays (fade in at t3, intensify through t4 & after rewind)
+      let rayPower = 0;
+      if (t >= t3 - 0.25 && t < ep.rewindStart) {
+        rayPower = easeOut((t - (t3 - 0.25)) / 1.1) * (t >= t4 ? 1.05 : 0.78);
+      } else if (t >= ep.rewindEnd) {
+        rayPower = 0.85 * easeOut((t - ep.rewindEnd) / 0.7);
+      }
+      if (!isReflection && rayPower > 0.01) {
+        drawGodRays(c, t, rayPower, mood.glow);
+      }
+
+      // Floor cracks during crimson tension & subtly persisting into silence
+      let crackPow = 0;
+      if (t >= t1 + 0.1 && t < t2 + 1.0) {
+        crackPow = t < t2 ? easeOut((t - (t1 + 0.1)) / 0.45) : 1 - easeOut((t - t2) / 1.0);
+      }
+      if (crackPow > 0.01) {
+        drawFloorCracks(c, crackPow, [255, 118, 42]);
+      }
+
+      // Star shower after rewind -> play
+      if (!isReflection && t >= t5 - 0.05) {
+        const starPow = t >= ep.closingStart ? 0.52 : 1.0;
+        drawStarShower(c, t, t5 - 0.05, starPow);
+      }
+
+      // Episode-specific visual props & figure choreography
+      if (ep.id === 'eps01') {
+        // EP 01: Tethered orb -> Crimson cut -> Kneel -> Godrays Lift & Multiply -> Embrace
+        let figPose;
+        if (t < t1) {
+          const walkX = lerp(240, 325, t / t1);
+          figPose = makePose('walk', walkX, FLOOR_Y, t, 1);
+          const orbX = walkX + 125 + Math.sin(t * 2.6) * 8;
+          const orbY = FLOOR_Y - 98 + Math.cos(t * 3.1) * 10;
+          drawTether(c, figPose.shoulder[0] + 10, figPose.shoulder[1] + 22, orbX, orbY, 0.75, [255, 195, 105], 0.85);
+          drawGlowingOrb(c, orbX, orbY, 20, [255, 195, 105], t, 0.95);
+        } else if (t < t2) {
+          const p = (t - t1) / (t2 - t1);
+          const reachP = makePose('reach', 325, FLOOR_Y, t, 1);
+          const kneelP = makePose('kneel', 330, FLOOR_Y, t, 1);
+          figPose = p < 0.6 ? reachP : lerpPose(reachP, kneelP, (p - 0.6) / 0.4);
+          const snapP = clamp((t - (t1 + 0.25)) / 0.9);
+          const orbX = lerp(455, 595, easeOut(snapP));
+          const orbY = lerp(FLOOR_Y - 102, FLOOR_Y - 40, easeOut(snapP));
+          if (snapP < 0.12) {
+            drawTether(c, figPose.rArm[2][0], figPose.rArm[2][1], orbX, orbY, 1.0, [255, 82, 42], 1 - snapP / 0.12);
+          }
+          drawGlowingOrb(c, orbX, orbY, 22 * (1 - snapP * 0.45), [255, 76, 38], t, 1 - snapP * 0.85);
+          if (!isReflection) drawSparkBurst(c, 435, FLOOR_Y - 105, t, t1 + 0.25, [255, 100, 48]);
+        } else if (t < t3) {
+          figPose = makePose('kneel', 340, FLOOR_Y, t, 1);
+        } else if (t < t4) {
+          const p = clamp((t - t3) / 1.1);
+          figPose = lerpPose(makePose('kneel', 340, FLOOR_Y, t, 1), makePose('stand_calm', 360, FLOOR_Y, t, 1), p);
+          const orbY = lerp(340, FLOOR_Y - 125, easeOut(p));
+          drawGlowingOrb(c, 360, orbY, lerp(14, 24, p), [255, 220, 125], t, p);
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 125, t, t3 + 0.15, 1.4, 420);
+        } else if (t < ep.rewindEnd) {
+          const p = clamp((t - t4) / 1.3);
+          figPose = lerpPose(makePose('stand_calm', 360, FLOOR_Y, t, 1), makePose('lift_sky', 360, FLOOR_Y, t, 1), p);
+          const orbY = lerp(FLOOR_Y - 125, FLOOR_Y - 225, easeOut(p));
+          drawGlowingOrb(c, 360, orbY, 26, [255, 228, 130], t, 1.0);
+          if (!isReflection) {
+            drawShockwaveRing(c, 360, FLOOR_Y - 225, t, t4 + 0.25, 1.6, 520);
+            // Multiplying golden satellite orbs ascending
+            for (let k = 0; k < 7; k++) {
+              const ang = (k / 7) * Math.PI * 2 + t * 0.9;
+              const dist = lerp(24, 155, easeOut(clamp((t - (t4 + 0.3)) / 1.6)));
+              const sx = 360 + Math.cos(ang) * dist;
+              const sy = (FLOOR_Y - 245) + Math.sin(ang) * dist * 0.55 - clamp((t - t4) * 14, 0, 75);
+              drawGlowingOrb(c, sx, sy, 6 + (k % 2) * 3, [255, 226, 132], t, 0.85);
+            }
+          }
+        } else {
+          const p = clamp((t - t5) / 0.85);
+          const liftP = makePose('lift_sky', 360, FLOOR_Y, t, 1);
+          const embP = makePose('embrace_orb', 360, FLOOR_Y, t, 1);
+          figPose = lerpPose(liftP, embP, p);
+          // Large radiant golden orb nestled warmly at chest
+          const orbR = t >= ep.closingStart ? 28 : 34;
+          drawGlowingOrb(c, 360, FLOOR_Y - 126, orbR, [255, 224, 128], t, 1.05);
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 126, t, t5, 1.5, 480);
+        }
+        drawLuminousFigure(c, figPose, mood.glow, isReflection);
+
+      } else if (ep.id === 'eps02') {
+        // EP 02: Burden orbs -> Dark Fracture Wall -> Kneel -> Dawn Pierces Wall & Dual Orbs -> Embrace
+        let figPose;
+        if (t < t1) {
+          const wx = lerp(245, 325, t / t1);
+          figPose = makePose('carry_burden', wx, FLOOR_Y, t, 1);
+          // Heavy chained burden orbs behind back
+          for (let b = 0; b < 3; b++) {
+            const bx = wx - 42 - b * 24;
+            const by = FLOOR_Y - 156 - b * 14 + Math.sin(t * 3 + b) * 4;
+            drawTether(c, figPose.shoulder[0] - 8, figPose.shoulder[1] + 6, bx, by, 0.8, [160, 145, 130], 0.65);
+            drawGlowingOrb(c, bx, by, 14 - b * 2, [145, 135, 125], t, 0.55);
+          }
+        } else if (t < t2) {
+          const p = (t - t1) / (t2 - t1);
+          figPose = p < 0.55 ? makePose('reach', 310, FLOOR_Y, t, 1) : lerpPose(makePose('reach', 310, FLOOR_Y, t, 1), makePose('kneel', 315, FLOOR_Y, t, 1), (p - 0.55) / 0.45);
+          // Towering dark cracked barrier wall on right
+          const wallX = 435;
+          c.save();
+          const wg = c.createLinearGradient(wallX, 240, wallX + 78, FLOOR_Y);
+          wg.addColorStop(0, 'rgba(35, 12, 10, 0.92)');
+          wg.addColorStop(1, 'rgba(18, 6, 5, 0.96)');
+          c.fillStyle = wg;
+          c.fillRect(wallX, 260, 74, FLOOR_Y - 260);
+          c.strokeStyle = 'rgba(255, 92, 46, 0.72)';
+          c.lineWidth = 2.5;
+          c.beginPath();
+          c.moveTo(wallX + 6, 380); c.lineTo(wallX + 36, 460); c.lineTo(wallX + 18, 560); c.lineTo(wallX + 48, 690);
+          c.stroke();
+          c.restore();
+        } else if (t < t3) {
+          figPose = makePose('kneel', 325, FLOOR_Y, t, 1);
+          // Faint wall outline receding into midnight darkness
+          c.save();
+          c.fillStyle = 'rgba(12, 22, 46, 0.55)';
+          c.fillRect(450, 320, 62, FLOOR_Y - 320);
+          c.restore();
+        } else if (t < t4) {
+          const p = clamp((t - t3) / 1.1);
+          figPose = lerpPose(makePose('kneel', 325, FLOOR_Y, t, 1), makePose('stand_calm', 360, FLOOR_Y, t, 1), p);
+          // Golden hairline beam splits & dissolves the barrier
+          if (!isReflection) {
+            drawShockwaveRing(c, 360, FLOOR_Y - 140, t, t3 + 0.15, 1.4, 440);
+          }
+          drawGlowingOrb(c, 360, FLOOR_Y - 195, 22 * p, [255, 222, 126], t, p);
+        } else if (t < ep.rewindEnd) {
+          const p = clamp((t - t4) / 1.0);
+          figPose = lerpPose(makePose('stand_calm', 360, FLOOR_Y, t, 1), makePose('lift_sky', 360, FLOOR_Y, t, 1), p);
+          // TWO glowing golden ease orbs orbiting smoothly ("two eases cannot be beaten by one hardship")
+          const cx = 360, cy = FLOOR_Y - 210;
+          const sep = lerp(0, 92, easeOut(p));
+          drawGlowingOrb(c, cx - sep, cy - Math.sin(t * 2.2) * 16, 22, [255, 224, 128], t, 1.0);
+          drawGlowingOrb(c, cx + sep, cy + Math.sin(t * 2.2) * 16, 22, [255, 224, 128], t, 1.0);
+          if (!isReflection) drawShockwaveRing(c, cx, cy, t, t4 + 0.22, 1.5, 500);
+        } else {
+          const p = clamp((t - t5) / 0.8);
+          figPose = lerpPose(makePose('lift_sky', 360, FLOOR_Y, t, 1), makePose('embrace_orb', 360, FLOOR_Y, t, 1), p);
+          drawGlowingOrb(c, 360, FLOOR_Y - 128, 32, [255, 226, 130], t, 1.05);
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 128, t, t5, 1.5, 480);
+        }
+        drawLuminousFigure(c, figPose, mood.glow, isReflection);
+
+      } else {
+        // EP 03: Dua spark rising -> Crimson falling shards -> Kneel -> Golden Protective Dome + 3 Answers -> Embrace
+        let figPose;
+        if (t < t1) {
+          figPose = makePose('dua_hands', 350, FLOOR_Y, t, 1);
+          // Gentle glowing spark ascending from raised palms
+          const rise = ((t * 115) % 420);
+          drawGlowingOrb(c, 384 + Math.sin(t * 3) * 10, FLOOR_Y - 165 - rise, 11, [255, 212, 120], t, 0.9);
+        } else if (t < t2) {
+          const p = (t - t1) / (t2 - t1);
+          figPose = lerpPose(makePose('dua_hands', 350, FLOOR_Y, t, 1), makePose('kneel', 350, FLOOR_Y, t, 1), clamp((p - 0.45) / 0.55));
+          // Crimson jagged storm shards descending toward figure
+          if (!isReflection) {
+            for (let j = 0; j < 7; j++) {
+              const sx = 170 + j * 64 + Math.sin(t * 2 + j) * 12;
+              const sy = ((120 + j * 95 + (t - t1) * 185) % (FLOOR_Y - 180));
+              c.save();
+              c.strokeStyle = 'rgba(255, 90, 50, 0.85)';
+              c.lineWidth = 3;
+              c.shadowColor = '#ff4422';
+              c.shadowBlur = 12;
+              c.beginPath();
+              c.moveTo(sx, sy);
+              c.lineTo(sx - 6, sy + 28);
+              c.stroke();
+              c.restore();
+            }
+          }
+        } else if (t < t3) {
+          figPose = makePose('kneel', 350, FLOOR_Y, t, 1);
+        } else if (t < t4) {
+          const p = clamp((t - t3) / 1.0);
+          figPose = lerpPose(makePose('kneel', 350, FLOOR_Y, t, 1), makePose('dua_hands', 360, FLOOR_Y, t, 1), p);
+          // Protective golden dome shielding figure
+          c.save();
+          c.globalCompositeOperation = 'lighter';
+          const domeR = lerp(60, 155, easeOut(p));
+          c.strokeStyle = `rgba(255, 224, 130, ${0.72 * p})`;
+          c.lineWidth = 4;
+          c.shadowColor = 'rgba(255, 200, 90, 0.9)';
+          c.shadowBlur = 22;
+          c.beginPath();
+          c.arc(360, FLOOR_Y, domeR, Math.PI, 0);
+          c.stroke();
+          c.restore();
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 120, t, t3 + 0.15, 1.4, 440);
+        } else if (t < ep.rewindEnd) {
+          const p = clamp((t - t4) / 1.2);
+          figPose = lerpPose(makePose('dua_hands', 360, FLOOR_Y, t, 1), makePose('lift_sky', 360, FLOOR_Y, t, 1), p);
+          // 3 radiant golden stars in arc above (Granted, Shielded, Stored in Akhirah)
+          const stars = [
+            [235, FLOOR_Y - 265],
+            [360, FLOOR_Y - 315],
+            [485, FLOOR_Y - 265]
+          ];
+          stars.forEach(([sx, sy], idx) => {
+            const appear = easeOut(clamp((t - (t4 + idx * 0.45)) / 0.65));
+            drawGlowingOrb(c, sx, sy, 18 * appear, [255, 226, 132], t + idx, appear);
+          });
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 260, t, t4 + 0.25, 1.6, 510);
+        } else {
+          const p = clamp((t - t5) / 0.85);
+          figPose = lerpPose(makePose('lift_sky', 360, FLOOR_Y, t, 1), makePose('embrace_orb', 360, FLOOR_Y, t, 1), p);
+          drawGlowingOrb(c, 360, FLOOR_Y - 126, 32, [255, 224, 130], t, 1.05);
+          if (!isReflection) drawShockwaveRing(c, 360, FLOOR_Y - 126, t, t5, 1.5, 480);
+        }
+        drawLuminousFigure(c, figPose, mood.glow, isReflection);
+      }
+    }
+
+    // =========================================================================
+    // TYPOGRAPHY: OPENING HOOK, BILINGUAL SUBTITLES, CLOSING CARD, REWIND HUD
+    // =========================================================================
+    function drawOpeningHook(c, t, ep) {
+      const fadeIn = easeOut(clamp(t / 0.45));
+      const fadeOut = 1 - easeOut(clamp((t - (ep.segments[1].end + 0.15)) / 0.55));
+      const alpha = fadeIn * fadeOut;
+      if (alpha <= 0.01) return;
+
+      c.save();
+      c.globalAlpha = alpha;
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.shadowColor = 'rgba(0,0,0,0.85)';
+      c.shadowBlur = 14;
+
+      const baseY = 212;
+      c.font = '900 32px "Bahnschrift", "Segoe UI", sans-serif';
+      c.fillStyle = '#ffffff';
+      c.fillText(ep.hookLines[0], W / 2, baseY);
+
+      const line2Y = baseY + 46;
+      const prefix = ep.hookLines[1] + ' ';
+      const accent = ep.hookAccent;
+      const wPre = c.measureText(prefix).width;
+      const wAcc = c.measureText(accent).width;
+      let startX = (W - (wPre + wAcc)) / 2;
+
+      c.textAlign = 'left';
+      c.fillStyle = '#ffffff';
+      c.fillText(prefix, startX, line2Y);
+      c.fillStyle = '#f5b82e';
+      c.shadowColor = 'rgba(245, 184, 46, 0.55)';
+      c.shadowBlur = 18;
+      c.fillText(accent, startX + wPre, line2Y);
+      c.restore();
+    }
+
+    function wrapLines(c, text, maxW) {
+      const words = String(text || '').trim().split(/\s+/).filter(Boolean);
+      const lines = [];
+      let cur = [];
+      for (const w of words) {
+        const test = [...cur, w].join(' ');
+        if (cur.length && c.measureText(test).width > maxW) {
+          lines.push(cur);
+          cur = [w];
+        } else {
+          cur.push(w);
+        }
+      }
+      if (cur.length) lines.push(cur);
+      return lines;
+    }
+
+    function drawBilingualSubtitles(c, t, ep) {
+      if (t >= ep.closingStart - 0.15) return;
+      if (t >= ep.rewindStart && t <= ep.rewindEnd) return;
+
+      const seg = ep.segments.find(s => t >= s.start - 0.08 && t <= s.end + 0.18);
+      if (!seg) return;
+
+      const fadeIn = easeOut(clamp((t - (seg.start - 0.08)) / 0.18));
+      const fadeOut = 1 - easeOut(clamp((t - (seg.end + 0.02)) / 0.16));
+      const alpha = fadeIn * fadeOut;
+      if (alpha <= 0.01) return;
+
+      c.save();
+      c.globalAlpha = alpha;
+      const centerX = 338; // centered cleanly inside Safe Zone left of right-side social buttons
+      const topY = 886;
+
+      // Soft dark backdrop scrim so text pops over floor reflection
+      const scrim = c.createRadialGradient(centerX, topY + 55, 20, centerX, topY + 55, 300);
+      scrim.addColorStop(0, 'rgba(4, 5, 8, 0.72)');
+      scrim.addColorStop(0.7, 'rgba(4, 5, 8, 0.35)');
+      scrim.addColorStop(1, 'rgba(4, 5, 8, 0)');
+      c.fillStyle = scrim;
+      c.fillRect(0, topY - 22, W, 210);
+
+      // 1. Arabic line (RTL)
+      c.save();
+      c.direction = 'rtl';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.font = '700 28px "Times New Roman", "Segoe UI", "Tahoma", serif';
+      c.fillStyle = '#f8e4b4';
+      c.shadowColor = 'rgba(0, 0, 0, 0.9)';
+      c.shadowBlur = 10;
+      c.fillText(seg.ar, centerX, topY + 18, 545);
+      c.restore();
+
+      // 2. Indonesian line(s) with synced golden active-word highlight
+      c.font = '700 21.5px "Segoe UI", system-ui, sans-serif';
+      c.textBaseline = 'middle';
+      const rawWords = seg.id.split(/\s+/);
+      const wrapped = wrapLines(c, seg.id, 525);
+      const timed = seg.words || [];
+      let wordGlobalIdx = 0;
+
+      wrapped.forEach((lineWords, lIdx) => {
+        const y = topY + 62 + lIdx * 30;
+        const spaceW = c.measureText(' ').width;
+        const widths = lineWords.map(w => c.measureText(w).width);
+        const totalW = widths.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, lineWords.length - 1);
+        let cx = centerX - totalW / 2;
+
+        lineWords.forEach((wTxt, wIdx) => {
+          const wt = timed[wordGlobalIdx] || null;
+          const isActive = wt && t >= wt.start - 0.04 && t <= wt.end + 0.10;
+          const isSpoken = wt && t >= wt.start - 0.04;
+          c.textAlign = 'left';
+          c.shadowColor = isActive ? 'rgba(245, 184, 46, 0.6)' : 'rgba(0, 0, 0, 0.9)';
+          c.shadowBlur = isActive ? 12 : 8;
+          c.fillStyle = isActive ? '#ffd166' : (isSpoken ? '#ffffff' : 'rgba(226, 232, 240, 0.72)');
+          c.fillText(wTxt, cx, y);
+          cx += widths[wIdx] + spaceW;
+          wordGlobalIdx++;
+        });
+      });
+
+      // 3. Optional scripture reference badge
+      if (seg.ref) {
+        const refY = topY + 66 + wrapped.length * 30;
+        c.font = '800 12px "Cascadia Mono", "Consolas", monospace';
+        c.textAlign = 'center';
+        c.fillStyle = '#f5b82e';
+        c.shadowColor = 'rgba(0,0,0,0.9)';
+        c.shadowBlur = 6;
+        c.fillText(seg.ref, centerX, refY);
+      }
+      c.restore();
+    }
+
+    function drawClosingWisdomCard(c, t, ep) {
+      if (t < ep.closingStart) return;
+      const dt = t - ep.closingStart;
+      const fadeIn = easeOut(clamp(dt / 0.85));
+      const fadeOut = 1 - easeOut(clamp((t - (ep.dur - 0.55)) / 0.55));
+      const alpha = fadeIn * fadeOut;
+      if (alpha <= 0.01) return;
+
+      c.save();
+      c.globalAlpha = alpha;
+      const centerX = 350;
+
+      // Subtle atmospheric dark vignette behind closing quote
+      const bg = c.createRadialGradient(centerX, 345, 25, centerX, 345, 320);
+      bg.addColorStop(0, 'rgba(6, 5, 4, 0.65)');
+      bg.addColorStop(1, 'rgba(6, 5, 4, 0)');
+      c.fillStyle = bg;
+      c.fillRect(20, 175, 660, 350);
+
+      // Full Arabic text
+      c.save();
+      c.direction = 'rtl';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.font = '700 32px "Times New Roman", "Segoe UI", "Tahoma", serif';
+      c.fillStyle = '#fff2ce';
+      c.shadowColor = 'rgba(245, 184, 46, 0.38)';
+      c.shadowBlur = 16;
+      ep.closingAr.forEach((ln, idx) => {
+        c.fillText(ln, centerX, 245 + idx * 46, 570);
+      });
+      c.restore();
+
+      const idBaseY = 245 + ep.closingAr.length * 46 + 22;
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.font = '600 22px "Georgia", "Times New Roman", serif';
+      c.fillStyle = '#f8fafc';
+      c.shadowColor = 'rgba(0,0,0,0.85)';
+      c.shadowBlur = 10;
+      ep.closingId.forEach((ln, idx) => {
+        c.fillText(ln, centerX, idBaseY + idx * 33, 570);
+      });
+
+      const srcY = idBaseY + ep.closingId.length * 33 + 22;
+      c.strokeStyle = 'rgba(245, 184, 46, 0.45)';
+      c.lineWidth = 1.5;
+      c.beginPath();
+      c.moveTo(centerX - 80, srcY - 14);
+      c.lineTo(centerX + 80, srcY - 14);
+      c.stroke();
+
+      c.font = '800 12.5px "Cascadia Mono", "Consolas", monospace';
+      c.fillStyle = '#f5b82e';
+      c.fillText(ep.closingSource, centerX, srcY + 6);
+      c.restore();
+    }
+
+    function drawWatermark(c, alpha = 0.36) {
+      c.save();
+      c.font = '700 12.5px "Segoe UI", sans-serif';
+      c.fillStyle = `rgba(226, 232, 240, ${alpha})`;
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.fillText('C A H A Y A   K A L B U', 345, 1074);
+      c.restore();
+    }
+
+    // Offscreen buffers for GPU-fast RGB Chromatic Glitch on ◄◄ REWIND
+    const offRew = document.createElement('canvas'); offRew.width = W; offRew.height = H;
+    const offRewCtx = offRew.getContext('2d');
+    const offTintR = document.createElement('canvas'); offTintR.width = W; offTintR.height = H;
+    const offTintRCtx = offTintR.getContext('2d');
+    const offTintC = document.createElement('canvas'); offTintC.width = W; offTintC.height = H;
+    const offTintCCtx = offTintC.getContext('2d');
+
+    function fmtVhsTimecode(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      const f = Math.floor((sec - Math.floor(sec)) * 30);
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}:${String(f).padStart(2, '0')}`;
+    }
+
+    function drawCoreFrame(c, t, ep, hideSubs = false) {
+      renderEpisodeWorld(c, t, ep, false);
+
+      // Glossy Mirror Floor & Clipped Vertical Reflection
+      const mood = getMoodAtTime(t, ep);
+      c.fillStyle = rgbStr(mood.floor, 1);
+      c.fillRect(0, FLOOR_Y, W, H - FLOOR_Y);
+
+      c.save();
+      c.beginPath();
+      c.rect(0, FLOOR_Y, W, H - FLOOR_Y);
+      c.clip();
+      c.translate(0, FLOOR_Y * 2);
+      c.scale(1, -1);
+      c.globalAlpha = 0.25;
+      renderEpisodeWorld(c, t, ep, true);
+      c.restore();
+
+      const fg = c.createLinearGradient(0, FLOOR_Y, 0, H);
+      fg.addColorStop(0, rgbStr(mood.floor, 0.14));
+      fg.addColorStop(0.45, rgbStr(mood.floor, 0.86));
+      fg.addColorStop(1, '#040507');
+      c.fillStyle = fg;
+      c.fillRect(0, FLOOR_Y, W, H - FLOOR_Y);
+
+      // Horizon specular line
+      const hg = c.createLinearGradient(60, FLOOR_Y, W - 60, FLOOR_Y);
+      hg.addColorStop(0, 'rgba(255,255,255,0)');
+      hg.addColorStop(0.5, rgbStr(mood.glow, 0.5));
+      hg.addColorStop(1, 'rgba(255,255,255,0)');
+      c.strokeStyle = hg;
+      c.lineWidth = 2;
+      c.beginPath();
+      c.moveTo(60, FLOOR_Y);
+      c.lineTo(W - 60, FLOOR_Y);
+      c.stroke();
+
+      if (!hideSubs) {
+        drawOpeningHook(c, t, ep);
+        drawBilingualSubtitles(c, t, ep);
+        drawClosingWisdomCard(c, t, ep);
+      }
+      drawWatermark(c, t >= ep.closingStart ? 0.44 : 0.34);
+    }
+
+    function drawVhsHud(c, label, timeSec, isRewind) {
+      c.save();
+      c.font = '900 18px "Cascadia Mono", "Consolas", monospace';
+      c.textBaseline = 'middle';
+      c.shadowColor = isRewind ? 'rgba(255, 65, 65, 0.7)' : 'rgba(245, 184, 46, 0.65)';
+      c.shadowBlur = 10;
+      c.fillStyle = isRewind ? '#ffecec' : '#fef3c7';
+      c.textAlign = 'left';
+      c.fillText(label, 42, 152);
+      c.textAlign = 'right';
+      c.fillText(fmtVhsTimecode(timeSec), 584, 152);
+      c.restore();
+    }
+
+    function renderSceneToCanvas(c, t, epKey = currentEpisode) {
+      const ep = STUDIO_META.episodes[epKey];
+      const inRewind = t >= ep.rewindStart && t <= ep.rewindEnd;
+      const inPlayHud = t > ep.rewindEnd && t <= ep.rewindEnd + 1.35;
+
+      if (inRewind) {
+        const p = (t - ep.rewindStart) / (ep.rewindEnd - ep.rewindStart);
+        // Rewind rapidly back to the crimson release/tension moment
+        const targetBackT = ep.segments[1].start + 0.4;
+        const tRew = lerp(ep.rewindStart - 0.3, targetBackT, easeOut(p));
+
+        offRewCtx.clearRect(0, 0, W, H);
+        drawCoreFrame(offRewCtx, tRew, ep, true);
+
+        // Build clean Red & Cyan multiplicative channels for GPU-accelerated RGB split
+        offTintRCtx.globalCompositeOperation = 'source-over';
+        offTintRCtx.clearRect(0, 0, W, H);
+        offTintRCtx.drawImage(offRew, 0, 0);
+        offTintRCtx.globalCompositeOperation = 'multiply';
+        offTintRCtx.fillStyle = '#ff2a3c';
+        offTintRCtx.fillRect(0, 0, W, H);
+
+        offTintCCtx.globalCompositeOperation = 'source-over';
+        offTintCCtx.clearRect(0, 0, W, H);
+        offTintCCtx.drawImage(offRew, 0, 0);
+        offTintCCtx.globalCompositeOperation = 'multiply';
+        offTintCCtx.fillStyle = '#26f0ff';
+        offTintCCtx.fillRect(0, 0, W, H);
+
+        c.drawImage(offRew, 0, 0, W, H);
+
+        // Horizontal glitch displacement strips
+        const r = makeRng(Math.floor(t * 28) + 7);
+        for (let s = 0; s < 12; s++) {
+          const sy = Math.floor(r() * (H - 80));
+          const sh = 6 + Math.floor(r() * 28);
+          const dx = (r() - 0.5) * 44;
+          c.drawImage(offRew, 0, sy, W, sh, dx, sy, W, sh);
+        }
+
+        // RGB chromatic aberration layers
+        c.save();
+        c.globalCompositeOperation = 'lighter';
+        c.globalAlpha = 0.45;
+        const shift = 6 + Math.sin(t * 50) * 3;
+        c.drawImage(offTintR, shift, 0, W, H);
+        c.drawImage(offTintC, -shift, 0, W, H);
+
+        // Subtle radial time-warp streaks + CRT scanlines
+        c.globalAlpha = 0.22;
+        c.strokeStyle = '#ffffff';
+        c.lineWidth = 1.4;
+        for (let k = 0; k < 14; k++) {
+          const ang = (k / 14) * Math.PI * 2 + t * 5;
+          c.beginPath();
+          c.moveTo(W / 2 + Math.cos(ang) * 140, H * 0.44 + Math.sin(ang) * 140);
+          c.lineTo(W / 2 + Math.cos(ang) * 420, H * 0.44 + Math.sin(ang) * 420);
+          c.stroke();
+        }
+        c.restore();
+
+        c.save();
+        c.fillStyle = 'rgba(255,255,255,0.06)';
+        for (let y = 0; y < H; y += 6) c.fillRect(0, y, W, 2);
+        c.restore();
+
+        drawVhsHud(c, '◄◄ REWIND', tRew, true);
+      } else {
+        drawCoreFrame(c, t, ep);
+        if (inPlayHud) {
+          const playFade = 1 - easeOut(clamp((t - (ep.rewindEnd + 0.95)) / 0.4));
+          c.save();
+          c.globalAlpha = playFade;
+          drawVhsHud(c, '► PLAY', t, false);
+          c.restore();
+        }
+      }
+    }
+
+    // =========================================================================
+    // STUDIO PLAYBACK, SAFE ZONE, TABS, & LIVE WEBAUDIO ENGINE
+    // =========================================================================
+    let currentEpisode = 'eps01';
+    let curTime = 0, isPlaying = false, isRendering = false, playRaf = null, lastTick = 0;
+    let targetRenderFps = 30;
+    window.__SAFE_ZONE = false;
+
+    let audioCtx = null, masterOut = null, recDest = null;
+    let voGain = null, bgmGain = null, sfxGain = null;
+    let voBuffers = {}, bgmBuffer = null, activeVoNode = null, activeBgmNode = null;
+    let vols = { vo: 1.0, bgm: 0.32, sfx: 0.75 };
+
+    function drawSafeZoneOverlay(c) {
+      c.save();
+      c.strokeStyle = 'rgba(239, 68, 68, 0.85)'; c.lineWidth = 3; c.setLineDash([10, 6]);
+      c.strokeRect(18, 120, W - 124, H - 300);
+      c.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      c.fillRect(W - 106, 610, 106, 480);
+      c.fillRect(0, H - 175, W, 175);
+      c.setLineDash([]);
+      c.fillStyle = '#fecaca'; c.font = '800 13px monospace'; c.textAlign = 'left';
+      c.fillText('SAFE ZONE GUIDE (TIKTOK / REELS / SHORTS)', 26, 138);
+      c.fillText('CAPTION & NAV SAFE MARGIN', 26, H - 154);
+      c.restore();
+    }
+
+    function setVol(kind, val) {
+      vols[kind] = Number(val) / 100;
+      if (kind === 'vo' && voGain) voGain.gain.value = vols.vo;
+      if (kind === 'bgm' && bgmGain) bgmGain.gain.value = vols.bgm;
+      if (kind === 'sfx' && sfxGain) sfxGain.gain.value = vols.sfx;
+    }
+
+    function dataUriToArrayBuffer(uri) {
+      const b64 = uri.split(',')[1];
+      const bin = atob(b64), len = bin.length, bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes.buffer;
+    }
+
+    async function ensureAudioReady() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+        masterOut = audioCtx.createGain();
+        recDest = audioCtx.createMediaStreamDestination();
+        masterOut.connect(audioCtx.destination);
+        masterOut.connect(recDest);
+        voGain = audioCtx.createGain(); voGain.gain.value = vols.vo; voGain.connect(masterOut);
+        bgmGain = audioCtx.createGain(); bgmGain.gain.value = vols.bgm; bgmGain.connect(masterOut);
+        sfxGain = audioCtx.createGain(); sfxGain.gain.value = vols.sfx; sfxGain.connect(masterOut);
+      }
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      if (!bgmBuffer && window.STUDIO_BGM) bgmBuffer = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_BGM));
+      if (!voBuffers[currentEpisode] && window.STUDIO_VO && window.STUDIO_VO[currentEpisode]) {
+        voBuffers[currentEpisode] = await audioCtx.decodeAudioData(dataUriToArrayBuffer(window.STUDIO_VO[currentEpisode]));
+      }
+    }
+
+    function playCinematicSfx(type, pitch = 1.0) {
+      if (!audioCtx || vols.sfx <= 0.01) return;
+      const now = audioCtx.currentTime;
+      if (type === 'crack') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(110 * pitch, now);
+        osc.frequency.exponentialRampToValueAtTime(42 * pitch, now + 0.25);
+        g.gain.setValueAtTime(0.45, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.30);
+      } else if (type === 'ripple') {
+        [587.33, 880, 1174.66].forEach((hz, idx) => {
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(hz * pitch, now);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.16 / (idx + 1), now + 0.07);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 1.1);
+          osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 1.15);
+        });
+      } else if (type === 'rewind') {
+        const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(340 * pitch, now);
+        osc.frequency.linearRampToValueAtTime(1400 * pitch, now + 0.45);
+        osc.frequency.linearRampToValueAtTime(480 * pitch, now + 0.90);
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.linearRampToValueAtTime(0.11, now + 0.06);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.92);
+        osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 0.95);
+      } else if (type === 'swell') {
+        [293.66, 369.99, 440, 587.33].forEach(hz => {
+          const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(hz * pitch, now);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.09, now + 0.55);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 1.35);
+          osc.connect(g); g.connect(sfxGain); osc.start(now); osc.stop(now + 1.40);
+        });
+      } else if (type === 'wind') {
+        const len = Math.floor(audioCtx.sampleRate * 2.2);
+        const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const ch = buf.getChannelData(0);
+        let lp = 0;
+        for (let i = 0; i < len; i++) {
+          lp = lp * 0.96 + (Math.random() * 2 - 1) * 0.04;
+          ch[i] = lp * Math.sin(Math.PI * (i / len)) * 2.2;
+        }
+        const src = audioCtx.createBufferSource(); src.buffer = buf;
+        const g = audioCtx.createGain(); g.gain.value = 0.25;
+        src.connect(g); g.connect(sfxGain); src.start(now);
+      }
+    }
+
+    function triggerSfxWindow(prevT, nextT) {
+      const cues = (STUDIO_META.sfxCues && STUDIO_META.sfxCues[currentEpisode]) || [];
+      cues.forEach(c => { if (c.t >= prevT && c.t < nextT) playCinematicSfx(c.type, c.pitch || 1.0); });
+    }
+
+    function isVoiceSpeaking(t) {
+      const ep = STUDIO_META.episodes[currentEpisode];
+      return ep.segments.some(s => t >= s.start - 0.05 && t <= s.end + 0.08);
+    }
+
+    function applyLiveBgmDuck(t) {
+      if (!bgmGain || !audioCtx) return;
+      const speaking = isVoiceSpeaking(t);
+      const target = speaking ? vols.bgm * 0.45 : vols.bgm;
+      bgmGain.gain.setTargetAtTime(target, audioCtx.currentTime, speaking ? 0.08 : 0.25);
+    }
+
+    function stopAudioNodes() {
+      try { if (activeVoNode) { activeVoNode.stop(); activeVoNode.disconnect(); } } catch {}
+      try { if (activeBgmNode) { activeBgmNode.stop(); activeBgmNode.disconnect(); } } catch {}
+      activeVoNode = null; activeBgmNode = null;
+    }
+
+    function startAudioNodes(offsetSec) {
+      stopAudioNodes();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      if (bgmBuffer) {
+        activeBgmNode = audioCtx.createBufferSource();
+        activeBgmNode.buffer = bgmBuffer;
+        activeBgmNode.loop = true;
+        activeBgmNode.connect(bgmGain);
+        activeBgmNode.start(now, offsetSec % bgmBuffer.duration);
+      }
+      if (voBuffers[currentEpisode] && offsetSec < voBuffers[currentEpisode].duration) {
+        activeVoNode = audioCtx.createBufferSource();
+        activeVoNode.buffer = voBuffers[currentEpisode];
+        activeVoNode.connect(voGain);
+        activeVoNode.start(now, offsetSec);
+      }
+    }
+
+    function fmtTime(s) {
+      const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+      return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    }
+
+    function getActiveData() {
+      return STUDIO_META.episodes[currentEpisode];
+    }
+
+    function renderFrame(timeSec) {
+      const ep = getActiveData();
+      curTime = clamp(timeSec, 0, ep.dur);
+
+      // Gentle alive camera breathing (never resets setTransform!)
+      const camZoom = 1.006 + 0.010 * Math.sin(curTime * 0.42);
+      const camPanX = Math.cos(curTime * 0.30) * 2.5;
+      ctx.save();
+      ctx.fillStyle = '#050507';
+      ctx.fillRect(0, 0, W, H);
+      ctx.translate(W / 2 + camPanX, H / 2);
+      ctx.scale(camZoom, camZoom);
+      ctx.translate(-W / 2, -H / 2);
+      renderSceneToCanvas(ctx, curTime, currentEpisode);
+      ctx.restore();
+
+      if (window.__SAFE_ZONE) drawSafeZoneOverlay(ctx);
+
+      timeDisplay.textContent = fmtTime(curTime) + ' / ' + fmtTime(ep.dur);
+      progressFill.style.width = ((curTime / ep.dur) * 100).toFixed(2) + '%';
+      const sh = ep.shots.find(s => curTime >= s.start && curTime < s.end) || ep.shots[ep.shots.length - 1];
+      shotLabel.textContent = sh.title;
+      ep.shots.forEach(s => { const b = document.getElementById('shot-' + s.id); if (b) b.classList.toggle('active', s.id === sh.id); });
+    }
+
+    function rebuildShots() {
+      const ep = getActiveData(), wrap = document.getElementById('shot-grid');
+      wrap.innerHTML = '';
+      ep.shots.forEach(s => {
+        const b = document.createElement('button');
+        b.id = 'shot-' + s.id; b.className = 'shot-btn'; b.textContent = s.title;
+        b.onclick = () => { renderFrame(s.start + 0.35); if (isPlaying) startAudioNodes(curTime); };
+        wrap.appendChild(b);
+      });
+    }
+
+    function switchEpisode(epKey) {
+      if (!STUDIO_META.episodes[epKey]) return;
+      if (isPlaying) togglePlay();
+      currentEpisode = epKey;
+      Object.keys(STUDIO_META.episodes).forEach(k => document.getElementById('ep-tab-' + k).classList.toggle('active', k === epKey));
+      const ep = getActiveData();
+      document.getElementById('panel-title').textContent = ep.title;
+      rebuildShots();
+      renderFrame(Math.min(1.4, ep.dur * 0.1));
+      if (document.getElementById('view-contact').style.display === 'flex') buildContactSheet();
+      if (document.getElementById('view-sb').style.display === 'flex') buildStoryboard16();
+    }
+
+    function switchTab(tab) {
+      ['studio', 'contact', 'sb'].forEach(k => document.getElementById('tab-btn-' + k).classList.toggle('active', k === tab));
+      document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+      document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+      document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+      if (tab === 'contact') buildContactSheet();
+      if (tab === 'sb') buildStoryboard16();
+    }
+
+    function buildContactSheet() {
+      const ep = getActiveData(), grid = document.getElementById('contact-grid');
+      grid.innerHTML = '';
+      document.getElementById('contact-title').textContent = 'Lembar Kontak · ' + ep.title;
+      for (let i = 0; i < 9; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 9, 0.25, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[ep.shots.length - 1];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderSceneToCanvas(off.getContext('2d'), t, currentEpisode);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    function buildStoryboard16() {
+      const ep = getActiveData(), grid = document.getElementById('sb-grid');
+      grid.innerHTML = '';
+      document.getElementById('sb-title').textContent = 'Storyboard 16 Frame · ' + ep.title;
+      for (let i = 0; i < 16; i++) {
+        const t = Number(clamp((ep.dur * (i + 0.5)) / 16, 0.25, ep.dur - 0.1).toFixed(2));
+        const sh = ep.shots.find(s => t >= s.start && t < s.end) || ep.shots[ep.shots.length - 1];
+        const card = document.createElement('div'); card.className = 'sheet-card';
+        card.innerHTML = '<canvas width="270" height="480"></canvas><div class="sheet-info">#' + String(i + 1).padStart(2, '0') + ' · ' + sh.title + '<div class="sheet-sub">' + t.toFixed(1) + 's</div></div>';
+        card.onclick = () => { switchTab('studio'); renderFrame(t); };
+        grid.appendChild(card);
+        const off = document.createElement('canvas'); off.width = W; off.height = H;
+        renderSceneToCanvas(off.getContext('2d'), t, currentEpisode);
+        card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+      }
+    }
+
+    async function togglePlay() {
+      const btn = document.getElementById('btn-play');
+      if (isPlaying) {
+        isPlaying = false; stopAudioNodes(); if (playRaf) cancelAnimationFrame(playRaf);
+        btn.textContent = '▶ Putar Audio + Animasi'; statusBadge.textContent = 'JEDA';
+      } else {
+        await ensureAudioReady();
+        const ep = getActiveData();
+        if (curTime >= ep.dur - 0.1) curTime = 0;
+        isPlaying = true; btn.textContent = '⏸ Jeda Animasi';
+        statusBadge.textContent = '▶ MEMUTAR (' + currentEpisode.toUpperCase() + ')';
+        startAudioNodes(curTime); lastTick = performance.now();
+        function step(now) {
+          if (!isPlaying) return;
+          const dt = Math.min(0.1, (now - lastTick) / 1000); lastTick = now;
+          const nextT = curTime + dt;
+          triggerSfxWindow(curTime, nextT);
+          applyLiveBgmDuck(nextT);
+          if (nextT >= ep.dur) { togglePlay(); renderFrame(0); statusBadge.textContent = 'SELESAI'; return; }
+          renderFrame(nextT);
+          playRaf = requestAnimationFrame(step);
+        }
+        playRaf = requestAnimationFrame(step);
+      }
+    }
+
+    function seekTimeline(e) {
+      const ep = getActiveData(), rect = e.currentTarget.getBoundingClientRect();
+      renderFrame(clamp((e.clientX - rect.left) / rect.width, 0, 1) * ep.dur);
+      if (isPlaying) startAudioNodes(curTime);
+    }
+
+    async function startFastRender() {
+      if (isRendering) return;
+      if (isPlaying) togglePlay();
+      await ensureAudioReady();
+      const ep = getActiveData(); isRendering = true;
+      document.getElementById('btn-render').disabled = true;
+      statusBadge.textContent = '🔴 MERENDER ' + currentEpisode.toUpperCase() + '...';
+      const canvasStream = canvas.captureStream(targetRenderFps);
+      const mixedStream = new MediaStream([...canvasStream.getVideoTracks(), ...recDest.stream.getAudioTracks()]);
+      const mimeType = MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus') ? 'video/webm;codecs=vp9,opus' : 'video/webm';
+      const rec = new MediaRecorder(mixedStream, { mimeType, videoBitsPerSecond: 4500000 });
+      const chunks = [];
+      rec.ondataavailable = ev => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+      rec.onstop = () => {
+        stopAudioNodes();
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(chunks, { type: mimeType }));
+        a.download = `${ACC_DIR}_${currentEpisode}_${targetRenderFps}fps.webm`; a.click();
+        isRendering = false; document.getElementById('btn-render').disabled = false; statusBadge.textContent = '✓ SELESAI WEBM';
+      };
+      renderFrame(0); startAudioNodes(0); rec.start();
+      const tStart = performance.now(); let prevT = 0;
+      const timer = setInterval(() => {
+        const elapsed = (performance.now() - tStart) / 1000;
+        triggerSfxWindow(prevT, elapsed); applyLiveBgmDuck(elapsed); prevT = elapsed;
+        if (elapsed >= ep.dur) { renderFrame(ep.dur); clearInterval(timer); rec.stop(); return; }
+        renderFrame(elapsed);
+      }, Math.round(1000 / targetRenderFps));
+    }
+
+    function toggleRenderFps() {
+      targetRenderFps = targetRenderFps === 30 ? 60 : 30;
+      const b = document.getElementById('btn-fps');
+      if (b) {
+        b.textContent = targetRenderFps === 60 ? '⚡ 60 FPS: ON' : '⚡ 60 FPS: OFF (30)';
+        b.style.borderColor = targetRenderFps === 60 ? '#f5b82e' : '#050608';
+      }
+    }
+
+    window.switchEpisode = switchEpisode;
+    window.switchTab = switchTab;
+    window.renderFrame = renderFrame;
+    window.getActiveData = getActiveData;
+    window.togglePlay = togglePlay;
+    window.toggleRenderFps = toggleRenderFps;
+    window.toggleSafeZone = function() {
+      window.__SAFE_ZONE = !window.__SAFE_ZONE;
+      const b = document.getElementById('btn-safezone');
+      if (b) { b.style.background = window.__SAFE_ZONE ? '#ef4444' : '#1e2433'; b.style.color = '#ffffff'; }
+      renderFrame(curTime);
+    };
+    window.startFastRender = startFastRender;
+    window.STUDIO_META = STUDIO_META;
+
+    // Sync episode duration labels on header cards
+    Object.keys(STUDIO_META.episodes).forEach(k => {
+      const el = document.getElementById('ep-dur-' + k);
+      if (el) el.textContent = STUDIO_META.episodes[k].dur.toFixed(1) + 's';
+    });
+
+    rebuildShots();
+    renderFrame(11.5);
+  </script>
+</body>
+</html>

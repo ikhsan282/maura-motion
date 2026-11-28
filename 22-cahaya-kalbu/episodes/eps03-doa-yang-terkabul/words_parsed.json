@@ -1,0 +1,443 @@
+[
+  {
+    "idx": 0,
+    "word": "Setiap",
+    "lang": "id",
+    "start": 0.38,
+    "end": 0.797
+  },
+  {
+    "idx": 1,
+    "word": "malam",
+    "lang": "id",
+    "start": 0.797,
+    "end": 1.057
+  },
+  {
+    "idx": 2,
+    "word": "kau",
+    "lang": "id",
+    "start": 1.057,
+    "end": 1.278
+  },
+  {
+    "idx": 3,
+    "word": "angkat",
+    "lang": "id",
+    "start": 1.278,
+    "end": 1.525
+  },
+  {
+    "idx": 4,
+    "word": "tanganmu",
+    "lang": "id",
+    "start": 1.526,
+    "end": 2.151
+  },
+  {
+    "idx": 5,
+    "word": "berbisik",
+    "lang": "id",
+    "start": 2.437,
+    "end": 2.906
+  },
+  {
+    "idx": 6,
+    "word": "lirih",
+    "lang": "id",
+    "start": 2.906,
+    "end": 3.153
+  },
+  {
+    "idx": 7,
+    "word": "menembus",
+    "lang": "id",
+    "start": 3.153,
+    "end": 3.544
+  },
+  {
+    "idx": 8,
+    "word": "langit",
+    "lang": "id",
+    "start": 3.544,
+    "end": 3.843
+  },
+  {
+    "idx": 9,
+    "word": "yang",
+    "lang": "id",
+    "start": 3.844,
+    "end": 3.987
+  },
+  {
+    "idx": 10,
+    "word": "gelap",
+    "lang": "id",
+    "start": 3.987,
+    "end": 4.313
+  },
+  {
+    "idx": 11,
+    "word": "Lalu",
+    "lang": "id",
+    "start": 4.623,
+    "end": 4.87
+  },
+  {
+    "idx": 12,
+    "word": "waktu",
+    "lang": "id",
+    "start": 4.87,
+    "end": 5.104
+  },
+  {
+    "idx": 13,
+    "word": "berlalu",
+    "lang": "id",
+    "start": 5.104,
+    "end": 5.768
+  },
+  {
+    "idx": 14,
+    "word": "badai",
+    "lang": "id",
+    "start": 6.042,
+    "end": 6.407
+  },
+  {
+    "idx": 15,
+    "word": "datang",
+    "lang": "id",
+    "start": 6.406,
+    "end": 6.679
+  },
+  {
+    "idx": 16,
+    "word": "menguji",
+    "lang": "id",
+    "start": 6.68,
+    "end": 7.318
+  },
+  {
+    "idx": 17,
+    "word": "dan",
+    "lang": "id",
+    "start": 7.591,
+    "end": 7.838
+  },
+  {
+    "idx": 18,
+    "word": "kau",
+    "lang": "id",
+    "start": 7.839,
+    "end": 8.047
+  },
+  {
+    "idx": 19,
+    "word": "bertanya",
+    "lang": "id",
+    "start": 8.047,
+    "end": 8.464
+  },
+  {
+    "idx": 20,
+    "word": "mengapa",
+    "lang": "id",
+    "start": 8.464,
+    "end": 8.816
+  },
+  {
+    "idx": 21,
+    "word": "belum",
+    "lang": "id",
+    "start": 8.815,
+    "end": 9.023
+  },
+  {
+    "idx": 22,
+    "word": "terjawab",
+    "lang": "id",
+    "start": 9.024,
+    "end": 9.664
+  },
+  {
+    "idx": 23,
+    "word": "Padahal",
+    "lang": "id",
+    "start": 10.054,
+    "end": 10.471
+  },
+  {
+    "idx": 24,
+    "word": "langit",
+    "lang": "id",
+    "start": 10.471,
+    "end": 10.797
+  },
+  {
+    "idx": 25,
+    "word": "tidak",
+    "lang": "id",
+    "start": 10.796,
+    "end": 11.069
+  },
+  {
+    "idx": 26,
+    "word": "pernah",
+    "lang": "id",
+    "start": 11.07,
+    "end": 11.343
+  },
+  {
+    "idx": 27,
+    "word": "tuli",
+    "lang": "id",
+    "start": 11.343,
+    "end": 11.812
+  },
+  {
+    "idx": 28,
+    "word": "Allah",
+    "lang": "id",
+    "start": 12.685,
+    "end": 13.115
+  },
+  {
+    "idx": 29,
+    "word": "berfirman",
+    "lang": "id",
+    "start": 13.115,
+    "end": 13.861
+  },
+  {
+    "idx": 30,
+    "word": "Berdoalah",
+    "lang": "id",
+    "start": 14.301,
+    "end": 14.597
+  },
+  {
+    "idx": 31,
+    "word": "kepada-Ku,",
+    "lang": "id",
+    "start": 14.597,
+    "end": 14.925
+  },
+  {
+    "idx": 32,
+    "word": "niscaya",
+    "lang": "id",
+    "start": 14.925,
+    "end": 15.155
+  },
+  {
+    "idx": 33,
+    "word": "akan",
+    "lang": "id",
+    "start": 15.155,
+    "end": 15.286
+  },
+  {
+    "idx": 34,
+    "word": "Aku",
+    "lang": "id",
+    "start": 15.286,
+    "end": 15.385
+  },
+  {
+    "idx": 35,
+    "word": "perkenankan",
+    "lang": "id",
+    "start": 15.385,
+    "end": 15.746
+  },
+  {
+    "idx": 36,
+    "word": "bagimu.",
+    "lang": "id",
+    "start": 15.746,
+    "end": 15.976
+  },
+  {
+    "idx": 37,
+    "word": "Entah",
+    "lang": "id",
+    "start": 16.346,
+    "end": 16.593
+  },
+  {
+    "idx": 38,
+    "word": "dikabulkan",
+    "lang": "id",
+    "start": 16.593,
+    "end": 17.088
+  },
+  {
+    "idx": 39,
+    "word": "langsung",
+    "lang": "id",
+    "start": 17.088,
+    "end": 17.674
+  },
+  {
+    "idx": 40,
+    "word": "menjadi",
+    "lang": "id",
+    "start": 17.96,
+    "end": 18.325
+  },
+  {
+    "idx": 41,
+    "word": "perisai",
+    "lang": "id",
+    "start": 18.325,
+    "end": 18.703
+  },
+  {
+    "idx": 42,
+    "word": "dari",
+    "lang": "id",
+    "start": 18.702,
+    "end": 18.858
+  },
+  {
+    "idx": 43,
+    "word": "musibah",
+    "lang": "id",
+    "start": 18.859,
+    "end": 19.289
+  },
+  {
+    "idx": 44,
+    "word": "yang",
+    "lang": "id",
+    "start": 19.288,
+    "end": 19.431
+  },
+  {
+    "idx": 45,
+    "word": "tak",
+    "lang": "id",
+    "start": 19.432,
+    "end": 19.575
+  },
+  {
+    "idx": 46,
+    "word": "kau",
+    "lang": "id",
+    "start": 19.575,
+    "end": 19.77
+  },
+  {
+    "idx": 47,
+    "word": "lihat",
+    "lang": "id",
+    "start": 19.77,
+    "end": 20.278
+  },
+  {
+    "idx": 48,
+    "word": "atau",
+    "lang": "id",
+    "start": 20.538,
+    "end": 20.798
+  },
+  {
+    "idx": 49,
+    "word": "disimpan",
+    "lang": "id",
+    "start": 20.799,
+    "end": 21.255
+  },
+  {
+    "idx": 50,
+    "word": "sebagai",
+    "lang": "id",
+    "start": 21.254,
+    "end": 21.593
+  },
+  {
+    "idx": 51,
+    "word": "cahaya",
+    "lang": "id",
+    "start": 21.593,
+    "end": 22.023
+  },
+  {
+    "idx": 52,
+    "word": "di",
+    "lang": "id",
+    "start": 22.023,
+    "end": 22.127
+  },
+  {
+    "idx": 53,
+    "word": "akhirat",
+    "lang": "id",
+    "start": 22.127,
+    "end": 22.646
+  },
+  {
+    "idx": 54,
+    "word": "Teruslah",
+    "lang": "id",
+    "start": 24.176,
+    "end": 24.684
+  },
+  {
+    "idx": 55,
+    "word": "berdoa",
+    "lang": "id",
+    "start": 24.683,
+    "end": 25.373
+  },
+  {
+    "idx": 56,
+    "word": "Tidak",
+    "lang": "id",
+    "start": 26.249,
+    "end": 26.522
+  },
+  {
+    "idx": 57,
+    "word": "satu",
+    "lang": "id",
+    "start": 26.523,
+    "end": 26.77
+  },
+  {
+    "idx": 58,
+    "word": "pun",
+    "lang": "id",
+    "start": 26.77,
+    "end": 27.004
+  },
+  {
+    "idx": 59,
+    "word": "pintamu",
+    "lang": "id",
+    "start": 27.004,
+    "end": 27.408
+  },
+  {
+    "idx": 60,
+    "word": "yang",
+    "lang": "id",
+    "start": 27.408,
+    "end": 27.564
+  },
+  {
+    "idx": 61,
+    "word": "jatuh",
+    "lang": "id",
+    "start": 27.564,
+    "end": 27.863
+  },
+  {
+    "idx": 62,
+    "word": "sia-sia",
+    "lang": "id",
+    "start": 27.864,
+    "end": 28.459
+  }
+]

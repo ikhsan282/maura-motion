@@ -1,0 +1,366 @@
+[
+  {
+    "idx": 0,
+    "word": "Rasulullah",
+    "lang": "id",
+    "start": 0.35,
+    "end": 1.64
+  },
+  {
+    "idx": 1,
+    "word": "SAW",
+    "lang": "id",
+    "start": 1.64,
+    "end": 1.897
+  },
+  {
+    "idx": 2,
+    "word": "bersabda:",
+    "lang": "id",
+    "start": 1.897,
+    "end": 3.058
+  },
+  {
+    "idx": 3,
+    "word": "Tidaklah",
+    "lang": "id",
+    "start": 3.338,
+    "end": 3.688
+  },
+  {
+    "idx": 4,
+    "word": "engkau",
+    "lang": "id",
+    "start": 3.688,
+    "end": 3.95
+  },
+  {
+    "idx": 5,
+    "word": "meninggalkan",
+    "lang": "id",
+    "start": 3.95,
+    "end": 4.475
+  },
+  {
+    "idx": 6,
+    "word": "sesuatu",
+    "lang": "id",
+    "start": 4.475,
+    "end": 4.782
+  },
+  {
+    "idx": 7,
+    "word": "karena",
+    "lang": "id",
+    "start": 4.782,
+    "end": 5.044
+  },
+  {
+    "idx": 8,
+    "word": "Allah...",
+    "lang": "id",
+    "start": 5.044,
+    "end": 5.394
+  },
+  {
+    "idx": 9,
+    "word": "Saat",
+    "lang": "id",
+    "start": 5.784,
+    "end": 6.11
+  },
+  {
+    "idx": 10,
+    "word": "hatimu",
+    "lang": "id",
+    "start": 6.109,
+    "end": 6.474
+  },
+  {
+    "idx": 11,
+    "word": "berat",
+    "lang": "id",
+    "start": 6.474,
+    "end": 6.721
+  },
+  {
+    "idx": 12,
+    "word": "melepaskan",
+    "lang": "id",
+    "start": 6.721,
+    "end": 7.19
+  },
+  {
+    "idx": 13,
+    "word": "sesuatu",
+    "lang": "id",
+    "start": 7.19,
+    "end": 7.633
+  },
+  {
+    "idx": 14,
+    "word": "yang",
+    "lang": "id",
+    "start": 7.633,
+    "end": 7.776
+  },
+  {
+    "idx": 15,
+    "word": "tak",
+    "lang": "id",
+    "start": 7.776,
+    "end": 7.906
+  },
+  {
+    "idx": 16,
+    "word": "diridai-Nya",
+    "lang": "id",
+    "start": 7.906,
+    "end": 8.726
+  },
+  {
+    "idx": 17,
+    "word": "ingatlah",
+    "lang": "id",
+    "start": 8.987,
+    "end": 9.456
+  },
+  {
+    "idx": 18,
+    "word": "janji",
+    "lang": "id",
+    "start": 9.456,
+    "end": 9.782
+  },
+  {
+    "idx": 19,
+    "word": "ini",
+    "lang": "id",
+    "start": 9.781,
+    "end": 10.196
+  },
+  {
+    "idx": 20,
+    "word": "Melainkan",
+    "lang": "id",
+    "start": 10.636,
+    "end": 11.167
+  },
+  {
+    "idx": 21,
+    "word": "Allah",
+    "lang": "id",
+    "start": 11.167,
+    "end": 11.462
+  },
+  {
+    "idx": 22,
+    "word": "akan",
+    "lang": "id",
+    "start": 11.462,
+    "end": 11.698
+  },
+  {
+    "idx": 23,
+    "word": "menggantinya",
+    "lang": "id",
+    "start": 11.698,
+    "end": 12.405
+  },
+  {
+    "idx": 24,
+    "word": "dengan",
+    "lang": "id",
+    "start": 12.405,
+    "end": 12.759
+  },
+  {
+    "idx": 25,
+    "word": "yang",
+    "lang": "id",
+    "start": 12.759,
+    "end": 12.995
+  },
+  {
+    "idx": 26,
+    "word": "lebih",
+    "lang": "id",
+    "start": 12.995,
+    "end": 13.29
+  },
+  {
+    "idx": 27,
+    "word": "baik",
+    "lang": "id",
+    "start": 13.29,
+    "end": 13.526
+  },
+  {
+    "idx": 28,
+    "word": "bagimu.",
+    "lang": "id",
+    "start": 13.526,
+    "end": 13.939
+  },
+  {
+    "idx": 29,
+    "word": "Siapa",
+    "lang": "id",
+    "start": 14.279,
+    "end": 14.656
+  },
+  {
+    "idx": 30,
+    "word": "memberi",
+    "lang": "id",
+    "start": 14.656,
+    "end": 15.185
+  },
+  {
+    "idx": 31,
+    "word": "pinjaman",
+    "lang": "id",
+    "start": 15.185,
+    "end": 15.789
+  },
+  {
+    "idx": 32,
+    "word": "baik",
+    "lang": "id",
+    "start": 15.789,
+    "end": 16.091
+  },
+  {
+    "idx": 33,
+    "word": "kepada",
+    "lang": "id",
+    "start": 16.091,
+    "end": 16.544
+  },
+  {
+    "idx": 34,
+    "word": "Allah,",
+    "lang": "id",
+    "start": 16.544,
+    "end": 16.996
+  },
+  {
+    "idx": 35,
+    "word": "Dia",
+    "lang": "id",
+    "start": 16.996,
+    "end": 17.223
+  },
+  {
+    "idx": 36,
+    "word": "lipatgandakan",
+    "lang": "id",
+    "start": 17.223,
+    "end": 18.204
+  },
+  {
+    "idx": 37,
+    "word": "berkali-kali",
+    "lang": "id",
+    "start": 18.204,
+    "end": 19.11
+  },
+  {
+    "idx": 38,
+    "word": "lipat.",
+    "lang": "id",
+    "start": 19.11,
+    "end": 19.563
+  },
+  {
+    "idx": 39,
+    "word": "Yang",
+    "lang": "id",
+    "start": 21.093,
+    "end": 21.288
+  },
+  {
+    "idx": 40,
+    "word": "kau",
+    "lang": "id",
+    "start": 21.288,
+    "end": 21.496
+  },
+  {
+    "idx": 41,
+    "word": "lepas",
+    "lang": "id",
+    "start": 21.497,
+    "end": 21.809
+  },
+  {
+    "idx": 42,
+    "word": "karena",
+    "lang": "id",
+    "start": 21.809,
+    "end": 22.056
+  },
+  {
+    "idx": 43,
+    "word": "Allah",
+    "lang": "id",
+    "start": 22.057,
+    "end": 22.591
+  },
+  {
+    "idx": 44,
+    "word": "akan",
+    "lang": "id",
+    "start": 22.838,
+    "end": 23.085
+  },
+  {
+    "idx": 45,
+    "word": "kembali",
+    "lang": "id",
+    "start": 23.085,
+    "end": 23.411
+  },
+  {
+    "idx": 46,
+    "word": "berlipat",
+    "lang": "id",
+    "start": 23.411,
+    "end": 23.828
+  },
+  {
+    "idx": 47,
+    "word": "ganda",
+    "lang": "id",
+    "start": 23.827,
+    "end": 24.413
+  },
+  {
+    "idx": 48,
+    "word": "dan",
+    "lang": "id",
+    "start": 24.661,
+    "end": 24.908
+  },
+  {
+    "idx": 49,
+    "word": "jauh",
+    "lang": "id",
+    "start": 24.908,
+    "end": 25.26
+  },
+  {
+    "idx": 50,
+    "word": "lebih",
+    "lang": "id",
+    "start": 25.26,
+    "end": 25.468
+  },
+  {
+    "idx": 51,
+    "word": "indah",
+    "lang": "id",
+    "start": 25.468,
+    "end": 25.984
+  }
+]

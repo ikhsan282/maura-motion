@@ -1,0 +1,562 @@
+[
+  {
+    "idx": 0,
+    "word": "Sembilan",
+    "lang": "id",
+    "start": 0.098,
+    "end": 0.484
+  },
+  {
+    "idx": 1,
+    "word": "dari",
+    "lang": "id",
+    "start": 0.484,
+    "end": 0.609
+  },
+  {
+    "idx": 2,
+    "word": "sepuluh",
+    "lang": "id",
+    "start": 0.609,
+    "end": 0.893
+  },
+  {
+    "idx": 3,
+    "word": "orang",
+    "lang": "id",
+    "start": 0.893,
+    "end": 1.064
+  },
+  {
+    "idx": 4,
+    "word": "tersandung",
+    "lang": "id",
+    "start": 1.064,
+    "end": 1.484
+  },
+  {
+    "idx": 5,
+    "word": "di",
+    "lang": "id",
+    "start": 1.484,
+    "end": 1.552
+  },
+  {
+    "idx": 6,
+    "word": "pertanyaan",
+    "lang": "id",
+    "start": 1.552,
+    "end": 1.961
+  },
+  {
+    "idx": 7,
+    "word": "ketiga",
+    "lang": "id",
+    "start": 1.961,
+    "end": 2.336
+  },
+  {
+    "idx": 8,
+    "word": "tentang",
+    "lang": "id",
+    "start": 2.336,
+    "end": 2.598
+  },
+  {
+    "idx": 9,
+    "word": "negara",
+    "lang": "id",
+    "start": 2.598,
+    "end": 2.836
+  },
+  {
+    "idx": 10,
+    "word": "kita",
+    "lang": "id",
+    "start": 2.836,
+    "end": 2.995
+  },
+  {
+    "idx": 11,
+    "word": "ini",
+    "lang": "id",
+    "start": 2.995,
+    "end": 3.359
+  },
+  {
+    "idx": 12,
+    "word": "Siap",
+    "lang": "id",
+    "start": 4.118,
+    "end": 4.425
+  },
+  {
+    "idx": 13,
+    "word": "coba",
+    "lang": "id",
+    "start": 4.425,
+    "end": 4.902
+  },
+  {
+    "idx": 14,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 5.664,
+    "end": 5.993
+  },
+  {
+    "idx": 15,
+    "word": "satu",
+    "lang": "id",
+    "start": 5.993,
+    "end": 6.505
+  },
+  {
+    "idx": 16,
+    "word": "Provinsi",
+    "lang": "id",
+    "start": 7.264,
+    "end": 7.73
+  },
+  {
+    "idx": 17,
+    "word": "paling",
+    "lang": "id",
+    "start": 7.73,
+    "end": 7.911
+  },
+  {
+    "idx": 18,
+    "word": "ujung",
+    "lang": "id",
+    "start": 7.911,
+    "end": 8.161
+  },
+  {
+    "idx": 19,
+    "word": "barat",
+    "lang": "id",
+    "start": 8.161,
+    "end": 8.343
+  },
+  {
+    "idx": 20,
+    "word": "Indonesia",
+    "lang": "id",
+    "start": 8.343,
+    "end": 8.775
+  },
+  {
+    "idx": 21,
+    "word": "bernama",
+    "lang": "id",
+    "start": 8.775,
+    "end": 9.07
+  },
+  {
+    "idx": 22,
+    "word": "apa",
+    "lang": "id",
+    "start": 9.07,
+    "end": 9.502
+  },
+  {
+    "idx": 23,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 10.264,
+    "end": 10.82
+  },
+  {
+    "idx": 24,
+    "word": "dua",
+    "lang": "id",
+    "start": 11.036,
+    "end": 11.536
+  },
+  {
+    "idx": 25,
+    "word": "satu",
+    "lang": "id",
+    "start": 11.718,
+    "end": 12.286
+  },
+  {
+    "idx": 26,
+    "word": "Jawabannya",
+    "lang": "id",
+    "start": 13.05,
+    "end": 13.63
+  },
+  {
+    "idx": 27,
+    "word": "Aceh",
+    "lang": "id",
+    "start": 13.63,
+    "end": 14.141
+  },
+  {
+    "idx": 28,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 14.902,
+    "end": 15.277
+  },
+  {
+    "idx": 29,
+    "word": "dua",
+    "lang": "id",
+    "start": 15.277,
+    "end": 15.72
+  },
+  {
+    "idx": 30,
+    "word": "Apa",
+    "lang": "id",
+    "start": 16.48,
+    "end": 16.73
+  },
+  {
+    "idx": 31,
+    "word": "nama",
+    "lang": "id",
+    "start": 16.73,
+    "end": 16.911
+  },
+  {
+    "idx": 32,
+    "word": "pulau",
+    "lang": "id",
+    "start": 16.911,
+    "end": 17.093
+  },
+  {
+    "idx": 33,
+    "word": "besar",
+    "lang": "id",
+    "start": 17.093,
+    "end": 17.389
+  },
+  {
+    "idx": 34,
+    "word": "di",
+    "lang": "id",
+    "start": 17.389,
+    "end": 17.48
+  },
+  {
+    "idx": 35,
+    "word": "tengah",
+    "lang": "id",
+    "start": 17.48,
+    "end": 17.673
+  },
+  {
+    "idx": 36,
+    "word": "Danau",
+    "lang": "id",
+    "start": 17.673,
+    "end": 17.889
+  },
+  {
+    "idx": 37,
+    "word": "Toba",
+    "lang": "id",
+    "start": 17.889,
+    "end": 18.355
+  },
+  {
+    "idx": 38,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 19.116,
+    "end": 19.673
+  },
+  {
+    "idx": 39,
+    "word": "dua",
+    "lang": "id",
+    "start": 19.889,
+    "end": 20.389
+  },
+  {
+    "idx": 40,
+    "word": "satu",
+    "lang": "id",
+    "start": 20.57,
+    "end": 21.139
+  },
+  {
+    "idx": 41,
+    "word": "Jawabannya",
+    "lang": "id",
+    "start": 21.9,
+    "end": 22.525
+  },
+  {
+    "idx": 42,
+    "word": "Pulau",
+    "lang": "id",
+    "start": 22.525,
+    "end": 22.741
+  },
+  {
+    "idx": 43,
+    "word": "Samosir",
+    "lang": "id",
+    "start": 22.741,
+    "end": 23.366
+  },
+  {
+    "idx": 44,
+    "word": "Ronde",
+    "lang": "id",
+    "start": 24.13,
+    "end": 24.482
+  },
+  {
+    "idx": 45,
+    "word": "tiga",
+    "lang": "id",
+    "start": 24.482,
+    "end": 24.732
+  },
+  {
+    "idx": 46,
+    "word": "paling",
+    "lang": "id",
+    "start": 24.732,
+    "end": 24.948
+  },
+  {
+    "idx": 47,
+    "word": "menjebak",
+    "lang": "id",
+    "start": 24.948,
+    "end": 25.527
+  },
+  {
+    "idx": 48,
+    "word": "Berapa",
+    "lang": "id",
+    "start": 26.286,
+    "end": 26.627
+  },
+  {
+    "idx": 49,
+    "word": "banyak",
+    "lang": "id",
+    "start": 26.627,
+    "end": 26.889
+  },
+  {
+    "idx": 50,
+    "word": "zona",
+    "lang": "id",
+    "start": 26.889,
+    "end": 27.15
+  },
+  {
+    "idx": 51,
+    "word": "waktu",
+    "lang": "id",
+    "start": 27.15,
+    "end": 27.389
+  },
+  {
+    "idx": 52,
+    "word": "resmi",
+    "lang": "id",
+    "start": 27.389,
+    "end": 27.673
+  },
+  {
+    "idx": 53,
+    "word": "di",
+    "lang": "id",
+    "start": 27.673,
+    "end": 27.752
+  },
+  {
+    "idx": 54,
+    "word": "seluruh",
+    "lang": "id",
+    "start": 27.752,
+    "end": 28.036
+  },
+  {
+    "idx": 55,
+    "word": "Indonesia",
+    "lang": "id",
+    "start": 28.036,
+    "end": 28.673
+  },
+  {
+    "idx": 56,
+    "word": "Tiga",
+    "lang": "id",
+    "start": 29.434,
+    "end": 29.991
+  },
+  {
+    "idx": 57,
+    "word": "dua",
+    "lang": "id",
+    "start": 30.207,
+    "end": 30.707
+  },
+  {
+    "idx": 58,
+    "word": "satu",
+    "lang": "id",
+    "start": 30.889,
+    "end": 31.457
+  },
+  {
+    "idx": 59,
+    "word": "Benar",
+    "lang": "id",
+    "start": 32.218,
+    "end": 32.73
+  },
+  {
+    "idx": 60,
+    "word": "tiga",
+    "lang": "id",
+    "start": 32.968,
+    "end": 33.207
+  },
+  {
+    "idx": 61,
+    "word": "zona",
+    "lang": "id",
+    "start": 33.207,
+    "end": 33.718
+  },
+  {
+    "idx": 62,
+    "word": "WIB",
+    "lang": "id",
+    "start": 33.968,
+    "end": 34.559
+  },
+  {
+    "idx": 63,
+    "word": "WITA",
+    "lang": "id",
+    "start": 34.809,
+    "end": 35.343
+  },
+  {
+    "idx": 64,
+    "word": "dan",
+    "lang": "id",
+    "start": 35.514,
+    "end": 35.775
+  },
+  {
+    "idx": 65,
+    "word": "WIT",
+    "lang": "id",
+    "start": 35.775,
+    "end": 36.15
+  },
+  {
+    "idx": 66,
+    "word": "Dapat",
+    "lang": "id",
+    "start": 36.911,
+    "end": 37.207
+  },
+  {
+    "idx": 67,
+    "word": "skor",
+    "lang": "id",
+    "start": 37.207,
+    "end": 37.411
+  },
+  {
+    "idx": 68,
+    "word": "tiga",
+    "lang": "id",
+    "start": 37.411,
+    "end": 37.695
+  },
+  {
+    "idx": 69,
+    "word": "dari",
+    "lang": "id",
+    "start": 37.695,
+    "end": 37.843
+  },
+  {
+    "idx": 70,
+    "word": "tiga",
+    "lang": "id",
+    "start": 37.843,
+    "end": 38.161
+  },
+  {
+    "idx": 71,
+    "word": "atau",
+    "lang": "id",
+    "start": 38.161,
+    "end": 38.389
+  },
+  {
+    "idx": 72,
+    "word": "dua",
+    "lang": "id",
+    "start": 38.389,
+    "end": 38.593
+  },
+  {
+    "idx": 73,
+    "word": "dari",
+    "lang": "id",
+    "start": 38.593,
+    "end": 38.752
+  },
+  {
+    "idx": 74,
+    "word": "tiga",
+    "lang": "id",
+    "start": 38.752,
+    "end": 39.207
+  },
+  {
+    "idx": 75,
+    "word": "Tulis",
+    "lang": "id",
+    "start": 39.969,
+    "end": 40.231
+  },
+  {
+    "idx": 76,
+    "word": "skormu",
+    "lang": "id",
+    "start": 40.231,
+    "end": 40.583
+  },
+  {
+    "idx": 77,
+    "word": "di",
+    "lang": "id",
+    "start": 40.583,
+    "end": 40.674
+  },
+  {
+    "idx": 78,
+    "word": "kolom",
+    "lang": "id",
+    "start": 40.674,
+    "end": 40.89
+  },
+  {
+    "idx": 79,
+    "word": "komentar",
+    "lang": "id",
+    "start": 40.89,
+    "end": 41.503
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "idx": 0,
+    "word": "Pada",
+    "lang": "id",
+    "start": 0.1,
+    "end": 0.485
+  },
+  {
+    "idx": 1,
+    "word": "abad",
+    "lang": "id",
+    "start": 0.485,
+    "end": 0.766
+  },
+  {
+    "idx": 2,
+    "word": "keenam",
+    "lang": "id",
+    "start": 0.766,
+    "end": 1.151
+  },
+  {
+    "idx": 3,
+    "word": "belas",
+    "lang": "id",
+    "start": 1.151,
+    "end": 1.385
+  },
+  {
+    "idx": 4,
+    "word": "di",
+    "lang": "id",
+    "start": 1.385,
+    "end": 1.478
+  },
+  {
+    "idx": 5,
+    "word": "Inggris",
+    "lang": "id",
+    "start": 1.478,
+    "end": 2.074
+  },
+  {
+    "idx": 6,
+    "word": "satu",
+    "lang": "id",
+    "start": 2.366,
+    "end": 2.822
+  },
+  {
+    "idx": 7,
+    "word": "dari",
+    "lang": "id",
+    "start": 2.822,
+    "end": 3.021
+  },
+  {
+    "idx": 8,
+    "word": "empat",
+    "lang": "id",
+    "start": 3.021,
+    "end": 3.383
+  },
+  {
+    "idx": 9,
+    "word": "koin",
+    "lang": "id",
+    "start": 3.383,
+    "end": 3.616
+  },
+  {
+    "idx": 10,
+    "word": "perak",
+    "lang": "id",
+    "start": 3.616,
+    "end": 3.943
+  },
+  {
+    "idx": 11,
+    "word": "dicuri",
+    "lang": "id",
+    "start": 3.943,
+    "end": 4.364
+  },
+  {
+    "idx": 12,
+    "word": "bagian",
+    "lang": "id",
+    "start": 4.364,
+    "end": 4.75
+  },
+  {
+    "idx": 13,
+    "word": "pinggirnya",
+    "lang": "id",
+    "start": 4.75,
+    "end": 5.345
+  },
+  {
+    "idx": 14,
+    "word": "sebelum",
+    "lang": "id",
+    "start": 5.345,
+    "end": 5.696
+  },
+  {
+    "idx": 15,
+    "word": "Isaac",
+    "lang": "id",
+    "start": 5.696,
+    "end": 6.081
+  },
+  {
+    "idx": 16,
+    "word": "Newton",
+    "lang": "id",
+    "start": 6.081,
+    "end": 6.478
+  },
+  {
+    "idx": 17,
+    "word": "menemukan",
+    "lang": "id",
+    "start": 6.479,
+    "end": 6.981
+  },
+  {
+    "idx": 18,
+    "word": "satu",
+    "lang": "id",
+    "start": 6.981,
+    "end": 7.308
+  },
+  {
+    "idx": 19,
+    "word": "desain",
+    "lang": "id",
+    "start": 7.308,
+    "end": 7.717
+  },
+  {
+    "idx": 20,
+    "word": "sederhana",
+    "lang": "id",
+    "start": 7.717,
+    "end": 8.231
+  },
+  {
+    "idx": 21,
+    "word": "ini",
+    "lang": "id",
+    "start": 8.231,
+    "end": 8.698
+  },
+  {
+    "idx": 22,
+    "word": "Lima",
+    "lang": "id",
+    "start": 9.478,
+    "end": 9.851
+  },
+  {
+    "idx": 23,
+    "word": "ratus",
+    "lang": "id",
+    "start": 9.851,
+    "end": 10.155
+  },
+  {
+    "idx": 24,
+    "word": "tahun",
+    "lang": "id",
+    "start": 10.155,
+    "end": 10.471
+  },
+  {
+    "idx": 25,
+    "word": "lalu",
+    "lang": "id",
+    "start": 10.471,
+    "end": 10.926
+  },
+  {
+    "idx": 26,
+    "word": "nilai",
+    "lang": "id",
+    "start": 11.288,
+    "end": 11.569
+  },
+  {
+    "idx": 27,
+    "word": "uang",
+    "lang": "id",
+    "start": 11.569,
+    "end": 11.884
+  },
+  {
+    "idx": 28,
+    "word": "koin",
+    "lang": "id",
+    "start": 11.884,
+    "end": 12.129
+  },
+  {
+    "idx": 29,
+    "word": "ditentukan",
+    "lang": "id",
+    "start": 12.129,
+    "end": 12.643
+  },
+  {
+    "idx": 30,
+    "word": "langsung",
+    "lang": "id",
+    "start": 12.643,
+    "end": 13.134
+  },
+  {
+    "idx": 31,
+    "word": "dari",
+    "lang": "id",
+    "start": 13.134,
+    "end": 13.309
+  },
+  {
+    "idx": 32,
+    "word": "berat",
+    "lang": "id",
+    "start": 13.309,
+    "end": 13.566
+  },
+  {
+    "idx": 33,
+    "word": "emas",
+    "lang": "id",
+    "start": 13.566,
+    "end": 14.08
+  },
+  {
+    "idx": 34,
+    "word": "dan",
+    "lang": "id",
+    "start": 14.08,
+    "end": 14.314
+  },
+  {
+    "idx": 35,
+    "word": "perak",
+    "lang": "id",
+    "start": 14.314,
+    "end": 14.664
+  },
+  {
+    "idx": 36,
+    "word": "aslinya",
+    "lang": "id",
+    "start": 14.665,
+    "end": 15.459
+  },
+  {
+    "idx": 37,
+    "word": "Banyak",
+    "lang": "id",
+    "start": 16.242,
+    "end": 16.65
+  },
+  {
+    "idx": 38,
+    "word": "penipu",
+    "lang": "id",
+    "start": 16.65,
+    "end": 17.094
+  },
+  {
+    "idx": 39,
+    "word": "mengikir",
+    "lang": "id",
+    "start": 17.094,
+    "end": 17.538
+  },
+  {
+    "idx": 40,
+    "word": "tipis-tipis",
+    "lang": "id",
+    "start": 17.538,
+    "end": 18.286
+  },
+  {
+    "idx": 41,
+    "word": "pinggiran",
+    "lang": "id",
+    "start": 18.286,
+    "end": 18.742
+  },
+  {
+    "idx": 42,
+    "word": "koin",
+    "lang": "id",
+    "start": 18.742,
+    "end": 18.94
+  },
+  {
+    "idx": 43,
+    "word": "murni",
+    "lang": "id",
+    "start": 18.94,
+    "end": 19.326
+  },
+  {
+    "idx": 44,
+    "word": "untuk",
+    "lang": "id",
+    "start": 19.326,
+    "end": 19.746
+  },
+  {
+    "idx": 45,
+    "word": "mengumpulkan",
+    "lang": "id",
+    "start": 19.746,
+    "end": 20.342
+  },
+  {
+    "idx": 46,
+    "word": "serpihan",
+    "lang": "id",
+    "start": 20.342,
+    "end": 20.798
+  },
+  {
+    "idx": 47,
+    "word": "logam",
+    "lang": "id",
+    "start": 20.798,
+    "end": 21.113
+  },
+  {
+    "idx": 48,
+    "word": "mulia",
+    "lang": "id",
+    "start": 21.113,
+    "end": 21.662
+  },
+  {
+    "idx": 49,
+    "word": "lalu",
+    "lang": "id",
+    "start": 21.989,
+    "end": 22.258
+  },
+  {
+    "idx": 50,
+    "word": "tetap",
+    "lang": "id",
+    "start": 22.258,
+    "end": 22.632
+  },
+  {
+    "idx": 51,
+    "word": "membelanjakan",
+    "lang": "id",
+    "start": 22.632,
+    "end": 23.239
+  },
+  {
+    "idx": 52,
+    "word": "koin",
+    "lang": "id",
+    "start": 23.239,
+    "end": 23.508
+  },
+  {
+    "idx": 53,
+    "word": "yang",
+    "lang": "id",
+    "start": 23.508,
+    "end": 23.683
+  },
+  {
+    "idx": 54,
+    "word": "sudah",
+    "lang": "id",
+    "start": 23.683,
+    "end": 24.034
+  },
+  {
+    "idx": 55,
+    "word": "menyusut",
+    "lang": "id",
+    "start": 24.034,
+    "end": 24.407
+  },
+  {
+    "idx": 56,
+    "word": "tadi",
+    "lang": "id",
+    "start": 24.407,
+    "end": 24.898
+  },
+  {
+    "idx": 57,
+    "word": "Akhirnya",
+    "lang": "id",
+    "start": 25.681,
+    "end": 26.23
+  },
+  {
+    "idx": 58,
+    "word": "pada",
+    "lang": "id",
+    "start": 26.23,
+    "end": 26.475
+  },
+  {
+    "idx": 59,
+    "word": "masa",
+    "lang": "id",
+    "start": 26.475,
+    "end": 26.779
+  },
+  {
+    "idx": 60,
+    "word": "reformasi",
+    "lang": "id",
+    "start": 26.779,
+    "end": 27.328
+  },
+  {
+    "idx": 61,
+    "word": "mata",
+    "lang": "id",
+    "start": 27.328,
+    "end": 27.655
+  },
+  {
+    "idx": 62,
+    "word": "uang",
+    "lang": "id",
+    "start": 27.655,
+    "end": 27.912
+  },
+  {
+    "idx": 63,
+    "word": "Inggris",
+    "lang": "id",
+    "start": 27.912,
+    "end": 28.379
+  },
+  {
+    "idx": 64,
+    "word": "bersama",
+    "lang": "id",
+    "start": 28.379,
+    "end": 28.812
+  },
+  {
+    "idx": 65,
+    "word": "Sir",
+    "lang": "id",
+    "start": 28.812,
+    "end": 29.034
+  },
+  {
+    "idx": 66,
+    "word": "Isaac",
+    "lang": "id",
+    "start": 29.034,
+    "end": 29.442
+  },
+  {
+    "idx": 67,
+    "word": "Newton",
+    "lang": "id",
+    "start": 29.443,
+    "end": 30.015
+  },
+  {
+    "idx": 68,
+    "word": "percetakan",
+    "lang": "id",
+    "start": 30.342,
+    "end": 30.996
+  },
+  {
+    "idx": 69,
+    "word": "negara",
+    "lang": "id",
+    "start": 30.996,
+    "end": 31.347
+  },
+  {
+    "idx": 70,
+    "word": "menambahkan",
+    "lang": "id",
+    "start": 31.347,
+    "end": 31.907
+  },
+  {
+    "idx": 71,
+    "word": "alur",
+    "lang": "id",
+    "start": 31.907,
+    "end": 32.27
+  },
+  {
+    "idx": 72,
+    "word": "gerigi",
+    "lang": "id",
+    "start": 32.27,
+    "end": 32.632
+  },
+  {
+    "idx": 73,
+    "word": "halus",
+    "lang": "id",
+    "start": 32.632,
+    "end": 33.239
+  },
+  {
+    "idx": 74,
+    "word": "di",
+    "lang": "id",
+    "start": 33.239,
+    "end": 33.368
+  },
+  {
+    "idx": 75,
+    "word": "sekeliling",
+    "lang": "id",
+    "start": 33.368,
+    "end": 33.964
+  },
+  {
+    "idx": 76,
+    "word": "tepi",
+    "lang": "id",
+    "start": 33.964,
+    "end": 34.244
+  },
+  {
+    "idx": 77,
+    "word": "koin",
+    "lang": "id",
+    "start": 34.244,
+    "end": 34.77
+  },
+  {
+    "idx": 78,
+    "word": "Seketika",
+    "lang": "id",
+    "start": 35.552,
+    "end": 36.136
+  },
+  {
+    "idx": 79,
+    "word": "trik",
+    "lang": "id",
+    "start": 36.136,
+    "end": 36.382
+  },
+  {
+    "idx": 80,
+    "word": "kikis",
+    "lang": "id",
+    "start": 36.382,
+    "end": 36.756
+  },
+  {
+    "idx": 81,
+    "word": "koin",
+    "lang": "id",
+    "start": 36.756,
+    "end": 37.036
+  },
+  {
+    "idx": 82,
+    "word": "tamat",
+    "lang": "id",
+    "start": 37.036,
+    "end": 37.398
+  },
+  {
+    "idx": 83,
+    "word": "karena",
+    "lang": "id",
+    "start": 37.398,
+    "end": 37.737
+  },
+  {
+    "idx": 84,
+    "word": "geriginya",
+    "lang": "id",
+    "start": 37.737,
+    "end": 38.251
+  },
+  {
+    "idx": 85,
+    "word": "langsung",
+    "lang": "id",
+    "start": 38.251,
+    "end": 38.66
+  },
+  {
+    "idx": 86,
+    "word": "rusak",
+    "lang": "id",
+    "start": 38.66,
+    "end": 39.115
+  },
+  {
+    "idx": 87,
+    "word": "jika",
+    "lang": "id",
+    "start": 39.115,
+    "end": 39.454
+  },
+  {
+    "idx": 88,
+    "word": "dikikir",
+    "lang": "id",
+    "start": 39.454,
+    "end": 40.132
+  },
+  {
+    "idx": 89,
+    "word": "Hingga",
+    "lang": "id",
+    "start": 40.914,
+    "end": 41.358
+  },
+  {
+    "idx": 90,
+    "word": "uang",
+    "lang": "id",
+    "start": 41.358,
+    "end": 41.639
+  },
+  {
+    "idx": 91,
+    "word": "modern",
+    "lang": "id",
+    "start": 41.639,
+    "end": 42.013
+  },
+  {
+    "idx": 92,
+    "word": "sekarang",
+    "lang": "id",
+    "start": 42.013,
+    "end": 42.433
+  },
+  {
+    "idx": 93,
+    "word": "tak",
+    "lang": "id",
+    "start": 42.433,
+    "end": 42.62
+  },
+  {
+    "idx": 94,
+    "word": "lagi",
+    "lang": "id",
+    "start": 42.62,
+    "end": 42.924
+  },
+  {
+    "idx": 95,
+    "word": "berbahan",
+    "lang": "id",
+    "start": 42.924,
+    "end": 43.298
+  },
+  {
+    "idx": 96,
+    "word": "emas",
+    "lang": "id",
+    "start": 43.298,
+    "end": 43.823
+  },
+  {
+    "idx": 97,
+    "word": "tradisi",
+    "lang": "id",
+    "start": 44.127,
+    "end": 44.618
+  },
+  {
+    "idx": 98,
+    "word": "pinggir",
+    "lang": "id",
+    "start": 44.618,
+    "end": 45.015
+  },
+  {
+    "idx": 99,
+    "word": "bergerigi",
+    "lang": "id",
+    "start": 45.015,
+    "end": 45.552
+  },
+  {
+    "idx": 100,
+    "word": "tetap",
+    "lang": "id",
+    "start": 45.552,
+    "end": 45.903
+  },
+  {
+    "idx": 101,
+    "word": "dipertahankan",
+    "lang": "id",
+    "start": 45.903,
+    "end": 46.615
+  },
+  {
+    "idx": 102,
+    "word": "juga",
+    "lang": "id",
+    "start": 46.615,
+    "end": 47.024
+  },
+  {
+    "idx": 103,
+    "word": "untuk",
+    "lang": "id",
+    "start": 47.024,
+    "end": 47.433
+  },
+  {
+    "idx": 104,
+    "word": "membantu",
+    "lang": "id",
+    "start": 47.433,
+    "end": 47.819
+  },
+  {
+    "idx": 105,
+    "word": "tunanetra",
+    "lang": "id",
+    "start": 47.819,
+    "end": 48.426
+  },
+  {
+    "idx": 106,
+    "word": "mengenali",
+    "lang": "id",
+    "start": 48.426,
+    "end": 48.975
+  },
+  {
+    "idx": 107,
+    "word": "pecahan",
+    "lang": "id",
+    "start": 48.975,
+    "end": 49.466
+  },
+  {
+    "idx": 108,
+    "word": "koin",
+    "lang": "id",
+    "start": 49.466,
+    "end": 49.957
+  },
+  {
+    "idx": 109,
+    "word": "Fakta",
+    "lang": "id",
+    "start": 50.739,
+    "end": 51.253
+  },
+  {
+    "idx": 110,
+    "word": "unik",
+    "lang": "id",
+    "start": 51.253,
+    "end": 51.674
+  },
+  {
+    "idx": 111,
+    "word": "mana",
+    "lang": "id",
+    "start": 51.674,
+    "end": 51.942
+  },
+  {
+    "idx": 112,
+    "word": "lagi",
+    "lang": "id",
+    "start": 51.943,
+    "end": 52.375
+  },
+  {
+    "idx": 113,
+    "word": "yang",
+    "lang": "id",
+    "start": 52.375,
+    "end": 52.503
+  },
+  {
+    "idx": 114,
+    "word": "bikin",
+    "lang": "id",
+    "start": 52.503,
+    "end": 52.889
+  },
+  {
+    "idx": 115,
+    "word": "kamu",
+    "lang": "id",
+    "start": 52.889,
+    "end": 53.192
+  },
+  {
+    "idx": 116,
+    "word": "penasaran",
+    "lang": "id",
+    "start": 53.193,
+    "end": 53.928
+  }
+]

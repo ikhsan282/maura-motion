@@ -1,0 +1,695 @@
+[
+  {
+    "idx": 0,
+    "word": "Over",
+    "lang": "en",
+    "start": 0.094,
+    "end": 0.295
+  },
+  {
+    "idx": 1,
+    "word": "seventy",
+    "lang": "en",
+    "start": 0.307,
+    "end": 0.672
+  },
+  {
+    "idx": 2,
+    "word": "percent",
+    "lang": "en",
+    "start": 0.684,
+    "end": 1.038
+  },
+  {
+    "idx": 3,
+    "word": "of",
+    "lang": "en",
+    "start": 1.05,
+    "end": 1.144
+  },
+  {
+    "idx": 4,
+    "word": "buyers",
+    "lang": "en",
+    "start": 1.156,
+    "end": 1.545
+  },
+  {
+    "idx": 5,
+    "word": "pick",
+    "lang": "en",
+    "start": 1.557,
+    "end": 1.816
+  },
+  {
+    "idx": 6,
+    "word": "the",
+    "lang": "en",
+    "start": 1.828,
+    "end": 1.922
+  },
+  {
+    "idx": 7,
+    "word": "priciest",
+    "lang": "en",
+    "start": 1.934,
+    "end": 2.512
+  },
+  {
+    "idx": 8,
+    "word": "option",
+    "lang": "en",
+    "start": 2.524,
+    "end": 2.925
+  },
+  {
+    "idx": 9,
+    "word": "when",
+    "lang": "en",
+    "start": 3.078,
+    "end": 3.172
+  },
+  {
+    "idx": 10,
+    "word": "a",
+    "lang": "en",
+    "start": 3.184,
+    "end": 3.219
+  },
+  {
+    "idx": 11,
+    "word": "store",
+    "lang": "en",
+    "start": 3.231,
+    "end": 3.55
+  },
+  {
+    "idx": 12,
+    "word": "drops",
+    "lang": "en",
+    "start": 3.561,
+    "end": 3.986
+  },
+  {
+    "idx": 13,
+    "word": "one",
+    "lang": "en",
+    "start": 3.998,
+    "end": 4.292
+  },
+  {
+    "idx": 14,
+    "word": "sneaky",
+    "lang": "en",
+    "start": 4.304,
+    "end": 4.752
+  },
+  {
+    "idx": 15,
+    "word": "fake",
+    "lang": "en",
+    "start": 4.764,
+    "end": 5.13
+  },
+  {
+    "idx": 16,
+    "word": "middle",
+    "lang": "en",
+    "start": 5.141,
+    "end": 5.377
+  },
+  {
+    "idx": 17,
+    "word": "tier",
+    "lang": "en",
+    "start": 5.389,
+    "end": 5.743
+  },
+  {
+    "idx": 18,
+    "word": "That",
+    "lang": "en",
+    "start": 6.144,
+    "end": 6.238
+  },
+  {
+    "idx": 19,
+    "word": "is",
+    "lang": "en",
+    "start": 6.25,
+    "end": 6.333
+  },
+  {
+    "idx": 20,
+    "word": "not",
+    "lang": "en",
+    "start": 6.344,
+    "end": 6.592
+  },
+  {
+    "idx": 21,
+    "word": "an",
+    "lang": "en",
+    "start": 6.604,
+    "end": 6.686
+  },
+  {
+    "idx": 22,
+    "word": "accident",
+    "lang": "en",
+    "start": 6.698,
+    "end": 7.182
+  },
+  {
+    "idx": 23,
+    "word": "it",
+    "lang": "en",
+    "start": 7.476,
+    "end": 7.535
+  },
+  {
+    "idx": 24,
+    "word": "is",
+    "lang": "en",
+    "start": 7.547,
+    "end": 7.63
+  },
+  {
+    "idx": 25,
+    "word": "the",
+    "lang": "en",
+    "start": 7.641,
+    "end": 7.724
+  },
+  {
+    "idx": 26,
+    "word": "classic",
+    "lang": "en",
+    "start": 7.736,
+    "end": 8.314
+  },
+  {
+    "idx": 27,
+    "word": "Decoy",
+    "lang": "en",
+    "start": 8.325,
+    "end": 8.762
+  },
+  {
+    "idx": 28,
+    "word": "Effect",
+    "lang": "en",
+    "start": 8.774,
+    "end": 9.269
+  },
+  {
+    "idx": 29,
+    "word": "Look",
+    "lang": "en",
+    "start": 9.646,
+    "end": 9.764
+  },
+  {
+    "idx": 30,
+    "word": "at",
+    "lang": "en",
+    "start": 9.776,
+    "end": 9.835
+  },
+  {
+    "idx": 31,
+    "word": "the",
+    "lang": "en",
+    "start": 9.847,
+    "end": 9.917
+  },
+  {
+    "idx": 32,
+    "word": "board",
+    "lang": "en",
+    "start": 9.929,
+    "end": 10.248
+  },
+  {
+    "idx": 33,
+    "word": "Small",
+    "lang": "en",
+    "start": 10.601,
+    "end": 10.979
+  },
+  {
+    "idx": 34,
+    "word": "is",
+    "lang": "en",
+    "start": 10.991,
+    "end": 11.108
+  },
+  {
+    "idx": 35,
+    "word": "three",
+    "lang": "en",
+    "start": 11.12,
+    "end": 11.309
+  },
+  {
+    "idx": 36,
+    "word": "dollars",
+    "lang": "en",
+    "start": 11.321,
+    "end": 11.851
+  },
+  {
+    "idx": 37,
+    "word": "Medium",
+    "lang": "en",
+    "start": 12.075,
+    "end": 12.441
+  },
+  {
+    "idx": 38,
+    "word": "is",
+    "lang": "en",
+    "start": 12.512,
+    "end": 12.594
+  },
+  {
+    "idx": 39,
+    "word": "five-fifty",
+    "lang": "en",
+    "start": 12.606,
+    "end": 13.361
+  },
+  {
+    "idx": 40,
+    "word": "and",
+    "lang": "en",
+    "start": 13.608,
+    "end": 13.762
+  },
+  {
+    "idx": 41,
+    "word": "Large",
+    "lang": "en",
+    "start": 13.774,
+    "end": 14.116
+  },
+  {
+    "idx": 42,
+    "word": "is",
+    "lang": "en",
+    "start": 14.127,
+    "end": 14.245
+  },
+  {
+    "idx": 43,
+    "word": "just",
+    "lang": "en",
+    "start": 14.257,
+    "end": 14.54
+  },
+  {
+    "idx": 44,
+    "word": "six",
+    "lang": "en",
+    "start": 14.552,
+    "end": 14.823
+  },
+  {
+    "idx": 45,
+    "word": "dollars",
+    "lang": "en",
+    "start": 14.835,
+    "end": 15.33
+  },
+  {
+    "idx": 46,
+    "word": "For",
+    "lang": "en",
+    "start": 15.767,
+    "end": 15.861
+  },
+  {
+    "idx": 47,
+    "word": "fifty",
+    "lang": "en",
+    "start": 15.873,
+    "end": 16.156
+  },
+  {
+    "idx": 48,
+    "word": "cents",
+    "lang": "en",
+    "start": 16.167,
+    "end": 16.403
+  },
+  {
+    "idx": 49,
+    "word": "more",
+    "lang": "en",
+    "start": 16.415,
+    "end": 16.71
+  },
+  {
+    "idx": 50,
+    "word": "Large",
+    "lang": "en",
+    "start": 17.064,
+    "end": 17.347
+  },
+  {
+    "idx": 51,
+    "word": "looks",
+    "lang": "en",
+    "start": 17.358,
+    "end": 17.559
+  },
+  {
+    "idx": 52,
+    "word": "like",
+    "lang": "en",
+    "start": 17.571,
+    "end": 17.724
+  },
+  {
+    "idx": 53,
+    "word": "an",
+    "lang": "en",
+    "start": 17.736,
+    "end": 17.854
+  },
+  {
+    "idx": 54,
+    "word": "unbeatable",
+    "lang": "en",
+    "start": 17.866,
+    "end": 18.502
+  },
+  {
+    "idx": 55,
+    "word": "bargain",
+    "lang": "en",
+    "start": 18.514,
+    "end": 18.892
+  },
+  {
+    "idx": 56,
+    "word": "compared",
+    "lang": "en",
+    "start": 18.903,
+    "end": 19.304
+  },
+  {
+    "idx": 57,
+    "word": "to",
+    "lang": "en",
+    "start": 19.316,
+    "end": 19.375
+  },
+  {
+    "idx": 58,
+    "word": "Medium",
+    "lang": "en",
+    "start": 19.387,
+    "end": 19.823
+  },
+  {
+    "idx": 59,
+    "word": "The",
+    "lang": "en",
+    "start": 20.212,
+    "end": 20.283
+  },
+  {
+    "idx": 60,
+    "word": "Medium",
+    "lang": "en",
+    "start": 20.295,
+    "end": 20.625
+  },
+  {
+    "idx": 61,
+    "word": "price",
+    "lang": "en",
+    "start": 20.637,
+    "end": 21.002
+  },
+  {
+    "idx": 62,
+    "word": "was",
+    "lang": "en",
+    "start": 21.014,
+    "end": 21.179
+  },
+  {
+    "idx": 63,
+    "word": "never",
+    "lang": "en",
+    "start": 21.191,
+    "end": 21.509
+  },
+  {
+    "idx": 64,
+    "word": "meant",
+    "lang": "en",
+    "start": 21.521,
+    "end": 21.698
+  },
+  {
+    "idx": 65,
+    "word": "to",
+    "lang": "en",
+    "start": 21.71,
+    "end": 21.769
+  },
+  {
+    "idx": 66,
+    "word": "sell",
+    "lang": "en",
+    "start": 21.781,
+    "end": 22.146
+  },
+  {
+    "idx": 67,
+    "word": "it",
+    "lang": "en",
+    "start": 22.5,
+    "end": 22.547
+  },
+  {
+    "idx": 68,
+    "word": "was",
+    "lang": "en",
+    "start": 22.559,
+    "end": 22.724
+  },
+  {
+    "idx": 69,
+    "word": "engineered",
+    "lang": "en",
+    "start": 22.736,
+    "end": 23.266
+  },
+  {
+    "idx": 70,
+    "word": "purely",
+    "lang": "en",
+    "start": 23.278,
+    "end": 23.762
+  },
+  {
+    "idx": 71,
+    "word": "to",
+    "lang": "en",
+    "start": 23.774,
+    "end": 23.88
+  },
+  {
+    "idx": 72,
+    "word": "make",
+    "lang": "en",
+    "start": 23.892,
+    "end": 24.127
+  },
+  {
+    "idx": 73,
+    "word": "Large",
+    "lang": "en",
+    "start": 24.139,
+    "end": 24.528
+  },
+  {
+    "idx": 74,
+    "word": "feel",
+    "lang": "en",
+    "start": 24.54,
+    "end": 24.941
+  },
+  {
+    "idx": 75,
+    "word": "irresistible",
+    "lang": "en",
+    "start": 25.13,
+    "end": 25.837
+  },
+  {
+    "idx": 76,
+    "word": "Before",
+    "lang": "en",
+    "start": 26.226,
+    "end": 26.486
+  },
+  {
+    "idx": 77,
+    "word": "you",
+    "lang": "en",
+    "start": 26.498,
+    "end": 26.639
+  },
+  {
+    "idx": 78,
+    "word": "upgrade",
+    "lang": "en",
+    "start": 26.651,
+    "end": 27.087
+  },
+  {
+    "idx": 79,
+    "word": "next",
+    "lang": "en",
+    "start": 27.099,
+    "end": 27.358
+  },
+  {
+    "idx": 80,
+    "word": "time",
+    "lang": "en",
+    "start": 27.37,
+    "end": 27.677
+  },
+  {
+    "idx": 81,
+    "word": "ask",
+    "lang": "en",
+    "start": 28.054,
+    "end": 28.267
+  },
+  {
+    "idx": 82,
+    "word": "yourself",
+    "lang": "en",
+    "start": 28.278,
+    "end": 28.738
+  },
+  {
+    "idx": 83,
+    "word": "if",
+    "lang": "en",
+    "start": 29.198,
+    "end": 29.281
+  },
+  {
+    "idx": 84,
+    "word": "the",
+    "lang": "en",
+    "start": 29.292,
+    "end": 29.363
+  },
+  {
+    "idx": 85,
+    "word": "Medium",
+    "lang": "en",
+    "start": 29.375,
+    "end": 29.752
+  },
+  {
+    "idx": 86,
+    "word": "vanished",
+    "lang": "en",
+    "start": 29.764,
+    "end": 30.236
+  },
+  {
+    "idx": 87,
+    "word": "would",
+    "lang": "en",
+    "start": 30.425,
+    "end": 30.554
+  },
+  {
+    "idx": 88,
+    "word": "you",
+    "lang": "en",
+    "start": 30.566,
+    "end": 30.637
+  },
+  {
+    "idx": 89,
+    "word": "still",
+    "lang": "en",
+    "start": 30.649,
+    "end": 30.861
+  },
+  {
+    "idx": 90,
+    "word": "pay",
+    "lang": "en",
+    "start": 30.873,
+    "end": 31.038
+  },
+  {
+    "idx": 91,
+    "word": "six",
+    "lang": "en",
+    "start": 31.05,
+    "end": 31.285
+  },
+  {
+    "idx": 92,
+    "word": "dollars",
+    "lang": "en",
+    "start": 31.297,
+    "end": 31.792
+  },
+  {
+    "idx": 93,
+    "word": "Drop",
+    "lang": "en",
+    "start": 32.182,
+    "end": 32.394
+  },
+  {
+    "idx": 94,
+    "word": "your",
+    "lang": "en",
+    "start": 32.406,
+    "end": 32.512
+  },
+  {
+    "idx": 95,
+    "word": "go-to",
+    "lang": "en",
+    "start": 32.524,
+    "end": 32.771
+  },
+  {
+    "idx": 96,
+    "word": "coffee",
+    "lang": "en",
+    "start": 32.783,
+    "end": 33.172
+  },
+  {
+    "idx": 97,
+    "word": "size",
+    "lang": "en",
+    "start": 33.184,
+    "end": 33.479
+  },
+  {
+    "idx": 98,
+    "word": "below",
+    "lang": "en",
+    "start": 33.491,
+    "end": 33.856
+  }
+]

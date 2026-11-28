@@ -1,0 +1,869 @@
+{
+  "dur": 53.84,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 18.67,
+      "title": "01 · Kejayaan BBM & Keyboard QWERTY",
+      "tag": "PUNCAK 2008–2009"
+    },
+    {
+      "id": 2,
+      "start": 18.67,
+      "end": 31.18,
+      "title": "02 · Terlambat Baca Ekosistem Aplikasi",
+      "tag": "ERA LAYAR SENTUH"
+    },
+    {
+      "id": 3,
+      "start": 31.18,
+      "end": 40.38,
+      "title": "03 · Grafik Kejatuhan 2010–2015",
+      "tag": "ANJLOK 20% -> <1%"
+    },
+    {
+      "id": 4,
+      "start": 40.38,
+      "end": 53.84,
+      "title": "04 · CTA Kenangan HP Dulu",
+      "tag": "HUKUM INOVASI"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Tahun",
+      "lang": "id",
+      "start": 0.1,
+      "end": 0.509
+    },
+    {
+      "idx": 1,
+      "word": "dua",
+      "lang": "id",
+      "start": 0.509,
+      "end": 0.661
+    },
+    {
+      "idx": 2,
+      "word": "ribu",
+      "lang": "id",
+      "start": 0.661,
+      "end": 0.883
+    },
+    {
+      "idx": 3,
+      "word": "delapan",
+      "lang": "id",
+      "start": 0.883,
+      "end": 1.221
+    },
+    {
+      "idx": 4,
+      "word": "hampir",
+      "lang": "id",
+      "start": 1.222,
+      "end": 1.677
+    },
+    {
+      "idx": 5,
+      "word": "semua",
+      "lang": "id",
+      "start": 1.677,
+      "end": 2.016
+    },
+    {
+      "idx": 6,
+      "word": "bos",
+      "lang": "id",
+      "start": 2.016,
+      "end": 2.39
+    },
+    {
+      "idx": 7,
+      "word": "dan",
+      "lang": "id",
+      "start": 2.39,
+      "end": 2.577
+    },
+    {
+      "idx": 8,
+      "word": "profesional",
+      "lang": "id",
+      "start": 2.577,
+      "end": 3.243
+    },
+    {
+      "idx": 9,
+      "word": "bangga",
+      "lang": "id",
+      "start": 3.243,
+      "end": 3.71
+    },
+    {
+      "idx": 10,
+      "word": "memakai",
+      "lang": "id",
+      "start": 3.71,
+      "end": 4.13
+    },
+    {
+      "idx": 11,
+      "word": "BlackBerry",
+      "lang": "id",
+      "start": 4.13,
+      "end": 4.668
+    },
+    {
+      "idx": 12,
+      "word": "Messenger",
+      "lang": "id",
+      "start": 4.668,
+      "end": 5.334
+    },
+    {
+      "idx": 13,
+      "word": "kok",
+      "lang": "id",
+      "start": 5.661,
+      "end": 5.813
+    },
+    {
+      "idx": 14,
+      "word": "cuma",
+      "lang": "id",
+      "start": 5.813,
+      "end": 6.116
+    },
+    {
+      "idx": 15,
+      "word": "lima",
+      "lang": "id",
+      "start": 6.116,
+      "end": 6.373
+    },
+    {
+      "idx": 16,
+      "word": "tahun",
+      "lang": "id",
+      "start": 6.373,
+      "end": 6.747
+    },
+    {
+      "idx": 17,
+      "word": "berselang",
+      "lang": "id",
+      "start": 6.747,
+      "end": 7.121
+    },
+    {
+      "idx": 18,
+      "word": "langsung",
+      "lang": "id",
+      "start": 7.121,
+      "end": 7.53
+    },
+    {
+      "idx": 19,
+      "word": "tersingkir",
+      "lang": "id",
+      "start": 7.53,
+      "end": 8.207
+    },
+    {
+      "idx": 20,
+      "word": "Pada",
+      "lang": "id",
+      "start": 8.984,
+      "end": 9.369
+    },
+    {
+      "idx": 21,
+      "word": "puncaknya",
+      "lang": "id",
+      "start": 9.369,
+      "end": 9.918
+    },
+    {
+      "idx": 22,
+      "word": "di",
+      "lang": "id",
+      "start": 9.918,
+      "end": 10.023
+    },
+    {
+      "idx": 23,
+      "word": "tahun",
+      "lang": "id",
+      "start": 10.023,
+      "end": 10.374
+    },
+    {
+      "idx": 24,
+      "word": "dua",
+      "lang": "id",
+      "start": 10.374,
+      "end": 10.596
+    },
+    {
+      "idx": 25,
+      "word": "ribu",
+      "lang": "id",
+      "start": 10.596,
+      "end": 10.794
+    },
+    {
+      "idx": 26,
+      "word": "sembilan",
+      "lang": "id",
+      "start": 10.794,
+      "end": 11.39
+    },
+    {
+      "idx": 27,
+      "word": "BlackBerry",
+      "lang": "id",
+      "start": 11.764,
+      "end": 12.266
+    },
+    {
+      "idx": 28,
+      "word": "menguasai",
+      "lang": "id",
+      "start": 12.266,
+      "end": 12.827
+    },
+    {
+      "idx": 29,
+      "word": "separuh",
+      "lang": "id",
+      "start": 12.827,
+      "end": 13.236
+    },
+    {
+      "idx": 30,
+      "word": "pasar",
+      "lang": "id",
+      "start": 13.236,
+      "end": 13.551
+    },
+    {
+      "idx": 31,
+      "word": "ponsel",
+      "lang": "id",
+      "start": 13.551,
+      "end": 13.949
+    },
+    {
+      "idx": 32,
+      "word": "pintar",
+      "lang": "id",
+      "start": 13.949,
+      "end": 14.299
+    },
+    {
+      "idx": 33,
+      "word": "bisnis",
+      "lang": "id",
+      "start": 14.299,
+      "end": 14.883
+    },
+    {
+      "idx": 34,
+      "word": "berkat",
+      "lang": "id",
+      "start": 14.883,
+      "end": 15.222
+    },
+    {
+      "idx": 35,
+      "word": "keamanan",
+      "lang": "id",
+      "start": 15.222,
+      "end": 15.678
+    },
+    {
+      "idx": 36,
+      "word": "email",
+      "lang": "id",
+      "start": 15.678,
+      "end": 16.168
+    },
+    {
+      "idx": 37,
+      "word": "dan",
+      "lang": "id",
+      "start": 16.168,
+      "end": 16.39
+    },
+    {
+      "idx": 38,
+      "word": "papan",
+      "lang": "id",
+      "start": 16.39,
+      "end": 16.752
+    },
+    {
+      "idx": 39,
+      "word": "ketik",
+      "lang": "id",
+      "start": 16.752,
+      "end": 17.044
+    },
+    {
+      "idx": 40,
+      "word": "fisik",
+      "lang": "id",
+      "start": 17.044,
+      "end": 17.453
+    },
+    {
+      "idx": 41,
+      "word": "QWERTY",
+      "lang": "id",
+      "start": 17.453,
+      "end": 18.026
+    },
+    {
+      "idx": 42,
+      "word": "Namun",
+      "lang": "id",
+      "start": 18.812,
+      "end": 19.291
+    },
+    {
+      "idx": 43,
+      "word": "saat",
+      "lang": "id",
+      "start": 19.291,
+      "end": 19.571
+    },
+    {
+      "idx": 44,
+      "word": "layar",
+      "lang": "id",
+      "start": 19.571,
+      "end": 19.828
+    },
+    {
+      "idx": 45,
+      "word": "sentuh",
+      "lang": "id",
+      "start": 19.828,
+      "end": 20.214
+    },
+    {
+      "idx": 46,
+      "word": "kapasitif",
+      "lang": "id",
+      "start": 20.214,
+      "end": 20.774
+    },
+    {
+      "idx": 47,
+      "word": "muncul",
+      "lang": "id",
+      "start": 20.774,
+      "end": 21.207
+    },
+    {
+      "idx": 48,
+      "word": "bersama",
+      "lang": "id",
+      "start": 21.207,
+      "end": 21.65
+    },
+    {
+      "idx": 49,
+      "word": "ribuan",
+      "lang": "id",
+      "start": 21.65,
+      "end": 22.001
+    },
+    {
+      "idx": 50,
+      "word": "aplikasi",
+      "lang": "id",
+      "start": 22.001,
+      "end": 22.608
+    },
+    {
+      "idx": 51,
+      "word": "pihak",
+      "lang": "id",
+      "start": 22.608,
+      "end": 22.947
+    },
+    {
+      "idx": 52,
+      "word": "ketiga",
+      "lang": "id",
+      "start": 22.947,
+      "end": 23.566
+    },
+    {
+      "idx": 53,
+      "word": "manajemen",
+      "lang": "id",
+      "start": 23.928,
+      "end": 24.454
+    },
+    {
+      "idx": 54,
+      "word": "BlackBerry",
+      "lang": "id",
+      "start": 24.454,
+      "end": 24.945
+    },
+    {
+      "idx": 55,
+      "word": "terlalu",
+      "lang": "id",
+      "start": 24.945,
+      "end": 25.33
+    },
+    {
+      "idx": 56,
+      "word": "yakin",
+      "lang": "id",
+      "start": 25.33,
+      "end": 25.774
+    },
+    {
+      "idx": 57,
+      "word": "bahwa",
+      "lang": "id",
+      "start": 25.774,
+      "end": 26.02
+    },
+    {
+      "idx": 58,
+      "word": "pekerja",
+      "lang": "id",
+      "start": 26.02,
+      "end": 26.499
+    },
+    {
+      "idx": 59,
+      "word": "tidak",
+      "lang": "id",
+      "start": 26.499,
+      "end": 26.814
+    },
+    {
+      "idx": 60,
+      "word": "butuh",
+      "lang": "id",
+      "start": 26.814,
+      "end": 27.141
+    },
+    {
+      "idx": 61,
+      "word": "aplikasi",
+      "lang": "id",
+      "start": 27.141,
+      "end": 27.667
+    },
+    {
+      "idx": 62,
+      "word": "hiburan",
+      "lang": "id",
+      "start": 27.667,
+      "end": 28.263
+    },
+    {
+      "idx": 63,
+      "word": "dan",
+      "lang": "id",
+      "start": 28.263,
+      "end": 28.496
+    },
+    {
+      "idx": 64,
+      "word": "tetap",
+      "lang": "id",
+      "start": 28.496,
+      "end": 28.847
+    },
+    {
+      "idx": 65,
+      "word": "mengandalkan",
+      "lang": "id",
+      "start": 28.847,
+      "end": 29.407
+    },
+    {
+      "idx": 66,
+      "word": "papan",
+      "lang": "id",
+      "start": 29.407,
+      "end": 29.84
+    },
+    {
+      "idx": 67,
+      "word": "ketik",
+      "lang": "id",
+      "start": 29.84,
+      "end": 30.097
+    },
+    {
+      "idx": 68,
+      "word": "fisik",
+      "lang": "id",
+      "start": 30.097,
+      "end": 30.541
+    },
+    {
+      "idx": 69,
+      "word": "Akibatnya",
+      "lang": "id",
+      "start": 31.323,
+      "end": 31.978
+    },
+    {
+      "idx": 70,
+      "word": "dalam",
+      "lang": "id",
+      "start": 31.978,
+      "end": 32.223
+    },
+    {
+      "idx": 71,
+      "word": "hitungan",
+      "lang": "id",
+      "start": 32.223,
+      "end": 32.632
+    },
+    {
+      "idx": 72,
+      "word": "lima",
+      "lang": "id",
+      "start": 32.632,
+      "end": 32.924
+    },
+    {
+      "idx": 73,
+      "word": "tahun",
+      "lang": "id",
+      "start": 32.924,
+      "end": 33.321
+    },
+    {
+      "idx": 74,
+      "word": "sejak",
+      "lang": "id",
+      "start": 33.321,
+      "end": 33.671
+    },
+    {
+      "idx": 75,
+      "word": "dua",
+      "lang": "id",
+      "start": 33.672,
+      "end": 33.893
+    },
+    {
+      "idx": 76,
+      "word": "ribu",
+      "lang": "id",
+      "start": 33.893,
+      "end": 34.08
+    },
+    {
+      "idx": 77,
+      "word": "sepuluh",
+      "lang": "id",
+      "start": 34.08,
+      "end": 34.548
+    },
+    {
+      "idx": 78,
+      "word": "hingga",
+      "lang": "id",
+      "start": 34.548,
+      "end": 34.933
+    },
+    {
+      "idx": 79,
+      "word": "dua",
+      "lang": "id",
+      "start": 34.933,
+      "end": 35.202
+    },
+    {
+      "idx": 80,
+      "word": "ribu",
+      "lang": "id",
+      "start": 35.202,
+      "end": 35.389
+    },
+    {
+      "idx": 81,
+      "word": "lima",
+      "lang": "id",
+      "start": 35.389,
+      "end": 35.611
+    },
+    {
+      "idx": 82,
+      "word": "belas",
+      "lang": "id",
+      "start": 35.611,
+      "end": 36.043
+    },
+    {
+      "idx": 83,
+      "word": "pangsa",
+      "lang": "id",
+      "start": 36.358,
+      "end": 36.756
+    },
+    {
+      "idx": 84,
+      "word": "pasar",
+      "lang": "id",
+      "start": 36.756,
+      "end": 37.083
+    },
+    {
+      "idx": 85,
+      "word": "global",
+      "lang": "id",
+      "start": 37.083,
+      "end": 37.48
+    },
+    {
+      "idx": 86,
+      "word": "mereka",
+      "lang": "id",
+      "start": 37.48,
+      "end": 37.772
+    },
+    {
+      "idx": 87,
+      "word": "anjlok",
+      "lang": "id",
+      "start": 37.772,
+      "end": 38.321
+    },
+    {
+      "idx": 88,
+      "word": "dari",
+      "lang": "id",
+      "start": 38.321,
+      "end": 38.555
+    },
+    {
+      "idx": 89,
+      "word": "dua",
+      "lang": "id",
+      "start": 38.555,
+      "end": 38.823
+    },
+    {
+      "idx": 90,
+      "word": "puluh",
+      "lang": "id",
+      "start": 38.823,
+      "end": 39.01
+    },
+    {
+      "idx": 91,
+      "word": "persen",
+      "lang": "id",
+      "start": 39.01,
+      "end": 39.349
+    },
+    {
+      "idx": 92,
+      "word": "menjadi",
+      "lang": "id",
+      "start": 39.349,
+      "end": 39.91
+    },
+    {
+      "idx": 93,
+      "word": "di",
+      "lang": "id",
+      "start": 39.91,
+      "end": 40.038
+    },
+    {
+      "idx": 94,
+      "word": "bawah",
+      "lang": "id",
+      "start": 40.038,
+      "end": 40.4
+    },
+    {
+      "idx": 95,
+      "word": "satu",
+      "lang": "id",
+      "start": 40.4,
+      "end": 40.716
+    },
+    {
+      "idx": 96,
+      "word": "persen",
+      "lang": "id",
+      "start": 40.716,
+      "end": 41.277
+    },
+    {
+      "idx": 97,
+      "word": "Pelajarannya",
+      "lang": "id",
+      "start": 42.057,
+      "end": 42.734
+    },
+    {
+      "idx": 98,
+      "word": "jelas",
+      "lang": "id",
+      "start": 42.734,
+      "end": 43.284
+    },
+    {
+      "idx": 99,
+      "word": "kesuksesan",
+      "lang": "id",
+      "start": 43.599,
+      "end": 44.241
+    },
+    {
+      "idx": 100,
+      "word": "fitur",
+      "lang": "id",
+      "start": 44.241,
+      "end": 44.569
+    },
+    {
+      "idx": 101,
+      "word": "masa",
+      "lang": "id",
+      "start": 44.569,
+      "end": 44.861
+    },
+    {
+      "idx": 102,
+      "word": "lalu",
+      "lang": "id",
+      "start": 44.861,
+      "end": 45.188
+    },
+    {
+      "idx": 103,
+      "word": "sering",
+      "lang": "id",
+      "start": 45.188,
+      "end": 45.538
+    },
+    {
+      "idx": 104,
+      "word": "membuat",
+      "lang": "id",
+      "start": 45.538,
+      "end": 45.842
+    },
+    {
+      "idx": 105,
+      "word": "perusahaan",
+      "lang": "id",
+      "start": 45.842,
+      "end": 46.426
+    },
+    {
+      "idx": 106,
+      "word": "lambat",
+      "lang": "id",
+      "start": 46.426,
+      "end": 46.882
+    },
+    {
+      "idx": 107,
+      "word": "membaca",
+      "lang": "id",
+      "start": 46.882,
+      "end": 47.279
+    },
+    {
+      "idx": 108,
+      "word": "perubahan",
+      "lang": "id",
+      "start": 47.279,
+      "end": 47.816
+    },
+    {
+      "idx": 109,
+      "word": "kebutuhan",
+      "lang": "id",
+      "start": 47.816,
+      "end": 48.377
+    },
+    {
+      "idx": 110,
+      "word": "konsumen",
+      "lang": "id",
+      "start": 48.377,
+      "end": 48.926
+    },
+    {
+      "idx": 111,
+      "word": "masa",
+      "lang": "id",
+      "start": 48.926,
+      "end": 49.253
+    },
+    {
+      "idx": 112,
+      "word": "depan",
+      "lang": "id",
+      "start": 49.253,
+      "end": 49.791
+    },
+    {
+      "idx": 113,
+      "word": "Pernah",
+      "lang": "id",
+      "start": 50.573,
+      "end": 51.052
+    },
+    {
+      "idx": 114,
+      "word": "punya",
+      "lang": "id",
+      "start": 51.052,
+      "end": 51.344
+    },
+    {
+      "idx": 115,
+      "word": "ponsel",
+      "lang": "id",
+      "start": 51.344,
+      "end": 51.812
+    },
+    {
+      "idx": 116,
+      "word": "QWERTY",
+      "lang": "id",
+      "start": 51.812,
+      "end": 52.279
+    },
+    {
+      "idx": 117,
+      "word": "legendaris",
+      "lang": "id",
+      "start": 52.279,
+      "end": 52.886
+    },
+    {
+      "idx": 118,
+      "word": "dulu",
+      "lang": "id",
+      "start": 52.886,
+      "end": 53.319
+    }
+  ],
+  "hookB": null
+}

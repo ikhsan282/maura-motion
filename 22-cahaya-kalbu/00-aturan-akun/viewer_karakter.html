@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luminous Stickman &amp; Mood Viewer - 22-cahaya-kalbu (@cahayakalbu.id)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #07080c;
+      color: #f8fafc;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 14px 24px;
+      background: #11141d;
+      border-bottom: 2px solid #2a2f3d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { font-size: 16px; font-weight: 800; color: #f5b82e; }
+    header .subtitle { font-size: 12px; color: #94a3b8; }
+    #stage-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: radial-gradient(circle at 50% 45%, #141926 0%, #050608 75%);
+    }
+    canvas {
+      border: 2px solid #2a2f3d;
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75);
+      background: #050507;
+      max-height: 76vh;
+      width: auto;
+    }
+    #ui-panel {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(17, 20, 29, 0.94);
+      border: 2px solid #2a2f3d;
+      padding: 12px 20px;
+      border-radius: 12px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      z-index: 10;
+    }
+    .panel-section { display: flex; flex-direction: column; gap: 6px; }
+    .panel-title { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #f5b82e; font-weight: 800; }
+    .btn-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    button {
+      background: #07080c;
+      border: 1.5px solid #2a2f3d;
+      color: #f1f5f9;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover, button.active { background: #f5b82e; color: #07080c; border-color: #f5b82e; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>✨ CAHAYA KALBU · Luminous Character &amp; Mood Viewer</h1>
+      <div class="subtitle">22-cahaya-kalbu (@cahayakalbu.id) — Neon-Bloom Stickman + Mirror Floor + 4 Emotional Moods</div>
+    </div>
+  </header>
+  <div id="stage-wrap">
+    <canvas id="cv" width="540" height="720"></canvas>
+    <div id="ui-panel">
+      <div class="panel-section">
+        <div class="panel-title">Pose Karakter</div>
+        <div class="btn-group">
+          <button class="active" onclick="setPose('walk', this)">Jalan</button>
+          <button onclick="setPose('kneel', this)">Bersimpuh</button>
+          <button onclick="setPose('dua_hands', this)">Berdoa</button>
+          <button onclick="setPose('lift_sky', this)">Angkat Cahaya</button>
+          <button onclick="setPose('embrace_orb', this)">Peluk Cahaya</button>
+        </div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-title">Atmosfer Emosi</div>
+        <div class="btn-group">
+          <button class="active" onclick="setMood('obsidian', this)">Obsidian</button>
+          <button onclick="setMood('crimson', this)">Crimson + Retak</button>
+          <button onclick="setMood('midnight', this)">Midnight Sunyi</button>
+          <button onclick="setMood('golden', this)">Golden God Rays</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const cv = document.getElementById('cv');
+    const c = cv.getContext('2d');
+    const W = 540, H = 720, FLOOR_Y = 500;
+    let curPose = 'walk', curMood = 'obsidian';
+
+    const MOODS = {
+      obsidian: { top: '#060504', hor: '#26190d', glow: [255, 204, 118], floor: '#060504' },
+      crimson:  { top: '#1a0402', hor: '#76180b', glow: [255, 92, 46], floor: '#100302' },
+      midnight: { top: '#030713', hor: '#122a54', glow: [134, 196, 255], floor: '#03060e' },
+      golden:   { top: '#130c04', hor: '#684416', glow: [255, 218, 114], floor: '#0b0703' }
+    };
+
+    function setPose(p, btn) {
+      curPose = p;
+      btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    function setMood(m, btn) {
+      curMood = m;
+      btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function strokeChain(pts, w, col, blur, blurCol) {
+      c.lineCap = 'round'; c.lineJoin = 'round';
+      c.strokeStyle = col; c.lineWidth = w;
+      c.shadowBlur = blur; c.shadowColor = blurCol;
+      c.beginPath(); c.moveTo(pts[0][0], pts[0][1]);
+      for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]);
+      c.stroke();
+    }
+
+    function buildPose(t) {
+      const x = W / 2, fY = FLOOR_Y;
+      if (curPose === 'kneel') {
+        const hip = [x - 16, fY - 30], sh = [x + 6, hip[1] - 48], hd = [sh[0] + 14, sh[1] - 26];
+        return {
+          hip, sh, hd, hr: 22,
+          lLeg: [hip, [x + 14, fY - 6], [x - 22, fY]], rLeg: [hip, [x + 18, fY - 4], [x - 16, fY]],
+          lArm: [sh, [sh[0] + 12, sh[1] + 24], [x + 16, fY - 12]], rArm: [sh, [sh[0] + 18, sh[1] + 26], [x + 20, fY - 10]]
+        };
+      }
+      if (curPose === 'dua_hands') {
+        const hip = [x, fY - 78], sh = [x + 4, hip[1] - 63], hd = [sh[0] + 2, sh[1] - 34];
+        return {
+          hip, sh, hd, hr: 22,
+          lLeg: [hip, [x - 10, fY - 38], [x - 14, fY]], rLeg: [hip, [x + 10, fY - 38], [x + 14, fY]],
+          lArm: [sh, [sh[0] + 18, sh[1] + 14], [sh[0] + 32, sh[1] - 18]], rArm: [sh, [sh[0] + 22, sh[1] + 10], [sh[0] + 36, sh[1] - 20]]
+        };
+      }
+      if (curPose === 'lift_sky') {
+        const hip = [x, fY - 78], sh = [x, hip[1] - 64], hd = [sh[0], sh[1] - 34];
+        return {
+          hip, sh, hd, hr: 22,
+          lLeg: [hip, [x - 10, fY - 38], [x - 14, fY]], rLeg: [hip, [x + 10, fY - 38], [x + 14, fY]],
+          lArm: [sh, [sh[0] - 24, sh[1] - 32], [sh[0] - 12, sh[1] - 72]], rArm: [sh, [sh[0] + 24, sh[1] - 32], [sh[0] + 12, sh[1] - 72]]
+        };
+      }
+      if (curPose === 'embrace_orb') {
+        const hip = [x, fY - 78], sh = [x, hip[1] - 64], hd = [sh[0], sh[1] - 34];
+        return {
+          hip, sh, hd, hr: 22,
+          lLeg: [hip, [x - 10, fY - 38], [x - 14, fY]], rLeg: [hip, [x + 10, fY - 38], [x + 14, fY]],
+          lArm: [sh, [sh[0] - 28, sh[1] + 14], [sh[0] - 8, sh[1] + 28]], rArm: [sh, [sh[0] + 28, sh[1] + 14], [sh[0] + 8, sh[1] + 28]]
+        };
+      }
+      const ph = t * 4.2, bob = Math.abs(Math.sin(ph)) * 5, st = Math.sin(ph) * 22;
+      const hip = [x, fY - 76 - bob], sh = [x + 6, hip[1] - 62], hd = [sh[0] + 3, sh[1] - 34];
+      return {
+        hip, sh, hd, hr: 22,
+        lLeg: [hip, [x - st * 0.45, fY - 38], [x - st, fY]], rLeg: [hip, [x + st * 0.45, fY - 38], [x + st, fY]],
+        lArm: [sh, [sh[0] + st * 0.3, sh[1] + 28], [sh[0] + st * 0.65, sh[1] + 54]], rArm: [sh, [sh[0] - st * 0.3, sh[1] + 28], [sh[0] - st * 0.65, sh[1] + 54]]
+      };
+    }
+
+    function drawFigure(p, glow, isRef) {
+      const gc = `rgba(${glow[0]},${glow[1]},${glow[2]},0.9)`;
+      c.save();
+      if (!isRef) {
+        c.globalAlpha = 0.6;
+        strokeChain(p.lLeg, 14.5, 'rgba(255,255,255,0.45)', 32, gc);
+        strokeChain(p.rLeg, 14.5, 'rgba(255,255,255,0.45)', 32, gc);
+        strokeChain([p.hip, p.sh], 20, 'rgba(255,255,255,0.5)', 36, gc);
+      }
+      c.globalAlpha = 1;
+      strokeChain(p.lLeg, 14.5, '#cfd7e3', isRef ? 0 : 12, '#fff');
+      strokeChain(p.lArm, 12.8, '#cfd7e3', isRef ? 0 : 10, '#fff');
+      strokeChain([p.hip, p.sh], 20, '#ffffff', isRef ? 0 : 16, '#fff');
+      c.beginPath(); c.arc(p.hd[0], p.hd[1], p.hr, 0, Math.PI * 2);
+      c.fillStyle = '#ffffff'; c.shadowBlur = isRef ? 0 : 20; c.shadowColor = '#fff'; c.fill();
+      strokeChain(p.rLeg, 14.5, '#ffffff', isRef ? 0 : 12, '#fff');
+      strokeChain(p.rArm, 12.8, '#ffffff', isRef ? 0 : 12, '#fff');
+      c.restore();
+    }
+
+    function tick(ms) {
+      const t = ms / 1000;
+      const m = MOODS[curMood];
+      const g = c.createLinearGradient(0, 0, 0, FLOOR_Y);
+      g.addColorStop(0, m.top); g.addColorStop(1, m.hor);
+      c.fillStyle = g; c.fillRect(0, 0, W, FLOOR_Y);
+
+      if (curMood === 'golden') {
+        c.save(); c.globalCompositeOperation = 'lighter';
+        for (let i = 0; i < 6; i++) {
+          const bx = W / 2 + (i - 2.5) * 95 + Math.sin(t + i) * 14;
+          const rg = c.createLinearGradient(W / 2, -20, bx, FLOOR_Y);
+          rg.addColorStop(0, 'rgba(255,220,125,0.22)'); rg.addColorStop(1, 'rgba(255,220,125,0)');
+          c.fillStyle = rg;
+          c.beginPath(); c.moveTo(W / 2 - 20, -20); c.lineTo(W / 2 + 20, -20);
+          c.lineTo(bx + 65, FLOOR_Y); c.lineTo(bx - 65, FLOOR_Y); c.closePath(); c.fill();
+        }
+        c.restore();
+      }
+
+      const p = buildPose(t);
+      drawFigure(p, m.glow, false);
+
+      c.fillStyle = m.floor; c.fillRect(0, FLOOR_Y, W, H - FLOOR_Y);
+      c.save(); c.beginPath(); c.rect(0, FLOOR_Y, W, H - FLOOR_Y); c.clip();
+      c.translate(0, FLOOR_Y * 2); c.scale(1, -1); c.globalAlpha = 0.24;
+      drawFigure(p, m.glow, true);
+      c.restore();
+
+      const fg = c.createLinearGradient(0, FLOOR_Y, 0, H);
+      fg.addColorStop(0, 'rgba(0,0,0,0.2)'); fg.addColorStop(1, '#040507');
+      c.fillStyle = fg; c.fillRect(0, FLOOR_Y, W, H - FLOOR_Y);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

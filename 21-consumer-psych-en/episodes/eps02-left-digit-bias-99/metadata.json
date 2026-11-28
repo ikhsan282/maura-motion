@@ -1,0 +1,708 @@
+{
+  "dur": 33.93,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 5.66,
+      "title": "01 · $9.99 vs $10.00 Gap",
+      "tag": "PRICE PSYCHOLOGY"
+    },
+    {
+      "id": 2,
+      "start": 5.66,
+      "end": 21.57,
+      "title": "02 · Brain Locks Left Digit",
+      "tag": "LEFT-DIGIT BIAS"
+    },
+    {
+      "id": 3,
+      "start": 21.57,
+      "end": 26.81,
+      "title": "03 · +20% Sales Effect",
+      "tag": "CONVERSION LIFT"
+    },
+    {
+      "id": 4,
+      "start": 26.81,
+      "end": 31.89,
+      "title": "04 · Round Up Immediately",
+      "tag": "MENTAL ROUNDING"
+    },
+    {
+      "id": 5,
+      "start": 31.89,
+      "end": 33.93,
+      "title": "05 · CTA Comment",
+      "tag": "COMMENT CTA"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Why",
+      "lang": "en",
+      "start": 0.106,
+      "end": 0.224
+    },
+    {
+      "idx": 1,
+      "word": "does",
+      "lang": "en",
+      "start": 0.236,
+      "end": 0.366
+    },
+    {
+      "idx": 2,
+      "word": "nine",
+      "lang": "en",
+      "start": 0.377,
+      "end": 0.59
+    },
+    {
+      "idx": 3,
+      "word": "dollars",
+      "lang": "en",
+      "start": 0.601,
+      "end": 0.991
+    },
+    {
+      "idx": 4,
+      "word": "and",
+      "lang": "en",
+      "start": 1.002,
+      "end": 1.097
+    },
+    {
+      "idx": 5,
+      "word": "ninety-nine",
+      "lang": "en",
+      "start": 1.109,
+      "end": 1.71
+    },
+    {
+      "idx": 6,
+      "word": "cents",
+      "lang": "en",
+      "start": 1.722,
+      "end": 1.958
+    },
+    {
+      "idx": 7,
+      "word": "trigger",
+      "lang": "en",
+      "start": 1.969,
+      "end": 2.335
+    },
+    {
+      "idx": 8,
+      "word": "an",
+      "lang": "en",
+      "start": 2.347,
+      "end": 2.429
+    },
+    {
+      "idx": 9,
+      "word": "instant",
+      "lang": "en",
+      "start": 2.441,
+      "end": 2.842
+    },
+    {
+      "idx": 10,
+      "word": "buy",
+      "lang": "en",
+      "start": 2.854,
+      "end": 3.101
+    },
+    {
+      "idx": 11,
+      "word": "while",
+      "lang": "en",
+      "start": 3.325,
+      "end": 3.479
+    },
+    {
+      "idx": 12,
+      "word": "ten",
+      "lang": "en",
+      "start": 3.491,
+      "end": 3.715
+    },
+    {
+      "idx": 13,
+      "word": "dollars",
+      "lang": "en",
+      "start": 3.726,
+      "end": 4.021
+    },
+    {
+      "idx": 14,
+      "word": "flat",
+      "lang": "en",
+      "start": 4.033,
+      "end": 4.387
+    },
+    {
+      "idx": 15,
+      "word": "makes",
+      "lang": "en",
+      "start": 4.599,
+      "end": 4.799
+    },
+    {
+      "idx": 16,
+      "word": "us",
+      "lang": "en",
+      "start": 4.811,
+      "end": 4.906
+    },
+    {
+      "idx": 17,
+      "word": "hesitate",
+      "lang": "en",
+      "start": 4.917,
+      "end": 5.401
+    },
+    {
+      "idx": 18,
+      "word": "Psychologists",
+      "lang": "en",
+      "start": 5.802,
+      "end": 6.391
+    },
+    {
+      "idx": 19,
+      "word": "call",
+      "lang": "en",
+      "start": 6.403,
+      "end": 6.651
+    },
+    {
+      "idx": 20,
+      "word": "this",
+      "lang": "en",
+      "start": 6.663,
+      "end": 6.828
+    },
+    {
+      "idx": 21,
+      "word": "Left-Digit",
+      "lang": "en",
+      "start": 6.84,
+      "end": 7.417
+    },
+    {
+      "idx": 22,
+      "word": "Bias",
+      "lang": "en",
+      "start": 7.429,
+      "end": 7.948
+    },
+    {
+      "idx": 23,
+      "word": "Because",
+      "lang": "en",
+      "start": 8.337,
+      "end": 8.632
+    },
+    {
+      "idx": 24,
+      "word": "English",
+      "lang": "en",
+      "start": 8.644,
+      "end": 8.998
+    },
+    {
+      "idx": 25,
+      "word": "readers",
+      "lang": "en",
+      "start": 9.009,
+      "end": 9.399
+    },
+    {
+      "idx": 26,
+      "word": "scan",
+      "lang": "en",
+      "start": 9.41,
+      "end": 9.788
+    },
+    {
+      "idx": 27,
+      "word": "left",
+      "lang": "en",
+      "start": 9.8,
+      "end": 10.047
+    },
+    {
+      "idx": 28,
+      "word": "to",
+      "lang": "en",
+      "start": 10.059,
+      "end": 10.141
+    },
+    {
+      "idx": 29,
+      "word": "right",
+      "lang": "en",
+      "start": 10.153,
+      "end": 10.46
+    },
+    {
+      "idx": 30,
+      "word": "your",
+      "lang": "en",
+      "start": 10.825,
+      "end": 10.92
+    },
+    {
+      "idx": 31,
+      "word": "brain",
+      "lang": "en",
+      "start": 10.932,
+      "end": 11.25
+    },
+    {
+      "idx": 32,
+      "word": "locks",
+      "lang": "en",
+      "start": 11.262,
+      "end": 11.58
+    },
+    {
+      "idx": 33,
+      "word": "onto",
+      "lang": "en",
+      "start": 11.592,
+      "end": 11.769
+    },
+    {
+      "idx": 34,
+      "word": "the",
+      "lang": "en",
+      "start": 11.781,
+      "end": 11.91
+    },
+    {
+      "idx": 35,
+      "word": "digit",
+      "lang": "en",
+      "start": 11.922,
+      "end": 12.229
+    },
+    {
+      "idx": 36,
+      "word": "nine",
+      "lang": "en",
+      "start": 12.241,
+      "end": 12.63
+    },
+    {
+      "idx": 37,
+      "word": "before",
+      "lang": "en",
+      "start": 12.712,
+      "end": 13.137
+    },
+    {
+      "idx": 38,
+      "word": "finishing",
+      "lang": "en",
+      "start": 13.149,
+      "end": 13.62
+    },
+    {
+      "idx": 39,
+      "word": "the",
+      "lang": "en",
+      "start": 13.632,
+      "end": 13.715
+    },
+    {
+      "idx": 40,
+      "word": "rest",
+      "lang": "en",
+      "start": 13.726,
+      "end": 13.986
+    },
+    {
+      "idx": 41,
+      "word": "of",
+      "lang": "en",
+      "start": 13.998,
+      "end": 14.045
+    },
+    {
+      "idx": 42,
+      "word": "the",
+      "lang": "en",
+      "start": 14.057,
+      "end": 14.127
+    },
+    {
+      "idx": 43,
+      "word": "price",
+      "lang": "en",
+      "start": 14.139,
+      "end": 14.422
+    },
+    {
+      "idx": 44,
+      "word": "tag",
+      "lang": "en",
+      "start": 14.434,
+      "end": 14.764
+    },
+    {
+      "idx": 45,
+      "word": "Mentally",
+      "lang": "en",
+      "start": 15.153,
+      "end": 15.613
+    },
+    {
+      "idx": 46,
+      "word": "nine",
+      "lang": "en",
+      "start": 15.861,
+      "end": 16.156
+    },
+    {
+      "idx": 47,
+      "word": "ninety-nine",
+      "lang": "en",
+      "start": 16.167,
+      "end": 16.769
+    },
+    {
+      "idx": 48,
+      "word": "sits",
+      "lang": "en",
+      "start": 16.781,
+      "end": 17.134
+    },
+    {
+      "idx": 49,
+      "word": "in",
+      "lang": "en",
+      "start": 17.146,
+      "end": 17.264
+    },
+    {
+      "idx": 50,
+      "word": "the",
+      "lang": "en",
+      "start": 17.276,
+      "end": 17.347
+    },
+    {
+      "idx": 51,
+      "word": "single-digit",
+      "lang": "en",
+      "start": 17.358,
+      "end": 17.972
+    },
+    {
+      "idx": 52,
+      "word": "bucket",
+      "lang": "en",
+      "start": 17.983,
+      "end": 18.326
+    },
+    {
+      "idx": 53,
+      "word": "whereas",
+      "lang": "en",
+      "start": 18.597,
+      "end": 18.903
+    },
+    {
+      "idx": 54,
+      "word": "ten",
+      "lang": "en",
+      "start": 18.915,
+      "end": 19.163
+    },
+    {
+      "idx": 55,
+      "word": "dollars",
+      "lang": "en",
+      "start": 19.175,
+      "end": 19.505
+    },
+    {
+      "idx": 56,
+      "word": "crosses",
+      "lang": "en",
+      "start": 19.517,
+      "end": 20.024
+    },
+    {
+      "idx": 57,
+      "word": "an",
+      "lang": "en",
+      "start": 20.035,
+      "end": 20.177
+    },
+    {
+      "idx": 58,
+      "word": "emotional",
+      "lang": "en",
+      "start": 20.189,
+      "end": 20.708
+    },
+    {
+      "idx": 59,
+      "word": "threshold",
+      "lang": "en",
+      "start": 20.719,
+      "end": 21.321
+    },
+    {
+      "idx": 60,
+      "word": "Retail",
+      "lang": "en",
+      "start": 21.71,
+      "end": 22.087
+    },
+    {
+      "idx": 61,
+      "word": "studies",
+      "lang": "en",
+      "start": 22.099,
+      "end": 22.524
+    },
+    {
+      "idx": 62,
+      "word": "show",
+      "lang": "en",
+      "start": 22.653,
+      "end": 22.913
+    },
+    {
+      "idx": 63,
+      "word": "ending",
+      "lang": "en",
+      "start": 22.925,
+      "end": 23.184
+    },
+    {
+      "idx": 64,
+      "word": "prices",
+      "lang": "en",
+      "start": 23.196,
+      "end": 23.632
+    },
+    {
+      "idx": 65,
+      "word": "in",
+      "lang": "en",
+      "start": 23.644,
+      "end": 23.774
+    },
+    {
+      "idx": 66,
+      "word": "nine",
+      "lang": "en",
+      "start": 23.785,
+      "end": 24.139
+    },
+    {
+      "idx": 67,
+      "word": "can",
+      "lang": "en",
+      "start": 24.151,
+      "end": 24.316
+    },
+    {
+      "idx": 68,
+      "word": "boost",
+      "lang": "en",
+      "start": 24.328,
+      "end": 24.658
+    },
+    {
+      "idx": 69,
+      "word": "conversion",
+      "lang": "en",
+      "start": 24.67,
+      "end": 25.224
+    },
+    {
+      "idx": 70,
+      "word": "by",
+      "lang": "en",
+      "start": 25.413,
+      "end": 25.601
+    },
+    {
+      "idx": 71,
+      "word": "over",
+      "lang": "en",
+      "start": 25.613,
+      "end": 25.802
+    },
+    {
+      "idx": 72,
+      "word": "twenty",
+      "lang": "en",
+      "start": 25.814,
+      "end": 26.061
+    },
+    {
+      "idx": 73,
+      "word": "percent",
+      "lang": "en",
+      "start": 26.073,
+      "end": 26.545
+    },
+    {
+      "idx": 74,
+      "word": "Beat",
+      "lang": "en",
+      "start": 26.946,
+      "end": 27.134
+    },
+    {
+      "idx": 75,
+      "word": "the",
+      "lang": "en",
+      "start": 27.146,
+      "end": 27.229
+    },
+    {
+      "idx": 76,
+      "word": "trick",
+      "lang": "en",
+      "start": 27.241,
+      "end": 27.535
+    },
+    {
+      "idx": 77,
+      "word": "instantly",
+      "lang": "en",
+      "start": 27.63,
+      "end": 28.149
+    },
+    {
+      "idx": 78,
+      "word": "by",
+      "lang": "en",
+      "start": 28.16,
+      "end": 28.302
+    },
+    {
+      "idx": 79,
+      "word": "rounding",
+      "lang": "en",
+      "start": 28.314,
+      "end": 28.809
+    },
+    {
+      "idx": 80,
+      "word": "every",
+      "lang": "en",
+      "start": 28.939,
+      "end": 29.222
+    },
+    {
+      "idx": 81,
+      "word": "ninety-nine-cent",
+      "lang": "en",
+      "start": 29.233,
+      "end": 30.071
+    },
+    {
+      "idx": 82,
+      "word": "price",
+      "lang": "en",
+      "start": 30.083,
+      "end": 30.425
+    },
+    {
+      "idx": 83,
+      "word": "up",
+      "lang": "en",
+      "start": 30.436,
+      "end": 30.601
+    },
+    {
+      "idx": 84,
+      "word": "in",
+      "lang": "en",
+      "start": 30.719,
+      "end": 30.778
+    },
+    {
+      "idx": 85,
+      "word": "your",
+      "lang": "en",
+      "start": 30.79,
+      "end": 30.896
+    },
+    {
+      "idx": 86,
+      "word": "head",
+      "lang": "en",
+      "start": 30.908,
+      "end": 31.097
+    },
+    {
+      "idx": 87,
+      "word": "first",
+      "lang": "en",
+      "start": 31.108,
+      "end": 31.639
+    },
+    {
+      "idx": 88,
+      "word": "Where",
+      "lang": "en",
+      "start": 32.028,
+      "end": 32.099
+    },
+    {
+      "idx": 89,
+      "word": "do",
+      "lang": "en",
+      "start": 32.111,
+      "end": 32.146
+    },
+    {
+      "idx": 90,
+      "word": "you",
+      "lang": "en",
+      "start": 32.158,
+      "end": 32.241
+    },
+    {
+      "idx": 91,
+      "word": "spot",
+      "lang": "en",
+      "start": 32.252,
+      "end": 32.524
+    },
+    {
+      "idx": 92,
+      "word": "this",
+      "lang": "en",
+      "start": 32.535,
+      "end": 32.677
+    },
+    {
+      "idx": 93,
+      "word": "most",
+      "lang": "en",
+      "start": 32.689,
+      "end": 32.924
+    },
+    {
+      "idx": 94,
+      "word": "often",
+      "lang": "en",
+      "start": 32.936,
+      "end": 33.267
+    }
+  ],
+  "hookB": null
+}

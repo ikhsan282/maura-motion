@@ -1,0 +1,639 @@
+[
+  {
+    "idx": 0,
+    "word": "Finished",
+    "lang": "en",
+    "start": 0.153,
+    "end": 0.413
+  },
+  {
+    "idx": 1,
+    "word": "your",
+    "lang": "en",
+    "start": 0.425,
+    "end": 0.542
+  },
+  {
+    "idx": 2,
+    "word": "grocery",
+    "lang": "en",
+    "start": 0.554,
+    "end": 0.932
+  },
+  {
+    "idx": 3,
+    "word": "list",
+    "lang": "en",
+    "start": 0.943,
+    "end": 1.25
+  },
+  {
+    "idx": 4,
+    "word": "cleanly",
+    "lang": "en",
+    "start": 1.262,
+    "end": 1.675
+  },
+  {
+    "idx": 5,
+    "word": "yet",
+    "lang": "en",
+    "start": 2.04,
+    "end": 2.123
+  },
+  {
+    "idx": 6,
+    "word": "while",
+    "lang": "en",
+    "start": 2.134,
+    "end": 2.288
+  },
+  {
+    "idx": 7,
+    "word": "waiting",
+    "lang": "en",
+    "start": 2.3,
+    "end": 2.535
+  },
+  {
+    "idx": 8,
+    "word": "to",
+    "lang": "en",
+    "start": 2.547,
+    "end": 2.606
+  },
+  {
+    "idx": 9,
+    "word": "pay",
+    "lang": "en",
+    "start": 2.618,
+    "end": 2.807
+  },
+  {
+    "idx": 10,
+    "word": "your",
+    "lang": "en",
+    "start": 2.818,
+    "end": 2.96
+  },
+  {
+    "idx": 11,
+    "word": "hand",
+    "lang": "en",
+    "start": 2.972,
+    "end": 3.302
+  },
+  {
+    "idx": 12,
+    "word": "still",
+    "lang": "en",
+    "start": 3.314,
+    "end": 3.608
+  },
+  {
+    "idx": 13,
+    "word": "grabs",
+    "lang": "en",
+    "start": 3.62,
+    "end": 3.927
+  },
+  {
+    "idx": 14,
+    "word": "candy",
+    "lang": "en",
+    "start": 3.939,
+    "end": 4.269
+  },
+  {
+    "idx": 15,
+    "word": "at",
+    "lang": "en",
+    "start": 4.281,
+    "end": 4.351
+  },
+  {
+    "idx": 16,
+    "word": "the",
+    "lang": "en",
+    "start": 4.363,
+    "end": 4.422
+  },
+  {
+    "idx": 17,
+    "word": "register",
+    "lang": "en",
+    "start": 4.434,
+    "end": 4.953
+  },
+  {
+    "idx": 18,
+    "word": "Stores",
+    "lang": "en",
+    "start": 5.354,
+    "end": 5.684
+  },
+  {
+    "idx": 19,
+    "word": "combine",
+    "lang": "en",
+    "start": 5.696,
+    "end": 6.144
+  },
+  {
+    "idx": 20,
+    "word": "two",
+    "lang": "en",
+    "start": 6.156,
+    "end": 6.38
+  },
+  {
+    "idx": 21,
+    "word": "triggers",
+    "lang": "en",
+    "start": 6.391,
+    "end": 6.851
+  },
+  {
+    "idx": 22,
+    "word": "right",
+    "lang": "en",
+    "start": 6.863,
+    "end": 7.205
+  },
+  {
+    "idx": 23,
+    "word": "by",
+    "lang": "en",
+    "start": 7.217,
+    "end": 7.347
+  },
+  {
+    "idx": 24,
+    "word": "the",
+    "lang": "en",
+    "start": 7.359,
+    "end": 7.429
+  },
+  {
+    "idx": 25,
+    "word": "register",
+    "lang": "en",
+    "start": 7.441,
+    "end": 7.96
+  },
+  {
+    "idx": 26,
+    "word": "Decision",
+    "lang": "en",
+    "start": 8.243,
+    "end": 8.679
+  },
+  {
+    "idx": 27,
+    "word": "Fatigue",
+    "lang": "en",
+    "start": 8.691,
+    "end": 9.151
+  },
+  {
+    "idx": 28,
+    "word": "and",
+    "lang": "en",
+    "start": 9.363,
+    "end": 9.458
+  },
+  {
+    "idx": 29,
+    "word": "captive",
+    "lang": "en",
+    "start": 9.469,
+    "end": 9.894
+  },
+  {
+    "idx": 30,
+    "word": "wait",
+    "lang": "en",
+    "start": 9.906,
+    "end": 10.13
+  },
+  {
+    "idx": 31,
+    "word": "time",
+    "lang": "en",
+    "start": 10.142,
+    "end": 10.46
+  },
+  {
+    "idx": 32,
+    "word": "After",
+    "lang": "en",
+    "start": 10.849,
+    "end": 11.108
+  },
+  {
+    "idx": 33,
+    "word": "spending",
+    "lang": "en",
+    "start": 11.12,
+    "end": 11.486
+  },
+  {
+    "idx": 34,
+    "word": "twenty",
+    "lang": "en",
+    "start": 11.498,
+    "end": 11.828
+  },
+  {
+    "idx": 35,
+    "word": "minutes",
+    "lang": "en",
+    "start": 11.84,
+    "end": 12.134
+  },
+  {
+    "idx": 36,
+    "word": "comparing",
+    "lang": "en",
+    "start": 12.146,
+    "end": 12.677
+  },
+  {
+    "idx": 37,
+    "word": "labels",
+    "lang": "en",
+    "start": 12.689,
+    "end": 13.031
+  },
+  {
+    "idx": 38,
+    "word": "down",
+    "lang": "en",
+    "start": 13.042,
+    "end": 13.373
+  },
+  {
+    "idx": 39,
+    "word": "every",
+    "lang": "en",
+    "start": 13.502,
+    "end": 13.785
+  },
+  {
+    "idx": 40,
+    "word": "aisle",
+    "lang": "en",
+    "start": 13.797,
+    "end": 14.116
+  },
+  {
+    "idx": 41,
+    "word": "your",
+    "lang": "en",
+    "start": 14.493,
+    "end": 14.575
+  },
+  {
+    "idx": 42,
+    "word": "self-control",
+    "lang": "en",
+    "start": 14.587,
+    "end": 15.318
+  },
+  {
+    "idx": 43,
+    "word": "willpower",
+    "lang": "en",
+    "start": 15.33,
+    "end": 15.778
+  },
+  {
+    "idx": 44,
+    "word": "drops",
+    "lang": "en",
+    "start": 15.79,
+    "end": 16.132
+  },
+  {
+    "idx": 45,
+    "word": "sharply",
+    "lang": "en",
+    "start": 16.144,
+    "end": 16.639
+  },
+  {
+    "idx": 46,
+    "word": "Standing",
+    "lang": "en",
+    "start": 17.04,
+    "end": 17.465
+  },
+  {
+    "idx": 47,
+    "word": "idle",
+    "lang": "en",
+    "start": 17.476,
+    "end": 17.759
+  },
+  {
+    "idx": 48,
+    "word": "in",
+    "lang": "en",
+    "start": 17.771,
+    "end": 17.889
+  },
+  {
+    "idx": 49,
+    "word": "line",
+    "lang": "en",
+    "start": 17.901,
+    "end": 18.29
+  },
+  {
+    "idx": 50,
+    "word": "puts",
+    "lang": "en",
+    "start": 18.361,
+    "end": 18.608
+  },
+  {
+    "idx": 51,
+    "word": "low-priced",
+    "lang": "en",
+    "start": 18.62,
+    "end": 19.281
+  },
+  {
+    "idx": 52,
+    "word": "impulse",
+    "lang": "en",
+    "start": 19.292,
+    "end": 19.682
+  },
+  {
+    "idx": 53,
+    "word": "treats",
+    "lang": "en",
+    "start": 19.693,
+    "end": 20.047
+  },
+  {
+    "idx": 54,
+    "word": "within",
+    "lang": "en",
+    "start": 20.059,
+    "end": 20.401
+  },
+  {
+    "idx": 55,
+    "word": "arm's",
+    "lang": "en",
+    "start": 20.413,
+    "end": 20.731
+  },
+  {
+    "idx": 56,
+    "word": "reach",
+    "lang": "en",
+    "start": 20.743,
+    "end": 21.179
+  },
+  {
+    "idx": 57,
+    "word": "driving",
+    "lang": "en",
+    "start": 21.45,
+    "end": 21.91
+  },
+  {
+    "idx": 58,
+    "word": "nearly",
+    "lang": "en",
+    "start": 21.922,
+    "end": 22.229
+  },
+  {
+    "idx": 59,
+    "word": "twenty",
+    "lang": "en",
+    "start": 22.241,
+    "end": 22.559
+  },
+  {
+    "idx": 60,
+    "word": "percent",
+    "lang": "en",
+    "start": 22.571,
+    "end": 23.031
+  },
+  {
+    "idx": 61,
+    "word": "of",
+    "lang": "en",
+    "start": 23.09,
+    "end": 23.184
+  },
+  {
+    "idx": 62,
+    "word": "checkout",
+    "lang": "en",
+    "start": 23.196,
+    "end": 23.585
+  },
+  {
+    "idx": 63,
+    "word": "profit",
+    "lang": "en",
+    "start": 23.597,
+    "end": 24.068
+  },
+  {
+    "idx": 64,
+    "word": "Next",
+    "lang": "en",
+    "start": 24.458,
+    "end": 24.658
+  },
+  {
+    "idx": 65,
+    "word": "trip",
+    "lang": "en",
+    "start": 24.67,
+    "end": 24.976
+  },
+  {
+    "idx": 66,
+    "word": "tally",
+    "lang": "en",
+    "start": 25.248,
+    "end": 25.519
+  },
+  {
+    "idx": 67,
+    "word": "your",
+    "lang": "en",
+    "start": 25.531,
+    "end": 25.684
+  },
+  {
+    "idx": 68,
+    "word": "cart",
+    "lang": "en",
+    "start": 25.696,
+    "end": 25.967
+  },
+  {
+    "idx": 69,
+    "word": "estimate",
+    "lang": "en",
+    "start": 25.979,
+    "end": 26.368
+  },
+  {
+    "idx": 70,
+    "word": "on",
+    "lang": "en",
+    "start": 26.38,
+    "end": 26.462
+  },
+  {
+    "idx": 71,
+    "word": "your",
+    "lang": "en",
+    "start": 26.474,
+    "end": 26.592
+  },
+  {
+    "idx": 72,
+    "word": "phone",
+    "lang": "en",
+    "start": 26.604,
+    "end": 26.899
+  },
+  {
+    "idx": 73,
+    "word": "before",
+    "lang": "en",
+    "start": 26.91,
+    "end": 27.252
+  },
+  {
+    "idx": 74,
+    "word": "queuing",
+    "lang": "en",
+    "start": 27.264,
+    "end": 27.689
+  },
+  {
+    "idx": 75,
+    "word": "so",
+    "lang": "en",
+    "start": 27.901,
+    "end": 28.019
+  },
+  {
+    "idx": 76,
+    "word": "the",
+    "lang": "en",
+    "start": 28.031,
+    "end": 28.113
+  },
+  {
+    "idx": 77,
+    "word": "checkout",
+    "lang": "en",
+    "start": 28.125,
+    "end": 28.526
+  },
+  {
+    "idx": 78,
+    "word": "shelf",
+    "lang": "en",
+    "start": 28.538,
+    "end": 28.856
+  },
+  {
+    "idx": 79,
+    "word": "loses",
+    "lang": "en",
+    "start": 28.868,
+    "end": 29.21
+  },
+  {
+    "idx": 80,
+    "word": "its",
+    "lang": "en",
+    "start": 29.222,
+    "end": 29.351
+  },
+  {
+    "idx": 81,
+    "word": "spell",
+    "lang": "en",
+    "start": 29.363,
+    "end": 29.764
+  },
+  {
+    "idx": 82,
+    "word": "What",
+    "lang": "en",
+    "start": 30.153,
+    "end": 30.248
+  },
+  {
+    "idx": 83,
+    "word": "is",
+    "lang": "en",
+    "start": 30.259,
+    "end": 30.354
+  },
+  {
+    "idx": 84,
+    "word": "your",
+    "lang": "en",
+    "start": 30.366,
+    "end": 30.507
+  },
+  {
+    "idx": 85,
+    "word": "weakest",
+    "lang": "en",
+    "start": 30.519,
+    "end": 30.932
+  },
+  {
+    "idx": 86,
+    "word": "impulse",
+    "lang": "en",
+    "start": 30.991,
+    "end": 31.403
+  },
+  {
+    "idx": 87,
+    "word": "grab",
+    "lang": "en",
+    "start": 31.415,
+    "end": 31.698
+  },
+  {
+    "idx": 88,
+    "word": "at",
+    "lang": "en",
+    "start": 31.71,
+    "end": 31.769
+  },
+  {
+    "idx": 89,
+    "word": "the",
+    "lang": "en",
+    "start": 31.781,
+    "end": 31.851
+  },
+  {
+    "idx": 90,
+    "word": "counter",
+    "lang": "en",
+    "start": 31.863,
+    "end": 32.3
+  }
+]

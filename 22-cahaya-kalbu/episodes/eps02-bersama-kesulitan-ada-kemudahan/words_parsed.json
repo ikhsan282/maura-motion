@@ -1,0 +1,380 @@
+[
+  {
+    "idx": 0,
+    "word": "Ada",
+    "lang": "id",
+    "start": 0.38,
+    "end": 0.627
+  },
+  {
+    "idx": 1,
+    "word": "hari-hari",
+    "lang": "id",
+    "start": 0.627,
+    "end": 1.044
+  },
+  {
+    "idx": 2,
+    "word": "ketika",
+    "lang": "id",
+    "start": 1.044,
+    "end": 1.33
+  },
+  {
+    "idx": 3,
+    "word": "pundakmu",
+    "lang": "id",
+    "start": 1.331,
+    "end": 1.826
+  },
+  {
+    "idx": 4,
+    "word": "terasa",
+    "lang": "id",
+    "start": 1.825,
+    "end": 2.164
+  },
+  {
+    "idx": 5,
+    "word": "terlalu",
+    "lang": "id",
+    "start": 2.164,
+    "end": 2.503
+  },
+  {
+    "idx": 6,
+    "word": "berat",
+    "lang": "id",
+    "start": 2.502,
+    "end": 2.788
+  },
+  {
+    "idx": 7,
+    "word": "untuk",
+    "lang": "id",
+    "start": 2.789,
+    "end": 3.01
+  },
+  {
+    "idx": 8,
+    "word": "melangkah",
+    "lang": "id",
+    "start": 3.01,
+    "end": 3.587
+  },
+  {
+    "idx": 9,
+    "word": "Jalan",
+    "lang": "id",
+    "start": 3.897,
+    "end": 4.236
+  },
+  {
+    "idx": 10,
+    "word": "di",
+    "lang": "id",
+    "start": 4.235,
+    "end": 4.3
+  },
+  {
+    "idx": 11,
+    "word": "depan",
+    "lang": "id",
+    "start": 4.3,
+    "end": 4.573
+  },
+  {
+    "idx": 12,
+    "word": "terasa",
+    "lang": "id",
+    "start": 4.574,
+    "end": 4.873
+  },
+  {
+    "idx": 13,
+    "word": "gelap",
+    "lang": "id",
+    "start": 4.873,
+    "end": 5.342
+  },
+  {
+    "idx": 14,
+    "word": "retak",
+    "lang": "id",
+    "start": 5.589,
+    "end": 6.149
+  },
+  {
+    "idx": 15,
+    "word": "dan",
+    "lang": "id",
+    "start": 6.409,
+    "end": 6.63
+  },
+  {
+    "idx": 16,
+    "word": "seakan",
+    "lang": "id",
+    "start": 6.631,
+    "end": 6.996
+  },
+  {
+    "idx": 17,
+    "word": "semua",
+    "lang": "id",
+    "start": 6.995,
+    "end": 7.294
+  },
+  {
+    "idx": 18,
+    "word": "pintu",
+    "lang": "id",
+    "start": 7.295,
+    "end": 7.568
+  },
+  {
+    "idx": 19,
+    "word": "tertutup",
+    "lang": "id",
+    "start": 7.568,
+    "end": 8.161
+  },
+  {
+    "idx": 20,
+    "word": "Saat",
+    "lang": "id",
+    "start": 8.551,
+    "end": 8.89
+  },
+  {
+    "idx": 21,
+    "word": "kau",
+    "lang": "id",
+    "start": 8.89,
+    "end": 9.098
+  },
+  {
+    "idx": 22,
+    "word": "hampir",
+    "lang": "id",
+    "start": 9.098,
+    "end": 9.411
+  },
+  {
+    "idx": 23,
+    "word": "menyerah",
+    "lang": "id",
+    "start": 9.41,
+    "end": 9.749
+  },
+  {
+    "idx": 24,
+    "word": "dalam",
+    "lang": "id",
+    "start": 9.749,
+    "end": 9.97
+  },
+  {
+    "idx": 25,
+    "word": "sunyi",
+    "lang": "id",
+    "start": 9.97,
+    "end": 10.491
+  },
+  {
+    "idx": 26,
+    "word": "dengarkan",
+    "lang": "id",
+    "start": 10.765,
+    "end": 11.26
+  },
+  {
+    "idx": 27,
+    "word": "firman",
+    "lang": "id",
+    "start": 11.259,
+    "end": 11.611
+  },
+  {
+    "idx": 28,
+    "word": "Rabb-mu",
+    "lang": "id",
+    "start": 11.611,
+    "end": 12.285
+  },
+  {
+    "idx": 29,
+    "word": "Karena",
+    "lang": "id",
+    "start": 12.725,
+    "end": 12.946
+  },
+  {
+    "idx": 30,
+    "word": "sesungguhnya",
+    "lang": "id",
+    "start": 12.946,
+    "end": 13.388
+  },
+  {
+    "idx": 31,
+    "word": "bersama",
+    "lang": "id",
+    "start": 13.388,
+    "end": 13.646
+  },
+  {
+    "idx": 32,
+    "word": "kesulitan",
+    "lang": "id",
+    "start": 13.646,
+    "end": 13.978
+  },
+  {
+    "idx": 33,
+    "word": "itu",
+    "lang": "id",
+    "start": 13.978,
+    "end": 14.089
+  },
+  {
+    "idx": 34,
+    "word": "ada",
+    "lang": "id",
+    "start": 14.089,
+    "end": 14.199
+  },
+  {
+    "idx": 35,
+    "word": "kemudahan.",
+    "lang": "id",
+    "start": 14.199,
+    "end": 14.568
+  },
+  {
+    "idx": 36,
+    "word": "Sesungguhnya",
+    "lang": "id",
+    "start": 14.888,
+    "end": 15.344
+  },
+  {
+    "idx": 37,
+    "word": "bersama",
+    "lang": "id",
+    "start": 15.344,
+    "end": 15.61
+  },
+  {
+    "idx": 38,
+    "word": "kesulitan",
+    "lang": "id",
+    "start": 15.61,
+    "end": 15.952
+  },
+  {
+    "idx": 39,
+    "word": "itu",
+    "lang": "id",
+    "start": 15.952,
+    "end": 16.066
+  },
+  {
+    "idx": 40,
+    "word": "ada",
+    "lang": "id",
+    "start": 16.066,
+    "end": 16.18
+  },
+  {
+    "idx": 41,
+    "word": "kemudahan.",
+    "lang": "id",
+    "start": 16.18,
+    "end": 16.56
+  },
+  {
+    "idx": 42,
+    "word": "Allah",
+    "lang": "id",
+    "start": 18.09,
+    "end": 18.481
+  },
+  {
+    "idx": 43,
+    "word": "ulang",
+    "lang": "id",
+    "start": 18.48,
+    "end": 18.753
+  },
+  {
+    "idx": 44,
+    "word": "dua",
+    "lang": "id",
+    "start": 18.754,
+    "end": 18.923
+  },
+  {
+    "idx": 45,
+    "word": "kali",
+    "lang": "id",
+    "start": 18.923,
+    "end": 19.431
+  },
+  {
+    "idx": 46,
+    "word": "Satu",
+    "lang": "id",
+    "start": 20.306,
+    "end": 20.658
+  },
+  {
+    "idx": 47,
+    "word": "kesulitan",
+    "lang": "id",
+    "start": 20.658,
+    "end": 21.192
+  },
+  {
+    "idx": 48,
+    "word": "tak",
+    "lang": "id",
+    "start": 21.192,
+    "end": 21.296
+  },
+  {
+    "idx": 49,
+    "word": "akan",
+    "lang": "id",
+    "start": 21.296,
+    "end": 21.517
+  },
+  {
+    "idx": 50,
+    "word": "pernah",
+    "lang": "id",
+    "start": 21.517,
+    "end": 21.816
+  },
+  {
+    "idx": 51,
+    "word": "mengalahkan",
+    "lang": "id",
+    "start": 21.817,
+    "end": 22.351
+  },
+  {
+    "idx": 52,
+    "word": "dua",
+    "lang": "id",
+    "start": 22.351,
+    "end": 22.533
+  },
+  {
+    "idx": 53,
+    "word": "kemudahan",
+    "lang": "id",
+    "start": 22.533,
+    "end": 23.187
+  }
+]

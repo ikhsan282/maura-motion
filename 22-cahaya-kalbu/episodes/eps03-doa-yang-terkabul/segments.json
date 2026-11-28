@@ -1,0 +1,521 @@
+{
+  "dur": 33.06,
+  "rewindStart": 22.746,
+  "rewindEnd": 24.096,
+  "closingStart": 28.759,
+  "segments": [
+    {
+      "idx": 0,
+      "start": 0.35,
+      "end": 4.313,
+      "pauseAfter": 0.28,
+      "lang": "id",
+      "ar": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+      "id": "Setiap malam kau angkat tanganmu, berbisik lirih menembus langit yang gelap.",
+      "ref": "",
+      "act": "dua_spark",
+      "words": [
+        {
+          "word": "Setiap",
+          "lang": "id",
+          "start": 0.38,
+          "end": 0.797
+        },
+        {
+          "word": "malam",
+          "lang": "id",
+          "start": 0.797,
+          "end": 1.057
+        },
+        {
+          "word": "kau",
+          "lang": "id",
+          "start": 1.057,
+          "end": 1.278
+        },
+        {
+          "word": "angkat",
+          "lang": "id",
+          "start": 1.278,
+          "end": 1.525
+        },
+        {
+          "word": "tanganmu",
+          "lang": "id",
+          "start": 1.526,
+          "end": 2.151
+        },
+        {
+          "word": "berbisik",
+          "lang": "id",
+          "start": 2.437,
+          "end": 2.906
+        },
+        {
+          "word": "lirih",
+          "lang": "id",
+          "start": 2.906,
+          "end": 3.153
+        },
+        {
+          "word": "menembus",
+          "lang": "id",
+          "start": 3.153,
+          "end": 3.544
+        },
+        {
+          "word": "langit",
+          "lang": "id",
+          "start": 3.544,
+          "end": 3.843
+        },
+        {
+          "word": "yang",
+          "lang": "id",
+          "start": 3.844,
+          "end": 3.987
+        },
+        {
+          "word": "gelap",
+          "lang": "id",
+          "start": 3.987,
+          "end": 4.313
+        }
+      ],
+      "arWords": []
+    },
+    {
+      "idx": 1,
+      "start": 4.593,
+      "end": 9.664,
+      "pauseAfter": 0.36,
+      "lang": "id",
+      "ar": "وَاللَّهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ",
+      "id": "Lalu waktu berlalu, badai datang menguji, dan kau bertanya mengapa belum terjawab.",
+      "ref": "",
+      "act": "danger_test",
+      "words": [
+        {
+          "word": "Lalu",
+          "lang": "id",
+          "start": 4.623,
+          "end": 4.87
+        },
+        {
+          "word": "waktu",
+          "lang": "id",
+          "start": 4.87,
+          "end": 5.104
+        },
+        {
+          "word": "berlalu",
+          "lang": "id",
+          "start": 5.104,
+          "end": 5.768
+        },
+        {
+          "word": "badai",
+          "lang": "id",
+          "start": 6.042,
+          "end": 6.407
+        },
+        {
+          "word": "datang",
+          "lang": "id",
+          "start": 6.406,
+          "end": 6.679
+        },
+        {
+          "word": "menguji",
+          "lang": "id",
+          "start": 6.68,
+          "end": 7.318
+        },
+        {
+          "word": "dan",
+          "lang": "id",
+          "start": 7.591,
+          "end": 7.838
+        },
+        {
+          "word": "kau",
+          "lang": "id",
+          "start": 7.839,
+          "end": 8.047
+        },
+        {
+          "word": "bertanya",
+          "lang": "id",
+          "start": 8.047,
+          "end": 8.464
+        },
+        {
+          "word": "mengapa",
+          "lang": "id",
+          "start": 8.464,
+          "end": 8.816
+        },
+        {
+          "word": "belum",
+          "lang": "id",
+          "start": 8.815,
+          "end": 9.023
+        },
+        {
+          "word": "terjawab",
+          "lang": "id",
+          "start": 9.024,
+          "end": 9.664
+        }
+      ],
+      "arWords": []
+    },
+    {
+      "idx": 2,
+      "start": 10.024,
+      "end": 13.861,
+      "pauseAfter": 0.44,
+      "lang": "id",
+      "ar": "فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ",
+      "id": "Padahal langit tidak pernah tuli. Allah berfirman...",
+      "ref": "",
+      "act": "kneel",
+      "words": [
+        {
+          "word": "Padahal",
+          "lang": "id",
+          "start": 10.054,
+          "end": 10.471
+        },
+        {
+          "word": "langit",
+          "lang": "id",
+          "start": 10.471,
+          "end": 10.797
+        },
+        {
+          "word": "tidak",
+          "lang": "id",
+          "start": 10.796,
+          "end": 11.069
+        },
+        {
+          "word": "pernah",
+          "lang": "id",
+          "start": 11.07,
+          "end": 11.343
+        },
+        {
+          "word": "tuli",
+          "lang": "id",
+          "start": 11.343,
+          "end": 11.812
+        },
+        {
+          "word": "Allah",
+          "lang": "id",
+          "start": 12.685,
+          "end": 13.115
+        },
+        {
+          "word": "berfirman",
+          "lang": "id",
+          "start": 13.115,
+          "end": 13.861
+        }
+      ],
+      "arWords": []
+    },
+    {
+      "idx": 3,
+      "start": 14.301,
+      "end": 15.976,
+      "pauseAfter": 0.34,
+      "lang": "ar",
+      "ar": "ادْعُونِي أَسْتَجِبْ لَكُمْ",
+      "id": "Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu.",
+      "ref": "QS. GHAFIR : 60",
+      "act": "dome_shield",
+      "words": [
+        {
+          "word": "Berdoalah",
+          "lang": "id",
+          "start": 14.301,
+          "end": 14.597
+        },
+        {
+          "word": "kepada-Ku,",
+          "lang": "id",
+          "start": 14.597,
+          "end": 14.925
+        },
+        {
+          "word": "niscaya",
+          "lang": "id",
+          "start": 14.925,
+          "end": 15.155
+        },
+        {
+          "word": "akan",
+          "lang": "id",
+          "start": 15.155,
+          "end": 15.286
+        },
+        {
+          "word": "Aku",
+          "lang": "id",
+          "start": 15.286,
+          "end": 15.385
+        },
+        {
+          "word": "perkenankan",
+          "lang": "id",
+          "start": 15.385,
+          "end": 15.746
+        },
+        {
+          "word": "bagimu.",
+          "lang": "id",
+          "start": 15.746,
+          "end": 15.976
+        }
+      ],
+      "arWords": [
+        {
+          "word": "ادْعُونِي",
+          "lang": "ar",
+          "start": 14.331,
+          "end": 14.942
+        },
+        {
+          "word": "أَسْتَجِبْ",
+          "lang": "ar",
+          "start": 14.956,
+          "end": 15.459
+        },
+        {
+          "word": "لَكُمْ",
+          "lang": "ar",
+          "start": 15.472,
+          "end": 15.976
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "start": 16.316,
+      "end": 22.646,
+      "pauseAfter": 1.5,
+      "lang": "id",
+      "ar": "إِمَّا أَنْ يُعَجَّلَ لَهُ وَإِمَّا أَنْ يُدَّخَرَ لَهُ",
+      "id": "Dikabulkan langsung, jadi perisai musibah, atau disimpan jadi cahaya di akhirat.",
+      "ref": "HR. AHMAD NO. 11133",
+      "act": "three_stars",
+      "words": [
+        {
+          "word": "Entah",
+          "lang": "id",
+          "start": 16.346,
+          "end": 16.593
+        },
+        {
+          "word": "dikabulkan",
+          "lang": "id",
+          "start": 16.593,
+          "end": 17.088
+        },
+        {
+          "word": "langsung",
+          "lang": "id",
+          "start": 17.088,
+          "end": 17.674
+        },
+        {
+          "word": "menjadi",
+          "lang": "id",
+          "start": 17.96,
+          "end": 18.325
+        },
+        {
+          "word": "perisai",
+          "lang": "id",
+          "start": 18.325,
+          "end": 18.703
+        },
+        {
+          "word": "dari",
+          "lang": "id",
+          "start": 18.702,
+          "end": 18.858
+        },
+        {
+          "word": "musibah",
+          "lang": "id",
+          "start": 18.859,
+          "end": 19.289
+        },
+        {
+          "word": "yang",
+          "lang": "id",
+          "start": 19.288,
+          "end": 19.431
+        },
+        {
+          "word": "tak",
+          "lang": "id",
+          "start": 19.432,
+          "end": 19.575
+        },
+        {
+          "word": "kau",
+          "lang": "id",
+          "start": 19.575,
+          "end": 19.77
+        },
+        {
+          "word": "lihat",
+          "lang": "id",
+          "start": 19.77,
+          "end": 20.278
+        },
+        {
+          "word": "atau",
+          "lang": "id",
+          "start": 20.538,
+          "end": 20.798
+        },
+        {
+          "word": "disimpan",
+          "lang": "id",
+          "start": 20.799,
+          "end": 21.255
+        },
+        {
+          "word": "sebagai",
+          "lang": "id",
+          "start": 21.254,
+          "end": 21.593
+        },
+        {
+          "word": "cahaya",
+          "lang": "id",
+          "start": 21.593,
+          "end": 22.023
+        },
+        {
+          "word": "di",
+          "lang": "id",
+          "start": 22.023,
+          "end": 22.127
+        },
+        {
+          "word": "akhirat",
+          "lang": "id",
+          "start": 22.127,
+          "end": 22.646
+        }
+      ],
+      "arWords": []
+    },
+    {
+      "idx": 5,
+      "start": 24.146,
+      "end": 28.459,
+      "pauseAfter": 4.6,
+      "lang": "id",
+      "ar": "وَاسْجُدْ وَاقْتَرِبْ",
+      "id": "Teruslah berdoa. Tidak satu pun pintamu yang jatuh sia-sia.",
+      "ref": "",
+      "act": "embrace",
+      "words": [
+        {
+          "word": "Teruslah",
+          "lang": "id",
+          "start": 24.176,
+          "end": 24.684
+        },
+        {
+          "word": "berdoa",
+          "lang": "id",
+          "start": 24.683,
+          "end": 25.373
+        },
+        {
+          "word": "Tidak",
+          "lang": "id",
+          "start": 26.249,
+          "end": 26.522
+        },
+        {
+          "word": "satu",
+          "lang": "id",
+          "start": 26.523,
+          "end": 26.77
+        },
+        {
+          "word": "pun",
+          "lang": "id",
+          "start": 26.77,
+          "end": 27.004
+        },
+        {
+          "word": "pintamu",
+          "lang": "id",
+          "start": 27.004,
+          "end": 27.408
+        },
+        {
+          "word": "yang",
+          "lang": "id",
+          "start": 27.408,
+          "end": 27.564
+        },
+        {
+          "word": "jatuh",
+          "lang": "id",
+          "start": 27.564,
+          "end": 27.863
+        },
+        {
+          "word": "sia-sia",
+          "lang": "id",
+          "start": 27.864,
+          "end": 28.459
+        }
+      ],
+      "arWords": []
+    }
+  ],
+  "sfxCues": [
+    {
+      "t": 4.84,
+      "type": "crack",
+      "pitch": 1
+    },
+    {
+      "t": 14.42,
+      "type": "ripple",
+      "pitch": 1
+    },
+    {
+      "t": 16.54,
+      "type": "ripple",
+      "pitch": 1.12
+    },
+    {
+      "t": 22.75,
+      "type": "rewind",
+      "pitch": 1
+    },
+    {
+      "t": 24.15,
+      "type": "swell",
+      "pitch": 1
+    },
+    {
+      "t": 28.96,
+      "type": "wind",
+      "pitch": 1
+    }
+  ]
+}

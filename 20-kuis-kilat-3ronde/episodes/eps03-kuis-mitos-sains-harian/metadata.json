@@ -1,0 +1,631 @@
+{
+  "dur": 39.82,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 5.8,
+      "title": "01 · Hook Tes Fakta Sains",
+      "tag": "KUIS SAINS"
+    },
+    {
+      "id": 2,
+      "start": 5.8,
+      "end": 15.37,
+      "title": "02 · Soal 1: Gas Soda & Cuka",
+      "tag": "RONDE 1 / 3"
+    },
+    {
+      "id": 3,
+      "start": 15.37,
+      "end": 25.82,
+      "title": "03 · Soal 2: Beban Leher 60°",
+      "tag": "RONDE 2 / 3"
+    },
+    {
+      "id": 4,
+      "start": 25.82,
+      "end": 35.43,
+      "title": "04 · Soal 3: Cahaya Matahari",
+      "tag": "RONDE 3 / 3"
+    },
+    {
+      "id": 5,
+      "start": 35.43,
+      "end": 39.82,
+      "title": "05 · CTA Komen Skormu",
+      "tag": "SKOR FINAL"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "Fakta",
+      "lang": "id",
+      "start": 0.098,
+      "end": 0.427
+    },
+    {
+      "idx": 1,
+      "word": "sains",
+      "lang": "id",
+      "start": 0.427,
+      "end": 0.745
+    },
+    {
+      "idx": 2,
+      "word": "yang",
+      "lang": "id",
+      "start": 0.745,
+      "end": 0.836
+    },
+    {
+      "idx": 3,
+      "word": "sering",
+      "lang": "id",
+      "start": 0.836,
+      "end": 1.041
+    },
+    {
+      "idx": 4,
+      "word": "bikin",
+      "lang": "id",
+      "start": 1.041,
+      "end": 1.223
+    },
+    {
+      "idx": 5,
+      "word": "orang",
+      "lang": "id",
+      "start": 1.223,
+      "end": 1.416
+    },
+    {
+      "idx": 6,
+      "word": "dewasa",
+      "lang": "id",
+      "start": 1.416,
+      "end": 1.689
+    },
+    {
+      "idx": 7,
+      "word": "ragu",
+      "lang": "id",
+      "start": 1.689,
+      "end": 2.12
+    },
+    {
+      "idx": 8,
+      "word": "Jawab",
+      "lang": "id",
+      "start": 2.877,
+      "end": 3.23
+    },
+    {
+      "idx": 9,
+      "word": "cepat",
+      "lang": "id",
+      "start": 3.23,
+      "end": 3.48
+    },
+    {
+      "idx": 10,
+      "word": "tiga",
+      "lang": "id",
+      "start": 3.48,
+      "end": 3.673
+    },
+    {
+      "idx": 11,
+      "word": "ronde",
+      "lang": "id",
+      "start": 3.673,
+      "end": 3.832
+    },
+    {
+      "idx": 12,
+      "word": "mitos",
+      "lang": "id",
+      "start": 3.832,
+      "end": 4.195
+    },
+    {
+      "idx": 13,
+      "word": "atau",
+      "lang": "id",
+      "start": 4.195,
+      "end": 4.389
+    },
+    {
+      "idx": 14,
+      "word": "fakta",
+      "lang": "id",
+      "start": 4.389,
+      "end": 4.639
+    },
+    {
+      "idx": 15,
+      "word": "berikut",
+      "lang": "id",
+      "start": 4.639,
+      "end": 5.173
+    },
+    {
+      "idx": 16,
+      "word": "Ronde",
+      "lang": "id",
+      "start": 5.936,
+      "end": 6.266
+    },
+    {
+      "idx": 17,
+      "word": "satu",
+      "lang": "id",
+      "start": 6.266,
+      "end": 6.777
+    },
+    {
+      "idx": 18,
+      "word": "Gas",
+      "lang": "id",
+      "start": 7.536,
+      "end": 7.775
+    },
+    {
+      "idx": 19,
+      "word": "apa",
+      "lang": "id",
+      "start": 7.775,
+      "end": 7.957
+    },
+    {
+      "idx": 20,
+      "word": "yang",
+      "lang": "id",
+      "start": 7.957,
+      "end": 8.07
+    },
+    {
+      "idx": 21,
+      "word": "mendorong",
+      "lang": "id",
+      "start": 8.07,
+      "end": 8.343
+    },
+    {
+      "idx": 22,
+      "word": "busa",
+      "lang": "id",
+      "start": 8.343,
+      "end": 8.548
+    },
+    {
+      "idx": 23,
+      "word": "gunung",
+      "lang": "id",
+      "start": 8.548,
+      "end": 8.832
+    },
+    {
+      "idx": 24,
+      "word": "meletus",
+      "lang": "id",
+      "start": 8.832,
+      "end": 9.093
+    },
+    {
+      "idx": 25,
+      "word": "soda",
+      "lang": "id",
+      "start": 9.093,
+      "end": 9.286
+    },
+    {
+      "idx": 26,
+      "word": "kue",
+      "lang": "id",
+      "start": 9.286,
+      "end": 9.434
+    },
+    {
+      "idx": 27,
+      "word": "campur",
+      "lang": "id",
+      "start": 9.434,
+      "end": 9.707
+    },
+    {
+      "idx": 28,
+      "word": "cuka",
+      "lang": "id",
+      "start": 9.707,
+      "end": 10.161
+    },
+    {
+      "idx": 29,
+      "word": "Tiga",
+      "lang": "id",
+      "start": 10.923,
+      "end": 11.48
+    },
+    {
+      "idx": 30,
+      "word": "dua",
+      "lang": "id",
+      "start": 11.695,
+      "end": 12.195
+    },
+    {
+      "idx": 31,
+      "word": "satu",
+      "lang": "id",
+      "start": 12.377,
+      "end": 12.934
+    },
+    {
+      "idx": 32,
+      "word": "Karbon",
+      "lang": "id",
+      "start": 13.697,
+      "end": 14.083
+    },
+    {
+      "idx": 33,
+      "word": "dioksida",
+      "lang": "id",
+      "start": 14.083,
+      "end": 14.742
+    },
+    {
+      "idx": 34,
+      "word": "Ronde",
+      "lang": "id",
+      "start": 15.505,
+      "end": 15.88
+    },
+    {
+      "idx": 35,
+      "word": "dua",
+      "lang": "id",
+      "start": 15.88,
+      "end": 16.323
+    },
+    {
+      "idx": 36,
+      "word": "Menunduk",
+      "lang": "id",
+      "start": 17.082,
+      "end": 17.445
+    },
+    {
+      "idx": 37,
+      "word": "enam",
+      "lang": "id",
+      "start": 17.445,
+      "end": 17.605
+    },
+    {
+      "idx": 38,
+      "word": "puluh",
+      "lang": "id",
+      "start": 17.605,
+      "end": 17.752
+    },
+    {
+      "idx": 39,
+      "word": "derajat",
+      "lang": "id",
+      "start": 17.752,
+      "end": 18.093
+    },
+    {
+      "idx": 40,
+      "word": "main",
+      "lang": "id",
+      "start": 18.093,
+      "end": 18.252
+    },
+    {
+      "idx": 41,
+      "word": "HP",
+      "lang": "id",
+      "start": 18.252,
+      "end": 18.559
+    },
+    {
+      "idx": 42,
+      "word": "membuat",
+      "lang": "id",
+      "start": 18.559,
+      "end": 18.832
+    },
+    {
+      "idx": 43,
+      "word": "leher",
+      "lang": "id",
+      "start": 18.832,
+      "end": 19.105
+    },
+    {
+      "idx": 44,
+      "word": "menanggung",
+      "lang": "id",
+      "start": 19.105,
+      "end": 19.434
+    },
+    {
+      "idx": 45,
+      "word": "beban",
+      "lang": "id",
+      "start": 19.434,
+      "end": 19.695
+    },
+    {
+      "idx": 46,
+      "word": "berapa",
+      "lang": "id",
+      "start": 19.695,
+      "end": 19.9
+    },
+    {
+      "idx": 47,
+      "word": "kilogram",
+      "lang": "id",
+      "start": 19.9,
+      "end": 20.434
+    },
+    {
+      "idx": 48,
+      "word": "Tiga",
+      "lang": "id",
+      "start": 21.195,
+      "end": 21.752
+    },
+    {
+      "idx": 49,
+      "word": "dua",
+      "lang": "id",
+      "start": 21.968,
+      "end": 22.468
+    },
+    {
+      "idx": 50,
+      "word": "satu",
+      "lang": "id",
+      "start": 22.65,
+      "end": 23.218
+    },
+    {
+      "idx": 51,
+      "word": "Dua",
+      "lang": "id",
+      "start": 23.981,
+      "end": 24.219
+    },
+    {
+      "idx": 52,
+      "word": "puluh",
+      "lang": "id",
+      "start": 24.219,
+      "end": 24.401
+    },
+    {
+      "idx": 53,
+      "word": "tujuh",
+      "lang": "id",
+      "start": 24.401,
+      "end": 24.628
+    },
+    {
+      "idx": 54,
+      "word": "kilogram",
+      "lang": "id",
+      "start": 24.628,
+      "end": 25.197
+    },
+    {
+      "idx": 55,
+      "word": "Ronde",
+      "lang": "id",
+      "start": 25.959,
+      "end": 26.3
+    },
+    {
+      "idx": 56,
+      "word": "tiga",
+      "lang": "id",
+      "start": 26.3,
+      "end": 26.527
+    },
+    {
+      "idx": 57,
+      "word": "paling",
+      "lang": "id",
+      "start": 26.527,
+      "end": 26.709
+    },
+    {
+      "idx": 58,
+      "word": "seru",
+      "lang": "id",
+      "start": 26.709,
+      "end": 27.118
+    },
+    {
+      "idx": 59,
+      "word": "Berapa",
+      "lang": "id",
+      "start": 27.878,
+      "end": 28.219
+    },
+    {
+      "idx": 60,
+      "word": "menit",
+      "lang": "id",
+      "start": 28.219,
+      "end": 28.412
+    },
+    {
+      "idx": 61,
+      "word": "cahaya",
+      "lang": "id",
+      "start": 28.413,
+      "end": 28.708
+    },
+    {
+      "idx": 62,
+      "word": "Matahari",
+      "lang": "id",
+      "start": 28.708,
+      "end": 29.128
+    },
+    {
+      "idx": 63,
+      "word": "sampai",
+      "lang": "id",
+      "start": 29.128,
+      "end": 29.378
+    },
+    {
+      "idx": 64,
+      "word": "ke",
+      "lang": "id",
+      "start": 29.378,
+      "end": 29.447
+    },
+    {
+      "idx": 65,
+      "word": "Bumi",
+      "lang": "id",
+      "start": 29.447,
+      "end": 29.878
+    },
+    {
+      "idx": 66,
+      "word": "Tiga",
+      "lang": "id",
+      "start": 30.639,
+      "end": 31.195
+    },
+    {
+      "idx": 67,
+      "word": "dua",
+      "lang": "id",
+      "start": 31.411,
+      "end": 31.911
+    },
+    {
+      "idx": 68,
+      "word": "satu",
+      "lang": "id",
+      "start": 32.093,
+      "end": 32.661
+    },
+    {
+      "idx": 69,
+      "word": "Delapan",
+      "lang": "id",
+      "start": 33.425,
+      "end": 33.834
+    },
+    {
+      "idx": 70,
+      "word": "menit",
+      "lang": "id",
+      "start": 33.834,
+      "end": 34.05
+    },
+    {
+      "idx": 71,
+      "word": "dua",
+      "lang": "id",
+      "start": 34.05,
+      "end": 34.186
+    },
+    {
+      "idx": 72,
+      "word": "puluh",
+      "lang": "id",
+      "start": 34.186,
+      "end": 34.357
+    },
+    {
+      "idx": 73,
+      "word": "detik",
+      "lang": "id",
+      "start": 34.357,
+      "end": 34.811
+    },
+    {
+      "idx": 74,
+      "word": "Berhasil",
+      "lang": "id",
+      "start": 35.57,
+      "end": 36.014
+    },
+    {
+      "idx": 75,
+      "word": "sapu",
+      "lang": "id",
+      "start": 36.014,
+      "end": 36.309
+    },
+    {
+      "idx": 76,
+      "word": "bersih",
+      "lang": "id",
+      "start": 36.309,
+      "end": 36.57
+    },
+    {
+      "idx": 77,
+      "word": "skor",
+      "lang": "id",
+      "start": 36.57,
+      "end": 36.786
+    },
+    {
+      "idx": 78,
+      "word": "tiga",
+      "lang": "id",
+      "start": 36.786,
+      "end": 37.036
+    },
+    {
+      "idx": 79,
+      "word": "dari",
+      "lang": "id",
+      "start": 37.036,
+      "end": 37.184
+    },
+    {
+      "idx": 80,
+      "word": "tiga",
+      "lang": "id",
+      "start": 37.184,
+      "end": 37.65
+    },
+    {
+      "idx": 81,
+      "word": "Komen",
+      "lang": "id",
+      "start": 38.414,
+      "end": 38.72
+    },
+    {
+      "idx": 82,
+      "word": "di",
+      "lang": "id",
+      "start": 38.72,
+      "end": 38.8
+    },
+    {
+      "idx": 83,
+      "word": "bawah",
+      "lang": "id",
+      "start": 38.8,
+      "end": 39.334
+    }
+  ],
+  "hookB": null
+}
