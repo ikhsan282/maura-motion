@@ -1,0 +1,3268 @@
+{
+  "Metadata": [
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 1078750,
+        "Duration": 2199160,
+        "text": {
+          "Text": "Tepat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 3277910,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pukul",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 5361250,
+        "Duration": 2893330,
+        "text": {
+          "Text": "sepuluh",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 8254580,
+        "Duration": 4861250,
+        "text": {
+          "Text": "pagi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 15893330,
+        "Duration": 2546250,
+        "text": {
+          "Text": "gudang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 18440000,
+        "Duration": 2661660,
+        "text": {
+          "Text": "arsip",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 21101660,
+        "Duration": 4166660,
+        "text": {
+          "Text": "perusahaan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 25268330,
+        "Duration": 3587910,
+        "text": {
+          "Text": "terbakar",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 28856660,
+        "Duration": 3240410,
+        "text": {
+          "Text": "hebat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 32097080,
+        "Duration": 1736250,
+        "text": {
+          "Text": "dari",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 33833330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "ruang",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 35685000,
+        "Duration": 2430410,
+        "text": {
+          "Text": "tengah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 38115830,
+        "Duration": 1272910,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 1000000,
+        "Duration": 53319442,
+        "text": {
+          "Text": "Tepat pukul sepuluh pagi, gudang arsip perusahaan terbakar hebat dari ruang tengah yang terkunci rapat.",
+          "Length": 103,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 39388750,
+        "Duration": 3472080,
+        "text": {
+          "Text": "terkunci",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 42861250,
+        "Duration": 3703750,
+        "text": {
+          "Text": "rapat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 54398330,
+        "Duration": 5902910,
+        "text": {
+          "Text": "Anehnya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 62962910,
+        "Duration": 2662080,
+        "text": {
+          "Text": "saat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 65625000,
+        "Duration": 3125000,
+        "text": {
+          "Text": "pemadam",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 68750000,
+        "Duration": 4513750,
+        "text": {
+          "Text": "datang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 76041660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "tidak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 78125000,
+        "Duration": 1504580,
+        "text": {
+          "Text": "ada",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 79629580,
+        "Duration": 2777910,
+        "text": {
+          "Text": "jejak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 82407500,
+        "Duration": 1735830,
+        "text": {
+          "Text": "korek",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 84143330,
+        "Duration": 4629580,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 91203750,
+        "Duration": 6134160,
+        "text": {
+          "Text": "bensin",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 99768330,
+        "Duration": 4398330,
+        "text": {
+          "Text": "ataupun",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 104166660,
+        "Duration": 2199160,
+        "text": {
+          "Text": "kabel",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 106365830,
+        "Duration": 3472080,
+        "text": {
+          "Text": "listrik",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 53819442,
+        "Duration": 69444441,
+        "text": {
+          "Text": "Anehnya, saat pemadam datang, tidak ada jejak korek api, bensin, ataupun kabel listrik yang menyala.",
+          "Length": 100,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 109837910,
+        "Duration": 1157500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 110995410,
+        "Duration": 4976660,
+        "text": {
+          "Text": "menyala",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 123745410,
+        "Duration": 5324160,
+        "text": {
+          "Text": "Detektif",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 129069580,
+        "Duration": 3472080,
+        "text": {
+          "Text": "Kancil",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 132541660,
+        "Duration": 2777910,
+        "text": {
+          "Text": "segera",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 135319580,
+        "Duration": 4166660,
+        "text": {
+          "Text": "memeriksa",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 123263883,
+        "Duration": 31847220,
+        "text": {
+          "Text": "Detektif Kancil segera memeriksa puing TKP.",
+          "Length": 43,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 139486250,
+        "Duration": 2430410,
+        "text": {
+          "Text": "puing",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 141916660,
+        "Duration": 5671250,
+        "text": {
+          "Text": "TKP",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 155342500,
+        "Duration": 5555410,
+        "text": {
+          "Text": "Bagaimana",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 160898330,
+        "Duration": 2430410,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 163328750,
+        "Duration": 1967500,
+        "text": {
+          "Text": "bisa",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 165296250,
+        "Duration": 3009160,
+        "text": {
+          "Text": "muncul",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 168305410,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 169115830,
+        "Duration": 2893330,
+        "text": {
+          "Text": "ruangan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 172009160,
+        "Duration": 2315000,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 174324160,
+        "Duration": 3587910,
+        "text": {
+          "Text": "listrik",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 177912080,
+        "Duration": 1620410,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 155111104,
+        "Duration": 39467591,
+        "text": {
+          "Text": "Bagaimana api bisa muncul di ruangan tanpa listrik dan tanpa pemicu?",
+          "Length": 68,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 179532500,
+        "Duration": 2083330,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 181615830,
+        "Duration": 5440000,
+        "text": {
+          "Text": "pemicu",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 194907500,
+        "Duration": 2314580,
+        "text": {
+          "Text": "Hanya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 197222080,
+        "Duration": 4050830,
+        "text": {
+          "Text": "ditemukan",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 201273330,
+        "Duration": 2083330,
+        "text": {
+          "Text": "tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 203356660,
+        "Duration": 1735830,
+        "text": {
+          "Text": "benda",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 205092500,
+        "Duration": 2430410,
+        "text": {
+          "Text": "utuh",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 207523330,
+        "Duration": 810000,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 208333330,
+        "Duration": 2315000,
+        "text": {
+          "Text": "meja",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 210648330,
+        "Duration": 4398330,
+        "text": {
+          "Text": "tengah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 217476660,
+        "Duration": 3703750,
+        "text": {
+          "Text": "gulungan",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 221180410,
+        "Duration": 2199160,
+        "text": {
+          "Text": "kabel",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 223379580,
+        "Duration": 4861250,
+        "text": {
+          "Text": "putus",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 230671250,
+        "Duration": 3472080,
+        "text": {
+          "Text": "gembok",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 234143330,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pintu",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 236226660,
+        "Duration": 4398330,
+        "text": {
+          "Text": "utuh",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 243055410,
+        "Duration": 1736250,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 244791660,
+        "Duration": 2777910,
+        "text": {
+          "Text": "sebuah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 247569580,
+        "Duration": 3703750,
+        "text": {
+          "Text": "akuarium",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 251273330,
+        "Duration": 2198750,
+        "text": {
+          "Text": "bulat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 253472080,
+        "Duration": 2199160,
+        "text": {
+          "Text": "bening",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 255671250,
+        "Duration": 1736250,
+        "text": {
+          "Text": "penuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 257407500,
+        "Duration": 2777500,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 260185000,
+        "Duration": 1157500,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 261342500,
+        "Duration": 2430410,
+        "text": {
+          "Text": "dekat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 194578695,
+        "Duration": 84240737,
+        "text": {
+          "Text": "Hanya ditemukan tiga benda utuh di meja tengah: gulungan kabel putus, gembok pintu utuh, dan sebuah akuarium bulat bening penuh air di dekat jendela timur.",
+          "Length": 155,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 263773330,
+        "Duration": 3356250,
+        "text": {
+          "Text": "jendela",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 267129580,
+        "Duration": 4398330,
+        "text": {
+          "Text": "timur",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 279300830,
+        "Duration": 3819580,
+        "text": {
+          "Text": "Tersangka",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 283120410,
+        "Duration": 6365830,
+        "text": {
+          "Text": "pertama",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 292148330,
+        "Duration": 5440000,
+        "text": {
+          "Text": "Riko",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 278819433,
+        "Duration": 37634257,
+        "text": {
+          "Text": "Tersangka pertama, Riko, teknisi listrik.",
+          "Length": 41,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 299787080,
+        "Duration": 4166660,
+        "text": {
+          "Text": "teknisi",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 303953750,
+        "Duration": 4976660,
+        "text": {
+          "Text": "listrik",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 316685000,
+        "Duration": 2199160,
+        "text": {
+          "Text": "Dia",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 318884160,
+        "Duration": 3009160,
+        "text": {
+          "Text": "mengaku",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 321893330,
+        "Duration": 1967500,
+        "text": {
+          "Text": "sudah",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 323861250,
+        "Duration": 3703750,
+        "text": {
+          "Text": "mencabut",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 327565000,
+        "Duration": 2546250,
+        "text": {
+          "Text": "sekring",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 330111250,
+        "Duration": 3703750,
+        "text": {
+          "Text": "utama",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 333815000,
+        "Duration": 2777500,
+        "text": {
+          "Text": "sejak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 336592500,
+        "Duration": 2430410,
+        "text": {
+          "Text": "kemarin",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 339023330,
+        "Duration": 3240410,
+        "text": {
+          "Text": "malam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 342263750,
+        "Duration": 2662080,
+        "text": {
+          "Text": "agar",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 344925830,
+        "Duration": 2199160,
+        "text": {
+          "Text": "tidak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 347125000,
+        "Duration": 3009160,
+        "text": {
+          "Text": "terjadi",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 350134160,
+        "Duration": 4976660,
+        "text": {
+          "Text": "korsleting",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 316453691,
+        "Duration": 55555553,
+        "text": {
+          "Text": "Dia mengaku sudah mencabut sekring utama sejak kemarin malam agar tidak terjadi korsleting saat renovasi.",
+          "Length": 105,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 355111250,
+        "Duration": 2546250,
+        "text": {
+          "Text": "saat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 357657500,
+        "Duration": 6828750,
+        "text": {
+          "Text": "renovasi",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 372240830,
+        "Duration": 3935000,
+        "text": {
+          "Text": "Tersangka",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 376175830,
+        "Duration": 5555410,
+        "text": {
+          "Text": "kedua",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 384162080,
+        "Duration": 6134160,
+        "text": {
+          "Text": "Santi",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 372009244,
+        "Duration": 38888887,
+        "text": {
+          "Text": "Tersangka kedua, Santi, petugas kebersihan.",
+          "Length": 43,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 392611250,
+        "Duration": 3935000,
+        "text": {
+          "Text": "petugas",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 396546250,
+        "Duration": 6828750,
+        "text": {
+          "Text": "kebersihan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 411129580,
+        "Duration": 2083330,
+        "text": {
+          "Text": "Dia",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 413212910,
+        "Duration": 3125000,
+        "text": {
+          "Text": "mengaku",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 416337910,
+        "Duration": 1851660,
+        "text": {
+          "Text": "hanya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 418190000,
+        "Duration": 2893330,
+        "text": {
+          "Text": "menyapu",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 421083330,
+        "Duration": 1620410,
+        "text": {
+          "Text": "ruang",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 422703750,
+        "Duration": 2662080,
+        "text": {
+          "Text": "arsip",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 425365830,
+        "Duration": 2083330,
+        "text": {
+          "Text": "pukul",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 427449160,
+        "Duration": 2430410,
+        "text": {
+          "Text": "tujuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 429879580,
+        "Duration": 3703750,
+        "text": {
+          "Text": "pagi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 433583330,
+        "Duration": 1736250,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 435319580,
+        "Duration": 2662080,
+        "text": {
+          "Text": "langsung",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 437981660,
+        "Duration": 3240410,
+        "text": {
+          "Text": "keluar",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 441222080,
+        "Duration": 3125000,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 410898131,
+        "Duration": 49421294,
+        "text": {
+          "Text": "Dia mengaku hanya menyapu ruang arsip pukul tujuh pagi dan langsung keluar tanpa membawa pemantik.",
+          "Length": 98,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 444347080,
+        "Duration": 3009160,
+        "text": {
+          "Text": "membawa",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 447356660,
+        "Duration": 5440000,
+        "text": {
+          "Text": "pemantik",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 460550830,
+        "Duration": 3819580,
+        "text": {
+          "Text": "Tersangka",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 464370410,
+        "Duration": 5671250,
+        "text": {
+          "Text": "ketiga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 472240830,
+        "Duration": 1735830,
+        "text": {
+          "Text": "Pak",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 473976660,
+        "Duration": 5208330,
+        "text": {
+          "Text": "Hendra",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 481384160,
+        "Duration": 2662080,
+        "text": {
+          "Text": "kepala",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 484046250,
+        "Duration": 2777910,
+        "text": {
+          "Text": "gudang",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 486824160,
+        "Duration": 1157500,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 487981660,
+        "Duration": 3587910,
+        "text": {
+          "Text": "terancam",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 460319426,
+        "Duration": 47800924,
+        "text": {
+          "Text": "Tersangka ketiga, Pak Hendra, kepala gudang yang terancam audit korupsi.",
+          "Length": 72,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 491569580,
+        "Duration": 3356250,
+        "text": {
+          "Text": "audit",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 494925830,
+        "Duration": 5671250,
+        "text": {
+          "Text": "korupsi",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 508449160,
+        "Duration": 1851660,
+        "text": {
+          "Text": "Dia",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 510300830,
+        "Duration": 4050830,
+        "text": {
+          "Text": "bersumpah",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 514351660,
+        "Duration": 1620410,
+        "text": {
+          "Text": "ruang",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 515972080,
+        "Duration": 2777910,
+        "text": {
+          "Text": "arsip",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 518750000,
+        "Duration": 4166660,
+        "text": {
+          "Text": "benar-benar",
+          "Length": 11,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 522916660,
+        "Duration": 3240830,
+        "text": {
+          "Text": "aman",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 526157500,
+        "Duration": 2662080,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 528819580,
+        "Duration": 2198750,
+        "text": {
+          "Text": "sumber",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 531018330,
+        "Duration": 2546250,
+        "text": {
+          "Text": "panas",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 533565000,
+        "Duration": 1967500,
+        "text": {
+          "Text": "apa",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 535532500,
+        "Duration": 3472080,
+        "text": {
+          "Text": "pun",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 541898330,
+        "Duration": 1735830,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 543634160,
+        "Duration": 3356660,
+        "text": {
+          "Text": "sengaja",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 546990830,
+        "Duration": 3819160,
+        "text": {
+          "Text": "meletakkan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 550810000,
+        "Duration": 3819580,
+        "text": {
+          "Text": "akuarium",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 554629580,
+        "Duration": 2546250,
+        "text": {
+          "Text": "bulat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 557175830,
+        "Duration": 694580,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 557870410,
+        "Duration": 2083330,
+        "text": {
+          "Text": "dekat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 559953750,
+        "Duration": 4397910,
+        "text": {
+          "Text": "jendela",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 564351660,
+        "Duration": 2662080,
+        "text": {
+          "Text": "hanya",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 567013750,
+        "Duration": 2199160,
+        "text": {
+          "Text": "untuk",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 508120350,
+        "Duration": 77180552,
+        "text": {
+          "Text": "Dia bersumpah ruang arsip benar-benar aman tanpa sumber panas apa pun, dan sengaja meletakkan akuarium bulat di dekat jendela hanya untuk memperindah ruangan.",
+          "Length": 158,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 569212910,
+        "Duration": 3472080,
+        "text": {
+          "Text": "memperindah",
+          "Length": 11,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 572685000,
+        "Duration": 5324160,
+        "text": {
+          "Text": "ruangan",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 585879580,
+        "Duration": 3125000,
+        "text": {
+          "Text": "Namun",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 589004580,
+        "Duration": 1967500,
+        "text": {
+          "Text": "saat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 590972080,
+        "Duration": 3703750,
+        "text": {
+          "Text": "Detektif",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 594675830,
+        "Duration": 3240830,
+        "text": {
+          "Text": "Kancil",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 597916660,
+        "Duration": 3587910,
+        "text": {
+          "Text": "memeriksa",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 601504580,
+        "Duration": 1736250,
+        "text": {
+          "Text": "pola",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 603240830,
+        "Duration": 2893330,
+        "text": {
+          "Text": "gosong",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 606134160,
+        "Duration": 694580,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 606828750,
+        "Duration": 2546250,
+        "text": {
+          "Text": "meja",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 609375000,
+        "Duration": 4629580,
+        "text": {
+          "Text": "kayu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 617013750,
+        "Duration": 2199160,
+        "text": {
+          "Text": "titik",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 619212910,
+        "Duration": 2199160,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 621412080,
+        "Duration": 3356250,
+        "text": {
+          "Text": "berbentuk",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 624768330,
+        "Duration": 3125000,
+        "text": {
+          "Text": "lingkaran",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 627893330,
+        "Duration": 2777910,
+        "text": {
+          "Text": "kecil",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 630671250,
+        "Duration": 3935000,
+        "text": {
+          "Text": "seukuran",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 634606250,
+        "Duration": 2546250,
+        "text": {
+          "Text": "koin",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 637152910,
+        "Duration": 2314580,
+        "text": {
+          "Text": "tepat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 639467500,
+        "Duration": 1967500,
+        "text": {
+          "Text": "empat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 641435000,
+        "Duration": 1504580,
+        "text": {
+          "Text": "puluh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 642939580,
+        "Duration": 5092500,
+        "text": {
+          "Text": "sentimeter",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 648032500,
+        "Duration": 925830,
+        "text": {
+          "Text": "di",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 648958330,
+        "Duration": 3009160,
+        "text": {
+          "Text": "belakang",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 585300902,
+        "Duration": 82291663,
+        "text": {
+          "Text": "Namun saat Detektif Kancil memeriksa pola gosong di meja kayu, titik api berbentuk lingkaran kecil seukuran koin tepat empat puluh sentimeter di belakang akuarium bulat!",
+          "Length": 169,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 651967500,
+        "Duration": 3819580,
+        "text": {
+          "Text": "akuarium",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 655787080,
+        "Duration": 4513750,
+        "text": {
+          "Text": "bulat",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 668074160,
+        "Duration": 2314580,
+        "text": {
+          "Text": "Dari",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 670388750,
+        "Duration": 2662080,
+        "text": {
+          "Text": "ketiga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 673050830,
+        "Duration": 1620410,
+        "text": {
+          "Text": "orang",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 674671250,
+        "Duration": 4282500,
+        "text": {
+          "Text": "ini",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 681731250,
+        "Duration": 3009160,
+        "text": {
+          "Text": "siapa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 684740830,
+        "Duration": 1041660,
+        "text": {
+          "Text": "yang",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 685782500,
+        "Duration": 3472080,
+        "text": {
+          "Text": "sengaja",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 689254580,
+        "Duration": 2893330,
+        "text": {
+          "Text": "memicu",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 692147910,
+        "Duration": 4050830,
+        "text": {
+          "Text": "kebakaran",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 696199160,
+        "Duration": 2198750,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 667592566,
+        "Duration": 44578701,
+        "text": {
+          "Text": "Dari ketiga orang ini, siapa yang sengaja memicu kebakaran tanpa korek api?",
+          "Length": 75,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 698397910,
+        "Duration": 1967500,
+        "text": {
+          "Text": "korek",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 700365830,
+        "Duration": 4282500,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 712171268,
+        "Duration": 19347221,
+        "text": {
+          "Text": "Bagaimana caranya?",
+          "Length": 18,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 712421250,
+        "Duration": 5092500,
+        "text": {
+          "Text": "Bagaimana",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 717513750,
+        "Duration": 6250000,
+        "text": {
+          "Text": "caranya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 731500000,
+        "Duration": 2893330,
+        "text": {
+          "Text": "Tebak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 734393330,
+        "Duration": 2083330,
+        "text": {
+          "Text": "dalam",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 736476660,
+        "Duration": 4976660,
+        "text": {
+          "Text": "tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 731518489,
+        "Duration": 32388887,
+        "text": {
+          "Text": "Tebak dalam tiga, dua, satu!",
+          "Length": 28,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 743884160,
+        "Duration": 5092500,
+        "text": {
+          "Text": "dua",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 750712910,
+        "Duration": 5671250,
+        "text": {
+          "Text": "satu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 764138750,
+        "Duration": 4513750,
+        "text": {
+          "Text": "Pelakunya",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 768652910,
+        "Duration": 2661660,
+        "text": {
+          "Text": "adalah",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 763907377,
+        "Duration": 21180554,
+        "text": {
+          "Text": "Pelakunya adalah Pak Hendra!",
+          "Length": 28,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 771314580,
+        "Duration": 1388750,
+        "text": {
+          "Text": "Pak",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 772703750,
+        "Duration": 4861250,
+        "text": {
+          "Text": "Hendra",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 785319580,
+        "Duration": 2430410,
+        "text": {
+          "Text": "Bola",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 787750000,
+        "Duration": 1967500,
+        "text": {
+          "Text": "kaca",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 789717500,
+        "Duration": 4050830,
+        "text": {
+          "Text": "akuarium",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 793768330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "penuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 795620410,
+        "Duration": 2083330,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 797703750,
+        "Duration": 2314580,
+        "text": {
+          "Text": "bening",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 800018330,
+        "Duration": 2546250,
+        "text": {
+          "Text": "berubah",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 802564580,
+        "Duration": 3819580,
+        "text": {
+          "Text": "fungsi",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 806384160,
+        "Duration": 3125000,
+        "text": {
+          "Text": "menjadi",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 809509160,
+        "Duration": 3125000,
+        "text": {
+          "Text": "lensa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 785087931,
+        "Duration": 44097220,
+        "text": {
+          "Text": "Bola kaca akuarium penuh air bening berubah fungsi menjadi lensa cembung raksasa.",
+          "Length": 81,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 812634160,
+        "Duration": 2662080,
+        "text": {
+          "Text": "cembung",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 815296250,
+        "Duration": 6365830,
+        "text": {
+          "Text": "raksasa",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 829513750,
+        "Duration": 2430410,
+        "text": {
+          "Text": "Saat",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 831944580,
+        "Duration": 2198750,
+        "text": {
+          "Text": "sinar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 834143330,
+        "Duration": 3356660,
+        "text": {
+          "Text": "matahari",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 837500000,
+        "Duration": 2430410,
+        "text": {
+          "Text": "pagi",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 839930410,
+        "Duration": 3240830,
+        "text": {
+          "Text": "menembus",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 843171250,
+        "Duration": 1736250,
+        "text": {
+          "Text": "bola",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 844907500,
+        "Duration": 1504580,
+        "text": {
+          "Text": "air",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 846412080,
+        "Duration": 5671250,
+        "text": {
+          "Text": "tersebut",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 854976660,
+        "Duration": 3009160,
+        "text": {
+          "Text": "cahaya",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 857986250,
+        "Duration": 4976660,
+        "text": {
+          "Text": "dibiaskan",
+          "Length": 9,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 862962910,
+        "Duration": 1041660,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 864004580,
+        "Duration": 4976660,
+        "text": {
+          "Text": "dipusatkan",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 868981250,
+        "Duration": 578750,
+        "text": {
+          "Text": "ke",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 869560000,
+        "Duration": 1967500,
+        "text": {
+          "Text": "satu",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 871527910,
+        "Duration": 2314580,
+        "text": {
+          "Text": "titik",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 873842500,
+        "Duration": 4050830,
+        "text": {
+          "Text": "fokus",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 877893330,
+        "Duration": 2199160,
+        "text": {
+          "Text": "hingga",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 880092500,
+        "Duration": 3240830,
+        "text": {
+          "Text": "suhunya",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 883333330,
+        "Duration": 3125000,
+        "text": {
+          "Text": "menembus",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 886458330,
+        "Duration": 1851660,
+        "text": {
+          "Text": "tiga",
+          "Length": 4,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 888310000,
+        "Duration": 2546250,
+        "text": {
+          "Text": "ratus",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 890856250,
+        "Duration": 3125000,
+        "text": {
+          "Text": "derajat",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 893981250,
+        "Duration": 4976660,
+        "text": {
+          "Text": "Celsius",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 898958330,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 900347080,
+        "Duration": 3125000,
+        "text": {
+          "Text": "membakar",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 903472080,
+        "Duration": 2777910,
+        "text": {
+          "Text": "arsip",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 906250000,
+        "Duration": 3587910,
+        "text": {
+          "Text": "audit",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 909837910,
+        "Duration": 2662080,
+        "text": {
+          "Text": "tanpa",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 912500000,
+        "Duration": 3009160,
+        "text": {
+          "Text": "jejak",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 829185152,
+        "Duration": 99518514,
+        "text": {
+          "Text": "Saat sinar matahari pagi menembus bola air tersebut, cahaya dibiaskan dan dipusatkan ke satu titik fokus hingga suhunya menembus tiga ratus derajat Celsius dan membakar arsip audit tanpa jejak korek api!",
+          "Length": 203,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 915509160,
+        "Duration": 1736250,
+        "text": {
+          "Text": "korek",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 917245410,
+        "Duration": 4166660,
+        "text": {
+          "Text": "api",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 929185000,
+        "Duration": 3125000,
+        "text": {
+          "Text": "Kasus",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 932310000,
+        "Duration": 3240830,
+        "text": {
+          "Text": "pertama",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 935550830,
+        "Duration": 3125000,
+        "text": {
+          "Text": "musim",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 928703666,
+        "Duration": 26986110,
+        "text": {
+          "Text": "Kasus pertama musim kedua terbongkar.",
+          "Length": 37,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 938675830,
+        "Duration": 2546250,
+        "text": {
+          "Text": "kedua",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 941222080,
+        "Duration": 6944580,
+        "text": {
+          "Text": "terbongkar",
+          "Length": 10,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 955921250,
+        "Duration": 2777910,
+        "text": {
+          "Text": "Follow",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 958699160,
+        "Duration": 4166660,
+        "text": {
+          "Text": "sekarang",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 962865830,
+        "Duration": 1388750,
+        "text": {
+          "Text": "dan",
+          "Length": 3,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 964254580,
+        "Duration": 2893330,
+        "text": {
+          "Text": "lanjut",
+          "Length": 6,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 967147910,
+        "Duration": 694580,
+        "text": {
+          "Text": "ke",
+          "Length": 2,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 967842500,
+        "Duration": 3472080,
+        "text": {
+          "Text": "episode",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 971314580,
+        "Duration": 5208330,
+        "text": {
+          "Text": "tujuh",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 979069580,
+        "Duration": 3472080,
+        "text": {
+          "Text": "misteri",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 982541660,
+        "Duration": 3125000,
+        "text": {
+          "Text": "jendela",
+          "Length": 7,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "SentenceBoundary",
+      "Data": {
+        "Offset": 955689776,
+        "Duration": 44675924,
+        "text": {
+          "Text": "Follow sekarang dan lanjut ke episode tujuh, misteri jendela kamar berembun!",
+          "Length": 76,
+          "BoundaryType": "SentenceBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 985666660,
+        "Duration": 2083330,
+        "text": {
+          "Text": "kamar",
+          "Length": 5,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    },
+    {
+      "Type": "WordBoundary",
+      "Data": {
+        "Offset": 987750000,
+        "Duration": 5092500,
+        "text": {
+          "Text": "berembun",
+          "Length": 8,
+          "BoundaryType": "WordBoundary"
+        }
+      }
+    }
+  ]
+}
