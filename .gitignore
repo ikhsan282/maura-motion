@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Rendered Videos & Raw Reference Media (generate locally via tools/batch_render_mp4.js)
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.wav
+ref/
+
+# Batch Export Outputs & Social Pack Artifacts
+out/
+renders/
+build/
+*_thumb_1080p.jpg
+*_cover_1080p.jpg
+*_stills_sheet.jpg
+*_subtitles.srt
+*_upload_meta.txt
+
+# Temporary Runtime / Chrome CDP / Audio Scratch Files
+maura_batch_cdp_*/
+maura_sfx_*.wav
+maura_new_ep_*/
+tmp_*/
+tmp_*
+*.tmp
+*.log
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

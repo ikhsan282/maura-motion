@@ -1,0 +1,21 @@
+* text=auto
+
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Prevent slow line-by-line diffs on base64 offline studio bundles
+**/assets_bundle.js -diff
+
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.webm binary
+*.wav binary
