@@ -1,0 +1,2240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulang Malam · Studio Animasi 2.5D (@pulangmalam.id)</title>
+  <script src="assets_bundle.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0f17;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px;
+      gap: 14px;
+    }
+    header {
+      width: 100%;
+      max-width: 1260px;
+      background: #131a26;
+      border: 1.5px solid #293548;
+      padding: 14px 22px;
+      border-radius: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    }
+    header h1 {
+      font-size: 19px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+    }
+    .badge-brand {
+      background: #f59e0b;
+      color: #0b0f17;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      background: #0b0f17;
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid #293548;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      transition: all 0.15s;
+    }
+    .tab-btn.active {
+      background: #f59e0b;
+      color: #0b0f17;
+    }
+    .status-badge {
+      padding: 6px 13px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1.5px solid #f59e0b;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: #fcd34d;
+      font-weight: 700;
+    }
+    .episode-bar {
+      width: 100%;
+      max-width: 1260px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .ep-card {
+      background: #131a26;
+      border: 1.5px solid #293548;
+      border-radius: 12px;
+      padding: 13px 16px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s;
+      color: #e2e8f0;
+    }
+    .ep-card:hover { border-color: #64748b; }
+    .ep-card.active {
+      border-color: #f59e0b;
+      background: linear-gradient(135deg, #172030, #1f2430);
+      box-shadow: 0 0 0 1px rgba(245,158,11,0.35);
+    }
+    .ep-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #94a3b8;
+    }
+    .ep-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-bottom: 3px;
+    }
+    .ep-sub {
+      font-size: 12px;
+      color: #94a3b8;
+      line-height: 1.35;
+    }
+    .workspace {
+      width: 100%;
+      max-width: 1260px;
+      display: grid;
+      grid-template-columns: 410px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .stage-box {
+      background: #131a26;
+      border: 1.5px solid #293548;
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    canvas#stage {
+      width: 100%;
+      max-width: 380px;
+      aspect-ratio: 9 / 16;
+      border-radius: 12px;
+      background: #0b0f17;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      display: block;
+    }
+    .panel {
+      background: #131a26;
+      border: 1.5px solid #293548;
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .panel h2 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #f8fafc;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    button.btn {
+      padding: 10px 16px;
+      border-radius: 9px;
+      border: 1.5px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    button.btn:hover { background: #293548; }
+    button.btn.primary {
+      background: #f59e0b;
+      color: #0b0f17;
+      border-color: #fbbf24;
+    }
+    button.btn.primary:hover { background: #fbbf24; }
+    button.btn.danger {
+      background: #ef4444;
+      color: #fff;
+      border-color: #f87171;
+    }
+    button.btn.toggle-on {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .timeline-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .timeline-bar {
+      width: 100%;
+      height: 12px;
+      background: #0b0f17;
+      border-radius: 999px;
+      border: 1px solid #334155;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+    }
+    .timeline-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, #f59e0b);
+    }
+    .timeline-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+      font-family: ui-monospace, monospace;
+    }
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .shot-pill-btn {
+      background: #0f1622;
+      border: 1px solid #293548;
+      border-radius: 9px;
+      padding: 9px 12px;
+      text-align: left;
+      color: #cbd5e1;
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+    .shot-pill-btn:hover, .shot-pill-btn.active {
+      border-color: #f59e0b;
+      background: #192233;
+    }
+    .shot-pill-title { font-size: 12px; font-weight: 800; color: #f8fafc; }
+    .shot-pill-sub { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+    .quote-preview {
+      background: #0b0f17;
+      border: 1px solid #293548;
+      border-left: 3px solid #f59e0b;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+    .quote-preview strong { color: #fde047; }
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .slider-row input { flex: 1; accent-color: #f59e0b; }
+
+    /* Contact sheet & Storyboard views */
+    .full-view {
+      width: 100%;
+      max-width: 1260px;
+      background: #131a26;
+      border: 1.5px solid #293548;
+      border-radius: 14px;
+      padding: 20px;
+      display: none;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .contact-card, .sb-card {
+      background: #0b0f17;
+      border: 1px solid #293548;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.14s;
+    }
+    .contact-card:hover, .sb-card:hover { border-color: #f59e0b; }
+    .contact-card canvas, .sb-card canvas { width: 100%; display: block; aspect-ratio: 9 / 16; }
+    .contact-cap { padding: 8px 10px; font-size: 11px; color: #cbd5e1; }
+    @media (max-width: 960px) {
+      .workspace { grid-template-columns: 1fr; }
+      .episode-bar { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>
+    <span>🌙 PULANG MALAM</span>
+    <span class="badge-brand">AKUN 23 · 2.5D SLICE OF LIFE</span>
+  </h1>
+  <div class="nav-tabs">
+    <button class="tab-btn active" id="tab-btn-studio" onclick="switchTab('studio')">🎬 Studio</button>
+    <button class="tab-btn" id="tab-btn-contact" onclick="switchTab('contact')">🖼️ Lembar Kontak (8)</button>
+    <button class="tab-btn" id="tab-btn-sb" onclick="switchTab('sb')">🎞️ Storyboard 16-Frame</button>
+  </div>
+  <div class="status-badge" id="status-badge">SIAP OFFLINE · 44.1kHz STEREO</div>
+</header>
+
+<div class="episode-bar">
+  <button class="ep-card active" id="ep-card-eps01" onclick="switchEpisode('eps01')">
+    <div class="ep-top"><span>EPISODE 01 · 38.0s</span><span id="badge-eps01" style="color:#fbbf24;">● AKTIF</span></div>
+    <div class="ep-title">Gaji di Tengah Jalan</div>
+    <div class="ep-sub">Rp 5.000.000 berkurang satu per satu di jalan pulang, tapi alasannya bertahan menunggu di balik pintu rumah.</div>
+  </button>
+  <button class="ep-card" id="ep-card-eps02" onclick="switchEpisode('eps02')">
+    <div class="ep-top"><span>EPISODE 02 · 36.0s</span><span id="badge-eps02">SIAP</span></div>
+    <div class="ep-title">Lagi Aman Kok, Bu</div>
+    <div class="ep-sub">Kamar kos hujan malam & split-screen rumah kampung: dua orang yang saling menyembunyikan lelahnya.</div>
+  </button>
+  <button class="ep-card" id="ep-card-eps03" onclick="switchEpisode('eps03')">
+    <div class="ep-top"><span>EPISODE 03 · 38.0s</span><span id="badge-eps03">SIAP</span></div>
+    <div class="ep-title">Langkah Bapak</div>
+    <div class="ep-sub">Dari 05:00 Subuh hingga 21:30 hujan malam—menegakkan punggung sebelum mengetuk pintu membawa makanan hangat.</div>
+  </button>
+</div>
+
+<div class="workspace" id="view-studio">
+  <div class="stage-box">
+    <canvas id="stage" width="720" height="1280"></canvas>
+  </div>
+
+  <div class="panel">
+    <h2 id="panel-ep-title">Episode 01 · Gaji di Tengah Jalan (38.0s)</h2>
+
+    <div class="btn-row">
+      <button class="btn primary" id="btn-preview" onclick="togglePlayPreview()">▶ Putar Audio + Animasi</button>
+      <button class="btn" id="btn-fps" onclick="toggleRenderFps()">⚡ 30 FPS</button>
+      <button class="btn" id="btn-safe" onclick="toggleSafeZone()">📱 Safe Zone</button>
+      <button class="btn danger" id="btn-render" onclick="startFastRender()">🔴 Render Video (.mp4 / .webm)</button>
+    </div>
+
+    <div class="timeline-wrap">
+      <div class="timeline-bar" onclick="seekTimeline(event)">
+        <div class="timeline-fill" id="timeline-fill"></div>
+      </div>
+      <div class="timeline-meta">
+        <span id="time-readout">00:00.0 / 00:38.0</span>
+        <span id="act-readout">Act 1 · Lobi Kantor</span>
+      </div>
+    </div>
+
+    <div class="slider-row">
+      <span>🔊 Volume Skor Musik & Foley</span>
+      <input type="range" min="0" max="1" step="0.05" value="0.85" oninput="setBgmVolume(this.value)" />
+      <span id="vol-label">85%</span>
+    </div>
+
+    <div>
+      <div style="font-size:12px;font-weight:800;color:#94a3b8;margin-bottom:8px;letter-spacing:0.04em;">LOMPAT KE ADEGAN (SHOTS)</div>
+      <div class="shots-grid" id="shot-buttons"></div>
+    </div>
+
+    <div class="quote-preview" id="quote-box"></div>
+  </div>
+</div>
+
+<div class="full-view" id="view-contact">
+  <div style="display:flex;justify-content:space-between;align-items:center;">
+    <h2 id="contact-title">Lembar Kontak 8-Frame</h2>
+    <button class="btn" onclick="switchTab('studio')">← Kembali ke Studio</button>
+  </div>
+  <div class="contact-grid" id="contact-grid-container"></div>
+</div>
+
+<div class="full-view" id="view-sb">
+  <div style="display:flex;justify-content:space-between;align-items:center;">
+    <h2 id="sb-title">Storyboard 16-Frame</h2>
+    <button class="btn" onclick="switchTab('studio')">← Kembali ke Studio</button>
+  </div>
+  <div class="contact-grid" id="sb-grid-container"></div>
+</div>
+
+<script>
+(() => {
+  const W = 720, H = 1280;
+  const canvas = document.getElementById('stage');
+  const ctx = canvas.getContext('2d');
+  const statusBadge = document.getElementById('status-badge');
+
+  let currentEpisode = 'eps01';
+  let curTime = 2.0;
+  let isPlaying = false;
+  let playRaf = null;
+  let lastTick = 0;
+  let targetRenderFps = 30;
+  let showSafeZone = false;
+  let bgmVolume = 0.85;
+  let audioEl = null;
+
+  const STUDIO_META = {
+    account: '23-pulang-malam',
+    brand: 'PULANG MALAM',
+    handle: '@pulangmalam.id',
+    scoreMode: 'bespoke',
+    sfxCues: { eps01: [], eps02: [], eps03: [] }
+  };
+
+  const EPISODE_META = {
+    eps01: {
+      num: 1,
+      key: 'eps01',
+      folder: 'eps01-gaji-di-tengah-jalan',
+      title: 'Gaji di Tengah Jalan',
+      dur: 38.0,
+      quoteLines: [
+        'Dompetnya memang tinggal sedikit,',
+        'jalannya juga terasa panjang.',
+        'Tapi alasannya bertahan',
+        'masih utuh di dalam rumah.'
+      ],
+      quoteHtml: 'Dompetnya memang tinggal sedikit, jalannya juga terasa panjang. Tapi alasannya bertahan <strong>masih utuh di dalam rumah.</strong>',
+      shots: [
+        { title: '01 · Keluar Lobi Kantor', desc: 'Gaji masuk Rp 5.000.000', start: 0.0, end: 6.5 },
+        { title: '02 · Kontrakan & Ortu', desc: 'Potongan pertama & kedua', start: 6.5, end: 14.5 },
+        { title: '03 · Gerimis & Tagihan', desc: 'Cicilan & listrik menyisakan 200rb', start: 14.5, end: 22.5 },
+        { title: '04 · Depan Pintu Rumah', desc: 'Berhenti di teras redup', start: 22.5, end: 25.0 },
+        { title: '05 · Pintu Terbuka', desc: 'Cahaya hangat & pelukan anak', start: 25.0, end: 31.0 },
+        { title: '06 · Quote Penutup', desc: 'Rumah sebagai alasan bertahan', start: 31.0, end: 38.0 }
+      ]
+    },
+    eps02: {
+      num: 2,
+      key: 'eps02',
+      folder: 'eps02-telepon-ibu',
+      title: 'Lagi Aman Kok, Bu',
+      dur: 36.0,
+      quoteLines: [
+        'Dua orang yang paling sering',
+        'saling berbohong di dunia ini—',
+        'cuma supaya satu sama lain',
+        'nggak perlu kepikiran.'
+      ],
+      quoteHtml: 'Dua orang yang paling sering saling berbohong di dunia ini— cuma supaya satu sama lain <strong>nggak perlu kepikiran.</strong>',
+      shots: [
+        { title: '01 · Kamar Kos Hujan', desc: 'Duduk lelah (Energi 8%)', start: 0.0, end: 7.0 },
+        { title: '02 · Ibu Menelepon', desc: 'Ponsel menyala di tepi kasur', start: 7.0, end: 12.0 },
+        { title: '03 · Menegakkan Bahu', desc: '"Lagi aman kok, Bu."', start: 12.0, end: 17.5 },
+        { title: '04 · Split-Screen Kampung', desc: 'Ibu pun menyembunyikan lelahnya', start: 17.5, end: 28.5 },
+        { title: '05 · Doa Ibu & Penutup', desc: 'Tangan berdoa & quote hangat', start: 28.5, end: 36.0 }
+      ]
+    },
+    eps03: {
+      num: 3,
+      key: 'eps03',
+      folder: 'eps03-langkah-bapak',
+      title: 'Langkah Bapak',
+      dur: 38.0,
+      quoteLines: [
+        'Punggungnya makin membungkuk',
+        'setiap tahun yang berlalu—',
+        'supaya suatu hari nanti',
+        'anaknya bisa berdiri tegak.'
+      ],
+      quoteHtml: 'Punggungnya makin membungkuk setiap tahun yang berlalu— supaya suatu hari nanti <strong>anaknya bisa berdiri tegak.</strong>',
+      shots: [
+        { title: '01 · 05:00 Subuh', desc: 'Berangkat pagi dalam kabut fajar', start: 0.0, end: 8.5 },
+        { title: '02 · 12:30 Siang Terik', desc: 'Menyeka peluh di trotoar panas', start: 8.5, end: 16.0 },
+        { title: '03 · 19:45 Hujan Malam', desc: 'Langkah berat di jalan hujan', start: 16.0, end: 23.5 },
+        { title: '04 · 21:10 Warung Hangat', desc: 'Beli nasi & martabak untuk rumah', start: 23.5, end: 27.5 },
+        { title: '05 · 21:30 Teras Rumah', desc: 'Tegakkan punggung sebelum ketuk pintu', start: 27.5, end: 32.0 },
+        { title: '06 · Quote Penutup', desc: 'Agar anaknya berdiri tegak', start: 32.0, end: 38.0 }
+      ]
+    }
+  };
+
+  // --- Deterministic helpers & math ---
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+  const smoothstep = (a, b, x) => {
+    const t = clamp((x - a) / (b - a), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  function parseColorRgb(col) {
+    if (col.startsWith('#')) {
+      const a = parseInt(col.slice(1), 16);
+      return [(a >> 16) & 255, (a >> 8) & 255, a & 255];
+    }
+    const m = col.match(/\d+/g);
+    return m ? [Number(m[0]), Number(m[1]), Number(m[2])] : [15, 23, 42];
+  }
+  function lerpHex(colA, colB, t) {
+    const u = clamp(t, 0, 1);
+    const [r1, g1, b1] = parseColorRgb(colA);
+    const [r2, g2, b2] = parseColorRgb(colB);
+    const r = Math.round(lerp(r1, r2, u));
+    const g = Math.round(lerp(g1, g2, u));
+    const bl = Math.round(lerp(b1, b2, u));
+    return `rgb(${r},${g},${bl})`;
+  }
+  function rr(c, x, y, w, h, r) {
+    const rad = Math.min(r, Math.abs(w) / 2, Math.abs(h) / 2);
+    c.beginPath();
+    c.moveTo(x + rad, y);
+    c.arcTo(x + w, y, x + w, y + h, rad);
+    c.arcTo(x + w, y + h, x, y + h, rad);
+    c.arcTo(x, y + h, x, y, rad);
+    c.arcTo(x, y, x + w, y, rad);
+    c.closePath();
+  }
+  function formatRupiah(num) {
+    const n = Math.max(0, Math.round(num));
+    return 'Rp ' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  }
+  function formatTime(sec) {
+    const s = Math.max(0, sec);
+    const m = Math.floor(s / 60);
+    const r = (s % 60).toFixed(1).padStart(4, '0');
+    return `${String(m).padStart(2, '0')}:${r}`;
+  }
+
+  // Pre-seeded rain streaks for crisp 2.5D depth
+  const RAIN_LAYERS = Array.from({ length: 85 }, (_, i) => {
+    const s1 = Math.sin(i * 12.9898) * 43758.5453;
+    const s2 = Math.sin(i * 78.233) * 19341.123;
+    const s3 = Math.sin(i * 45.164) * 84321.771;
+    const f1 = s1 - Math.floor(s1);
+    const f2 = s2 - Math.floor(s2);
+    const f3 = s3 - Math.floor(s3);
+    return {
+      x: f1 * (W + 220) - 80,
+      y: f2 * H,
+      speed: 780 + f3 * 520,
+      len: 18 + f3 * 24,
+      alpha: 0.14 + f3 * 0.22,
+      w: f3 > 0.7 ? 1.8 : 1.1
+    };
+  });
+
+  function drawRain(c, t, intensity, clipX = 0, clipY = 0, clipW = W, clipH = H, slant = -0.18) {
+    if (intensity <= 0.01) return;
+    c.save();
+    c.beginPath();
+    c.rect(clipX, clipY, clipW, clipH);
+    c.clip();
+    c.lineCap = 'round';
+    for (let i = 0; i < RAIN_LAYERS.length; i++) {
+      const r = RAIN_LAYERS[i];
+      const ry = ((r.y + t * r.speed) % (clipH + 80)) + clipY - 40;
+      const rx = ((r.x + t * r.speed * slant) % (clipW + 180));
+      const drawX = (rx < clipX - 40 ? rx + clipW + 180 : rx);
+      c.strokeStyle = `rgba(195, 220, 250, ${r.alpha * intensity})`;
+      c.lineWidth = r.w;
+      c.beginPath();
+      c.moveTo(drawX, ry);
+      c.lineTo(drawX + r.len * slant, ry + r.len);
+      c.stroke();
+    }
+    c.restore();
+  }
+
+  function drawRadialLight(c, x, y, rIn, rOut, colorStops, additive = true) {
+    c.save();
+    if (additive) c.globalCompositeOperation = 'lighter';
+    const g = c.createRadialGradient(x, y, rIn, x, y, rOut);
+    colorStops.forEach(([stop, col]) => g.addColorStop(stop, col));
+    c.fillStyle = g;
+    c.beginPath();
+    c.arc(x, y, rOut, 0, Math.PI * 2);
+    c.fill();
+    c.restore();
+  }
+
+  function drawLightCone(c, tx, ty, bx, by, topW, botW, colTop, colBot) {
+    c.save();
+    c.globalCompositeOperation = 'lighter';
+    const g = c.createLinearGradient(tx, ty, bx, by);
+    g.addColorStop(0, colTop);
+    g.addColorStop(1, colBot);
+    c.fillStyle = g;
+    c.beginPath();
+    c.moveTo(tx - topW * 0.5, ty);
+    c.lineTo(tx + topW * 0.5, ty);
+    c.lineTo(bx + botW * 0.5, by);
+    c.lineTo(bx - botW * 0.5, by);
+    c.closePath();
+    c.fill();
+    c.restore();
+  }
+
+  // --- Grounded 2.5D Lineless Indonesian Character Renderer ---
+  function drawRealisticHuman(c, opts) {
+    const {
+      x, y,
+      scale = 1,
+      facing = 1,
+      walkPhase = 0,
+      speed = 0,
+      fatigue = 0,     // 0 = upright, 1 = visibly bowed/tired
+      role = 'raka',   // 'raka' | 'bapak' | 'ibu' | 'wife' | 'child'
+      mood = 'calm',   // 'calm' | 'tired' | 'smile' | 'wipeEye' | 'phoneEar' | 'pray' | 'hug' | 'wipeSweat'
+      rimCol = '#fbbf24',
+      rimAlpha = 0.28,
+      hasBag = false,
+      foodBag = false,
+      seated = false
+    } = opts;
+
+    const pal = {
+      raka: { skin: '#c99372', skinSh: '#a57255', hair: '#1d222b', shirt: '#334155', shirtHi: '#475569', pants: '#1e293b', shoe: '#27272a', collar: '#cbd5e1' },
+      bapak: { skin: '#b98261', skinSh: '#946245', hair: '#475569', shirt: '#4b5563', shirtHi: '#6b7280', pants: '#1f2937', shoe: '#18181b', collar: '#e2e8f0' },
+      ibu: { skin: '#c58e6d', skinSh: '#9f6d4f', hair: '#272c36', shirt: '#7c5c6b', shirtHi: '#9d7688', pants: '#3b2f38', shoe: '#292524', collar: '#f5d0c5' },
+      wife: { skin: '#d19b7a', skinSh: '#ad7a5b', hair: '#1f242d', shirt: '#b4745a', shirtHi: '#d49073', pants: '#443531', shoe: '#292524', collar: '#fde68a' },
+      child: { skin: '#d6a282', skinSh: '#b38164', hair: '#181c24', shirt: '#e09f5a', shirtHi: '#f3bb7c', pants: '#334155', shoe: '#3f3f46', collar: '#fef3c7' }
+    }[role];
+
+    const charScale = role === 'child' ? scale * 0.62 : scale;
+    const stride = Math.sin(walkPhase) * speed;
+    const bob = seated ? 0 : Math.abs(Math.cos(walkPhase)) * 4.5 * speed;
+
+    // Realistic spine curve from fatigue
+    const leanFwd = fatigue * 0.24 + speed * 0.04;
+    const headPitch = fatigue * 0.30 - (mood === 'smile' ? 0.06 : 0);
+
+    c.save();
+    c.translate(x, y - bob);
+    c.scale(facing * charScale, charScale);
+
+    // Ground soft contact shadow
+    if (!seated) {
+      c.fillStyle = 'rgba(0,0,0,0.38)';
+      c.beginPath();
+      c.ellipse(0, bob, 36, 9, 0, 0, Math.PI * 2);
+      c.fill();
+    }
+
+    const hipY = seated ? -58 : -96;
+    const legSwingA = seated ? 1.15 : stride * 0.42;
+    const legSwingB = seated ? 1.05 : -stride * 0.42;
+
+    // Helper limb capsule (rounded lineless limb)
+    const limb = (x1, y1, x2, y2, w1, w2, fillCol) => {
+      const ang = Math.atan2(y2 - y1, x2 - x1);
+      const nx = -Math.sin(ang), ny = Math.cos(ang);
+      c.fillStyle = fillCol;
+      c.beginPath();
+      c.moveTo(x1 + nx * w1 * 0.5, y1 + ny * w1 * 0.5);
+      c.lineTo(x2 + nx * w2 * 0.5, y2 + ny * w2 * 0.5);
+      c.arc(x2, y2, w2 * 0.5, ang + Math.PI * 0.5, ang - Math.PI * 0.5, true);
+      c.lineTo(x1 - nx * w1 * 0.5, y1 - ny * w1 * 0.5);
+      c.arc(x1, y1, w1 * 0.5, ang - Math.PI * 0.5, ang + Math.PI * 0.5, true);
+      c.closePath();
+      c.fill();
+    };
+
+    // --- Back leg ---
+    const bKneeX = seated ? 36 : Math.sin(legSwingB) * 26;
+    const bKneeY = seated ? -52 : hipY + Math.cos(legSwingB) * 46;
+    const bFootX = seated ? 40 : bKneeX + Math.sin(legSwingB * 0.7 - 0.15) * 24;
+    const bFootY = seated ? 0 : Math.min(0, bKneeY + 48);
+    limb(-3, hipY, bKneeX, bKneeY, 22, 16, '#141b26');
+    limb(bKneeX, bKneeY, bFootX, bFootY - 6, 16, 12, '#141b26');
+    rr(c, bFootX - 8, bFootY - 10, 26, 11, 5);
+    c.fillStyle = pal.shoe; c.fill();
+
+    // --- Torso anchor (rotates around hip with spine lean) ---
+    c.save();
+    c.translate(0, hipY);
+    c.rotate(leanFwd);
+
+    const torsoH = role === 'ibu' || role === 'wife' ? 74 : 76;
+    const shY = -torsoH + 8;
+
+    // Back arm
+    let bArmAngle = seated ? 0.35 : stride * 0.34;
+    if (mood === 'pray') bArmAngle = -0.85;
+    if (mood === 'hug') bArmAngle = -1.05;
+    const bElbX = Math.sin(bArmAngle) * 30;
+    const bElbY = shY + Math.cos(bArmAngle) * 30;
+    const bHndX = mood === 'pray' ? 32 : (mood === 'hug' ? 36 : bElbX + Math.sin(bArmAngle + 0.3) * 26);
+    const bHndY = mood === 'pray' ? shY - 8 : (mood === 'hug' ? shY + 6 : bElbY + Math.cos(bArmAngle + 0.3) * 26);
+    limb(-4, shY, bElbX, bElbY, 16, 13, pal.shirt);
+    limb(bElbX, bElbY, bHndX, bHndY, 13, 10, pal.skinSh);
+
+    // Front leg (drawn relative to unrotated hip, so draw before torso body? No, seated skirt/shirt overlap looks cleaner after back arm!)
+    c.restore();
+
+    // --- Front leg ---
+    const fKneeX = seated ? 40 : Math.sin(legSwingA) * 28;
+    const fKneeY = seated ? -50 : hipY + Math.cos(legSwingA) * 46;
+    const fFootX = seated ? 44 : fKneeX + Math.sin(legSwingA * 0.75 - 0.12) * 25;
+    const fFootY = seated ? 0 : Math.min(0, fKneeY + 48);
+    if (role === 'ibu' || role === 'wife') {
+      // Modest long skirt / batik homewear
+      c.fillStyle = pal.pants;
+      c.beginPath();
+      c.moveTo(-16, hipY - 4);
+      c.lineTo(seated ? 48 : 20, hipY - 2);
+      c.lineTo(seated ? 44 : Math.max(18, fFootX + 8), -10);
+      c.lineTo(seated ? 6 : Math.min(-16, bFootX - 8), -10);
+      c.closePath();
+      c.fill();
+      rr(c, fFootX - 7, fFootY - 9, 24, 9, 4); c.fillStyle = pal.shoe; c.fill();
+    } else {
+      limb(2, hipY, fKneeX, fKneeY, 23, 17, pal.pants);
+      limb(fKneeX, fKneeY, fFootX, fFootY - 6, 17, 13, pal.pants);
+      rr(c, fFootX - 8, fFootY - 10, 27, 11, 5);
+      c.fillStyle = pal.shoe; c.fill();
+    }
+
+    // --- Upper Body & Head ---
+    c.save();
+    c.translate(0, hipY);
+    c.rotate(leanFwd);
+
+    // Sling backpack behind torso (Raka / Bapak)
+    if (hasBag) {
+      rr(c, -26, -torsoH + 14, 20, 44, 7);
+      c.fillStyle = '#1e293b';
+      c.fill();
+      rr(c, -24, -torsoH + 18, 8, 34, 4);
+      c.fillStyle = '#334155';
+      c.fill();
+    }
+
+    // Torso shape (natural tapered shoulders & waist, zero ink outline)
+    c.fillStyle = pal.shirt;
+    c.beginPath();
+    c.moveTo(-16, 4);
+    c.quadraticCurveTo(-20, -torsoH * 0.5, -17, -torsoH);
+    c.quadraticCurveTo(0, -torsoH - 6, 17, -torsoH);
+    c.quadraticCurveTo(21, -torsoH * 0.45, 16, 4);
+    c.closePath();
+    c.fill();
+
+    // Tonal highlight + directional rim on front edge of torso
+    c.fillStyle = pal.shirtHi;
+    c.beginPath();
+    c.moveTo(0, 2);
+    c.lineTo(0, -torsoH + 4);
+    c.quadraticCurveTo(16, -torsoH + 2, 16, -torsoH + 12);
+    c.quadraticCurveTo(20, -torsoH * 0.45, 15, 2);
+    c.closePath();
+    c.fill();
+
+    if (rimAlpha > 0) {
+      c.save();
+      c.globalAlpha = rimAlpha;
+      c.fillStyle = rimCol;
+      c.beginPath();
+      c.moveTo(14, -torsoH + 4);
+      c.quadraticCurveTo(22, -torsoH * 0.4, 16, 2);
+      c.lineTo(12, 2);
+      c.quadraticCurveTo(17, -torsoH * 0.4, 10, -torsoH + 6);
+      c.closePath();
+      c.fill();
+      c.restore();
+    }
+
+    // Subtle shirt collar detail
+    if (role === 'raka' || role === 'bapak') {
+      c.fillStyle = pal.collar;
+      c.beginPath();
+      c.moveTo(2, -torsoH);
+      c.lineTo(13, -torsoH + 2);
+      c.lineTo(8, -torsoH + 14);
+      c.closePath();
+      c.fill();
+    }
+
+    // Ibu shawl / scarf drape over shoulder
+    if (role === 'ibu') {
+      c.fillStyle = '#a88479';
+      c.beginPath();
+      c.moveTo(-16, -torsoH + 2);
+      c.quadraticCurveTo(8, -torsoH + 10, 14, -torsoH + 34);
+      c.lineTo(-10, -torsoH + 30);
+      c.closePath();
+      c.fill();
+    }
+
+    // --- Neck & Head ---
+    c.save();
+    c.translate(3, -torsoH - 2);
+    c.rotate(headPitch);
+
+    // Neck
+    rr(c, -7, -12, 14, 16, 5);
+    c.fillStyle = pal.skinSh;
+    c.fill();
+
+    // Head cranium + jaw (side/3-4 silhouette with gentle nose bridge)
+    c.fillStyle = pal.skin;
+    c.beginPath();
+    c.arc(0, -25, 16.5, Math.PI * 0.75, Math.PI * 2.1);
+    c.lineTo(19, -22); // nose bridge
+    c.lineTo(15.5, -18.5);
+    c.lineTo(14, -10);
+    c.quadraticCurveTo(5, -7, -4, -10);
+    c.closePath();
+    c.fill();
+
+    // Subtle face rim highlight
+    if (rimAlpha > 0) {
+      c.save();
+      c.globalAlpha = rimAlpha * 0.9;
+      c.fillStyle = rimCol;
+      c.beginPath();
+      c.arc(3, -25, 15.5, -Math.PI * 0.35, Math.PI * 0.25);
+      c.lineTo(12, -16);
+      c.arc(0, -25, 13.5, Math.PI * 0.2, -Math.PI * 0.35, true);
+      c.closePath();
+      c.fill();
+      c.restore();
+    }
+
+    // Hair / Kerudung (strictly grounded Indonesian styles)
+    c.fillStyle = pal.hair;
+    if (role === 'ibu') {
+      // Soft house kerudung / modest veil
+      c.fillStyle = '#8b6f78';
+      c.beginPath();
+      c.arc(-1, -25, 18.5, Math.PI * 0.45, Math.PI * 1.95);
+      c.quadraticCurveTo(10, -39, 13, -34);
+      c.quadraticCurveTo(0, -34, -4, -10);
+      c.quadraticCurveTo(-18, -4, -20, 12);
+      c.lineTo(6, 10);
+      c.closePath();
+      c.fill();
+    } else if (role === 'wife') {
+      c.beginPath();
+      c.arc(-2, -26, 17.5, Math.PI * 0.55, Math.PI * 2.02);
+      c.quadraticCurveTo(2, -37, -7, -23);
+      c.closePath();
+      c.fill();
+      c.beginPath();
+      c.arc(-19, -20, 7, 0, Math.PI * 2); // hair bun
+      c.fill();
+    } else {
+      c.beginPath();
+      c.arc(-1, -27, 17, Math.PI * 0.88, Math.PI * 2.08);
+      c.quadraticCurveTo(8, -36, -6, -30);
+      c.quadraticCurveTo(-15, -24, -15, -13);
+      c.closePath();
+      c.fill();
+    }
+
+    // Minimalist expressive eye & mouth (clean, subtle, never cartoonish)
+    c.fillStyle = '#271e1a';
+    if (mood === 'tired' || mood === 'pray') {
+      c.fillRect(6, -25, 5.5, 1.8);
+    } else if (mood === 'smile') {
+      c.beginPath();
+      c.arc(8.5, -24, 3.2, Math.PI, Math.PI * 2);
+      c.lineWidth = 1.8; c.strokeStyle = '#271e1a'; c.stroke();
+      // gentle smile
+      c.beginPath();
+      c.arc(11, -16, 4, 0.1, Math.PI * 0.65);
+      c.strokeStyle = '#6d3d2e'; c.lineWidth = 1.6; c.stroke();
+    } else {
+      c.beginPath();
+      c.arc(9, -24.5, 2.0, 0, Math.PI * 2);
+      c.fill();
+    }
+    c.restore(); // end head
+
+    // --- Front Arm + Props ---
+    let fShoulderX = 2, fShoulderY = shY + 4;
+    let fElbX, fElbY, fHndX, fHndY;
+    if (mood === 'phoneEar') {
+      fElbX = 18; fElbY = shY + 24;
+      fHndX = 16; fHndY = shY - 12;
+    } else if (mood === 'wipeEye' || mood === 'wipeSweat') {
+      fElbX = 19; fElbY = shY + 18;
+      fHndX = 14; fHndY = shY - 16;
+    } else if (mood === 'pray') {
+      fElbX = 16; fElbY = shY + 24;
+      fHndX = 34; fHndY = shY - 4;
+    } else if (mood === 'hug') {
+      fElbX = 24; fElbY = shY + 16;
+      fHndX = 44; fHndY = shY + 8;
+    } else if (foodBag) {
+      fElbX = 14; fElbY = shY + 28;
+      fHndX = 24; fHndY = shY + 34;
+    } else {
+      const sw = seated ? 0.38 : -stride * 0.36;
+      fElbX = fShoulderX + Math.sin(sw) * 30;
+      fElbY = fShoulderY + Math.cos(sw) * 30;
+      fHndX = fElbX + Math.sin(sw + 0.32) * 26;
+      fHndY = fElbY + Math.cos(sw + 0.32) * 26;
+    }
+
+    // Messenger / backpack strap across chest
+    if (hasBag && (role === 'raka' || role === 'bapak')) {
+      c.strokeStyle = '#0f172a';
+      c.lineWidth = 5;
+      c.beginPath();
+      c.moveTo(-10, shY + 2);
+      c.lineTo(13, -4);
+      c.stroke();
+    }
+
+    limb(fShoulderX, fShoulderY, fElbX, fElbY, 17, 13.5, pal.shirtHi);
+    limb(fElbX, fElbY, fHndX, fHndY, 13.5, 10, pal.skin);
+
+    // Smartphone at ear
+    if (mood === 'phoneEar') {
+      c.save();
+      c.translate(fHndX + 1, fHndY - 5);
+      c.rotate(-0.22);
+      rr(c, -4, -12, 8, 20, 2);
+      c.fillStyle = '#0f172a'; c.fill();
+      c.fillStyle = '#38bdf8'; c.fillRect(-2.5, -9, 5, 14);
+      c.restore();
+    }
+
+    // Warm plastic bag of food carried carefully (Ep 3)
+    if (foodBag) {
+      c.save();
+      c.translate(fHndX + 4, fHndY + 6);
+      // Plastic handles
+      c.strokeStyle = 'rgba(255,255,255,0.65)';
+      c.lineWidth = 2.2;
+      c.beginPath();
+      c.moveTo(-6, 0); c.lineTo(0, -10); c.lineTo(6, 0);
+      c.stroke();
+      // White/warm translucent bag with orange takeout box silhouette inside
+      rr(c, -15, -1, 30, 30, 7);
+      c.fillStyle = 'rgba(241, 245, 249, 0.85)';
+      c.fill();
+      rr(c, -11, 10, 22, 15, 3);
+      c.fillStyle = '#f59e0b';
+      c.fill();
+      // Subtle steam wisps rising from warm food
+      c.strokeStyle = 'rgba(255, 237, 213, 0.55)';
+      c.lineWidth = 1.6;
+      for (let s = -1; s <= 1; s++) {
+        c.beginPath();
+        c.moveTo(s * 6, -4);
+        c.quadraticCurveTo(s * 6 + Math.sin(walkPhase + s) * 3, -12, s * 6, -20);
+        c.stroke();
+      }
+      c.restore();
+    }
+
+    c.restore(); // end torso
+    c.restore(); // end human
+  }
+
+  // --- Shared Safe-Zone Top HUD, Bottom Watermark & 4-Line Poetic Closing Quote ---
+  function drawPillBadge(c, cx, cy, text, bgCol, textCol, borderCol) {
+    c.save();
+    c.font = '800 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+    const tw = c.measureText(text).width;
+    const pw = tw + 36, ph = 40;
+    rr(c, cx - pw * 0.5, cy - ph * 0.5, pw, ph, 20);
+    c.fillStyle = bgCol;
+    c.fill();
+    if (borderCol) {
+      c.strokeStyle = borderCol;
+      c.lineWidth = 1.5;
+      c.stroke();
+    }
+    c.fillStyle = textCol;
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.fillText(text, cx, cy + 1);
+    c.restore();
+  }
+
+  function drawClosingQuote(c, lines, progress) {
+    if (progress <= 0.01) return;
+    c.save();
+    const baseY = 225;
+    const lineGap = 46;
+    // Soft readable dark gradient mist behind upper sky quote
+    const mistAlpha = clamp(progress * 1.2, 0, 0.55);
+    const mg = c.createLinearGradient(0, 140, 0, 440);
+    mg.addColorStop(0, `rgba(9, 13, 22, ${mistAlpha * 0.9})`);
+    mg.addColorStop(1, 'rgba(9, 13, 22, 0)');
+    c.fillStyle = mg;
+    c.fillRect(0, 140, W, 300);
+
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+
+    lines.forEach((line, idx) => {
+      const lineP = smoothstep(idx * 0.16, idx * 0.16 + 0.28, progress);
+      if (lineP <= 0.01) return;
+      const isLast = idx === lines.length - 1;
+      const y = baseY + idx * lineGap + (1 - lineP) * 10;
+      c.globalAlpha = lineP;
+      c.font = isLast
+        ? '800 32px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
+        : '600 27px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+
+      // Crisp dark offset drop shadow (zero slow shadowBlur!)
+      c.fillStyle = 'rgba(4, 7, 14, 0.78)';
+      c.fillText(line, W * 0.5 + 1.5, y + 2.5);
+
+      c.fillStyle = isLast ? '#fde047' : '#f1f5f9';
+      c.fillText(line, W * 0.5, y);
+    });
+    c.restore();
+  }
+
+  function drawWatermark(c) {
+    c.save();
+    rr(c, W * 0.5 - 108, 1054, 216, 36, 18);
+    c.fillStyle = 'rgba(9, 13, 22, 0.62)';
+    c.fill();
+    c.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+    c.lineWidth = 1;
+    c.stroke();
+    c.fillStyle = 'rgba(241, 245, 249, 0.88)';
+    c.font = '700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.fillText('@pulangmalam.id', W * 0.5, 1072);
+    c.restore();
+  }
+
+  // --- Shared Indonesian Home Front Scene Builder (used in Ep 1 & Ep 3) ---
+  function drawIndonesianHome(c, doorX, groundY, doorOpen, porchLight, lightSpillAlpha) {
+    const houseX = doorX - 135;
+    const houseW = 360;
+    const wallTop = groundY - 260;
+
+    // House exterior wall
+    c.fillStyle = '#1e2736';
+    c.fillRect(houseX, wallTop, houseW, 260);
+    // Warm tint where light hits
+    if (lightSpillAlpha > 0) {
+      c.fillStyle = `rgba(245, 178, 72, ${lightSpillAlpha * 0.16})`;
+      c.fillRect(houseX, wallTop, houseW, 260);
+    }
+
+    // Sloped Indonesian clay-tile roof overhang
+    c.fillStyle = '#2b2429';
+    c.beginPath();
+    c.moveTo(houseX - 28, wallTop + 6);
+    c.lineTo(houseX + 55, wallTop - 95);
+    c.lineTo(houseX + houseW + 25, wallTop - 95);
+    c.lineTo(houseX + houseW + 25, wallTop + 12);
+    c.closePath();
+    c.fill();
+    // Roof fascia trim
+    c.fillStyle = '#3f495c';
+    c.fillRect(houseX - 28, wallTop + 2, houseW + 53, 10);
+
+    // Porch concrete step
+    c.fillStyle = '#2c3648';
+    c.fillRect(houseX - 20, groundY - 12, houseW + 20, 12);
+
+    // House window next to door
+    const winX = doorX + 108, winY = groundY - 185;
+    rr(c, winX, winY, 76, 94, 4);
+    c.fillStyle = doorOpen > 0.05 || porchLight > 0.2 ? '#fbbf24' : '#253247';
+    c.fill();
+    c.strokeStyle = '#111827';
+    c.lineWidth = 4;
+    c.strokeRect(winX, winY, 76, 94);
+    c.beginPath();
+    c.moveTo(winX + 38, winY); c.lineTo(winX + 38, winY + 94);
+    c.moveTo(winX, winY + 47); c.lineTo(winX + 76, winY + 47);
+    c.stroke();
+
+    // Porch lamp fixture above door
+    rr(c, doorX + 20, wallTop + 28, 28, 12, 4);
+    c.fillStyle = '#475569'; c.fill();
+    if (porchLight > 0.05) {
+      drawRadialLight(c, doorX + 34, wallTop + 44, 4, 150 * porchLight, [
+        [0, `rgba(255, 224, 130, ${0.85 * porchLight})`],
+        [0.4, `rgba(251, 191, 36, ${0.28 * porchLight})`],
+        [1, 'rgba(251, 191, 36, 0)']
+      ]);
+    }
+
+    // Wooden Door Frame & Glowing Interior
+    const dW = 74, dH = 178, dY = groundY - 190;
+    rr(c, doorX, dY, dW, dH, 3);
+    if (doorOpen > 0.02) {
+      const ig = c.createLinearGradient(doorX, dY, doorX, groundY);
+      ig.addColorStop(0, '#fde68a');
+      ig.addColorStop(0.6, '#fbbf24');
+      ig.addColorStop(1, '#d97706');
+      c.fillStyle = ig;
+      c.fill();
+
+      // Subtle warm dining-table / interior home silhouette inside
+      c.fillStyle = 'rgba(120, 53, 15, 0.35)';
+      c.fillRect(doorX + 8, groundY - 62, dW - 16, 8); // table top
+      c.fillRect(doorX + 14, groundY - 54, 6, 42);
+      c.fillRect(doorX + dW - 20, groundY - 54, 6, 42);
+    } else {
+      c.fillStyle = '#3b2b26';
+      c.fill();
+    }
+
+    // Swinging door leaf (perspective shrink as doorOpen -> 1)
+    const leafW = dW * Math.max(0.14, 1 - doorOpen * 0.85);
+    c.fillStyle = doorOpen > 0.3 ? '#4a352c' : '#3a2923';
+    c.fillRect(doorX + dW - leafW, dY, leafW, dH);
+    // Brass doorknob
+    if (leafW > 20) {
+      c.fillStyle = '#fbbf24';
+      c.beginPath();
+      c.arc(doorX + dW - leafW + 10, dY + dH * 0.53, 3.5, 0, Math.PI * 2);
+      c.fill();
+    }
+
+    // Volumetric golden interior light spill across porch & street
+    if (lightSpillAlpha > 0.02) {
+      c.save();
+      c.globalCompositeOperation = 'lighter';
+      const sg = c.createLinearGradient(doorX + 20, dY + 40, doorX - 240, groundY + 40);
+      sg.addColorStop(0, `rgba(255, 224, 140, ${0.56 * lightSpillAlpha})`);
+      sg.addColorStop(0.55, `rgba(251, 191, 36, ${0.24 * lightSpillAlpha})`);
+      sg.addColorStop(1, 'rgba(251, 191, 36, 0)');
+      c.fillStyle = sg;
+      c.beginPath();
+      c.moveTo(doorX, dY);
+      c.lineTo(doorX + dW * 0.85, dY);
+      c.lineTo(doorX + 40, groundY + 60);
+      c.lineTo(doorX - 310, groundY + 50);
+      c.closePath();
+      c.fill();
+      c.restore();
+    }
+
+    // Potted terrace plant silhouette
+    c.fillStyle = '#47362e';
+    c.beginPath();
+    c.moveTo(houseX + 35, groundY - 12);
+    c.lineTo(houseX + 63, groundY - 12);
+    c.lineTo(houseX + 58, groundY - 40);
+    c.lineTo(houseX + 40, groundY - 40);
+    c.closePath(); c.fill();
+    c.fillStyle = '#244033';
+    for (let a = -2; a <= 2; a++) {
+      c.beginPath();
+      c.ellipse(houseX + 49 + a * 8, groundY - 52 + Math.abs(a) * 4, 6, 15, a * 0.35, 0, Math.PI * 2);
+      c.fill();
+    }
+  }
+
+  // =========================================================================
+  // EPISODE 01 — GAJI DI TENGAH JALAN (38.0s)
+  // =========================================================================
+  function renderEps01(c, t) {
+    const dur = 38.0;
+    const groundY = 935;
+    // Camera walks 0..2260 across city dusk -> residential road -> home
+    const walkEnd = 22.8;
+    const worldMax = 2160;
+    const camX = smoothstep(0, walkEnd, t) * worldMax;
+    const pullback = smoothstep(30.5, 36.5, t);
+    const zoom = lerp(1.0, 0.84, pullback);
+
+    // Sky transitions: Indigo evening -> Deep blue-slate rain -> Warm starry night over home
+    const skyTop = lerpHex('#172238', '#0a101b', smoothstep(6, 23, t));
+    const skyBot = lerpHex('#2b3954', '#162033', smoothstep(6, 23, t));
+    const skyG = c.createLinearGradient(0, 0, 0, groundY);
+    skyG.addColorStop(0, skyTop);
+    skyG.addColorStop(1, skyBot);
+    c.fillStyle = skyG;
+    c.fillRect(0, 0, W, H);
+
+    // Subtle stars appearing in quiet upper sky after rain clears at home
+    const starAlpha = smoothstep(27, 34, t);
+    if (starAlpha > 0) {
+      c.fillStyle = `rgba(226, 232, 240, ${starAlpha * 0.45})`;
+      [[95, 160], [185, 110], [540, 145], [630, 195], [420, 95], [290, 175]].forEach(([sx, sy]) => {
+        c.beginPath(); c.arc(sx, sy, 1.5, 0, Math.PI * 2); c.fill();
+      });
+    }
+
+    c.save();
+    if (zoom !== 1) {
+      c.translate(W * 0.5, groundY - 40);
+      c.scale(zoom, zoom);
+      c.translate(-W * 0.5, -(groundY - 40));
+    }
+
+    // Parallax far city skyline + lit windows
+    const skyScroll = camX * 0.25;
+    c.fillStyle = '#121927';
+    const blds = [
+      [40, 140, 320], [190, 110, 260], [320, 160, 370], [500, 120, 290],
+      [640, 150, 340], [820, 130, 280], [980, 110, 230], [1140, 95, 190]
+    ];
+    for (const [bx, bw, bh] of blds) {
+      const sx = bx - skyScroll;
+      if (sx + bw < -100 || sx > W + 150) continue;
+      c.fillRect(sx, groundY - bh, bw, bh);
+      c.fillStyle = 'rgba(253, 224, 71, 0.14)';
+      for (let wy = groundY - bh + 22; wy < groundY - 90; wy += 28) {
+        for (let wx = sx + 16; wx < sx + bw - 20; wx += 26) {
+          if (((wx + wy) % 52) < 26) c.fillRect(wx, wy, 10, 14);
+        }
+      }
+      c.fillStyle = '#121927';
+    }
+
+    // Parallax mid-ground: office glass lobby -> Indonesian ruko/warung -> neighborhood trees
+    const midScroll = camX * 0.65;
+    // Glass Office Lobby (visible 0..8s)
+    const officeX = 35 - midScroll;
+    if (officeX > -420) {
+      c.fillStyle = '#1c283d';
+      c.fillRect(officeX, groundY - 360, 310, 360);
+      // Warm glowing lobby interior glass
+      const lg = c.createLinearGradient(officeX + 20, groundY - 220, officeX + 20, groundY);
+      lg.addColorStop(0, 'rgba(186, 230, 253, 0.26)');
+      lg.addColorStop(1, 'rgba(251, 191, 36, 0.22)');
+      c.fillStyle = lg;
+      c.fillRect(officeX + 24, groundY - 210, 240, 210);
+      c.fillStyle = '#0f172a';
+      c.fillRect(officeX + 140, groundY - 210, 8, 210);
+      // Office sign
+      rr(c, officeX + 55, groundY - 255, 180, 30, 6);
+      c.fillStyle = '#0f172a'; c.fill();
+      c.fillStyle = '#94a3b8'; c.font = '700 13px sans-serif'; c.textAlign = 'center';
+      c.fillText('GEDUNG PERKANTORAN', officeX + 145, groundY - 235);
+    }
+
+    // Midground Ruko & Minimarket bokeh along street
+    const rukoPositions = [520, 860, 1180];
+    rukoPositions.forEach((rx0, idx) => {
+      const rx = rx0 - midScroll;
+      if (rx < -300 || rx > W + 300) return;
+      c.fillStyle = '#182131';
+      c.fillRect(rx, groundY - 220, 220, 220);
+      // Awning
+      c.fillStyle = idx === 1 ? '#1d4ed8' : '#b45309';
+      c.fillRect(rx + 10, groundY - 125, 200, 16);
+      // Warm storefront glass
+      c.fillStyle = 'rgba(253, 224, 140, 0.22)';
+      c.fillRect(rx + 18, groundY - 109, 184, 109);
+    });
+
+    // Ground road + sidewalk + subtle dashed road markings
+    c.fillStyle = '#1f2937';
+    c.fillRect(-150, groundY - 18, W + 300, 18); // curb sidewalk
+    const roadG = c.createLinearGradient(0, groundY, 0, H + 120);
+    roadG.addColorStop(0, '#111827');
+    roadG.addColorStop(1, '#080c14');
+    c.fillStyle = roadG;
+    c.fillRect(-150, groundY, W + 300, H - groundY + 120);
+    c.fillStyle = 'rgba(148, 163, 184, 0.16)';
+    for (let dx = -200; dx < 3200; dx += 180) {
+      const rx = dx - camX;
+      if (rx < -120 || rx > W + 120) continue;
+      c.fillRect(rx, groundY + 72, 72, 5);
+    }
+
+    // Streetlamps & volumetric warm cones along road (foreground world space)
+    [420, 960, 1500, 2040].forEach((lx0) => {
+      const lx = lx0 - camX + 260;
+      if (lx < -260 || lx > W + 260) return;
+      c.fillStyle = '#263244';
+      c.fillRect(lx - 4, groundY - 370, 8, 370);
+      c.beginPath();
+      c.moveTo(lx, groundY - 370);
+      c.quadraticCurveTo(lx + 40, groundY - 378, lx + 56, groundY - 355);
+      c.lineWidth = 6; c.strokeStyle = '#334155'; c.stroke();
+      // Lamp bulb & light cone
+      drawRadialLight(c, lx + 54, groundY - 350, 4, 52, [
+        [0, 'rgba(255, 232, 165, 0.85)'],
+        [1, 'rgba(251, 191, 36, 0)']
+      ]);
+      drawLightCone(c, lx + 54, groundY - 350, lx + 54, groundY + 45, 24, 240,
+        'rgba(253, 210, 120, 0.22)', 'rgba(251, 191, 36, 0)');
+      // Wet asphalt puddle reflection under lamp
+      c.fillStyle = 'rgba(251, 191, 36, 0.14)';
+      c.beginPath();
+      c.ellipse(lx + 54, groundY + 42, 76, 10, 0, 0, Math.PI * 2);
+      c.fill();
+    });
+
+    // Subtle passing traffic bokeh on background street (realistic Indonesian commute)
+    const carCycle = (t * 280) % (W + 420);
+    const carX = W + 200 - carCycle;
+    if (t > 4 && t < 23) {
+      drawRadialLight(c, carX, groundY - 42, 4, 48, [
+        [0, 'rgba(248, 113, 113, 0.55)'], [1, 'rgba(248, 113, 113, 0)']
+      ]);
+      drawRadialLight(c, carX + 18, groundY - 42, 4, 38, [
+        [0, 'rgba(248, 113, 113, 0.45)'], [1, 'rgba(248, 113, 113, 0)']
+      ]);
+    }
+
+    // Home Front at end of walk (world position x = 2160 -> screen doorX = 430 when camX = 2160)
+    const homeDoorScreenX = 2590 - camX;
+    const doorOpen = smoothstep(24.9, 26.2, t);
+    const porchOn = smoothstep(24.7, 25.4, t);
+    if (homeDoorScreenX < W + 280) {
+      drawIndonesianHome(c, homeDoorScreenX, groundY, doorOpen, porchOn, doorOpen);
+    }
+
+    // Raka Character walking -> stopping at door -> hugged by child
+    const isWalking = t < walkEnd;
+    const isStoppedAtDoor = t >= walkEnd && t < 25.0;
+    const isReunited = t >= 25.0;
+    const rakaX = isWalking ? lerp(175, 315, smoothstep(0, walkEnd, t))
+      : lerp(315, homeDoorScreenX - 38, smoothstep(22.8, 25.0, t));
+    const walkSpeed = isWalking ? 0.92 : 0;
+    const fatigue = lerp(0.05, 0.68, smoothstep(6, 23, t)) * (1 - smoothstep(25.2, 26.8, t) * 0.75);
+
+    // Warm rim light shifts from streetlamps/cool rain to bright doorway gold
+    const rimAlpha = isReunited ? 0.62 : (0.25 + 0.15 * Math.sin(t * 2));
+    const rimCol = isReunited ? '#fde047' : '#93c5fd';
+
+    // Wife in warm doorway (visible once door opens)
+    if (doorOpen > 0.15) {
+      c.save();
+      c.globalAlpha = smoothstep(0.15, 0.55, doorOpen);
+      drawRealisticHuman(c, {
+        x: homeDoorScreenX + 36, y: groundY - 12,
+        scale: 1.0, facing: -1, walkPhase: 0, speed: 0, fatigue: 0,
+        role: 'wife', mood: 'smile', rimCol: '#fde68a', rimAlpha: 0.45
+      });
+      c.restore();
+    }
+
+    // Raka
+    drawRealisticHuman(c, {
+      x: rakaX, y: groundY,
+      scale: 1.04, facing: 1,
+      walkPhase: t * 6.2, speed: walkSpeed,
+      fatigue,
+      role: 'raka',
+      mood: isReunited ? 'smile' : (fatigue > 0.45 ? 'tired' : 'calm'),
+      rimCol, rimAlpha,
+      hasBag: true
+    });
+
+    // Small child runs out of door to hug Raka (25.2s..38s)
+    if (doorOpen > 0.35) {
+      const childRun = smoothstep(25.1, 26.8, t);
+      const cx = lerp(homeDoorScreenX + 20, rakaX + 32, childRun);
+      drawRealisticHuman(c, {
+        x: cx, y: groundY - (1 - childRun) * 10,
+        scale: 1.0, facing: -1,
+        walkPhase: t * 11.0, speed: childRun < 0.98 ? 1 : 0,
+        fatigue: 0,
+        role: 'child',
+        mood: childRun > 0.95 ? 'hug' : 'smile',
+        rimCol: '#fde047', rimAlpha: 0.50
+      });
+    }
+
+    c.restore(); // end zoom transform
+
+    // Rain drizzle during street walk (11.5s..26.5s)
+    const rainInt = smoothstep(11.0, 14.5, t) * (1 - smoothstep(24.8, 28.0, t));
+    drawRain(c, t, rainInt * 0.72, 0, 0, W, groundY + 40);
+
+    // --- Realistic Floating Balance HUD & Bill Deductions (0.8s..26.2s) ---
+    const hudVis = smoothstep(0.4, 1.1, t) * (1 - smoothstep(25.0, 26.5, t));
+    if (hudVis > 0.01) {
+    // Balance calculation synced cleanly to deductions (snappy 0.45s step transitions)
+      const d1 = smoothstep(7.5, 7.95, t);
+      const d2 = smoothstep(11.5, 11.95, t);
+      const d3 = smoothstep(15.5, 15.95, t);
+      const d4 = smoothstep(19.5, 19.95, t);
+      const bal = 5000000 - d1 * 1500000 - d2 * 1500000 - d3 * 1000000 - d4 * 800000;
+      const isLow = bal <= 250000;
+      const isMid = bal <= 2000000 && !isLow;
+      const pillBorder = isLow ? '#f87171' : (isMid ? '#fbbf24' : '#34d399');
+      const pillNumCol = isLow ? '#fca5a5' : (isMid ? '#fde68a' : '#6ee7b7');
+
+      c.save();
+      c.globalAlpha = hudVis;
+      const cardX = W * 0.5 - 155, cardY = 235, cardW = 310, cardH = 88;
+      rr(c, cardX, cardY, cardW, cardH, 16);
+      c.fillStyle = 'rgba(13, 19, 31, 0.84)';
+      c.fill();
+      c.strokeStyle = pillBorder;
+      c.lineWidth = 2;
+      c.stroke();
+
+      c.textAlign = 'center';
+      c.fillStyle = '#94a3b8';
+      c.font = '700 15px -apple-system, sans-serif';
+      c.fillText(t < 7.2 ? 'GAJI MASUK · 18:15 WIB' : 'SISA SALDO REKENING', W * 0.5, cardY + 26);
+
+      c.fillStyle = pillNumCol;
+      c.font = '800 33px ui-monospace, SFMono-Regular, Menlo, sans-serif';
+      c.fillText(formatRupiah(bal), W * 0.5, cardY + 61);
+
+      // Floating realistic bill notification slips
+      const bills = [
+        { t0: 7.4, label: 'KONTRAKAN', amt: '-Rp 1.500.000' },
+        { t0: 11.4, label: 'KIRIM ORTU', amt: '-Rp 1.500.000' },
+        { t0: 15.4, label: 'CICILAN', amt: '-Rp 1.000.000' },
+        { t0: 19.4, label: 'LISTRIK & MAKAN', amt: '-Rp 800.000' }
+      ];
+      bills.forEach((b) => {
+        const dt = t - b.t0;
+        if (dt < 0 || dt > 3.2) return;
+        const pop = smoothstep(0, 0.35, dt);
+        const fade = 1 - smoothstep(2.2, 3.2, dt);
+        const by = cardY + 104 + dt * 10;
+        c.save();
+        c.globalAlpha = hudVis * pop * fade;
+        rr(c, W * 0.5 - 135, by, 270, 42, 12);
+        c.fillStyle = 'rgba(24, 32, 48, 0.92)';
+        c.fill();
+        c.strokeStyle = 'rgba(248, 113, 113, 0.55)';
+        c.lineWidth = 1.5;
+        c.stroke();
+        c.font = '700 16px -apple-system, sans-serif';
+        c.textAlign = 'left'; c.fillStyle = '#e2e8f0';
+        c.fillText(b.label, W * 0.5 - 118, by + 26);
+        c.textAlign = 'right'; c.fillStyle = '#fca5a5';
+        c.fillText(b.amt, W * 0.5 + 118, by + 26);
+        c.restore();
+      });
+      c.restore();
+    }
+
+    // Time badge subtle at top safe zone
+    if (t < 30.8) {
+      const badgeAlpha = 1 - smoothstep(29.5, 30.8, t);
+      c.save(); c.globalAlpha = badgeAlpha;
+      const locLabel = t < 6.5 ? '18:15 · PULANG KANTOR' : (t < 24.8 ? '19:10 · PERJALANAN PULANG' : '19:45 · TIBA DI RUMAH');
+      drawPillBadge(c, W * 0.5, 164, locLabel, 'rgba(13,19,31,0.75)', '#e2e8f0', 'rgba(148,163,184,0.28)');
+      c.restore();
+    }
+
+    // 4-Line Poetic Closing Quote (30.8s..38.0s)
+    const quoteP = smoothstep(30.8, 35.8, t);
+    drawClosingQuote(c, EPISODE_META.eps01.quoteLines, quoteP);
+  }
+
+  // =========================================================================
+  // EPISODE 02 — LAGI AMAN KOK, BU (36.0s)
+  // =========================================================================
+  function drawKamarKosPanel(c, t, topY, height, splitAmount) {
+    const isSplit = splitAmount > 0.05;
+    c.save();
+    c.beginPath();
+    c.rect(0, topY, W, height);
+    c.clip();
+
+    // Dim rainy room wall
+    const bg = c.createLinearGradient(0, topY, 0, topY + height);
+    bg.addColorStop(0, '#0f1623');
+    bg.addColorStop(1, '#172133');
+    c.fillStyle = bg;
+    c.fillRect(0, topY, W, height);
+
+    const floorY = lerp(965, topY + height - 68, splitAmount);
+
+    // Rainy window on right side
+    const winX = 435;
+    const winY = lerp(350, topY + 165, splitAmount);
+    const winW = 215;
+    const winH = lerp(320, 235, splitAmount);
+    // Rainy night outside window
+    c.fillStyle = '#09101c';
+    c.fillRect(winX, winY, winW, winH);
+    // Warm distant streetlamp bokeh outside
+    drawRadialLight(c, winX + 150, winY + winH * 0.45, 4, 60, [
+      [0, 'rgba(251, 191, 36, 0.35)'], [1, 'rgba(251, 191, 36, 0)']
+    ]);
+    drawRain(c, t, 0.9, winX, winY, winW, winH, -0.22);
+    // Window frame & mullions
+    c.strokeStyle = '#253247';
+    c.lineWidth = 8;
+    c.strokeRect(winX, winY, winW, winH);
+    c.lineWidth = 4;
+    c.beginPath();
+    c.moveTo(winX + winW * 0.5, winY); c.lineTo(winX + winW * 0.5, winY + winH);
+    c.moveTo(winX, winY + winH * 0.5); c.lineTo(winX + winW, winY + winH * 0.5);
+    c.stroke();
+
+    // Cool moonlight beam onto floor & bed
+    drawLightCone(c, winX + 40, winY + 20, 260, floorY, 60, 320,
+      'rgba(125, 175, 235, 0.08)', 'rgba(125, 175, 235, 0)');
+
+    // Floor
+    c.fillStyle = '#121925';
+    c.fillRect(0, floorY, W, Math.max(0, topY + height - floorY));
+
+    // Single Kos Mattress & Pillow (left-center)
+    const bedX = 75, bedW = 315, bedY = floorY - 58;
+    rr(c, bedX, bedY, bedW, 58, 10);
+    c.fillStyle = '#283548'; c.fill();
+    rr(c, bedX + 8, bedY + 6, bedW - 16, 22, 6);
+    c.fillStyle = '#364761'; c.fill();
+    // Pillow
+    rr(c, bedX + 14, bedY - 18, 86, 28, 12);
+    c.fillStyle = '#475569'; c.fill();
+
+    // Small wooden study desk + dim glowing laptop on far right
+    const deskX = 485, deskY = floorY - 120;
+    c.fillStyle = '#2c2422';
+    c.fillRect(deskX, deskY, 170, 12);
+    c.fillRect(deskX + 12, deskY + 12, 10, 108);
+    c.fillRect(deskX + 148, deskY + 12, 10, 108);
+    // Half-closed glowing laptop
+    c.fillStyle = '#1e293b';
+    c.fillRect(deskX + 35, deskY - 5, 72, 5);
+    c.beginPath();
+    c.moveTo(deskX + 95, deskY - 5);
+    c.lineTo(deskX + 115, deskY - 52);
+    c.lineTo(deskX + 120, deskY - 50);
+    c.lineTo(deskX + 100, deskY - 5);
+    c.closePath(); c.fill();
+    drawRadialLight(c, deskX + 82, deskY - 26, 4, 75, [
+      [0, 'rgba(96, 165, 250, 0.22)'], [1, 'rgba(96, 165, 250, 0)']
+    ]);
+
+    // Raka sitting on bed edge
+    const wipe = t >= 11.8 && t < 13.4;
+    const pickedUp = t >= 12.8;
+    const straight = smoothstep(12.8, 14.6, t);
+    const fatigue = lerp(0.95, 0.08, straight);
+    const mood = wipe ? 'wipeEye' : (pickedUp ? 'phoneEar' : 'tired');
+
+    // Phone lying on mattress glowing before pickup
+    if (!pickedUp) {
+      const phoneGlow = t >= 7.0 ? (0.5 + 0.5 * Math.sin((t - 7.0) * 10)) : 0.15;
+      rr(c, bedX + 235, bedY - 6, 36, 9, 4);
+      c.fillStyle = '#0f172a'; c.fill();
+      if (t >= 7.0) {
+        drawRadialLight(c, bedX + 253, bedY - 8, 2, 58, [
+          [0, `rgba(74, 222, 128, ${0.42 * phoneGlow})`],
+          [1, 'rgba(74, 222, 128, 0)']
+        ]);
+      }
+    }
+
+    drawRealisticHuman(c, {
+      x: bedX + 165, y: floorY - 38,
+      scale: lerp(1.12, 0.92, splitAmount),
+      facing: 1,
+      walkPhase: 0, speed: 0,
+      fatigue,
+      role: 'raka',
+      mood: pickedUp && t > 14.2 ? 'phoneEar' : mood,
+      rimCol: pickedUp ? '#60a5fa' : '#94a3b8',
+      rimAlpha: 0.30,
+      seated: true
+    });
+
+    // Phone screen light on Raka's face once answered
+    if (pickedUp) {
+      drawRadialLight(c, bedX + 205, floorY - 190, 4, 80, [
+        [0, 'rgba(147, 197, 253, 0.22)'], [1, 'rgba(147, 197, 253, 0)']
+      ]);
+    }
+
+    // Top half corner label safely inside Reels/TikTok top safe zone (y=154)
+    if (isSplit) {
+      c.save();
+      c.globalAlpha = splitAmount * (1 - smoothstep(28.6, 30.2, t));
+      drawPillBadge(c, 170, topY + 154, 'KAMAR KOS · JAKARTA', 'rgba(15, 23, 42, 0.85)', '#cbd5e1', 'rgba(148,163,184,0.3)');
+      c.restore();
+    }
+
+    c.restore();
+  }
+
+  function drawIbuKampungPanel(c, t, topY, height) {
+    c.save();
+    c.beginPath();
+    c.rect(0, topY, W, height);
+    c.clip();
+
+    // Warm rustic kampung kitchen background
+    const bg = c.createLinearGradient(0, topY, 0, topY + height);
+    bg.addColorStop(0, '#231915');
+    bg.addColorStop(1, '#140e0b');
+    c.fillStyle = bg;
+    c.fillRect(0, topY, W, height);
+
+    // Subtle wooden wall planks
+    c.strokeStyle = 'rgba(0,0,0,0.22)';
+    c.lineWidth = 2;
+    for (let px = 80; px < W; px += 90) {
+      c.beginPath(); c.moveTo(px, topY); c.lineTo(px, topY + height); c.stroke();
+    }
+
+    // Hanging warm tungsten bulb centered over kitchen table
+    const bulbX = W * 0.5, bulbY = topY + 72;
+    c.strokeStyle = '#111827'; c.lineWidth = 3;
+    c.beginPath(); c.moveTo(bulbX, topY); c.lineTo(bulbX, bulbY); c.stroke();
+    rr(c, bulbX - 18, bulbY - 6, 36, 14, 6);
+    c.fillStyle = '#3f2e26'; c.fill();
+    drawRadialLight(c, bulbX, bulbY + 12, 4, 285, [
+      [0, 'rgba(254, 240, 138, 0.72)'],
+      [0.35, 'rgba(245, 158, 11, 0.28)'],
+      [1, 'rgba(245, 158, 11, 0)']
+    ]);
+
+    // Raise kampung floor safely ABOVE bottom watermark y=1054..1090!
+    const floorY = topY + 370;
+    c.fillStyle = '#150f0c';
+    c.fillRect(0, floorY, W, Math.max(0, topY + height - floorY));
+
+    // Ibu seated at modest wooden dining table
+    const tabX = 325, tabY = floorY - 94;
+    const hideFatigue = smoothstep(18.0, 20.4, t);
+    const callEnded = t >= 28.6;
+    const ibuMood = callEnded ? 'pray' : (t < 19.6 ? 'wipeEye' : 'phoneEar');
+    const ibuFatigue = callEnded ? 0.25 : lerp(0.65, 0.12, hideFatigue);
+
+    drawRealisticHuman(c, {
+      x: 245, y: floorY - 26,
+      scale: 0.94, facing: 1,
+      walkPhase: 0, speed: 0,
+      fatigue: ibuFatigue,
+      role: 'ibu',
+      mood: ibuMood,
+      rimCol: '#fde68a', rimAlpha: 0.45,
+      seated: true
+    });
+
+    // Wooden kitchen table & tea mug + medicine bottle
+    c.fillStyle = '#4a3228';
+    c.fillRect(tabX, tabY, 245, 14);
+    c.fillRect(tabX + 18, tabY + 14, 12, 80);
+    c.fillRect(tabX + 215, tabY + 14, 12, 80);
+    rr(c, tabX + 42, tabY - 24, 24, 24, 4);
+    c.fillStyle = '#166534'; c.fill();
+    rr(c, tabX + 86, tabY - 28, 16, 28, 3);
+    c.fillStyle = '#fef3c7'; c.fill();
+    c.fillStyle = '#0f766e'; c.fillRect(tabX + 86, tabY - 16, 16, 9);
+
+    drawPillBadge(c, 156, topY + 38, 'RUMAH · KAMPUNG', 'rgba(42, 26, 18, 0.85)', '#fde68a', 'rgba(251,191,36,0.35)');
+    c.restore();
+  }
+
+  function renderEps02(c, t) {
+    const splitEnter = smoothstep(16.8, 18.2, t);
+    const quoteFadeTop = smoothstep(28.6, 30.8, t);
+
+    if (splitEnter <= 0.01) {
+      drawKamarKosPanel(c, t, 0, H, 0);
+    } else {
+      const splitY = H * 0.5;
+      // Top half (Kamar Kos — dims smoothly for quote when t > 28.6)
+      drawKamarKosPanel(c, t, 0, lerp(H, splitY, splitEnter), splitEnter);
+      if (quoteFadeTop > 0.01) {
+        c.fillStyle = `rgba(9, 13, 22, ${quoteFadeTop * 0.88})`;
+        c.fillRect(0, 0, W, splitY);
+      }
+      // Bottom half slides cleanly upward into lower half
+      const bottomTop = lerp(H, splitY + 4, splitEnter);
+      drawIbuKampungPanel(c, t, bottomTop, H - bottomTop);
+
+      // Warm thin split divider line
+      c.fillStyle = `rgba(251, 191, 36, ${0.75 * (1 - quoteFadeTop * 0.65)})`;
+      c.fillRect(0, bottomTop - 3, W, 4);
+    }
+
+    // Early HUD: ENERGI 8% (0.6s..6.8s)
+    const energyVis = smoothstep(0.5, 1.2, t) * (1 - smoothstep(6.2, 7.0, t));
+    if (energyVis > 0.01) {
+      c.save(); c.globalAlpha = energyVis;
+      drawPillBadge(c, W * 0.5, 166, '22:10 WIB · KAMAR KOS', 'rgba(15,23,42,0.8)', '#cbd5e1', 'rgba(148,163,184,0.3)');
+      drawPillBadge(c, W * 0.5, 290, 'ENERGI HARI INI · 8%', 'rgba(127, 29, 29, 0.78)', '#fecaca', '#f87171');
+      c.restore();
+    }
+
+    // Incoming Phone Call UI Card (7.0s..12.8s)
+    const callVis = smoothstep(7.0, 7.6, t) * (1 - smoothstep(12.2, 12.9, t));
+    if (callVis > 0.01) {
+      c.save(); c.globalAlpha = callVis;
+      const cw = 360, ch = 104, cx = W * 0.5 - cw * 0.5, cy = 230;
+      rr(c, cx, cy, cw, ch, 20);
+      c.fillStyle = 'rgba(15, 23, 42, 0.92)'; c.fill();
+      c.strokeStyle = 'rgba(74, 222, 128, 0.7)'; c.lineWidth = 2; c.stroke();
+
+      // Pulsing green phone ring badge
+      const pulse = 1 + 0.14 * Math.sin(t * 14);
+      c.fillStyle = 'rgba(34, 197, 94, 0.25)';
+      c.beginPath(); c.arc(cx + 52, cy + 52, 26 * pulse, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#22c55e';
+      c.beginPath(); c.arc(cx + 52, cy + 52, 20, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#fff'; c.font = '800 20px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText('☎', cx + 52, cy + 53);
+
+      c.textAlign = 'left';
+      c.fillStyle = '#94a3b8'; c.font = '700 14px -apple-system, sans-serif';
+      c.fillText('PANGGILAN MASUK', cx + 92, cy + 36);
+      c.fillStyle = '#f8fafc'; c.font = '800 24px -apple-system, sans-serif';
+      c.fillText('Ibu menelepon...', cx + 92, cy + 68);
+      c.restore();
+    }
+
+    // Speech Caption 1: Son ("Lagi aman kok, Bu.")
+    const sp1Vis = smoothstep(14.2, 14.8, t) * (1 - smoothstep(17.8, 18.5, t));
+    if (sp1Vis > 0.01) {
+      c.save(); c.globalAlpha = sp1Vis;
+      drawPillBadge(c, W * 0.5, 315, '"Lagi aman kok, Bu."', 'rgba(15, 23, 42, 0.9)', '#e0f2fe', '#38bdf8');
+      c.restore();
+    }
+
+    // Speech Caption 2: Mother ("Syukurlah... jangan telat makan ya, Nak.")
+    const sp2Vis = smoothstep(20.6, 21.3, t) * (1 - smoothstep(27.8, 28.6, t));
+    if (sp2Vis > 0.01) {
+      c.save(); c.globalAlpha = sp2Vis;
+      drawPillBadge(c, W * 0.5, 750, '"Syukurlah... jangan telat makan ya, Nak."', 'rgba(38, 22, 15, 0.92)', '#fef3c7', '#fbbf24');
+      c.restore();
+    }
+
+    // Closing Quote in dimmed upper sky (29.4s..36.0s)
+    const quoteP = smoothstep(29.4, 34.0, t);
+    drawClosingQuote(c, EPISODE_META.eps02.quoteLines, quoteP);
+  }
+
+  // =========================================================================
+  // EPISODE 03 — LANGKAH BAPAK (38.0s)
+  // =========================================================================
+  function renderEps03(c, t) {
+    const groundY = 935;
+    // Steady realistic camera travel -> pause cleanly at warung (23.6..26.8) -> walk to home door (26.8..28.5)
+    let camX = 0;
+    if (t <= 23.6) camX = (t / 23.6) * 2050;
+    else if (t < 26.8) camX = 2050;
+    else camX = 2050 + smoothstep(26.8, 28.5, t) * 650;
+
+    const pullback = smoothstep(31.8, 36.8, t);
+    const zoom = lerp(1.0, 0.84, pullback);
+
+    // Seamless time-of-day sky colors:
+    // 0..8.5s Dawn -> 8.5..16s Bright Harsh Midday -> 16..24s Rainy Night -> 24..38s Warm Night
+    const pMid = smoothstep(7.2, 10.0, t);
+    const pNight = smoothstep(14.2, 16.0, t);
+
+    let skyTop = lerpHex('#15293e', '#2563eb', pMid);
+    skyTop = lerpHex(skyTop, '#0b101b', pNight);
+    let skyBot = lerpHex('#4f7382', '#bae6fd', pMid);
+    skyBot = lerpHex(skyBot, '#162033', pNight);
+
+    const sg = c.createLinearGradient(0, 0, 0, groundY);
+    sg.addColorStop(0, skyTop);
+    sg.addColorStop(1, skyBot);
+    c.fillStyle = sg;
+    c.fillRect(0, 0, W, H);
+
+    // Harsh midday sun disc (8.5s..16s)
+    const sunVis = smoothstep(8.2, 10.2, t) * (1 - smoothstep(14.8, 16.5, t));
+    if (sunVis > 0.01) {
+      drawRadialLight(c, 540, 270, 12, 190, [
+        [0, `rgba(255, 250, 220, ${0.85 * sunVis})`],
+        [0.4, `rgba(253, 224, 71, ${0.28 * sunVis})`],
+        [1, 'rgba(253, 224, 71, 0)']
+      ]);
+    }
+
+    // Dawn soft ground mist (0..8.2s)
+    const mistVis = 1 - smoothstep(6.0, 8.8, t);
+    if (mistVis > 0.01) {
+      const mg = c.createLinearGradient(0, groundY - 140, 0, groundY);
+      mg.addColorStop(0, 'rgba(186, 230, 253, 0)');
+      mg.addColorStop(1, `rgba(186, 230, 253, ${0.22 * mistVis})`);
+      c.fillStyle = mg;
+      c.fillRect(0, groundY - 140, W, 140);
+    }
+
+    c.save();
+    if (zoom !== 1) {
+      c.translate(W * 0.5, groundY - 40);
+      c.scale(zoom, zoom);
+      c.translate(-W * 0.5, -(groundY - 40));
+    }
+
+    // Parallax background silhouettes (trees, neighborhood rooftops, mosque dome at dawn)
+    const midScroll = camX * 0.55;
+    const silCol = pNight > 0.5 ? '#101826' : (pMid > 0.5 ? '#476582' : '#1b3145');
+    c.fillStyle = silCol;
+    for (let i = 0; i < 9; i++) {
+      const rx = i * 240 - midScroll;
+      if (rx < -240 || rx > W + 240) continue;
+      if (i === 1) {
+        // Kampung mosque dome silhouette at Subuh
+        c.fillRect(rx, groundY - 160, 170, 160);
+        c.beginPath(); c.arc(rx + 85, groundY - 160, 52, Math.PI, Math.PI * 2); c.fill();
+      } else {
+        const rh = 130 + (i % 3) * 45;
+        c.fillRect(rx, groundY - rh, 180, rh);
+      }
+    }
+
+    // Sidewalk & road
+    c.fillStyle = pNight > 0.5 ? '#1e293b' : (pMid > 0.5 ? '#64748b' : '#2a3c4d');
+    c.fillRect(-150, groundY - 16, W + 300, 16);
+    c.fillStyle = pNight > 0.5 ? '#0c121e' : (pMid > 0.5 ? '#334155' : '#182430');
+    c.fillRect(-150, groundY, W + 300, H - groundY + 120);
+
+    // Streetlamps illuminated once evening arrives
+    [520, 1180, 1740].forEach((lx0) => {
+      const lx = lx0 - camX + 260;
+      if (lx < -260 || lx > W + 260) return;
+      c.fillStyle = '#263244';
+      c.fillRect(lx - 4, groundY - 360, 8, 360);
+      if (pNight > 0.2) {
+        drawLightCone(c, lx, groundY - 350, lx, groundY + 40, 22, 220,
+          `rgba(253, 210, 120, ${0.22 * pNight})`, 'rgba(251, 191, 36, 0)');
+      }
+    });
+
+    // Roadside Warm Warung Tenda (centered at x = 230..505 during 23.6..26.8s pause, off-screen by 28.5s!)
+    const warungX = 2280 - camX;
+    if (warungX > -380 && warungX < W + 300) {
+      // Wooden posts & warm orange tarp awning
+      c.fillStyle = '#3f2e26';
+      c.fillRect(warungX + 10, groundY - 210, 8, 210);
+      c.fillRect(warungX + 250, groundY - 210, 8, 210);
+      c.fillStyle = '#c2410c';
+      c.beginPath();
+      c.moveTo(warungX - 10, groundY - 190);
+      c.lineTo(warungX + 275, groundY - 190);
+      c.lineTo(warungX + 260, groundY - 235);
+      c.lineTo(warungX + 5, groundY - 235);
+      c.closePath(); c.fill();
+      // Food counter + glass display
+      c.fillStyle = '#4a352a';
+      c.fillRect(warungX + 24, groundY - 92, 220, 92);
+      c.fillStyle = 'rgba(254, 240, 138, 0.35)';
+      c.fillRect(warungX + 42, groundY - 150, 110, 58);
+      // Warm hanging bulb over warung
+      drawRadialLight(c, warungX + 140, groundY - 175, 4, 210, [
+        [0, 'rgba(255, 237, 160, 0.78)'],
+        [0.45, 'rgba(249, 115, 22, 0.28)'],
+        [1, 'rgba(249, 115, 22, 0)']
+      ]);
+      // Warung banner text
+      rr(c, warungX + 48, groundY - 224, 175, 24, 4);
+      c.fillStyle = '#fef3c7'; c.fill();
+      c.fillStyle = '#9a3412'; c.font = '800 13px sans-serif'; c.textAlign = 'center';
+      c.fillText('WARUNG NASI & MARTABAK', warungX + 135, groundY - 208);
+    }
+
+    // Home Front at camX=2700 -> door at 3130 - camX = 430
+    const homeDoorX = 3130 - camX;
+    const doorOpen = smoothstep(29.0, 30.3, t);
+    const porchOn = smoothstep(28.5, 29.2, t);
+    if (homeDoorX < W + 280) {
+      drawIndonesianHome(c, homeDoorX, groundY, doorOpen, porchOn, doorOpen);
+    }
+
+    // Bapak posture progression & warung pause
+    const stopWarung = t >= 23.6 && t < 26.8;
+    const atPorch = t >= 28.4;
+    const straightenAtDoor = smoothstep(28.0, 28.9, t);
+
+    let fatigue = 0.08;
+    if (t >= 8.5 && t < 16.0) fatigue = lerp(0.12, 0.38, smoothstep(8.5, 16.0, t));
+    else if (t >= 16.0 && t < 28.0) fatigue = lerp(0.38, 0.86, smoothstep(16.0, 23.5, t));
+    else if (t >= 28.0) fatigue = lerp(0.86, 0.04, straightenAtDoor);
+
+    const speed = (stopWarung || atPorch) ? 0 : 0.90;
+    const bapakX = t >= 26.8
+      ? lerp(290, homeDoorX - 38, smoothstep(26.8, 28.5, t))
+      : lerp(180, 290, smoothstep(0, 3.0, t));
+
+    const bapakMood = (t >= 10.5 && t < 12.2) ? 'wipeSweat'
+      : (doorOpen > 0.4 ? 'smile' : (fatigue > 0.65 ? 'tired' : 'calm'));
+
+    const hasFoodBag = t >= 25.0 && t < 30.8;
+
+    // Child waiting/running out when door opens
+    if (doorOpen > 0.2) {
+      const runChild = smoothstep(29.1, 30.6, t);
+      const childX = lerp(homeDoorX + 24, bapakX + 34, runChild);
+      drawRealisticHuman(c, {
+        x: childX, y: groundY - (1 - runChild) * 10,
+        scale: 1.0, facing: -1,
+        walkPhase: t * 10, speed: runChild < 0.95 ? 1 : 0,
+        fatigue: 0, role: 'child',
+        mood: runChild > 0.95 ? 'hug' : 'smile',
+        rimCol: '#fde047', rimAlpha: 0.5,
+        foodBag: t >= 30.8
+      });
+    }
+
+    drawRealisticHuman(c, {
+      x: bapakX, y: groundY,
+      scale: 1.05, facing: 1,
+      walkPhase: t * 5.8, speed,
+      fatigue,
+      role: 'bapak',
+      mood: bapakMood,
+      rimCol: doorOpen > 0.2 ? '#fde047' : (pMid > 0.5 && pNight < 0.5 ? '#fef08a' : '#93c5fd'),
+      rimAlpha: doorOpen > 0.2 ? 0.6 : 0.3,
+      hasBag: true,
+      foodBag: hasFoodBag
+    });
+
+    c.restore(); // end zoom
+
+    // Evening heavy rain (16.2s..28.2s)
+    const rainInt = smoothstep(16.0, 17.8, t) * (1 - smoothstep(27.8, 29.2, t));
+    drawRain(c, t, rainInt, 0, 0, W, groundY + 40);
+
+    // Floating tag at Warung (24.8s..27.4s)
+    const tagVis = smoothstep(24.6, 25.2, t) * (1 - smoothstep(27.0, 27.6, t));
+    if (tagVis > 0.01) {
+      c.save(); c.globalAlpha = tagVis;
+      drawPillBadge(c, W * 0.5, 310, 'NASI & MARTABAK HANGAT · UNTUK DI RUMAH',
+        'rgba(124, 45, 18, 0.9)', '#fef3c7', '#fb923c');
+      c.restore();
+    }
+
+    // Time-of-day Clock HUD (0.2s..31.8s)
+    const clockVis = 1 - smoothstep(30.8, 32.0, t);
+    if (clockVis > 0.01) {
+      let timeTxt = '05:00 · SUBUH';
+      if (t >= 27.5) timeTxt = '21:30 · PULANG';
+      else if (t >= 23.5) timeTxt = '21:10 · WARUNG PINGGIR JALAN';
+      else if (t >= 16.0) timeTxt = '19:45 · HUJAN MALAM';
+      else if (t >= 8.5) timeTxt = '12:30 · SIANG TERIK';
+
+      c.save(); c.globalAlpha = clockVis;
+      drawPillBadge(c, W * 0.5, 164, timeTxt, 'rgba(13, 19, 31, 0.78)', '#f8fafc', 'rgba(251,191,36,0.35)');
+      c.restore();
+    }
+
+    // 4-Line Poetic Closing Quote (32.0s..38.0s)
+    const quoteP = smoothstep(32.0, 36.4, t);
+    drawClosingQuote(c, EPISODE_META.eps03.quoteLines, quoteP);
+  }
+
+  // --- Safe Zone Guide Overlay (TikTok / IG Reels UI Mask) ---
+  function drawSafeZoneGuide(c) {
+    c.save();
+    c.strokeStyle = 'rgba(56, 189, 248, 0.7)';
+    c.lineWidth = 2;
+    c.setLineDash([8, 6]);
+    c.strokeRect(24, 130, W - 48, 975);
+    c.fillStyle = 'rgba(239, 68, 68, 0.16)';
+    c.fillRect(0, 0, W, 130);
+    c.fillRect(0, 1105, W, H - 1105);
+    c.fillRect(W - 95, 620, 95, 485);
+    c.fillStyle = '#38bdf8';
+    c.font = '700 15px monospace';
+    c.textAlign = 'left';
+    c.fillText('SAFE ZONE TOP (y=130)', 32, 120);
+    c.fillText('SAFE ZONE BOTTOM (y=1105)', 32, 1130);
+    c.restore();
+  }
+
+  function renderSceneToCanvas(targetCtx, tSec, epKey) {
+    targetCtx.save();
+    if (epKey === 'eps01') renderEps01(targetCtx, tSec);
+    else if (epKey === 'eps02') renderEps02(targetCtx, tSec);
+    else renderEps03(targetCtx, tSec);
+    drawWatermark(targetCtx);
+    if (showSafeZone && targetCtx === ctx) drawSafeZoneGuide(targetCtx);
+    targetCtx.restore();
+  }
+
+  function renderFrame(t) {
+    const m = EPISODE_META[currentEpisode];
+    curTime = clamp(Number(t) || 0, 0, m.dur);
+    renderSceneToCanvas(ctx, curTime, currentEpisode);
+
+    // Update UI indicators
+    const fill = document.getElementById('timeline-fill');
+    if (fill) fill.style.width = `${(curTime / m.dur) * 100}%`;
+    const tr = document.getElementById('time-readout');
+    if (tr) tr.textContent = `${formatTime(curTime)} / ${formatTime(m.dur)}`;
+    const sh = m.shots.find(s => curTime >= s.start && curTime <= s.end) || m.shots[m.shots.length - 1];
+    const ar = document.getElementById('act-readout');
+    if (ar && sh) ar.textContent = sh.title;
+  }
+
+  // --- Audio & Studio Interactive Controls ---
+  function loadEpisodeAudio() {
+    const src = window.STUDIO_SCORES && window.STUDIO_SCORES[currentEpisode];
+    if (!src) return;
+    if (!audioEl) {
+      audioEl = new Audio();
+      audioEl.preload = 'auto';
+    }
+    if (audioEl.dataset.ep !== currentEpisode) {
+      audioEl.pause();
+      audioEl.src = src;
+      audioEl.dataset.ep = currentEpisode;
+    }
+    audioEl.volume = bgmVolume;
+  }
+
+  window.setBgmVolume = (val) => {
+    bgmVolume = Number(val);
+    document.getElementById('vol-label').textContent = Math.round(bgmVolume * 100) + '%';
+    if (audioEl) audioEl.volume = bgmVolume;
+  };
+
+  window.togglePlayPreview = () => {
+    const btn = document.getElementById('btn-preview');
+    loadEpisodeAudio();
+    if (isPlaying) {
+      isPlaying = false;
+      if (playRaf) cancelAnimationFrame(playRaf);
+      if (audioEl) audioEl.pause();
+      btn.textContent = '▶ Putar Audio + Animasi';
+      statusBadge.textContent = 'DIJEDA';
+    } else {
+      const m = EPISODE_META[currentEpisode];
+      if (curTime >= m.dur - 0.15) curTime = 0;
+      isPlaying = true;
+      btn.textContent = '⏸ Jeda';
+      statusBadge.textContent = '▶ MEMUTAR PREVIEW...';
+      if (audioEl) {
+        audioEl.currentTime = curTime;
+        audioEl.play().catch(() => {});
+      }
+      lastTick = performance.now();
+      const step = (now) => {
+        if (!isPlaying) return;
+        const dt = (now - lastTick) / 1000;
+        lastTick = now;
+        const nextT = curTime + dt;
+        if (nextT >= m.dur) {
+          curTime = 0;
+          if (audioEl) audioEl.currentTime = 0;
+        } else {
+          curTime = nextT;
+        }
+        renderFrame(curTime);
+        playRaf = requestAnimationFrame(step);
+      };
+      playRaf = requestAnimationFrame(step);
+    }
+  };
+
+  window.seekTimeline = (e) => {
+    const m = EPISODE_META[currentEpisode];
+    const rect = e.currentTarget.getBoundingClientRect();
+    const pct = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+    renderFrame(pct * m.dur);
+    if (audioEl) audioEl.currentTime = curTime;
+  };
+
+  window.toggleRenderFps = () => {
+    targetRenderFps = targetRenderFps === 30 ? 60 : 30;
+    const btn = document.getElementById('btn-fps');
+    btn.textContent = `⚡ ${targetRenderFps} FPS`;
+    btn.classList.toggle('toggle-on', targetRenderFps === 60);
+  };
+
+  window.toggleSafeZone = () => {
+    showSafeZone = !showSafeZone;
+    document.getElementById('btn-safe').classList.toggle('toggle-on', showSafeZone);
+    renderFrame(curTime);
+  };
+
+  function pickRecorderMime() {
+    const candidates = [
+      { mime: 'video/mp4;codecs=avc1.42E01E,mp4a.40.2', ext: 'mp4' },
+      { mime: 'video/mp4', ext: 'mp4' },
+      { mime: 'video/webm;codecs=vp9,opus', ext: 'webm' },
+      { mime: 'video/webm;codecs=vp8,opus', ext: 'webm' },
+      { mime: 'video/webm', ext: 'webm' }
+    ];
+    for (const c of candidates) {
+      if (typeof MediaRecorder !== 'undefined' && MediaRecorder.isTypeSupported(c.mime)) return c;
+    }
+    return { mime: 'video/webm', ext: 'webm' };
+  }
+
+  window.startFastRender = async () => {
+    const m = EPISODE_META[currentEpisode];
+    const btn = document.getElementById('btn-render');
+    btn.disabled = true;
+    if (isPlaying) window.togglePlayPreview();
+
+    const chosen = pickRecorderMime();
+    const canvasStream = canvas.captureStream(targetRenderFps);
+
+    // Attach audio track from Offline/WebAudio decode if available
+    let mixedStream = canvasStream;
+    let actx = null;
+    try {
+      const b64 = window.STUDIO_SCORES && window.STUDIO_SCORES[currentEpisode];
+      if (b64) {
+        actx = new (window.AudioContext || window.webkitAudioContext)();
+        const resp = await fetch(b64);
+        const arr = await resp.arrayBuffer();
+        const audioBuf = await actx.decodeAudioData(arr);
+        const dest = actx.createMediaStreamDestination();
+        const srcNode = actx.createBufferSource();
+        srcNode.buffer = audioBuf;
+        const gNode = actx.createGain();
+        gNode.gain.value = bgmVolume;
+        srcNode.connect(gNode).connect(dest);
+        mixedStream = new MediaStream([
+          ...canvasStream.getVideoTracks(),
+          ...dest.stream.getAudioTracks()
+        ]);
+        srcNode.start();
+      }
+    } catch {}
+
+    const rec = new MediaRecorder(mixedStream, { mimeType: chosen.mime, videoBitsPerSecond: 6000000 });
+    const chunks = [];
+    rec.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+    rec.onstop = () => {
+      if (actx) actx.close().catch(() => {});
+      const blob = new Blob(chunks, { type: chosen.mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `23_pulang_malam_${currentEpisode}_${targetRenderFps}fps.${chosen.ext}`;
+      a.click();
+      statusBadge.textContent = `✓ TERSIMPAN (.${chosen.ext.toUpperCase()})`;
+      btn.disabled = false;
+    };
+
+    statusBadge.textContent = `🔴 MERENDER .${chosen.ext.toUpperCase()} (${targetRenderFps} FPS)...`;
+    rec.start(200);
+    const t0 = performance.now();
+    const tick = (now) => {
+      const elapsed = (now - t0) / 1000;
+      if (elapsed < m.dur) {
+        renderFrame(elapsed);
+        requestAnimationFrame(tick);
+      } else {
+        renderFrame(m.dur - 0.02);
+        rec.stop();
+      }
+    };
+    requestAnimationFrame(tick);
+  };
+
+  function rebuildShotButtons() {
+    const m = EPISODE_META[currentEpisode];
+    const wrap = document.getElementById('shot-buttons');
+    wrap.innerHTML = '';
+    m.shots.forEach((sh, idx) => {
+      const b = document.createElement('button');
+      b.className = 'shot-pill-btn' + (idx === 0 ? ' active' : '');
+      b.innerHTML = `<div class="shot-pill-title">${sh.title}</div><div class="shot-pill-sub">${formatTime(sh.start)} · ${sh.desc}</div>`;
+      b.onclick = () => {
+        renderFrame(sh.start + 0.35);
+        if (audioEl) audioEl.currentTime = curTime;
+      };
+      wrap.appendChild(b);
+    });
+  }
+
+  function switchEpisode(epKey) {
+    if (isPlaying) window.togglePlayPreview();
+    if (!EPISODE_META[epKey]) return;
+    currentEpisode = epKey;
+    const m = EPISODE_META[epKey];
+    window.DURATION = m.dur;
+
+    Object.keys(EPISODE_META).forEach(k => {
+      document.getElementById('ep-card-' + k).classList.toggle('active', k === epKey);
+      const bg = document.getElementById('badge-' + k);
+      bg.textContent = k === epKey ? '● AKTIF' : 'SIAP';
+      bg.style.color = k === epKey ? '#fbbf24' : '#94a3b8';
+    });
+
+    document.getElementById('panel-ep-title').textContent = `Episode 0${m.num} · ${m.title} (${m.dur.toFixed(1)}s)`;
+    document.getElementById('quote-box').innerHTML = `<strong>Quote Penutup:</strong> "${m.quoteHtml}"`;
+    rebuildShotButtons();
+    loadEpisodeAudio();
+    renderFrame(m.dur * 0.72);
+    if (document.getElementById('view-contact').style.display === 'flex') renderContactSheet();
+    if (document.getElementById('view-sb').style.display === 'flex') renderStoryboard();
+  }
+
+  window.switchTab = (tab) => {
+    document.getElementById('tab-btn-studio').classList.toggle('active', tab === 'studio');
+    document.getElementById('tab-btn-contact').classList.toggle('active', tab === 'contact');
+    document.getElementById('tab-btn-sb').classList.toggle('active', tab === 'sb');
+    document.getElementById('view-studio').style.display = tab === 'studio' ? 'grid' : 'none';
+    document.getElementById('view-contact').style.display = tab === 'contact' ? 'flex' : 'none';
+    document.getElementById('view-sb').style.display = tab === 'sb' ? 'flex' : 'none';
+    if (tab === 'contact') renderContactSheet();
+    if (tab === 'sb') renderStoryboard();
+  };
+
+  function buildGrid(containerId, count) {
+    const m = EPISODE_META[currentEpisode];
+    const container = document.getElementById(containerId);
+    container.innerHTML = '';
+    const off = document.createElement('canvas');
+    off.width = W; off.height = H;
+    const offCtx = off.getContext('2d');
+    const step = m.dur / count;
+    for (let i = 0; i < count; i++) {
+      const t = Number(Math.min(m.dur - 0.15, i * step + 0.6).toFixed(1));
+      const card = document.createElement('div');
+      card.className = 'contact-card';
+      card.innerHTML = `<canvas width="270" height="480"></canvas><div class="contact-cap"><strong>#${String(i + 1).padStart(2, '0')}</strong> · ${formatTime(t)}</div>`;
+      card.onclick = () => {
+        window.switchTab('studio');
+        renderFrame(t);
+      };
+      container.appendChild(card);
+      renderSceneToCanvas(offCtx, t, currentEpisode);
+      card.querySelector('canvas').getContext('2d').drawImage(off, 0, 0, 270, 480);
+    }
+  }
+
+  function renderContactSheet() {
+    document.getElementById('contact-title').textContent = `Lembar Kontak 8-Frame · ${EPISODE_META[currentEpisode].title}`;
+    buildGrid('contact-grid-container', 8);
+  }
+  function renderStoryboard() {
+    document.getElementById('sb-title').textContent = `Storyboard 16-Frame · ${EPISODE_META[currentEpisode].title}`;
+    buildGrid('sb-grid-container', 16);
+  }
+
+  // Expose required globals for tools/batch_render_mp4.js & studio switching
+  window.STUDIO_META = STUDIO_META;
+  window.EPISODE_META = EPISODE_META;
+  window.renderFrame = renderFrame;
+  window.switchEpisode = switchEpisode;
+  window.getActiveData = () => EPISODE_META[currentEpisode];
+  window.renderContactSheet = renderContactSheet;
+  window.renderStoryboard = renderStoryboard;
+
+  switchEpisode('eps01');
+  renderFrame(4.0);
+})();
+</script>
+</body>
+</html>

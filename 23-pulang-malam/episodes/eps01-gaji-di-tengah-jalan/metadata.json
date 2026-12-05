@@ -1,0 +1,18 @@
+{
+  "account": "23-pulang-malam",
+  "brand": "PULANG MALAM",
+  "handle": "@pulangmalam.id",
+  "episode": "eps01",
+  "folder": "eps01-gaji-di-tengah-jalan",
+  "title": "Gaji di Tengah Jalan",
+  "tag": "SLICE OF LIFE · PERANTAU & KELUARGA",
+  "duration": 38,
+  "audioFile": "assets/audio/score_eps01_gaji.mp3",
+  "audioFormat": "44100 Hz Stereo MP3 192 kbps (-14 LUFS)",
+  "quoteLines": [
+    "Dompetnya memang tinggal sedikit,",
+    "jalannya juga terasa panjang.",
+    "Tapi alasannya bertahan",
+    "masih utuh di dalam rumah."
+  ]
+}

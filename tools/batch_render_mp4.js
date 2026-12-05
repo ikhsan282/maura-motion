@@ -85,8 +85,8 @@ function findEpisodeAudio(accDir, epKey, epFolder, hook) {
   const audioDir = path.join(accPath, 'assets', 'audio');
   const epPath = epFolder ? path.join(accPath, 'episodes', epFolder) : null;
 
-  // 1. Bespoke score-only accounts (04)
-  if (accDir.startsWith('04-') && fs.existsSync(audioDir)) {
+  // 1. Bespoke score-only accounts (04 & 23)
+  if ((accDir.startsWith('04-') || accDir.startsWith('23-')) && fs.existsSync(audioDir)) {
     const score = fs.readdirSync(audioDir).find(f => f.startsWith(`score_${epKey}_`) && f.endsWith('.mp3'));
     if (score) return { voFile: null, bgmFile: path.join(audioDir, score), isScoreOnly: true };
   }
@@ -689,7 +689,7 @@ async function main() {
   const opts = parseArgs();
   const accounts = discoverAccounts();
   if (opts.list) {
-    console.log(`Available studios (01..22, total ${accounts.length}):`);
+    console.log(`Available studios (01..${String(accounts.length).padStart(2, '0')}, total ${accounts.length}):`);
     accounts.forEach(a => console.log(`  - ${a} (${discoverEpisodeKeys(a).length} eps)`));
     return;
   }

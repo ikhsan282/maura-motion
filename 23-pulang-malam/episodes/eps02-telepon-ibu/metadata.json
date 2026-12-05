@@ -1,0 +1,18 @@
+{
+  "account": "23-pulang-malam",
+  "brand": "PULANG MALAM",
+  "handle": "@pulangmalam.id",
+  "episode": "eps02",
+  "folder": "eps02-telepon-ibu",
+  "title": "Lagi Aman Kok, Bu",
+  "tag": "SLICE OF LIFE · PERANTAU & IBU",
+  "duration": 36,
+  "audioFile": "assets/audio/score_eps02_telepon.mp3",
+  "audioFormat": "44100 Hz Stereo MP3 192 kbps (-14 LUFS)",
+  "quoteLines": [
+    "Dua orang yang paling sering",
+    "saling berbohong di dunia ini—",
+    "cuma supaya satu sama lain",
+    "nggak perlu kepikiran."
+  ]
+}

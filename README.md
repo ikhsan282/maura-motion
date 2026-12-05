@@ -1,12 +1,12 @@
-# 🎬 Maura Motion · Studio Animasi Short-Form 9:16 (22 Akun)
+# 🎬 Maura Motion · Studio Animasi Short-Form 9:16 (23 Akun)
 
-Repositori produksi video edukasi, misteri, psikologi konsumen, bisnis, sejarah, refleksi spiritual, & pengembangan diri vertikal (**9:16 · 720×1280 Studio Canvas · Native 1080×1920 Export · Aman ≤ 90 Detik untuk IG Reels, YT Shorts, & TikTok**) untuk **22 Akun Short-Form** (**15 Akun Dewasa/Umum + 5 Akun Anak + 1 Akun Global English Mirror `21` + 1 Akun Refleksi Spiritual Bilingual AR+ID `22`**, total **85 Episode** + **7 Varian Hook B** di `eps01` akun `15`–`21`) berbasis **HTML5 Canvas 2D**, **Edge Neural TTS (`msedge-tts`)**, **Sintesis Audio Stereo 44.1 kHz**, dan **Studio Offline Self-Contained**.
+Repositori produksi video edukasi, misteri, psikologi konsumen, bisnis, sejarah, refleksi spiritual, cerita visual sinematik, & pengembangan diri vertikal (**9:16 · 720×1280 Studio Canvas · Native 1080×1920 Export · Aman ≤ 90 Detik untuk IG Reels, YT Shorts, & TikTok**) untuk **23 Akun Short-Form** (**15 Akun Dewasa/Umum + 5 Akun Anak + 1 Akun Global English Mirror `21` + 1 Akun Refleksi Spiritual Bilingual AR+ID `22` + 1 Akun Kisah Pekerja & Perantau 2.5D `23`**, total **88 Episode** + **7 Varian Hook B** di `eps01` akun `15`–`21`) berbasis **HTML5 Canvas 2D**, **Edge Neural TTS (`msedge-tts`)**, **Sintesis Audio Stereo 44.1 kHz**, dan **Studio Offline Self-Contained**.
 
 Seluruh `render_studio.html` dirancang **100% offline-ready langsung dari protokol `file:///`** tanpa perlu web server lokal, dilengkapi **Word-Boundary Karaoke Subtitle**, **A/B Hook Testing (`Hook A` vs `Hook B`)** di `15`–`21`, **Lembar Kontak**, **Storyboard 16-Frame**, perekam video `.webm` bawaan browser, serta CLI render massal MP4 deterministik [`tools/batch_render_mp4.js`](./tools/batch_render_mp4.js).
 
 ---
 
-## 🚀 Daftar Lengkap 22 Akun & Akses Cepat Studio
+## 🚀 Daftar Lengkap 23 Akun & Akses Cepat Studio
 
 ### A. Seri Dewasa — *Alur B (Hybrid Isometric Cutaway + Code-Driven UI Cards)*
 
@@ -58,12 +58,13 @@ Seluruh `render_studio.html` dirancang **100% offline-ready langsung dari protok
 | **19 · Sejarah Merek & Uang** | 🏛️ **JEJAK SEJARAH BISNIS** (`@sejarahbisnis.id`) · **Kinetic Timeline Editorial** | [`19-sejarah-merek-uang/render_studio.html`](./19-sejarah-merek-uang/render_studio.html) | **3 Episode**: Pinggir Koin Bergerigi (`55.94s` / Hook B `54.37s`), Brand Mewah Lantai 1 (`53.60s`), BlackBerry (`53.84s`) | `id-ID-GadisNeural` + `bgm_modern.mp3` (44.1 kHz Stereo) |
 | **20 · Kuis Kilat 3 Ronde** | ⏱️ **KUIS KILAT 30 DETIK** (`@kuiskilat30d`) · **Game Show 3-Round Countdown** | [`20-kuis-kilat-3ronde/render_studio.html`](./20-kuis-kilat-3ronde/render_studio.html) | **3 Episode**: Geografi Nusantara (`42.53s` / Hook B `42.04s`), Istilah Kerja (`42.06s`), Mitos Sains (`39.82s`) | `id-ID-ArdiNeural` + `bgm_modern.mp3` (44.1 kHz Stereo) |
 
-### G. Seri Global English Mirror (`21`) & Refleksi Spiritual Bilingual (`22`)
+### G. Seri Global English (`21`), Refleksi Spiritual (`22`), & Silent Storybook (`23`)
 
 | Akun | Brand · Handle | File Studio | Jumlah Episode | Gaya & Audio |
 | :--- | :--- | :--- | :--- | :--- |
 | **21 · Consumer Psych EN** | 🧠 **MIND & WALLET LAB** (`@mindwallet.lab`) · Adaptasi Global `15` + Kiki `$9.99` | [`21-consumer-psych-en/render_studio.html`](./21-consumer-psych-en/render_studio.html) | **3 Episode**: Decoy Coffee (`34.58s` / Hook B `34.54s`), `$9.99` Bias (`33.93s`), Checkout Impulse (`32.93s`) | `en-US-AndrewNeural` + `bgm_en_modern.mp3` (44.1 kHz Stereo) |
 | **22 · Cahaya Kalbu** | ✨ **CAHAYA KALBU** (`@cahayakalbu.id`) · Refleksi Islami & Spiritual (Bilingual AR+ID) | [`22-cahaya-kalbu/render_studio.html`](./22-cahaya-kalbu/render_studio.html) | **3 Episode**: Tinggalkan Karena Allah (`30.58s`), Bersama Kesulitan Ada Kemudahan (`27.79s`), Doa yang Tidak Sia-Sia (`33.06s`) | Luminous Neon-Bloom Stickman + God Rays + VHS Rewind Glitch + Bilingual `ar-SA-HamedNeural` & `id-ID-ArdiNeural` + `bgm_spiritual.mp3` + 5 SFX Sinematik |
+| **23 · Pulang Malam** | 🌙 **PULANG MALAM** (`@pulangmalam.id`) · Kisah Nyata Pekerja & Perantau 2.5D | [`23-pulang-malam/render_studio.html`](./23-pulang-malam/render_studio.html) | **3 Episode**: Gaji di Tengah Jalan (`38.0s`), Lagi Aman Kok, Bu (`36.0s`), Langkah Bapak (`38.0s`) | Lineless 2.5D Slice-of-Life Indonesia + Silent Visual Storytelling + **3 Skor Piano/Gitar/Strings 44.1 kHz Stereo** |
 
 ---
 
@@ -98,10 +99,10 @@ Seluruh pipeline bekerja murni berbasis **Node.js + HTML5 Canvas + Headless Chro
 
 ```text
 maura-motion/
-├── README.md                              # 📖 Dokumentasi utama proyek (22 akun · 85 episode)
+├── README.md                              # 📖 Dokumentasi utama proyek (23 akun · 88 episode)
 ├── package.json                           # 📦 Dependensi Node.js (ffmpeg-static, msedge-tts)
 ├── tools/
-│   ├── batch_render_mp4.js                # 🎞️ CLI render MP4 1080×1920 (01..22 · multi-worker · Social Pack)
+│   ├── batch_render_mp4.js                # 🎞️ CLI render MP4 1080×1920 (01..23 · multi-worker · Social Pack)
 │   └── new_episode.js                     # ⚡ Generator episode baru 1 perintah (TTS + words + studio)
 ├── ref/                                   # 🎯 Video referensi gaya visual & ritme audio
 │
@@ -122,7 +123,8 @@ maura-motion/
 ├── 20-kuis-kilat-3ronde/                  # ⏱️ Game Show Kuis Kilat 3 Ronde · 3 Episode
 │
 ├── 21-consumer-psych-en/                  # 🧠 Global EN Mirror `15` (Kiki $9.99 + Andrew EN · 3 Episode)
-└── 22-cahaya-kalbu/                       # ✨ Refleksi Spiritual Bilingual AR+ID (Luminous Stickman + God Rays + Rewind Glitch · 3 Episode)
+├── 22-cahaya-kalbu/                       # ✨ Refleksi Spiritual Bilingual AR+ID (Luminous Stickman + God Rays + Rewind Glitch · 3 Episode)
+└── 23-pulang-malam/                         # 🌙 Kisah Nyata Pekerja & Perantau 2.5D Lineless + Skor Piano/Strings · 3 Episode
 ```
 
 ---
@@ -198,6 +200,7 @@ Repo ini dikelola bersama untuk **22 akun terpisah**. Karena setiap folder akun 
 | **20** | `20-kuis-kilat-3ronde/` | **Kuis Kilat 30 Detik** · Game Show Kuis Interaktif (+Hook B) | `[Open / Bebas Pilih]` |
 | **21** | `21-consumer-psych-en/` | **Mind & Wallet Lab (EN)** · Global English Mirror `15` (+Hook B) | `[Open / Bebas Pilih]` |
 | **22** | `22-cahaya-kalbu/` | **Cahaya Kalbu** · Refleksi Islami Bilingual AR+ID (Luminous Stickman + Rewind Glitch) | `[Open / Bebas Pilih]` |
+| **23** | `23-pulang-malam/` | **Pulang Malam** · Kisah Nyata Pekerja & Perantau 2.5D (`@pulangmalam.id`) | `[Open / Bebas Pilih]` |
 | **Core** | `README.md`, `tools/`, `package.json`, `.gitignore` | **Shared Engine & Dokumentasi Tim** | **`Koordinator / Owner`** |
 
 ### 2. Rules Wajib untuk AI Agent (WAJIB Dipatuhi Setiap Sesi)
@@ -267,8 +270,9 @@ node tools/batch_render_mp4.js --account 17-komunikasi-kantor --episode eps01 --
 # Render Hook A & Hook B sekaligus untuk akun yang punya varian B (15..21)
 node tools/batch_render_mp4.js --account 15-psikologi-belanja --episode eps01 --hook all --export-pack --out-dir D:/Renders
 
-# Render mulus 60 FPS (01..04 & 22, atau studio mana saja via CLI --fps 60)
+# Render mulus 60 FPS (01..04, 22, 23, atau studio mana saja via CLI --fps 60)
 node tools/batch_render_mp4.js --account 22-cahaya-kalbu --episode eps01 --fps 60 --export-pack --out out/cahaya_60fps.mp4
+node tools/batch_render_mp4.js --account 23-pulang-malam --episode eps01 --fps 60 --out out/pulang_malam_60fps.mp4
 
 # Render paralel dengan 3 worker Chrome sekaligus + skip file yang sudah jadi
 node tools/batch_render_mp4.js --all --workers 3 --skip-existing --export-pack --out-dir D:/Renders
